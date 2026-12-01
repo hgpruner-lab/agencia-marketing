@@ -8,17 +8,19 @@
 
 Arquivos para assistir: `gancho_0-3s.jpg` (primeiros 3s), `cenas.jpg` (vídeo inteiro), `audio.mp3` (para transcrever).
 
+> Assistido em 2026-12-01 pelas imagens `gancho_0-3s.jpg` e `cenas.jpg` (12 quadros do vídeo inteiro). Fala lida na **legenda queimada na tela**; Scriptivox sem cota hoje (0 de 3 transcrições no plano grátis), então não houve transcrição completa do áudio.
+
 ## Gancho (0–3s)
-<!-- O que aparece, texto na tela, primeira fala. Por que para o scroll (gatilho). -->
+O drink pronto (cuba libre com limão) aparece em close na mão do apresentador logo no 1º quadro, com o texto "DRINK MAIS FÁCIL DO MUNDO". Gatilho: **resultado primeiro + promessa de facilidade extrema**.
 
 ## Retenção
-<!-- O que segura até o fim, segundo a segundo. Onde está a revelação/recompensa. -->
+Em 14s: "pega um copo", "e adiciona bastante" gelo, "suco de meio limão", "adiciona uma dose" de rum, "bem cheia de" gelo, "e completa com Coca-Cola", "dá aquela mexidinha", "fatias de limão", "e já tá". Tão curto que vira loop (o fim leva de volta ao drink pronto).
 
 ## Desenvolvimento
-<!-- Estrutura e ritmo: cortes, sequência, quem aparece. -->
+Plano fixo frontal, transições com flash colorido, legenda palavra a palavra, música em alta ("Perna Bamba").
 
 ## CTA e engajamento
-<!-- O que leva a comentar, compartilhar, salvar, seguir ou pedir orçamento. -->
+Sem CTA. 441 compartilhamentos e 556 salvamentos para 90,5 mil views. Vídeo de 2024 que continua acumulando views.
 
 ## Como replicar no nosso negócio (sem copiar)
-<!-- Estrutura aproveitável + o que muda. Conferir regras de álcool do projeto. -->
+Estrutura: **resultado no 1º segundo + "o mais fácil do mundo" + 15s em loop**. Para a WH: "o drink sem álcool mais fácil do mundo pra servir na festa de família" ou "o drink de boas-vindas mais fácil pra casamento". Ótimo para teste barato de gancho.

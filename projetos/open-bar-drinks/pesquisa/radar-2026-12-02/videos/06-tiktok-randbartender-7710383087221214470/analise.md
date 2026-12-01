@@ -8,17 +8,19 @@
 
 Arquivos para assistir: `gancho_0-3s.jpg` (primeiros 3s), `cenas.jpg` (vídeo inteiro), `audio.mp3` (para transcrever).
 
+> Assistido em 2026-12-01 pelas imagens `gancho_0-3s.jpg` e `cenas.jpg` (12 quadros do vídeo inteiro). Fala lida na **legenda queimada na tela**; Scriptivox sem cota hoje (0 de 3 transcrições no plano grátis), então não houve transcrição completa do áudio.
+
 ## Gancho (0–3s)
-<!-- O que aparece, texto na tela, primeira fala. Por que para o scroll (gatilho). -->
+POV de peito, mãos arrumando flores comestíveis laranja numa bancada colorida de guarnições (pimenta-rosa, café, canela, frutas), num bar de praia; ao fundo um casal sentado. Legendas: "boa tarde", "consegue me ajudar?", "claro, já vou aí". Gatilho: **bancada bonita + cliente chamando** (o atendimento vai começar).
 
 ## Retenção
-<!-- O que segura até o fim, segundo a segundo. Onde está a revelação/recompensa. -->
+A cliente pede recomendação lendo o cardápio; ele explica opções ("ele é um drink mais clássico", "por causa da geleia de goiaba", "então pode ser um desse") e anuncia "vou fazer um Caribe Sour". Segue o preparo (ida à geladeira, coqueteleira, "trava bem") e a revelação: taça com espuma e a reação "nossa, uma delícia".
 
 ## Desenvolvimento
-<!-- Estrutura e ritmo: cortes, sequência, quem aparece. -->
+2min18, plano contínuo de peito, com cena de abertura de bastidor (colega varrendo o deck). Recomendação > escolha > preparo > entrega à beira-mar > prova. Som original e legenda em toda fala.
 
 ## CTA e engajamento
-<!-- O que leva a comentar, compartilhar, salvar, seguir ou pedir orçamento. -->
+Sem CTA. Muitas curtidas e salvamentos (2,4 mil), poucos compartilhamentos (301, 0,06%): agrada, mas pouca gente repassa. A força é o drink autoral com ingrediente brasileiro (goiaba).
 
 ## Como replicar no nosso negócio (sem copiar)
-<!-- Estrutura aproveitável + o que muda. Conferir regras de álcool do projeto. -->
+Estrutura: **"o convidado não sabia o que pedir e eu recomendei"**. Para a WH: gravar o bartender sugerindo um drink autoral da casa com fruta local de SC (ex.: butiá, goiaba-serrana, maracujá) a um convidado indeciso, com o cardápio do evento no quadro. Bom para mostrar consultoria e degustação. Mesmo cuidado de autorização e só adultos.

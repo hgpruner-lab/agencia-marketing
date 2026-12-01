@@ -8,17 +8,19 @@
 
 Arquivos para assistir: `gancho_0-3s.jpg` (primeiros 3s), `cenas.jpg` (vídeo inteiro), `audio.mp3` (para transcrever).
 
+> Assistido em 2026-12-01 pelas imagens `gancho_0-3s.jpg` e `cenas.jpg` (12 quadros do vídeo inteiro). Fala lida na **legenda queimada na tela**; Scriptivox sem cota hoje (0 de 3 transcrições no plano grátis), então não houve transcrição completa do áudio.
+
 ## Gancho (0–3s)
-<!-- O que aparece, texto na tela, primeira fala. Por que para o scroll (gatilho). -->
+O mesmo apresentador de @bartender.on bebe de um copo vazio e coloca na bancada; texto: "VOCÊ SABIA QUE..." (palavra destacada em verde). Gatilho: **curiosidade aberta** ("você sabia que...") e promessa implícita de truque.
 
 ## Retenção
-<!-- O que segura até o fim, segundo a segundo. Onde está a revelação/recompensa. -->
+Completa a frase passo a passo: "se pegar um copo", "adicionar duas rodelas de abacaxi", "macerar bem", "sessenta ml de cachaça", "xarope de açúcar", "suco de limão", "adicionar mais um" gelo, "uma rodela de" limão e "pedacinho de abacaxi". A recompensa é a afirmação final "melhor caipirinha de..." com o copo erguido.
 
 ## Desenvolvimento
-<!-- Estrutura e ritmo: cortes, sequência, quem aparece. -->
+19s, plano fixo frontal, cortes a cada passo, legenda palavra a palavra, música em alta ("Lua"). Igual ao vídeo 4: formato de série padronizado.
 
 ## CTA e engajamento
-<!-- O que leva a comentar, compartilhar, salvar, seguir ou pedir orçamento. -->
+A legenda traz a receita completa e uma oferta de infoproduto (guia de 200 receitas, de R$48 por R$24, link na bio). 496 compartilhamentos e 941 salvamentos.
 
 ## Como replicar no nosso negócio (sem copiar)
-<!-- Estrutura aproveitável + o que muda. Conferir regras de álcool do projeto. -->
+Estrutura: **"Você sabia que...?" + receita em 20s**. Para a WH: "Você sabia que dá pra ter caipirinha de abacaxi sem álcool no seu casamento que ninguém distingue?" ou "Você sabia que a gente calcula X caipirinhas por convidado?" (só com número real). Receita na legenda gera salvamento; CTA para orçamento no fim da legenda, não no vídeo.

@@ -8,17 +8,19 @@
 
 Arquivos para assistir: `gancho_0-3s.jpg` (primeiros 3s), `cenas.jpg` (vídeo inteiro), `audio.mp3` (para transcrever).
 
+> Assistido em 2026-12-01 pelas imagens `gancho_0-3s.jpg` e `cenas.jpg` (12 quadros do vídeo inteiro). Fala lida na **legenda queimada na tela**; Scriptivox sem cota hoje (0 de 3 transcrições no plano grátis), então não houve transcrição completa do áudio.
+
 ## Gancho (0–3s)
-<!-- O que aparece, texto na tela, primeira fala. Por que para o scroll (gatilho). -->
+Rapaz segura a garrafa de Campari na frente do rosto e afasta para revelar o rosto. Texto grande em caixa alta, com palavra destacada em verde: "VOU TE ENSINAR O MELHOR JEITO DE BEBER CAMPARI". Gatilho: **promessa de "melhor jeito"** sobre uma bebida que muita gente acha amarga, mais o áudio de funk em alta ("Cavalinho").
 
 ## Retenção
-<!-- O que segura até o fim, segundo a segundo. Onde está a revelação/recompensa. -->
+Receita rápida em 28s, cada passo com legenda palavra a palavra ("adiciona uma dose", "meia dose de" limão, "e duas colheres" de açúcar, "adiciona gelo", "e manda ver", "dupla coagem", "torce por cima", "já tá pronto"). A recompensa é ele provando e o drink vermelho bonito no copo lapidado.
 
 ## Desenvolvimento
-<!-- Estrutura e ritmo: cortes, sequência, quem aparece. -->
+Plano fixo frontal, mesa de madeira, luz natural, camisa branca. Cortes a cada passo (1 a 2s), transições com flash. Música em alta no lugar de fala ambiente; narração em off curta.
 
 ## CTA e engajamento
-<!-- O que leva a comentar, compartilhar, salvar, seguir ou pedir orçamento. -->
+Legenda com piada ("Só sente o amargo do Campari quem nunca sentiu o amargo da vida") que gera identificação. 2,6 mil compartilhamentos e 3,1 mil salvamentos (receita). No fim, agradecimento ("agradecer por trazer" / "é só você"), sem venda.
 
 ## Como replicar no nosso negócio (sem copiar)
-<!-- Estrutura aproveitável + o que muda. Conferir regras de álcool do projeto. -->
+Estrutura: **"o melhor jeito de servir X"** com legenda palavra a palavra e música em alta, até 30s. Para a WH: "o melhor jeito de servir caipirinha para 150 convidados sem fila" ou "o melhor drink sem álcool para quem 'não gosta de nada'". Mesmo formato de tela (bancada fixa, luz natural, texto em caixa alta com uma palavra destacada).

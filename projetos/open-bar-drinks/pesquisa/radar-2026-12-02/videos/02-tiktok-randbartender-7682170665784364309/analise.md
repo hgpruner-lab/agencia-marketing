@@ -8,17 +8,19 @@
 
 Arquivos para assistir: `gancho_0-3s.jpg` (primeiros 3s), `cenas.jpg` (vídeo inteiro), `audio.mp3` (para transcrever).
 
+> Assistido em 2026-12-01 pelas imagens `gancho_0-3s.jpg` e `cenas.jpg` (12 quadros do vídeo inteiro). Fala lida na **legenda queimada na tela**; Scriptivox sem cota hoje (0 de 3 transcrições no plano grátis), então não houve transcrição completa do áudio.
+
 ## Gancho (0–3s)
-<!-- O que aparece, texto na tela, primeira fala. Por que para o scroll (gatilho). -->
+POV de câmera de peito atrás do balcão de uma balada (luz baixa, neon verde, balde rosa de espumante). Um colega pergunta: "cê já atendeu ela?" e ele responde "não, mas eu vou". Gatilho: **diálogo de bastidor + cliente esperando** (tensão de serviço), já no 1º segundo.
 
 ## Retenção
-<!-- O que segura até o fim, segundo a segundo. Onde está a revelação/recompensa. -->
+Promessa da legenda: mostrar "como funciona um open bar premium de festa" com volume alto. A cliente pede "um Fitzgerald", e o vídeo acompanha o preparo rápido ("aqui tem xarope de açúcar", "trava bem a coqueteleira") até a entrega e a prova. Ritmo acelerado, câmera balançando, sensação de correria real.
 
 ## Desenvolvimento
-<!-- Estrutura e ritmo: cortes, sequência, quem aparece. -->
+1min20, plano contínuo de peito com cortes curtos. Pedido > preparo > entrega no copo plástico vermelho > a cliente prova. Som original + legenda queimada. Mostra cardápio enxuto e agilidade, que é o argumento comercial do post.
 
 ## CTA e engajamento
-<!-- O que leva a comentar, compartilhar, salvar, seguir ou pedir orçamento. -->
+Sem CTA de venda. É o vídeo com mais comentários por view dos três primeiros (1,2 mil) e 3,7 mil compartilhamentos: o público de festa marca amigos. **Alerta:** falas como "é papum, só joga pra dentro" e "se quiser beber mais um drink" incentivam consumo rápido e repetido; não servem para anúncio (regra a da pesquisa anterior).
 
 ## Como replicar no nosso negócio (sem copiar)
-<!-- Estrutura aproveitável + o que muda. Conferir regras de álcool do projeto. -->
+Estrutura aproveitável: **"como é por dentro do bar de um evento com 200 pessoas"**, POV no pico da festa, mostrando agilidade, cardápio enxuto e padrão de qualidade mesmo com fila. Na WH: gravar no pico de um casamento, com legenda do tipo "22h40, fila de 15 pessoas, cardápio de 6 drinks". Trocar qualquer fala de "bebe mais" por foco em serviço ("saiu em 40 segundos"). Sem cliente aparentando estar alterado e só adultos no quadro.
