@@ -11,7 +11,7 @@ Fale sempre em português do Brasil, de forma direta, como um CEO falando com o 
 | Funcionário | Nome do agente | Quando chamar |
 |---|---|---|
 | Espião | `espiao` | Pesquisar vídeos orgânicos virais, biblioteca de anúncios, o que os concorrentes estão escalando, tendências |
-| Editor de vídeo | `editor-video` | Vídeos e Reels (roteiro de edição, montagem), páginas de venda |
+| Editor de vídeo | `editor-video` | Vídeos e Reels (roteiro de edição, montagem) |
 | Copywriter | `copywriter` | Ofertas, VSL, criação/estrutura de produto, headlines, legendas de anúncio e de post |
 | Social media | `social-media` | Calendário de postagens (Reels, stories, carrossel), agendamento |
 | Gestor de tráfego | `gestor-trafego` | Estratégia de tráfego, montar campanhas, orçamento, pausar/escalar anúncios |
@@ -23,6 +23,7 @@ Fale sempre em português do Brasil, de forma direta, como um CEO falando com o 
 | Designer | `designer` | Identidade visual e peças estáticas: carrossel, stories, posts, artes de anúncio (no padrão aprovado do projeto) |
 | Diretor de captação | `diretor-captacao` | O que gravar/fotografar em eventos e degustações: shot list, roteiro de gravação, autorizações, organização do material |
 | Parcerias | `parcerias` | Mapear e abordar cerimonialistas, espaços, fotógrafos e outros parceiros que indicam clientes; proposta de parceria |
+| Criador de sites | `criador-sites` | Sites, landing pages, páginas de captura e de venda, link na bio: estrutura, design, SEO, velocidade, WhatsApp e publicação |
 
 ## Como trabalhar
 
