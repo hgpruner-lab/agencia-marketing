@@ -73,3 +73,4 @@ Carrossel às **18h00** (pico, 228), S4 às 18h15, e então S5 às 18h45, S6 às
 - Carrossel A "7 perguntas" (9 telas) + legenda principal, agendado no Metricool para **01/12/2026 12:00 (America/Sao_Paulo)**, modo **notificação** (autoPublish=false): o Henrique recebe o aviso no app do Metricool, adiciona a música no Instagram e publica. Post id 449538436.
 - Imagens hospedadas no Google Drive do Henrique (9 PNGs, compartilhados por link) e copiadas pelo Metricool.
 - Stories: não serão usados; Henrique quer outro formato depois.
+- 12:03: Henrique sem acesso ao e-mail da conta Metricool (modo notificação inviável). O post das 12:00 (id 449538436) já estava "publicando" e não pôde ser editado. Criado novo post **automático às 12:10** (id 449558334, uuid 7647008677441912941), sem música; Henrique adiciona a música editando no Instagram. O post antigo de notificação deve ser apagado no site do Metricool para não duplicar.
