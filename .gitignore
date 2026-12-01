@@ -4,3 +4,6 @@
 **/radar-*/videos/**/*.mp3
 **/radar-*/videos/**/*.jpg
 __pycache__/
+
+# WhatsApp: links gerados com o número real ficam fora do repositório
+**/automacoes/whatsapp/links.csv

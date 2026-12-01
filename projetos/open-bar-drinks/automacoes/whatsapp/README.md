@@ -13,7 +13,7 @@
 | Nível | O que é | Custo (estimativa) | Setup | Automação real? |
 |---|---|---|---|---|
 | **1. Hoje, grátis** | App WhatsApp Business no celular: respostas rápidas (`/w1`, `/fa1`…), etiquetas do funil, saudação, ausência + links wa.me com texto pronto na bio e no direct | R$ 0 | 15 min (+ 30 min para cadastrar as 30 respostas) | Só saudação e ausência. Follow-up é **manual**, com 2 toques |
-| **2. Instagram automático** | Comentou "DEGUSTAÇÃO" → resposta privada automática no direct com o link do WhatsApp (ManyChat ou similar parceiro da Meta) | ManyChat Pro: ~US$ 29 a 39/mês (estimativa, ver fontes) | 1 a 2 h | Sim, no Instagram (D0, D1, D2, D3, D4) |
+| **2. Instagram automático** | Comentou "DEGUSTAÇÃO" → resposta privada automática no direct com o link do WhatsApp (ManyChat ou similar parceiro da Meta) | ManyChat Pro: ~US$ 29 a 39/mês (estimativa, ver fontes) | 1 a 2 h | Sim, no Instagram (D0, D1, D2, D3, D6; D4 depois de preenchido) |
 | **3. API oficial + CRM** | WhatsApp Business Platform via provedor oficial (BSP) + CRM com funil, lembretes e follow-up por modelo aprovado pela Meta | Mensalidade do provedor/CRM (cotar) + Meta por mensagem: ~R$ 0,32 marketing / ~R$ 0,035 utilidade (estimativa) | 1 a 3 semanas (verificação + aprovação de modelos) | Sim, no WhatsApp (W1, AG3, AG4, FA, FP) |
 
 **Recomendação do Dev:** começar no **Nível 1 hoje**, subir para o **Nível 2** quando o carrossel "comenta DEGUSTAÇÃO" estiver rodando (é onde há volume e onde a demora mata o lead), e só ir para o **Nível 3** quando o volume de leads no WhatsApp passar do que o Henrique consegue acompanhar à mão (sugestão: mais de ~10 leads novos por dia ou follow-ups esquecidos com frequência).
@@ -22,10 +22,10 @@
 
 ## Regras que valem para os 3 níveis (pesquisadas em 01/12/2026)
 
-1. **Janela de 24h no WhatsApp (API):** quando o cliente manda mensagem, abre uma janela de atendimento de 24h, renovada a cada nova mensagem dele. Dentro dela pode-se responder com texto livre. **Fora dela, só modelo (template) aprovado pela Meta.** Conversas iniciadas por anúncio Click-to-WhatsApp têm janela estendida de 72h (fonte: Infobip). [1][2][3]
+1. **Janela de 24h no WhatsApp (API):** quando o cliente manda mensagem, abre uma janela de atendimento de 24h, renovada a cada nova mensagem dele. Dentro dela pode-se responder com texto livre. **Fora dela, só modelo (template) aprovado pela Meta.** Conversas iniciadas por anúncio Click-to-WhatsApp ganham 72h de mensagens **grátis** se a empresa responder em até 24h (fonte: Infobip); isso muda só o **custo**: texto livre continua valendo só dentro das 24h da última mensagem do cliente. [1][2][3]
 2. **Opt-in:** para a empresa iniciar mensagem fora da janela é preciso ter o consentimento (opt-in) da pessoa para receber mensagens da WH no WhatsApp. Usuário pode bloquear/denunciar quem manda sem consentimento, e isso derruba a qualidade do número. [1][2]
 3. **Escalonamento humano:** automação é permitida, mas a pessoa precisa ter caminho claro para falar com um humano. [1]
-4. **Instagram, resposta privada a comentário = 1 mensagem só:** **1 resposta privada por comentário**, enviada em até **7 dias** do comentário (em Live, só durante a transmissão). Ela **não abre** janela de conversa: mensagens seguintes só depois que a pessoa responder no direct. **A janela de 24h do Instagram conta a partir da última mensagem da pessoa** (não da última mensagem da WH) e renova a cada nova mensagem dela. Existe a tag "Human Agent" para resposta **manual** até 7 dias. [4][5]
+4. **Instagram, resposta privada a comentário = 1 mensagem só:** **1 resposta privada por comentário**, enviada em até **7 dias** do comentário (em Live, só durante a transmissão). Ela **não abre** janela de conversa: mensagens seguintes só depois que a pessoa responder no direct. **A janela de 24h do Instagram conta a partir da última mensagem da pessoa** (não da última mensagem da WH) e renova a cada nova mensagem dela. Existe a tag "Human Agent" que permite resposta feita **por uma pessoa** (nunca por automação) até 7 dias depois da última mensagem do cliente. [4][5]
 5. **Categorias de template no funil:** follow-ups **FA1–FA7 e FP1–FP15 = marketing** (retomada de conversa; a Meta reclassifica sozinha se forem enviados como utilidade); lembretes **AG3/AG4 = utilidade** (lembrete de agendamento pedido pelo cliente). Qualquer mensagem pela API fora das 24h, mesmo manual (ex.: F2 no dia seguinte), precisa de template.
 6. **Template proativo só com opt-in registrado:** sem a resposta positiva à pergunta de opt-in do W1 guardada no CRM (data/hora e texto aceito), **nenhum** template é enviado para o lead. Pedido de "não quero mais"/"PARAR" tira o lead de todas as sequências na hora.
 7. **Bebida alcoólica (Política Comercial do WhatsApp):** a política proíbe **transacionar a venda de álcool** pelo WhatsApp Business (exemplos citados: bebidas alcoólicas, kits para produzir álcool e itens relacionados). Um provedor oficial (360dialog) relata exceção recente para empresas licenciadas em partes da América Latina, **mas mesmo nela continuam proibidos mensagens de compra/venda/pagamento, catálogo e pagamentos** desses produtos; não confirmamos essa exceção na página oficial da Meta. [15][16][17] Na prática, para a WH:
@@ -76,18 +76,20 @@ Os nomes dos menus podem variar um pouco conforme a versão do app.
 
 **Minuto 0–3 · Conta**
 1. Instale o **WhatsApp Business** (ícone com "B"). Se o número comercial hoje está no WhatsApp comum, o app oferece migrar a conta mantendo as conversas.
-2. Em **Configurações → Ferramentas comerciais → Perfil comercial**: nome "WH Drinks", categoria (Bar / Serviços de eventos), descrição curta, horário de atendimento (sugestão do Comercial: seg–sáb, 9h–19h), Instagram @whdrinks. **Não colocar** endereço do espaço de degustação público se o Henrique preferir mandar só para quem agendou. **Não ativar o Catálogo** com bebidas/preços: a Política Comercial do WhatsApp proíbe vender álcool pelo app (regra 7); se quiser catálogo, só com o **serviço** (pacotes de bar para eventos), sem bebida avulsa.
+2. Em **Configurações → Ferramentas comerciais → Perfil comercial**: nome "WH Drinks", categoria (Bar / Serviços de eventos), descrição curta, horário de atendimento (sugestão: seg–sáb, 9h–19h; [CONFIRMAR] com o Henrique), Instagram @whdrinks. **Não colocar** endereço do espaço de degustação público se o Henrique preferir mandar só para quem agendou. **Não ativar o Catálogo** com bebidas/preços: a Política Comercial do WhatsApp proíbe vender álcool pelo app (regra 7); se quiser catálogo, só com o **serviço** (pacotes de bar para eventos), sem bebida avulsa.
 
 **Minuto 3–5 · Mensagem de saudação** (vai sozinha para quem fala com a WH pela 1ª vez ou após um tempo sem conversa)
 3. **Ferramentas comerciais → Mensagem de saudação** → ativar → colar o texto do **W1** (está em `respostas-rapidas.csv`, atalho `/w1`). Trocar `{nome}` por nada: começar com "Oi! Que bom te ver por aqui 🍸…". Destinatários: "Todos".
 
 **Minuto 5–7 · Mensagem de ausência**
-4. **Ferramentas comerciais → Mensagem de ausência** → ativar → "Fora do horário comercial" → texto sugerido (passar pela Revisora antes):
-   > Oi! Aqui é da WH Drinks 🍸 Agora estamos fora do horário de atendimento (seg a sáb, 9h às 19h). Já deixa aqui o tipo de evento, a data, a cidade e o número de convidados que eu te respondo logo cedo!
+4. **Ferramentas comerciais → Mensagem de ausência** → ativar → "Fora do horário comercial" (usa o horário do Perfil comercial, passo 2) → texto revisado pela Revisora:
+   > Oi! Aqui é da WH Drinks 🍸 Agora estamos fora do horário de atendimento (seg a sáb, 9h às 19h). Se quiser, já deixa aqui o tipo de evento, a data, a cidade e o número de convidados, que eu te respondo no próximo horário de atendimento!
+
+   Se o horário real da WH for outro, trocar no texto e no Perfil comercial.
 
 **Minuto 7–10 · Etiquetas do funil**
 5. **Ferramentas comerciais → Etiquetas** (ou na aba Conversas, menu ⋮ → Etiquetas). Criar as 11 da seção 6 do arquivo do Comercial, com as cores sugeridas: `1 · Novo lead`, `2 · Qualificado`, `3 · Degustação marcada`, `4 · Degustação feita`, `5 · Proposta enviada`, `6 · Negociação`, `7 · Fechado`, `8 · Perdido`, `Origem: comentário`, `Origem: direct`, `Origem: story`.
-6. Rotina diária (2 min): filtrar `1 · Novo lead` e `5 · Proposta enviada`, ver quem está sem resposta há 1, 3, 7 (ou 15) dias e mandar o `/fa…` ou `/fp…` correspondente.
+6. Rotina diária (2 min), só de seg a sáb entre 9h e 19h: filtrar `1 · Novo lead`, `2 · Qualificado` e `5 · Proposta enviada`, ver quem está sem resposta há 1, 3 ou 7 dias (pós-proposta: 1, 3, 7 ou 15) e mandar o `/fa…` ou `/fp…` correspondente. Se a pessoa respondeu ou pediu para não receber mais, a sequência para.
 
 **Minuto 10–13 · Respostas rápidas (comece pelas 5 que mais usa)**
 7. **Ferramentas comerciais → Respostas rápidas → +** → em "Mensagem" cole o texto, em "Atalho" digite o atalho **sem a barra** (ex.: `w1`). Comece por `w1`, `q1`, `fa1`, `fa3`, `fa7`. O resto (até 19 liberadas) dá para cadastrar depois com calma, copiando do CSV aberto no computador e usando o WhatsApp Web.
@@ -101,7 +103,7 @@ Os nomes dos menus podem variar um pouco conforme a versão do app.
    O Henrique roda isso (ou passa o número ao CEO na conversa para o Dev rodar). **Não commitar** `links.csv` com o número real se o repositório for compartilhado.
 10. Instagram → **Editar perfil → Links** (ou botão de contato WhatsApp): colocar o link **ORC_BIO**. No direct, o D1 usa o link **DEG**; o D2/D4/D5 usam **ORC_DIRECT**; o D3 usa **ORC_STORY**.
 11. Teste: abra o link no celular de outra pessoa, envie a mensagem e confira que a saudação chegou e que dá para ver a origem `(deg)`, `(bio)`, `(dm)` ou `(story)` no fim da 1ª mensagem. Dê a etiqueta de origem certa.
-12. Instagram (opcional, 5 min a mais): **Configurações → Ferramentas para empresas/criadores → Respostas salvas** e cadastrar as do `respostas-salvas-instagram.csv` (`d1`, `d2`, `d3a`…), trocando `{link_whatsapp}` pelo link certo.
+12. Instagram (opcional, 5 min a mais): **Configurações → Ferramentas para empresas/criadores → Respostas salvas** e cadastrar as do `respostas-salvas-instagram.csv` (`d1`, `d2`, `d3a`…), trocando `{link_whatsapp}` pelo link certo. O D1 vai como resposta privada ao comentário: **1 mensagem só**; se a pessoa não responder, não mande mais nada.
 
 ### Links wa.me: como funcionam e teste
 
@@ -129,8 +131,8 @@ Outros usos: `python3 gerar_links.py 5548999999999 --texto "linha 1\nlinha 2"` (
 
 ## Nível 2: automação do Instagram (comentário → direct)
 
-**Fluxo:** pessoa comenta "DEGUSTAÇÃO" (ou "degustacao", "Degustação 🍸") no carrossel → a ferramenta responde o comentário em público com uma das 3 variações do **D0** → manda **1 resposta privada** com o **D1** e o link **DEG** → se a pessoa responder no direct, abre janela de 24h e a ferramenta pode seguir (D5) ou passar para o Henrique → se clicar no link, cai no WhatsApp com a mensagem pronta (Nível 1 assume).
-Extras do mesmo nível: D2 (nova conversa no direct), D3 (resposta a story) e D4 (palavras "preço", "valor", "quanto custa", "orçamento") como respostas automáticas por palavra-chave, **todas dentro da janela de 24h** aberta pela mensagem da pessoa.
+**Fluxo:** pessoa comenta "DEGUSTAÇÃO" (ou "degustacao", "Degustação 🍸") no carrossel → a ferramenta responde o comentário em público com uma das 3 variações do **D0** → manda **1 resposta privada** com o **D1** e o link **DEG** → se a pessoa responder no direct, abre janela de 24h e a conversa passa para o Henrique (D5 é manual no funil) → se clicar no link, cai no WhatsApp com a mensagem pronta (Nível 1 assume).
+Extras do mesmo nível: D2 (nova conversa no direct), D3 (resposta a story) e D4 (palavras "preço", "valor", "quanto custa", "orçamento"; só depois de preencher o [PREENCHER]/[CONFIRMAR]) como respostas automáticas por palavra-chave, **todas dentro da janela de 24h** aberta pela mensagem da pessoa.
 
 **Opções:**
 - **ManyChat** (parceiro oficial da Meta, usa a API oficial do Instagram). Plano Pro, que é o usado para Instagram, custa **~US$ 29/mês (anual) ou ~US$ 39/mês (mensal)** no modelo de preços novo, válido desde 02/03/2026, e sobe com o número de contatos ativos. Contas antigas ainda podem aparecer com "a partir de US$ 15". Há teste grátis de 14 dias. **Estimativa: confirmar na página de preços antes de assinar.** [6][7][8]
