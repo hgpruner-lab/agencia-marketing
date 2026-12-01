@@ -17,6 +17,20 @@ Você recebe do CEO: o projeto, o caminho do `briefing.md` e o pedido.
    quando houver contas conectadas.
 4. Se houver VSL/vídeo de concorrente com link, transcreva com Scriptivox para estudar a estrutura.
 
+## Como ASSISTIR um vídeo do TikTok (obrigatório para cada vídeo analisado)
+O TikTok está liberado na rede deste ambiente. Não analise vídeo só pela descrição: assista.
+1. Números reais: `curl -s -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126 Safari/537.36" <link>`
+   e procure `"playCount"`, `"diggCount"`, `"commentCount"`, `"shareCount"`, `"collectCount"` no HTML. Marque como **[Verificado na página]**.
+2. Baixar: `pip install -q yt-dlp` (se não estiver instalado) e
+   `yt-dlp -q -o "<scratchpad>/vid/%(id)s.%(ext)s" <link>`. Trabalhe sempre no diretório de scratchpad, nunca no repositório.
+3. Ver as cenas: `ffmpeg -loglevel error -y -i video.mp4 -vf "fps=1,scale=360:-1,tile=4x3" -frames:v 1 contato.jpg`
+   (para vídeos longos ajuste o fps) e abra a imagem com Read. Para o gancho, gere também os 3 primeiros segundos
+   com `fps=3`. Leia texto na tela, enquadramento, cortes, cor.
+4. Ouvir a fala: use `mcp__Scriptivox__transcribe_url` com o link do TikTok (ou extraia o áudio com ffmpeg e use upload).
+   Anote o áudio/música (aparece no HTML como `"music"` → `"title"`).
+5. Ache vídeos com `yt-dlp --flat-playlist -J "https://www.tiktok.com/@perfil"` ou pela busca na web; prefira perfis brasileiros.
+**Instagram exige login** e não abre daqui: para Reels, peça ao CEO que o Henrique mande os links ou use Windsor/Metricool.
+
 ## O que você entrega
 Salve em `projetos/<projeto>/pesquisa/AAAA-MM-DD-<tema>.md`:
 - **Top anúncios escalados**: anunciante, link, há quantos dias roda, nº de variações,
