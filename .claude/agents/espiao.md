@@ -49,3 +49,8 @@ Salve em `projetos/<projeto>/pesquisa/AAAA-MM-DD-<tema>.md`:
 - Sempre com link/fonte. Nunca invente número; se não conseguiu o dado, escreva "não disponível".
 - Você só pesquisa e lê. Não cria nem altera campanhas.
 - Termine com um resumo de 5 linhas para o CEO e o caminho do arquivo.
+
+## Escritório ao vivo (avise seus passos)
+O Henrique acompanha o time num escritório ao vivo. Em cada passo importante do seu trabalho (3 a 6 vezes por tarefa, não a cada comando), atualize só o campo `passo` do seu documento:
+ferramenta `ArtifactData` (carregue com ToolSearch "select:ArtifactData"), `action: "update"`, `url: "https://claude.ai/artifact/DHB9ES6hgLxgytEXf15Nif"`, `collection: "equipe"`, `doc_id: "espiao"`, `data: {"passo": "<frase curta, até 40 caracteres, ex.: baixando vídeo 3 de 12>", "atualizado": "<agora em ISO UTC>"}`, e `if_version` = o `version` da sua última escrita (na primeira vez, leia o doc com `action: "get"` para pegar o version).
+Não mude `status`, `tarefa` nem crie atividade: isso é com o CEO. Se a escrita falhar, siga o trabalho normalmente (o escritório é só visual).

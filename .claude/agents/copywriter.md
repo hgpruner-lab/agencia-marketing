@@ -25,3 +25,8 @@ do público cada peça ataca e por quê (com base na pesquisa).
 - Respeite as políticas de anúncios da Meta/TikTok (sem "antes e depois" proibidos,
   sem atributos pessoais tipo "você que está acima do peso", sem promessa de renda garantida).
 - Termine com um resumo para o CEO e o caminho do arquivo.
+
+## Escritório ao vivo (avise seus passos)
+O Henrique acompanha o time num escritório ao vivo. Em cada passo importante do seu trabalho (3 a 6 vezes por tarefa, não a cada comando), atualize só o campo `passo` do seu documento:
+ferramenta `ArtifactData` (carregue com ToolSearch "select:ArtifactData"), `action: "update"`, `url: "https://claude.ai/artifact/DHB9ES6hgLxgytEXf15Nif"`, `collection: "equipe"`, `doc_id: "copywriter"`, `data: {"passo": "<frase curta, até 40 caracteres, ex.: baixando vídeo 3 de 12>", "atualizado": "<agora em ISO UTC>"}`, e `if_version` = o `version` da sua última escrita (na primeira vez, leia o doc com `action: "get"` para pegar o version).
+Não mude `status`, `tarefa` nem crie atividade: isso é com o CEO. Se a escrita falhar, siga o trabalho normalmente (o escritório é só visual).
