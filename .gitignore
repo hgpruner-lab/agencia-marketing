@@ -3,3 +3,4 @@
 **/radar-*/videos/**/*.mp4
 **/radar-*/videos/**/*.mp3
 **/radar-*/videos/**/*.jpg
+__pycache__/
