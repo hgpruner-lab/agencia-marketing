@@ -25,9 +25,17 @@
 1. **Janela de 24h no WhatsApp (API):** quando o cliente manda mensagem, abre uma janela de atendimento de 24h, renovada a cada nova mensagem dele. Dentro dela pode-se responder com texto livre. **Fora dela, só modelo (template) aprovado pela Meta.** Conversas iniciadas por anúncio Click-to-WhatsApp têm janela estendida de 72h (fonte: Infobip). [1][2][3]
 2. **Opt-in:** para a empresa iniciar mensagem fora da janela é preciso ter o consentimento (opt-in) da pessoa para receber mensagens da WH no WhatsApp. Usuário pode bloquear/denunciar quem manda sem consentimento, e isso derruba a qualidade do número. [1][2]
 3. **Escalonamento humano:** automação é permitida, mas a pessoa precisa ter caminho claro para falar com um humano. [1]
-4. **Instagram, resposta privada a comentário:** **1 resposta privada por comentário**, enviada em até **7 dias** do comentário (em Live, só durante a transmissão). Mensagens seguintes só depois que a pessoa responder, o que abre janela de 24h. Existe a tag "Human Agent" para resposta **manual** até 7 dias. [4][5]
-5. **Proibido em qualquer nível:** lista comprada, disparo em massa para quem nunca falou com a WH, ferramentas não oficiais que automatizam o WhatsApp Web/celular ("disparadores", extensões de navegador). Isso viola os termos do WhatsApp e pode **banir o número** da WH.
-6. **LGPD:** telefone e dados de contrato ficam no WhatsApp/CRM; na planilha do Analista, só primeiro nome ou código (como o Comercial já definiu).
+4. **Instagram, resposta privada a comentário = 1 mensagem só:** **1 resposta privada por comentário**, enviada em até **7 dias** do comentário (em Live, só durante a transmissão). Ela **não abre** janela de conversa: mensagens seguintes só depois que a pessoa responder no direct. **A janela de 24h do Instagram conta a partir da última mensagem da pessoa** (não da última mensagem da WH) e renova a cada nova mensagem dela. Existe a tag "Human Agent" para resposta **manual** até 7 dias. [4][5]
+5. **Categorias de template no funil:** follow-ups **FA1–FA7 e FP1–FP15 = marketing** (retomada de conversa; a Meta reclassifica sozinha se forem enviados como utilidade); lembretes **AG3/AG4 = utilidade** (lembrete de agendamento pedido pelo cliente). Qualquer mensagem pela API fora das 24h, mesmo manual (ex.: F2 no dia seguinte), precisa de template.
+6. **Template proativo só com opt-in registrado:** sem a resposta positiva à pergunta de opt-in do W1 guardada no CRM (data/hora e texto aceito), **nenhum** template é enviado para o lead. Pedido de "não quero mais"/"PARAR" tira o lead de todas as sequências na hora.
+7. **Bebida alcoólica (Política Comercial do WhatsApp):** a política proíbe **transacionar a venda de álcool** pelo WhatsApp Business (exemplos citados: bebidas alcoólicas, kits para produzir álcool e itens relacionados). Um provedor oficial (360dialog) relata exceção recente para empresas licenciadas em partes da América Latina, **mas mesmo nela continuam proibidos mensagens de compra/venda/pagamento, catálogo e pagamentos** desses produtos; não confirmamos essa exceção na página oficial da Meta. [15][16][17] Na prática, para a WH:
+   - Apresentar sempre como **serviço de bar/bartenders para eventos** (equipe, estrutura, horas de serviço, degustação para avaliar o serviço).
+   - **Não** usar Catálogo do WhatsApp Business nem pagamento/carrinho no WhatsApp para bebidas; não montar "cardápio com preço por garrafa/dose".
+   - Nos templates de marketing (FA/FP), **não citar nome de bebida alcoólica** nem incentivar consumo; manter os avisos de +18 do Comercial (AG2/AG3).
+   - Proposta e contrato descrevem o **serviço de open bar**; o sinal (F4/F5) é tratado manualmente pelo Henrique, fora de qualquer automação.
+   - Risco se ignorar: template recusado, conta da WH restrita/banida na API. Revalidar com o provedor no momento de submeter os templates.
+8. **Proibido em qualquer nível:** lista comprada, disparo em massa para quem nunca falou com a WH, ferramentas não oficiais que automatizam o WhatsApp Web/celular ("disparadores", extensões de navegador). Isso viola os termos do WhatsApp e pode **banir o número** da WH.
+9. **LGPD:** telefone e dados de contrato ficam no WhatsApp/CRM; na planilha do Analista, só primeiro nome ou código (como o Comercial já definiu).
 
 ### Como essas regras batem com o funil do Comercial (conferido na versão atual do arquivo)
 
@@ -35,8 +43,9 @@
 |---|---|---|
 | **D6** | Quem só comentou e **não respondeu** a D1 não pode receber outra mensagem (1 resposta privada por comentário). | **OK**: o Comercial já restringiu D6 a quem respondeu no direct, até 23h após a última mensagem da pessoa. |
 | **D0** | Resposta pública idêntica em massa parece spam. | **OK**: 3 variações (`/d0a`, `/d0b`, `/d0c`); configurar rodízio aleatório no Nível 2. |
-| **W1** | Template proativo só com **opt-in**. | **OK**: W1 termina com pergunta de opt-in; no Nível 3 o CRM registra data/hora da resposta positiva. Falta só a palavra de saída ("PARAR"/"não quero mais"), que o Comercial já cobre na regra 5 do arquivo. |
-| **FA1–FA7, FP1–FP15** | No Nível 3, mais de 24h após a última mensagem do lead, **só como modelo aprovado**; categoria provável **marketing** (mais caro). | **OK**: o Comercial já prevê marketing. No Nível 1 (envio manual pelo app) essa regra técnica não existe, mas o bom senso é o mesmo. |
+| **W1** | Template proativo só com **opt-in registrado**. | **OK**: W1 termina com "posso te mandar por aqui a proposta e os lembretes da degustação? Se em algum momento não quiser mais receber, é só me avisar." No Nível 3 o CRM registra data/hora e texto da resposta positiva; sem isso, nenhum template. |
+| **Templates em geral** | Restrição de álcool (regra 7). | **Atenção na submissão**: FA3 e os demais falam de "open bar"/"bar" e "drinks" de forma genérica, sem venda de bebida nem preço, o que se encaixa como serviço para eventos. Ainda assim o Dev deve revisar cada template com o provedor antes de submeter. |
+| **FA1–FA7, FP1–FP15** | No Nível 3, mais de 24h após a última mensagem do lead, **só como modelo aprovado**, categoria **marketing** (mais caro); AG3/AG4 como **utilidade**. | **OK**: o funil corrigido pela Revisora já prevê isso. No Nível 1 (envio manual pelo app) essa regra técnica não existe, mas o bom senso é o mesmo. |
 | **AG3, AG4** | Lembrete de degustação agendada é o caso típico de **utilidade** (barato). | **OK**: cadastrar como utilidade, sem promoção no texto. |
 
 ---
@@ -50,7 +59,7 @@
 
 | Arquivo | Para quê |
 |---|---|
-| `respostas-rapidas.csv` | 30 respostas rápidas do WhatsApp (W, Q, AG, FA, FP, F, OB). Colunas `atalho, mensagem`. Abre no Excel/Google Planilhas. |
+| `respostas-rapidas.csv` | Gerado do funil **já corrigido pela Revisora** (36 IDs). 30 respostas rápidas do WhatsApp (W, Q, AG, FA, FP, F, OB). Colunas `atalho, mensagem`. Abre no Excel/Google Planilhas. |
 | `respostas-salvas-instagram.csv` | 10 respostas do direct (D0–D6) para "Respostas salvas" do Instagram (mesmo formato). |
 | `gerar_respostas_rapidas.py` | Regera os dois CSVs a partir do arquivo do Comercial. Rodar de novo sempre que o Comercial mudar o texto. |
 | `textos-links.txt` | Textos pré-preenchidos dos links wa.me, um por origem (deg, bio, dm, story). |
@@ -67,7 +76,7 @@ Os nomes dos menus podem variar um pouco conforme a versão do app.
 
 **Minuto 0–3 · Conta**
 1. Instale o **WhatsApp Business** (ícone com "B"). Se o número comercial hoje está no WhatsApp comum, o app oferece migrar a conta mantendo as conversas.
-2. Em **Configurações → Ferramentas comerciais → Perfil comercial**: nome "WH Drinks", categoria (Bar / Serviços de eventos), descrição curta, horário de atendimento (sugestão do Comercial: seg–sáb, 9h–19h), Instagram @whdrinks. **Não colocar** endereço do espaço de degustação público se o Henrique preferir mandar só para quem agendou.
+2. Em **Configurações → Ferramentas comerciais → Perfil comercial**: nome "WH Drinks", categoria (Bar / Serviços de eventos), descrição curta, horário de atendimento (sugestão do Comercial: seg–sáb, 9h–19h), Instagram @whdrinks. **Não colocar** endereço do espaço de degustação público se o Henrique preferir mandar só para quem agendou. **Não ativar o Catálogo** com bebidas/preços: a Política Comercial do WhatsApp proíbe vender álcool pelo app (regra 7); se quiser catálogo, só com o **serviço** (pacotes de bar para eventos), sem bebida avulsa.
 
 **Minuto 3–5 · Mensagem de saudação** (vai sozinha para quem fala com a WH pela 1ª vez ou após um tempo sem conversa)
 3. **Ferramentas comerciais → Mensagem de saudação** → ativar → colar o texto do **W1** (está em `respostas-rapidas.csv`, atalho `/w1`). Trocar `{nome}` por nada: começar com "Oi! Que bom te ver por aqui 🍸…". Destinatários: "Todos".
@@ -144,8 +153,8 @@ Extras do mesmo nível: D2 (nova conversa no direct), D3 (resposta a story) e D4
 1. **Provedor oficial (BSP) ou CRM que já tenha a API oficial embutida.** No Brasil há vários (CRMs de vendas com WhatsApp oficial e provedores de mensageria). **Não cotamos preços de provedor nesta rodada**: pedir 2 ou 3 cotações e exigir que seja "API oficial / WhatsApp Business Platform / Cloud API", não "WhatsApp Web automatizado".
 2. **Conta no Gerenciador de Negócios da Meta** verificada, com o número comercial registrado.
 3. **Número:** perguntar ao provedor se ele oferece "coexistência" (usar o mesmo número no app WhatsApp Business e na API). **Não verificamos**; se não houver, o número sai do app e passa a funcionar só pelo CRM.
-4. **Modelos (templates) para aprovação:** AG3, AG4 (utilidade); FA1, FA3, FA7, FP1, FP3, FP7a, FP7b, FP15 (provavelmente marketing). Variáveis `{nome}` etc. viram `{{1}}`, `{{2}}`. A Meta pode recusar, pausar ou reclassificar um modelo a qualquer momento. [1]
-5. **Opt-in** registrado no CRM (data, texto aceito) e palavra de saída ("PARAR").
+4. **Modelos (templates) para aprovação:** AG3, AG4 (**utilidade**); FA1, FA3, FA7, FP1, FP3, FP7a, FP7b, FP15 (**marketing**). Todos descrevendo **serviço de bar para eventos**, sem venda/catálogo de bebida (regra 7). Variáveis `{nome}` etc. viram `{{1}}`, `{{2}}`. A Meta pode recusar, pausar ou reclassificar um modelo a qualquer momento. [1]
+5. **Opt-in registrado** no CRM (data/hora, texto aceito no W1) como condição para qualquer template, e palavra de saída ("PARAR"/"não quero mais") que tira o lead de todas as sequências.
 
 **Custo Meta por mensagem (estimativa, sujeito a mudança):** desde 01/07/2025 a Meta cobra **por mensagem entregue**, não mais por conversa; modelo de utilidade dentro da janela de 24h é grátis; respostas de atendimento dentro da janela são grátis segundo guias de parceiros; preços podem mudar a cada trimestre; contas do Brasil podem ser faturadas em reais. [9][10][11] Tabela de terceiros com vigência 01/07/2026 para o Brasil: **marketing ≈ R$ 0,32/mensagem, utilidade ≈ R$ 0,035/mensagem** [12]; outras fontes dão números diferentes (ex.: US$ 0,0625 marketing) [13]. **Não conseguimos abrir a tabela oficial da Meta nesta sessão** (o site developers.facebook.com está fora da rede liberada); conferir lá antes de orçar.
 Conta de padeiro (estimativa): 100 leads/mês, cada um recebendo em média 4 follow-ups de marketing + 2 lembretes de utilidade ≈ 400 × R$ 0,32 + 200 × R$ 0,035 ≈ **R$ 135/mês de Meta**, mais a mensalidade do provedor/CRM.
@@ -191,3 +200,6 @@ python3 gerar_links.py 5548999999999 --arquivo textos-links.txt     # fictício,
 12. ChatMaxima, WhatsApp API pricing Brazil (jul/2026): https://chatmaxima.com/whatsapp-api-pricing/brazil/
 13. Whautomate, WhatsApp API pricing Brazil: https://whautomate.com/whatsapp-business-api-pricing-brazil
 14. WhatsApp Business, recursos do app (respostas rápidas, etiquetas, saudação, ausência): https://www.whatsappbusiness.com/products/business-app-features/
+15. WhatsApp Business Messaging/Commerce Policy (seção de álcool): https://business.whatsapp.com/policy (não foi possível abrir nesta sessão: host fora da rede liberada; texto conferido via resultados de busca e fontes 16–17)
+16. Meta, WhatsApp Business Platform: Policy Enforcement / Violations (cita "Businesses may not transact in the sale of alcohol"): https://developers.facebook.com/docs/whatsapp/overview/policy-enforcement/violations
+17. 360dialog, WABA policy enforcement (exceção regional para álcool, com catálogo/pagamento/venda ainda proibidos): https://docs.360dialog.com/partner/partner-hub/waba-profile-and-compliance/waba-policy-enforcement
