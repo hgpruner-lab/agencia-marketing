@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>WH Drinks · Direção A · Revista à meia-luz</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,900;1,400;1,500&family=Inter+Tight:wght@400;500;600;700;800&display=block" rel="stylesheet">
+<script src="../shared/icons.js"></script>
+<style>
+  :root{
+    --bg:#1E1A1F; --ink:#F4EFE6; --amber:#E8B04B; --red:#B5212D;
+    --serif:'Playfair Display', serif; --sans:'Inter Tight', sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#000;width:1080px}
+  .slide{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--bg);color:var(--ink);font-family:var(--sans)}
+  .slide::after{content:"";position:absolute;inset:0;pointer-events:none;background-image:var(--grain);background-size:260px;mix-blend-mode:overlay;opacity:.38;z-index:50}
+  /* cabeçalho fixo */
+  .top{position:absolute;left:96px;right:96px;top:72px;display:flex;justify-content:space-between;align-items:center;font:700 22px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;z-index:5}
+  .top .brand{color:var(--ink)}
+  .top .brand span{color:var(--amber)}
+  .top .pg{color:var(--ink);opacity:.6;font-weight:500;letter-spacing:.1em}
+  .foot{position:absolute;left:96px;right:96px;bottom:64px;display:flex;flex-direction:column-reverse;gap:14px;font:500 26px/1.2 var(--sans);z-index:5}
+  .foot .at{opacity:.8}
+  .warn{font:400 22px/1.3 var(--sans);opacity:.62;white-space:nowrap}
+
+  /* capa */
+  .cover{background:
+     radial-gradient(1100px 1000px at 100% 108%, rgba(232,176,75,.42), rgba(232,176,75,.10) 45%, rgba(232,176,75,0) 70%),
+     radial-gradient(600px 500px at 0% 0%, rgba(181,33,45,.18), rgba(181,33,45,0) 70%), var(--bg)}
+  .kicker{position:absolute;left:96px;top:190px;font:700 24px/1 var(--sans);letter-spacing:.2em;color:var(--amber);text-transform:uppercase;display:flex;align-items:center;gap:18px}
+  .kicker::before{content:"";width:56px;height:2px;background:var(--amber)}
+  .cover h1{position:absolute;left:96px;right:110px;top:258px;font:400 118px/.98 var(--serif);letter-spacing:-.02em}
+  .cover h1 em{font-style:italic;color:var(--amber);font-weight:500}
+  .cover h1 .n{font-weight:900;font-variant-numeric:lining-nums}
+  .cover .sub{position:absolute;left:96px;top:930px;font:400 38px/1.3 var(--sans);color:rgba(244,239,230,.78);max-width:520px}
+  .cover .sub b{color:var(--ink);font-weight:700}
+  .seal{position:absolute;right:86px;top:900px;width:260px;height:260px}
+  .seal .glass{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+  .swipe{position:absolute;right:96px;bottom:64px;display:flex;align-items:center;gap:16px;font:700 24px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--amber);z-index:6}
+
+  /* internas */
+  .slide.inner{background:radial-gradient(900px 760px at 8% 18%, rgba(232,176,75,.16), rgba(232,176,75,0) 70%), radial-gradient(700px 600px at 100% 100%, rgba(232,176,75,.10), rgba(232,176,75,0) 70%), var(--bg)}
+  .num{position:absolute;left:-28px;top:60px;font:900 520px/1 var(--serif);color:transparent;-webkit-text-stroke:3px var(--amber);letter-spacing:-.05em;font-variant-numeric:lining-nums}
+  .q-ico{position:absolute;right:86px;bottom:150px;color:var(--amber)}
+  .q{position:absolute;left:96px;right:96px;top:585px}
+  .flag{position:absolute;right:96px;top:420px;font:700 26px/1.45 var(--sans);letter-spacing:.18em;text-transform:uppercase;text-align:right;border-top:2px solid currentColor;padding-top:22px}
+  .q h2{font:400 78px/1.04 var(--serif);letter-spacing:-.015em}
+  .q h2 em{font-style:italic;color:var(--amber)}
+  .q .rule{width:120px;height:2px;background:var(--amber);margin:48px 0 40px}
+  .q p{font:400 40px/1.38 var(--sans);color:rgba(244,239,230,.86);max-width:840px}
+  .q p b{color:var(--amber);font-weight:700}
+
+  /* tela vermelha (07) */
+  .slide.red{background:radial-gradient(900px 760px at 8% 18%, rgba(255,210,150,.16), rgba(255,210,150,0) 70%), var(--red)}
+  .red .num{-webkit-text-stroke-color:var(--ink)}
+  .red .q-ico,.red .q p b,.red .q h2 em{color:var(--ink)}
+  .red .q .rule{background:var(--ink)}
+  .red .q p{color:var(--ink)}
+  .red .q p b{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:8px}
+  .red .top .brand span{color:var(--ink)}
+
+  /* fechamento */
+  .end{background:radial-gradient(1000px 900px at 0% 105%, rgba(232,176,75,.30), rgba(232,176,75,0) 65%), var(--bg)}
+  .end .lead{position:absolute;left:96px;right:96px;top:190px;font:400 76px/1.04 var(--serif);letter-spacing:-.015em}
+  .end .lead em{font-style:italic;color:var(--amber)}
+  .end .facts{position:absolute;left:96px;right:96px;top:470px;font:400 36px/1.4 var(--sans);color:rgba(244,239,230,.86)}
+  .end .facts b{color:var(--ink);font-weight:700}
+  .end .facts .price{color:var(--amber)}
+  .cta{position:absolute;left:96px;right:96px;top:690px;border-top:2px solid var(--amber);padding-top:44px}
+  .cta .l1{font:600 34px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--ink);opacity:.8}
+  .cta .word{font:800 126px/1 var(--sans);letter-spacing:-.03em;color:var(--amber);margin:18px 0 14px}
+  .cta .l2{font:500 40px/1.2 var(--sans)}
+  .share{position:absolute;left:96px;top:1080px;display:flex;align-items:center;gap:26px;font:italic 400 48px/1.1 var(--serif)}
+  .end .foot{font-size:24px}
+  .end .glass{position:absolute;right:80px;top:1135px;color:var(--amber);opacity:.9}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+  window.FONT_CHECKS = [
+    "400 80px 'Playfair Display'", "italic 400 80px 'Playfair Display'", "italic 500 80px 'Playfair Display'", "900 80px 'Playfair Display'",
+    "400 40px 'Inter Tight'", "700 40px 'Inter Tight'", "800 40px 'Inter Tight'"
+  ];
+  document.documentElement.style.setProperty('--grain', GRAIN(0.9, 1));
+  const WARN = 'Beba com moderação. Venda proibida para menores de 18 anos.';
+  const hdr = (pg) => `<div class="top"><div class="brand">WH <span>Drinks</span></div><div class="pg">${pg}/09</div></div>`;
+  const foot = (warn) => `<div class="foot"><div class="at">@whdrinks</div>${warn ? `<div class="warn">${WARN}</div>` : ''}</div>`;
+  const Q = [
+    ['01','O que <em>exatamente</em> está incluso no valor?','Bartenders, insumos, gelo, copos, montagem do bar. <b>Pede tudo por escrito.</b> “Open bar” sozinho não diz nada.','clipboard'],
+    ['02','Quantos bartenders para o número de <em>convidados?</em>','É isso que define <b>se vai ter fila no bar.</b> Fala quantos convidados e pergunta como eles dimensionam a equipe.','shakers'],
+    ['03','Quantas horas de bar, e se a festa <em>esticar?</em>','Confirma início e fim e <b>como funciona se passar do combinado.</b> Melhor saber agora do que no meio da pista.','clock'],
+    ['04','Tem drink sem álcool <em>de verdade</em> no cardápio?','Não é só refrigerante e água. <b>Quem não bebe também quer brindar</b> com um drink bonito.','mint'],
+    ['05','Dá pra <em>personalizar</em> o cardápio?','Um drink com a cara de vocês muda o bar. Num casamento que a gente atendeu, <b>o drink saiu com o monograma do casal.</b>','tag',true],
+    ['06','Vocês atendem no <em>meu local?</em>','Pergunta se atendem a tua cidade e <b>se tem taxa de deslocamento.</b> A WH atende todo o Sul do Brasil: <b>PR, SC e RS.</b>','pins'],
+    ['07','Dá pra provar <em>antes</em> de fechar?','Foto bonita não tem gosto. <b>Prova antes</b> e escolhe os drinks com certeza. Sem surpresa no&nbsp;dia.','tasting',true],
+  ];
+  const S = [];
+  // capa
+  S.push(`<section class="slide cover">${hdr('01')}
+    <div class="kicker">Guia do orçamento</div>
+    <h1><span class="n">7</span> perguntas pra fazer <em>antes</em> de contratar o open bar do teu evento</h1>
+    <div class="sub">A última é a que <b>quase ninguém faz.</b></div>
+    <svg class="seal" viewBox="0 0 250 250">
+      <defs><path id="c" d="M125,125 m-100,0 a100,100 0 1,1 200,0 a100,100 0 1,1 -200,0"/></defs>
+      <circle cx="125" cy="125" r="122" fill="none" stroke="#E8B04B" stroke-width="2"/>
+      <circle cx="125" cy="125" r="78" fill="none" stroke="#E8B04B" stroke-width="1" opacity=".5"/>
+      <text style="font:700 21px 'Inter Tight'" fill="#F4EFE6"><textPath href="#c" textLength="624" lengthAdjust="spacing">SALVA PRA USAR NO ORÇAMENTO • </textPath></text>
+    </svg>
+    <div class="seal" style="pointer-events:none"><div class="glass">${ICON('coupe',{size:118,sw:5,color:'#E8B04B'})}</div></div>
+    <div class="foot"><div class="at">@whdrinks</div></div>
+    <div class="swipe">Arrasta ${ICON('arrow',{size:44,sw:12,color:'#E8B04B'})}</div>
+  </section>`);
+  Q.forEach((q, i) => {
+    const red = q[0] === '07';
+    S.push(`<section class="slide ${red ? 'red' : 'inner'}">${hdr(String(i + 2).padStart(2, '0'))}
+      <div class="num">${q[0]}</div>
+      <div class="q-ico">${ICON(q[3],{size:230,sw:3.5,font:"'Playfair Display'"})}</div>
+      ${red ? '<div class="flag">A que quase<br>ninguém faz</div>' : ''}<div class="q"><h2>${q[1]}</h2><div class="rule"></div><p>${q[2]}</p></div>
+      ${foot(q[4])}
+    </section>`);
+  });
+  // fechamento
+  S.push(`<section class="slide end">${hdr('09')}
+    <div class="lead">Aqui na WH, a degustação vem <em>incluída</em> no pacote.</div>
+    <div class="facts">Quer provar antes de fechar? A avulsa é <b class="price">R$100 para até 4 pessoas</b>, no nosso espaço, e <b>esse valor é descontado se tu fechar com a gente.</b></div>
+    <div class="cta"><div class="l1">Comenta</div><div class="word">DEGUSTAÇÃO</div><div class="l2">que a gente te chama no direct.</div></div>
+    <div class="glass">${ICON('coupe',{size:150,sw:4})}</div>
+    <div class="share">${ICON('send',{size:60,sw:7,color:'#E8B04B'})}<span>Manda esse post pra quem vai casar.</span></div>
+    <div class="foot"><div class="at">@whdrinks · Florianópolis/SC</div><div class="warn">${WARN}</div></div>
+  </section>`);
+  document.getElementById('root').innerHTML = S.join('');
+</script>
+</body>
+</html>

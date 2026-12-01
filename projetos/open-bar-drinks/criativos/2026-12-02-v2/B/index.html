@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>WH Drinks · Direção B · Ficha de bar em cores</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,100..900,0..100,0..1;1,9..144,100..900,0..100,0..1&family=DM+Mono:wght@400;500&display=block" rel="stylesheet">
+<script src="../shared/icons.js"></script>
+<style>
+  :root{ --ink:#1F3D2B; --cream:#F3E9D2; --serif:'Fraunces', serif; --mono:'DM Mono', monospace; }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#000;width:1080px}
+  .slide{position:relative;width:1080px;height:1350px;overflow:hidden;color:var(--ink);font-family:var(--serif);font-variation-settings:"SOFT" 100, "WONK" 0}
+  .slide *{font-variation-settings:"SOFT" 100,"WONK" 0 !important}
+  .slide::after{content:"";position:absolute;inset:0;pointer-events:none;background-image:var(--grain);background-size:260px;mix-blend-mode:multiply;opacity:.16;z-index:50}
+  .top,.foot{position:absolute;left:84px;right:84px;display:flex;justify-content:space-between;align-items:center;font:500 24px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;z-index:5}
+  .top{top:68px}
+  .foot{bottom:60px;text-transform:none;letter-spacing:.04em}
+  .warn{position:absolute;left:84px;right:84px;bottom:108px;text-align:center;font:400 22px/1.3 var(--mono);opacity:.75}
+  .q{position:absolute;left:84px;right:84px;top:160px;text-align:center;font:italic 800 76px/1.02 var(--serif);letter-spacing:-.01em;font-variation-settings:"SOFT" 100,"WONK" 1,"opsz" 144}
+  .stage{position:absolute;left:0;top:0;width:1080px;height:1350px}
+  .icon{position:absolute;left:50%;transform:translate(-50%,-50%)}
+  .icon::before{content:"";position:absolute;left:50%;top:50%;width:400px;height:400px;border-radius:50%;transform:translate(-50%,-50%);background:var(--disc,rgba(255,255,255,.38));z-index:-1}
+  .icon svg{position:relative}
+  .lab{position:absolute;width:300px;font:italic 500 40px/1.06 var(--serif);font-variation-settings:"SOFT" 100,"opsz" 36}
+  .lab.L{text-align:right}
+  .sum{position:absolute;left:100px;right:100px;top:1030px;text-align:center;font:400 42px/1.3 var(--serif);font-variation-settings:"SOFT" 50,"opsz" 24}
+  .sum b{font-weight:700;font-style:italic;font-variation-settings:"SOFT" 100,"opsz" 36}
+  .rule{position:absolute;left:50%;top:992px;width:64px;height:3px;background:var(--ink);transform:translateX(-50%)}
+
+  /* capa */
+  .cover .q{top:140px;font-size:82px}
+  .cover .q .caps{font-style:normal;font-weight:900;letter-spacing:.02em;padding:0 .1em;background:linear-gradient(transparent 52%, #E8B04B 52%, #E8B04B 88%, transparent 88%)}
+  .cover .sub{position:absolute;left:0;right:0;top:470px;text-align:center;font:italic 400 38px/1 var(--serif)}
+  .cover .icon{top:790px}
+  .badge{position:absolute;left:84px;bottom:168px;display:flex;align-items:center;gap:14px;font:500 24px/1.25 var(--mono);letter-spacing:.08em;text-transform:uppercase}
+  .swipe{position:absolute;right:84px;bottom:180px;display:flex;align-items:center;gap:14px;font:500 26px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase}
+
+  /* fechamento */
+  .end{background:var(--ink);color:var(--cream)}
+  .end::after{mix-blend-mode:screen;opacity:.10}
+  .end .lead{position:absolute;left:84px;right:84px;top:150px;text-align:center;font:italic 800 80px/1.04 var(--serif);font-variation-settings:"SOFT" 100,"WONK" 1,"opsz" 144}
+  .end .lead span{color:#E8B04B}
+  .end .facts{position:absolute;left:120px;right:120px;top:420px;text-align:center;font:400 38px/1.34 var(--serif);font-variation-settings:"SOFT" 50,"opsz" 24}
+  .end .facts b{font-weight:700;font-style:italic;color:#EFF8B7}
+  .ticket{position:absolute;left:84px;right:84px;top:690px;background:#E8B04B;color:var(--ink);padding:52px 40px 50px;text-align:center;
+     -webkit-mask: radial-gradient(circle 18px at 0 50%, transparent 98%, #000) left/51% 100% no-repeat, radial-gradient(circle 18px at 100% 50%, transparent 98%, #000) right/51% 100% no-repeat}
+  .ticket .t1{font:500 28px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase}
+  .ticket .t2{font:italic 900 112px/1 var(--serif);font-variation-settings:"SOFT" 100,"WONK" 1,"opsz" 144;margin:22px 0 20px;letter-spacing:-.01em}
+  .ticket .t3{font:400 36px/1.2 var(--serif)}
+  .ticket .perf{position:absolute;left:40px;right:40px;top:50%;border-top:3px dashed rgba(31,61,43,.0)}
+  .end .share{position:absolute;left:0;right:0;top:1085px;display:flex;justify-content:center;align-items:center;gap:20px;font:italic 500 42px/1 var(--serif)}
+  .end .warn{opacity:.7}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+  window.FONT_CHECKS = ["italic 800 70px Fraunces", "400 40px Fraunces", "italic 500 40px Fraunces", "500 24px 'DM Mono'", "400 24px 'DM Mono'"];
+  document.documentElement.style.setProperty('--grain', GRAIN(0.8, 1));
+  const WARN = 'Beba com moderação. Venda proibida para menores de 18 anos.';
+  const INK = '#1F3D2B';
+  window.READY = false;
+  // rótulo: [texto, canto, {dx,dy} ajuste do ponto-alvo no ícone]
+  const BOX = { TL:{left:60, top:400}, TR:{left:720, top:400}, BL:{left:60, top:800}, BR:{left:720, top:800} };
+  const TGT = { TL:[-150,-105], TR:[150,-105], BL:[-150,115], BR:[150,115] };
+  function stage(labels, iconName, cy, fill, size){
+    size = size || 400; cy = cy || 640;
+    const html = labels.map(([t, p, o], k) => {
+      o = o || {};
+      const b = Object.assign({}, BOX[p], o.box || {});
+      const tg = [540 + TGT[p][0] + (o.tx||0), cy + TGT[p][1] + (o.ty||0)];
+      return `<div class="lab ${p[1]==='L'?'L':'R'}" data-p="${p}" data-tx="${tg[0]}" data-ty="${tg[1]}" style="left:${b.left}px;top:${b.top + (cy-640)}px">${t}</div>`;
+    }).join('');
+    return `<div class="icon" style="top:${cy}px">${ICON(iconName,{size,sw:size/80,color:INK,fill,font:'Fraunces'})}</div><svg class="stage" viewBox="0 0 1080 1350"></svg>${html}`;
+  }
+  // Desenha as linhas curvas depois que as fontes carregam (mede onde o texto realmente ficou)
+  function drawCurves(){
+    document.querySelectorAll('.slide').forEach(sl => {
+      const svg = sl.querySelector('svg.stage'); if (!svg) return;
+      const R0 = sl.getBoundingClientRect();
+      const col = getComputedStyle(sl).color;
+      let out = '';
+      sl.querySelectorAll('.lab').forEach(l => {
+        const r = l.getBoundingClientRect(), p = l.dataset.p;
+        const ex = +l.dataset.tx, ey = +l.dataset.ty;
+        const left = p[1] === 'L', top = p[0] === 'T';
+        // mede a última/primeira linha do texto
+        const rng = document.createRange(); rng.selectNodeContents(l);
+        const rects = [...rng.getClientRects()];
+        const line = top ? rects[rects.length - 1] : rects[0];
+        const sx = (left ? line.right - 24 : line.left + 24) - R0.left;
+        const sy = (top ? line.bottom + 14 : line.top - 10) - R0.top;
+        const v = top ? 1 : -1, h = left ? 1 : -1;
+        const c1 = [sx + h * 10, sy + v * Math.abs(ey - sy) * .9];
+        const c2 = [ex - h * Math.abs(ex - sx) * .7, ey - v * 6];
+        out += `<path d="M${sx} ${sy} C${c1} ${c2} ${ex} ${ey}" fill="none" stroke="${col}" stroke-width="2.6" stroke-linecap="round"/><circle cx="${ex}" cy="${ey}" r="6.5" fill="${col}"/>`;
+      });
+      svg.innerHTML = out;
+    });
+    window.READY = true;
+  }
+  const hdr = (l) => `<div class="top"><div>${l}</div><div>WH Drinks</div></div>`;
+  const foot = (pg, warn) => `${warn ? `<div class="warn">${WARN}</div>` : ''}<div class="foot"><div>@whdrinks</div><div>${pg}/09</div></div>`;
+
+  const Q = [
+    ['#EFF8B7','#FFFFFF','O que <span style="white-space:nowrap">exatamente</span> está incluso no valor?','clipboard',
+      [['bartenders','TL'],['insumos e gelo','TR'],['copos e utensílios','BL'],['montagem do bar','BR']],
+      'Pede tudo <b>por escrito</b>. “Open bar” sozinho não diz&nbsp;nada.'],
+    ['#FFD0B2','#FFF1E6','Quantos bartenders para o número de convidados?','shakers',
+      [['quantos convidados?','TL'],['tamanho da equipe','TR'],['fila no bar?','BR']],
+      'É isso que define <b>se vai ter fila no bar</b>. Pergunta como eles dimensionam a equipe.'],
+    ['#D9E8C4','#F4F9EC','Quantas horas de bar, e se a festa esticar?','clock',
+      [['início','TL'],['fim','TR'],['e se passar do combinado?','BR']],
+      'Melhor saber agora <b>do que no meio da pista</b>.'],
+    ['#FBE3A1','#FFF6DA','Tem drink sem álcool de verdade no cardápio?','mint',
+      [['não é só refri e água','TL'],['drink bonito','TR'],['0% álcool','BL'],['pra brindar junto','BR']],
+      'Quem não bebe <b>também quer brindar</b> com um drink bonito.'],
+    ['#F7C9C4','#FFEDEA','Dá pra personalizar o cardápio?','tag',
+      [['a cara de vocês','TL'],['monograma do casal','BR']],
+      'Num casamento que a gente atendeu, <b>o drink saiu com o monograma do casal</b>.', true],
+    ['#CFE3E0','#F0F8F6','Vocês atendem no meu local?','pinsV',
+      [['atende a tua cidade?','TL',{tx:40}],['taxa de deslocamento?','BL',{tx:40}],['todo o Sul do Brasil','BR',{tx:-10}]],
+      'Pergunta se atendem a tua cidade e se tem taxa de deslocamento. A WH atende <b>todo o Sul do Brasil: PR, SC e RS</b>.'],
+    ['#E8B04B','#F6D38C','Dá pra provar antes de fechar?','tasting',
+      [['prova','TL'],['escolhe','TR'],['fecha sem surpresa','BR']],
+      'Foto bonita não tem gosto. <b>Prova antes</b> e escolhe os drinks com certeza.', true],
+  ];
+  const S = [];
+  S.push(`<section class="slide cover" style="background:#F3E9D2;--disc:#FFD0B2">${hdr('Guia do orçamento')}
+    <div class="q">7 perguntas pra fazer<br><span class="caps">ANTES</span> de contratar<br>o open bar do teu evento</div>
+    <div class="sub">(a última quase ninguém faz)</div>
+    ${stage([['bartenders?','TL'],['gelo?','TR',{tx:20}],['quanto tempo?','BL'],['dá pra provar?','BR']],'rocks',800,'#EFF8B7',400)}
+    <div class="badge">${ICON('bookmark',{size:44,sw:9,color:INK})}<span>Salva pra usar<br>no orçamento</span></div>
+    <div class="swipe">Arrasta ${ICON('arrow',{size:40,sw:12,color:INK})}</div>
+    ${foot('01', true)}
+  </section>`);
+  Q.forEach((q, i) => {
+    S.push(`<section class="slide" style="background:${q[0]}">${hdr(`Pergunta 0${i+1}/07`)}
+      <div class="q">${q[2]}</div>
+      ${stage(q[4], q[3], 668, q[1])}
+      <div class="rule"></div>
+      <div class="sum">${q[5]}</div>
+      ${foot(String(i+2).padStart(2,'0'), q[6])}
+    </section>`);
+  });
+  S.push(`<section class="slide end">${hdr('Aqui na WH').replace('<div>WH Drinks</div>','<div>WH Drinks</div>')}
+    <div class="lead">A degustação vem <span>incluída</span> no pacote.</div>
+    <div class="facts">Quer provar antes de fechar? A avulsa é <b>R$100 para até 4 pessoas</b>, no nosso espaço, e esse valor é <b>descontado se tu fechar</b> com a gente.</div>
+    <div class="ticket"><div class="t1">Comenta</div><div class="t2">DEGUSTAÇÃO</div><div class="t3">que a gente te chama no direct.</div></div>
+    <div class="share">${ICON('send',{size:52,sw:8,color:'#F3E9D2'})}<span>Manda esse post pra quem vai casar.</span></div>
+    <div class="warn">${WARN}</div><div class="foot"><div>@whdrinks · Florianópolis/SC</div><div>09/09</div></div>
+  </section>`);
+  document.getElementById('root').innerHTML = S.join('');
+  document.fonts.ready.then(() => requestAnimationFrame(drawCurves));
+</script>
+</body>
+</html>
