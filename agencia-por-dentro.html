@@ -1,0 +1,147 @@
+<title>Agência por Dentro</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: organograma no topo (CEO → time), depois fluxo de exemplo, regras e arquivos. Coluna única, cartões só para os funcionários. */
+:root{
+  --bg:#f6f6f9; --surface:#ffffff; --ink:#1b1d2e; --muted:#5d6079; --line:#e1e2ec;
+  --accent:#e8590c; --accent-soft:#fff0e6; --ceo:#26294a; --ceo-ink:#ffffff; --ok:#2b8a3e; --ok-soft:#e9f7ec;
+  --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
+  --body:"Inter",ui-sans-serif,system-ui,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#13141f; --surface:#1c1e2d; --ink:#ececf4; --muted:#a2a4bb; --line:#2e3045;
+  --accent:#ff8a3d; --accent-soft:#33241a; --ceo:#3a3e6e; --ceo-ink:#ffffff; --ok:#69db7c; --ok-soft:#1b2e21; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#13141f; --surface:#1c1e2d; --ink:#ececf4; --muted:#a2a4bb; --line:#2e3045;
+  --accent:#ff8a3d; --accent-soft:#33241a; --ceo:#3a3e6e; --ceo-ink:#ffffff; --ok:#69db7c; --ok-soft:#1b2e21; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.55}
+.wrap{max-width:980px;margin:0 auto;padding-block:40px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:56px}
+h1,h2{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.1}
+h1{font-size:clamp(2rem,6vw,3rem);font-weight:800}
+h2{font-size:1.5rem;font-weight:700}
+p{margin:0;max-width:65ch}
+.lead{color:var(--muted);font-size:1.05rem;margin-top:12px}
+.eyebrow{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:8px}
+section{display:flex;flex-direction:column;gap:20px}
+code,.mono{font-family:var(--mono);font-size:.85em}
+
+/* organograma */
+.you{align-self:center;display:flex;align-items:center;gap:10px;font-weight:600}
+.you .dot{width:36px;height:36px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-family:var(--display);font-weight:800}
+.ceo{align-self:center;background:var(--ceo);color:var(--ceo-ink);border-radius:14px;padding:18px 24px;text-align:center;max-width:420px}
+.ceo strong{font-family:var(--display);font-size:1.4rem;display:block}
+.ceo span{opacity:.85;font-size:.9rem}
+.stem{align-self:center;width:2px;height:28px;background:var(--line)}
+.team{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media (max-width:720px){.team{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:440px){.team{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.card h3{margin:0;font-family:var(--display);font-size:1.1rem;font-weight:700}
+.card p{color:var(--muted);font-size:.9rem}
+.card .file{font-family:var(--mono);font-size:.75rem;color:var(--accent);word-break:break-all}
+.card.gate{border-color:var(--ok);background:var(--ok-soft)}
+.card.gate .file{color:var(--ok)}
+
+/* fluxo */
+.chat{display:flex;flex-direction:column;gap:10px;max-width:640px}
+.msg{padding:12px 14px;border-radius:12px;max-width:90%}
+.msg.me{align-self:flex-end;background:var(--accent-soft)}
+.msg.ceo-msg{align-self:flex-start;background:var(--surface);border:1px solid var(--line)}
+.msg b{display:block;font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:0;border-left:2px solid var(--line);margin-left:8px}
+.steps li{position:relative;padding:0 0 18px 22px}
+.steps li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--surface);border:2px solid var(--accent)}
+.steps li.gate::before{border-color:var(--ok);background:var(--ok)}
+.steps strong{font-family:var(--display);font-weight:700}
+.steps span{color:var(--muted);display:block;font-size:.92rem}
+
+/* regras */
+.rules{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (max-width:620px){.rules{grid-template-columns:1fr}}
+.rule{border-top:2px solid var(--accent);padding-top:10px}
+.rule strong{display:block;margin-bottom:2px}
+.rule p{color:var(--muted);font-size:.92rem}
+
+/* arquivos */
+.tree{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px;overflow-x:auto;font-family:var(--mono);font-size:.85rem;line-height:1.8;white-space:pre;margin:0}
+.tree .c{color:var(--muted)}
+.tree .h{color:var(--accent)}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Sua agência de marketing no Claude Code</div>
+    <h1>Você fala com o CEO. O CEO aciona o time.</h1>
+    <p class="lead">Cada funcionário é um arquivo de texto com a função, o passo a passo e as regras dele. O CEO lê o seu pedido, escolhe quem faz, passa o trabalho de um para o outro e só te entrega depois que a revisora aprova.</p>
+  </header>
+
+  <section aria-labelledby="org">
+    <h2 id="org">O organograma</h2>
+    <div class="you"><span class="dot">H</span> Henrique</div>
+    <div class="stem"></div>
+    <div class="ceo"><strong>CEO</strong><span>Conversa principal · regras em <code>CLAUDE.md</code><br>Decide quem faz, em que ordem, e junta tudo</span></div>
+    <div class="stem"></div>
+    <div class="team">
+      <div class="card"><h3>Espião</h3><p>Vídeos virais, biblioteca de anúncios, o que os concorrentes estão escalando.</p><span class="file">.claude/agents/espiao.md</span></div>
+      <div class="card"><h3>Copywriter</h3><p>Oferta, produto, VSL, ganchos, textos e legendas de anúncio e de post.</p><span class="file">.claude/agents/copywriter.md</span></div>
+      <div class="card"><h3>Editor de vídeo</h3><p>Roteiro de edição, criativos no Canva, carrosséis, página de venda.</p><span class="file">.claude/agents/editor-video.md</span></div>
+      <div class="card"><h3>Social media</h3><p>Calendário: que dia tem Reels, quantos stories, quando sai carrossel.</p><span class="file">.claude/agents/social-media.md</span></div>
+      <div class="card"><h3>Gestor de tráfego</h3><p>Estratégia, monta campanhas pausadas, propõe escalar, reduzir ou pausar.</p><span class="file">.claude/agents/gestor-trafego.md</span></div>
+      <div class="card"><h3>Analista</h3><p>Lê os números e classifica: repetir, continuar, pausar, parar. Só leitura.</p><span class="file">.claude/agents/analista.md</span></div>
+      <div class="card"><h3>Dev</h3><p>Pixel, API de conversões, checkout, webhooks, WhatsApp, planilhas.</p><span class="file">.claude/agents/dev.md</span></div>
+      <div class="card"><h3>Master de skill</h3><p>Estuda atualizações e reescreve os manuais do time com o que aprendeu.</p><span class="file">.claude/agents/master-skill.md</span></div>
+      <div class="card gate"><h3>Revisora</h3><p>Confere tudo antes de chegar em você. Aprova ou devolve com a lista de ajustes.</p><span class="file">.claude/agents/revisora.md</span></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="flow">
+    <h2 id="flow">Um pedido, do começo ao fim</h2>
+    <div class="chat">
+      <div class="msg me"><b>Você</b>Quero uma campanha nova para os drinks no Instagram.</div>
+      <div class="msg ceo-msg"><b>CEO</b>Henrique, isso começa com o Espião, depois Copywriter e Editor, passa pela Revisora e termina com o Gestor de tráfego. Acionando.</div>
+    </div>
+    <ol class="steps">
+      <li><strong>Espião</strong><span>Varre a biblioteca de anúncios e os virais do nicho. Salva em <code>projetos/drinks/pesquisa/</code>.</span></li>
+      <li><strong>Copywriter</strong><span>Recebe a pesquisa e escreve ângulos, ganchos e textos do anúncio em <code>copy/</code>.</span></li>
+      <li><strong>Editor de vídeo</strong><span>Recebe a copy e monta os criativos (3+ variações de gancho) em <code>criativos/</code>.</span></li>
+      <li class="gate"><strong>Revisora</strong><span>Confere português, políticas da Meta, formato e oferta. Se reprovar, volta para quem fez.</span></li>
+      <li><strong>Gestor de tráfego</strong><span>Monta a campanha <em>pausada</em> e mostra a tabela do que vai ligar e quanto vai gastar.</span></li>
+      <li class="gate"><strong>Você aprova</strong><span>Só depois do seu "aprovado" a campanha é ativada.</span></li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="rules">
+    <h2 id="rules">Regras que nenhum funcionário quebra</h2>
+    <div class="rules">
+      <div class="rule"><strong>Dinheiro e publicação só com seu "aprovado"</strong><p>Ativar campanha, mexer em orçamento, pausar anúncio no ar, publicar ou agendar post.</p></div>
+      <div class="rule"><strong>Campanha nova nasce pausada</strong><p>Você vê exatamente o que vai mudar antes de qualquer centavo sair.</p></div>
+      <div class="rule"><strong>Nada de número inventado</strong><p>Tudo vem do Meta Ads, Adspirer, Metricool ou Windsor. Sem dado, eles dizem que não tem.</p></div>
+      <div class="rule"><strong>Referência, nunca cópia</strong><p>O Espião traz o que funciona no mercado, o time cria uma peça original.</p></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="files">
+    <h2 id="files">Como os arquivos estão organizados</h2>
+    <p>Serve para qualquer negócio: cada projeto (drinks, um curso, outro produto) ganha a própria pasta, com a mesma estrutura.</p>
+<pre class="tree"><span class="h">agencia-marketing/</span>
+├── CLAUDE.md                <span class="c"># o CEO: time, fluxos e regras</span>
+├── .claude/
+│   ├── agents/              <span class="c"># os 9 funcionários, um arquivo cada</span>
+│   └── commands/
+│       └── novo-projeto.md  <span class="c"># /novo-projeto drinks</span>
+├── conhecimento/            <span class="c"># o que o Master de skill aprende</span>
+└── projetos/
+    ├── _modelo/briefing.md  <span class="c"># ficha que todo projeto preenche</span>
+    └── drinks/              <span class="c"># criado quando você pedir</span>
+        ├── briefing.md
+        ├── pesquisa/  copy/  criativos/  paginas/
+        ├── calendario/  trafego/  relatorios/
+        └── revisoes/  automacoes/  aprendizados.md</pre>
+    <p>Tudo está salvo em <a href="https://github.com/hgpruner-lab/agencia-marketing">github.com/hgpruner-lab/agencia-marketing</a>. Para mudar o jeito de um funcionário trabalhar, basta editar o arquivo dele.</p>
+  </section>
+</div>
