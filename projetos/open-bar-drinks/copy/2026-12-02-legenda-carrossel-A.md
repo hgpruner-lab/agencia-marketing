@@ -3,7 +3,7 @@
 **Projeto:** open-bar-drinks (WH Drinks, @whdrinks) · **Responsável:** Copywriter · **Escrito em:** 01/12/2026 (post de 02/12)
 **Pedido do Henrique:** "Agora o copywriter escreve a legenda do post."
 **Peça:** carrossel aprovado, estilo A ("Revista à meia-luz"), 9 telas em `criativos/2026-12-02-v2/A/` (conferidas tela a tela).
-**Fontes:** `briefing.md` (degustação para casais = cortesia, atualizado em 02/12), relatório Instagram 30d, pesquisa `2026-12-02-design-carrosseis-virais.md`, copy anterior `2026-12-02-conteudo-do-dia.md`.
+**Fontes:** `briefing.md`; atualização do Henrique via CEO (02/12): a degustação cortesia para quem quer provar antes de fechar vale para **todos os tipos de evento**, relatório Instagram 30d, pesquisa `2026-12-02-design-carrosseis-virais.md`, copy anterior `2026-12-02-conteudo-do-dia.md`.
 
 ## Ângulo e consciência
 
@@ -16,7 +16,7 @@
 1. **Primeira linha:** pede o salvamento e nomeia o momento de uso ("antes de pedir orçamento"). Funciona sozinha no feed, antes do "mais", e repete o selo da capa ("Salva pra usar no orçamento").
 2. **Lista na legenda (versão principal): sim, mas enxuta.** As 7 perguntas em uma linha curta cada, sem as explicações das telas. Motivo: quem salva para usar no orçamento quer a lista copiável no texto; as explicações ficam nas telas, o que ainda dá motivo para arrastar. A 7ª pergunta fica destacada para criar o "gancho" com a degustação.
 3. **Versão curta:** sem a lista, só curiosidade ("a 7ª quase ninguém faz") + CTA. Use se o Henrique preferir legenda enxuta.
-4. **Cortesia só para casais.** O texto diz que a degustação vem incluída nos pacotes (vale para todos, como na tela 9) e que a cortesia para provar **antes de fechar** é para **quem vai casar**. Não citei R$100 e não prometi cortesia para outros tipos de evento.
+4. **Cortesia para qualquer evento.** Atualização do Henrique: provar antes de fechar é cortesia em todo tipo de evento. A legenda fala "Quer provar antes de fechar? A degustação é cortesia" sem restringir a casais. Mantive "Manda pra quem vai casar" porque casamento é o público principal do post e a pergunta 05 da arte fala de casal; para não estreitar, a linha de posicionamento cita casamentos, aniversários e corporativos. Sem R$100.
 5. **Emojis:** 📌 (salvar), 👇 (lista), 🍸 e 🥂. Poucos e no fim de linha.
 
 **Atenção, CEO:** o relatório de 30 dias traz título e números dos posts, **mas não o texto das legendas reais** do Henrique. O ritmo e os emojis seguem o tom pedido ("tu", direto, próximo) e os títulos dos posts dele. Se ele tiver bordão ou emoji de costume, trocar antes de postar.
@@ -40,12 +40,12 @@ Todo mundo pergunta o preço. Quase ninguém pergunta o que realmente muda o teu
 
 A 7ª é a que quase ninguém faz. E é a que mais evita surpresa no dia, porque foto bonita não tem gosto 🍸
 
-Aqui na WH a degustação vem incluída no pacote. E se tu vai casar e quer provar antes de fechar, a degustação é cortesia: sem custo, sem compromisso, no nosso espaço.
+Aqui na WH a degustação vem incluída no pacote. Quer provar antes de fechar? A degustação é cortesia: sem custo, sem compromisso, no nosso espaço. Vale pra casamento, aniversário, festa ou evento da empresa.
 
 👉 Comenta DEGUSTAÇÃO que a gente te chama no direct.
 👉 Manda esse post pra quem vai casar 🥂
 
-WH Drinks · Open bar de drinks pra casamentos, festas e eventos. De Floripa pra todo o Sul do Brasil: PR, SC e RS.
+WH Drinks · Open bar de drinks pra casamentos, aniversários, festas e eventos corporativos. De Floripa pra todo o Sul do Brasil: PR, SC e RS.
 
 Beba com moderação. Venda proibida para menores de 18 anos.
 
@@ -63,7 +63,7 @@ A pergunta que quase ninguém faz antes de fechar o open bar é a 7ª 👀
 
 Arrasta, salva e leva essas 7 perguntas pro teu próximo orçamento 📌
 
-A 7ª é "dá pra provar antes?". Aqui na WH a degustação vem incluída no pacote. E se tu vai casar, provar antes de fechar é cortesia: sem custo, sem compromisso, no nosso espaço 🍸
+A 7ª é "dá pra provar antes?". Aqui na WH a degustação vem incluída no pacote. Quer provar antes de fechar? É cortesia: sem custo, sem compromisso, no nosso espaço, pra qualquer tipo de evento 🍸
 
 👉 Comenta DEGUSTAÇÃO que a gente te chama no direct.
 👉 Manda pra quem vai casar 🥂
@@ -86,7 +86,7 @@ Beba com moderação. Venda proibida para menores de 18 anos.
 | 7 perguntas | Mesma ordem e sentido das telas 2 a 8 (encurtei "para" > "pra" na 02 e tirei "no cardápio" da 04 para caber em uma linha) |
 | "A última é a que quase ninguém faz" | Igual à capa e à tela 8 |
 | Degustação incluída no pacote | Igual à tela 9 e ao briefing |
-| Cortesia | Só para quem vai casar, provar antes de fechar, sem custo, sem compromisso, no espaço da WH (tela 9 e briefing de 02/12). Sem R$100 |
+| Cortesia | Para qualquer tipo de evento, provar antes de fechar, sem custo, sem compromisso, no espaço da WH (atualização do Henrique). Sem R$100. **Atenção:** a tela 9 da arte ainda diz "Vai casar e quer provar antes de fechar?"; não contradiz a legenda, mas restringe. Se quiser alinhar, o Editor troca para "Quer provar antes de fechar?". O `briefing.md` também ainda diz "para casais" e precisa ser atualizado |
 | Abrangência | PR, SC e RS (tela 7 e briefing) |
 | CTA | "Comenta DEGUSTAÇÃO que a gente te chama no direct" + "Manda (esse post) pra quem vai casar" (tela 9) |
 | Advertência de álcool | Presente nas duas versões |
@@ -95,4 +95,6 @@ Beba com moderação. Venda proibida para menores de 18 anos.
 
 ## Pendência para o direct (Dev/Henrique)
 
-Quem comentar DEGUSTAÇÃO pode não estar casando (aniversário, corporativo). A resposta no direct **não deve prometer cortesia** para esses casos até o Henrique definir a regra. Sugestão de primeira mensagem neutra: "Oi! Que bom que tu quer provar antes 🍸 Me conta: qual o tipo de evento, a data e mais ou menos quantos convidados?"
+Com a cortesia valendo para todos os eventos, a resposta automática para quem comentar DEGUSTAÇÃO pode ser: "Oi! Que bom que tu quer provar antes 🍸 A degustação é cortesia, no nosso espaço. Me conta: qual o tipo de evento, a data e mais ou menos quantos convidados?" [CONFIRMAR: se há limite de pessoas por degustação, para o direct já informar.]
+
+Não citei formatura porque a Revisora já apontou que não está no briefing (o perfil tem Reels de formandas de 17/11; se o Henrique confirmar, dá para incluir).
