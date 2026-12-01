@@ -40,12 +40,12 @@ Todo mundo pergunta o preço. Quase ninguém pergunta o que realmente muda o teu
 
 A 7ª é a que quase ninguém faz. E é a que mais evita surpresa no dia, porque foto bonita não tem gosto 🍸
 
-Aqui na WH a degustação vem incluída no pacote. Quer provar antes de fechar? A degustação é cortesia: sem custo, sem compromisso, no nosso espaço. Vale pra casamento, aniversário, festa ou evento da empresa.
+Aqui na WH a degustação vem incluída no pacote. Quer provar antes de fechar? A degustação é cortesia: sem custo, sem compromisso, no nosso espaço. Vale pra casamento, aniversário, formatura, festa ou evento da empresa.
 
 👉 Comenta DEGUSTAÇÃO que a gente te chama no direct.
 👉 Manda esse post pra quem vai casar 🥂
 
-WH Drinks · Open bar de drinks pra casamentos, aniversários, festas e eventos corporativos. De Floripa pra todo o Sul do Brasil: PR, SC e RS.
+WH Drinks · Open bar de drinks pra casamentos, aniversários, formaturas, festas e eventos corporativos. De Floripa pra todo o Sul do Brasil: PR, SC e RS.
 
 Beba com moderação. Venda proibida para menores de 18 anos.
 

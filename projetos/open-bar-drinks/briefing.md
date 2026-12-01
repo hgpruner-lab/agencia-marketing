@@ -1,7 +1,7 @@
 # Briefing do projeto: Open Bar de Drinks
 
 ## Negócio
-- O que vende (produto físico / digital / serviço): Serviço de open bar de drinks para eventos (casamentos, festas, aniversários, corporativos)
+- O que vende (produto físico / digital / serviço): Serviço de open bar de drinks para eventos (casamentos, festas, aniversários, formaturas, corporativos)
 - Preço / ticket médio: (a preencher) · Degustação: incluída nos pacotes; para quem quer provar antes de fechar (qualquer tipo de evento), é CORTESIA (sem custo, sem compromisso), no espaço próprio — mudou em 02/12, não usar mais "R$100"
 - Onde vende (site, checkout, loja, WhatsApp): orçamento pelo link na bio e direct; espaço próprio de degustação
 - Link do site / perfil: Instagram @whdrinks (WH Drinks), Florianópolis/SC; atende todo o Sul do Brasil: PR, SC e RS (confirmado pelo Henrique em 02/12)
