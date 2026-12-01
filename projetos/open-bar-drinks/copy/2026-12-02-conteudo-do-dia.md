@@ -8,7 +8,7 @@
 
 **Fatos da WH Drinks usados (e só estes):**
 - Degustação **incluída nos pacotes**.
-- Degustação avulsa: **R$100 para até 4 pessoas**, valor **descontado se fechar**.
+- Degustação para provar antes de fechar (qualquer tipo de evento): **cortesia, até 4 pessoas, sem compromisso**, no espaço próprio. (Atualizado em 02/12: substitui a regra antiga de degustação paga.)
 - **Espaço próprio** de degustação.
 - Atende **todo o Sul do Brasil: PR, SC e RS** (base em Florianópolis/SC; confirmado pelo Henrique em 02/12).
 - Orçamento pelo **link na bio e direct**.
@@ -28,7 +28,7 @@ Tudo que não está nessa lista ficou como **[PREENCHER: ...]** ou **[CONFIRMAR:
 1. **É feito para salvar e compartilhar.** Na pesquisa, o que mais se salva no nicho é material de consulta: o cardápio de casamento da @thalitamelo25 (A13) teve 1,48% de salvamento, a maior taxa dos vídeos assistidos. O que mais se compartilha é conteúdo com destinatário claro ("manda pra família ou pra quem não bebe", A6: 113 mil compartilhamentos). Um checklist de perguntas é consulta (salva para usar no orçamento) e tem destinatário óbvio ("manda pra quem vai casar").
 2. **Responde à pergunta que a noiva pesquisa.** O viral de noiva BR (A12, @ibelledutra) é justamente "o que está incluso no bar" e destaca a degustação antes de fechar.
 3. **Ataca o medo de errar**, o ângulo do anúncio "Não escolha seu bar no escuro" (Los Bartenders, seção 2 da pesquisa), sem copiar o texto.
-4. **Leva para o ponto forte da WH: a degustação.** A pergunta 7 é "dá pra provar antes?", e aí entra o fato verificado (degustação incluída; avulsa R$100 até 4 pessoas, descontada se fechar). O tema "o que a degustação te evita" cabe inteiro dentro dessa tela, sem virar um carrossel de venda direta logo de cara.
+4. **Leva para o ponto forte da WH: a degustação.** A pergunta 7 é "dá pra provar antes?", e aí entra o fato verificado (degustação incluída; para provar antes de fechar, cortesia até 4 pessoas, sem compromisso). O tema "o que a degustação te evita" cabe inteiro dentro dessa tela, sem virar um carrossel de venda direta logo de cara.
 5. **CTA de palavra "DEGUSTAÇÃO"**: no perfil, o post com esse CTA foi o mais visto dos 30 dias (1.724 views, 11 comentários).
 
 **Público / consciência:** noivos e quem organiza evento que **sabem que precisam de open bar, mas ainda estão comparando fornecedores** (consciente do problema, comparando soluções). O carrossel educa e posiciona a WH como quem não tem medo das perguntas.
@@ -96,7 +96,7 @@ Tudo que não está nessa lista ficou como **[PREENCHER: ...]** ou **[CONFIRMAR:
 
 **Tela 9 (fechamento + CTA)**
 - Título: **Aqui na WH, a degustação vem incluída no pacote.**
-- Texto: Quer provar antes de fechar? A degustação avulsa é R$100 para até 4 pessoas, no nosso espaço, e esse valor é descontado se tu fechar com a gente.
+- Texto: Quer provar antes de fechar? A degustação é cortesia, para até 4 pessoas, no nosso espaço, sem compromisso.
 - CTA grande: **Comenta DEGUSTAÇÃO que a gente te chama no direct.**
 - Linha menor: Manda esse post pra quem vai casar.
 - Rodapé: @whdrinks · Florianópolis/SC · Beba com moderação. Venda proibida para menores de 18 anos.
@@ -177,7 +177,7 @@ Formato: 1080 x 1920. Deixar livre a faixa de cima (cerca de 250 px) e a de baix
 - Figurinha de quiz:
   - Verdadeiro (resposta certa)
   - Falso
-- Texto pequeno embaixo (aparece depois que a pessoa responde, ou colocar no story seguinte): "Verdade! E se quiser provar antes de fechar, a avulsa é R$100 até 4 pessoas e é descontada se tu fechar."
+- Texto pequeno embaixo (aparece depois que a pessoa responde, ou colocar no story seguinte): "Verdadeiro! E se quiser provar antes de fechar, a degustação é cortesia: até 4 pessoas, no nosso espaço, sem compromisso."
 - Por quê: transforma o principal argumento de venda em brincadeira, e quem erra aprende o fato.
 
 **S4: Divulgação do carrossel**
@@ -203,7 +203,7 @@ Formato: 1080 x 1920. Deixar livre a faixa de cima (cerca de 250 px) e a de baix
 **S7: Caixa de perguntas**
 - Fundo: foto de um drink pronto ou do balcão. **Precisa de material do Henrique** (qualquer foto boa de drink já tirada por ele serve; adultos no fundo apenas, se houver pessoas).
 - Texto: **Qual tua maior dúvida sobre open bar?**
-- Figurinha de caixa de perguntas, com o texto: "Manda aqui que eu respondo 👇"
+- Figurinha de caixa de perguntas, com o texto: "Manda aqui que a gente responde 👇"
 - Rodapé (se o drink tiver álcool): Beba com moderação. Venda proibida para menores de 18 anos.
 - Uso depois: as respostas viram stories de resposta nos próximos dias e pauta para o próximo carrossel.
 
@@ -212,7 +212,7 @@ Formato: 1080 x 1920. Deixar livre a faixa de cima (cerca de 250 px) e a de baix
 - Texto:
   **Prova antes de fechar.**
   Degustação incluída nos pacotes.
-  Avulsa: R$100 até 4 pessoas, descontada se tu fechar.
+  Pra provar antes de fechar (qualquer evento): cortesia, até 4 pessoas, no nosso espaço, sem compromisso.
 - Figurinha de link: "Quero minha degustação" > **[PREENCHER: link que o Henrique usa na bio para orçamento/WhatsApp]**
 - Linha embaixo: Ou manda **DEGUSTAÇÃO** no direct.
 - Rodapé: Beba com moderação. Venda proibida para menores de 18 anos.
@@ -330,6 +330,6 @@ Se a reação for negativa: não esconder nem editar para parecer positiva. Ou p
 - [CONFIRMAR] se já existe resposta automática para o comentário "DEGUSTAÇÃO".
 - O relatório de 30 dias **não tem o texto das legendas**, só os títulos. O tom ("tu", direto) seguiu a orientação do CEO; vale o Henrique bater o olho no texto.
 
-**Nada foi inventado:** sem preço de pacote, número de eventos, depoimento ou prêmio. Os únicos números de venda usados são os do briefing (degustação incluída; avulsa R$100 até 4 pessoas, descontada se fechar).
+**Nada foi inventado:** sem preço de pacote, número de eventos, depoimento ou prêmio. Os únicos números de venda usados são os do briefing (degustação incluída; para provar antes de fechar, cortesia até 4 pessoas, sem compromisso, qualquer evento).
 
 **Próximos passos:** Revisora confere > Editor monta o carrossel e os stories no Canva > Social media define horário > Henrique aprova antes de postar. O Reels fica para a próxima degustação ou evento.

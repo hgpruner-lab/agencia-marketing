@@ -86,7 +86,9 @@
 <body>
 <div id="root"></div>
 <script>
-  const MODE = (new URLSearchParams(location.search).get('mode') || 'postar');
+  const QS = new URLSearchParams(location.search);
+  const MODE = (QS.get('mode') || 'postar');
+  const NOLINK = QS.get('nolink') === '1'; // S8 sem figurinha de link (story-08-sem-link.png)
   if (MODE === 'guia') document.body.classList.add('guia');
   window.FONT_CHECKS = [
     "400 80px 'Playfair Display'", "italic 400 80px 'Playfair Display'", "italic 500 80px 'Playfair Display'", "900 80px 'Playfair Display'",
@@ -137,7 +139,7 @@
     <div class="kicker" style="top:396px">Enquete</div>
     <h1 style="top:452px;font-size:132px;line-height:1;z-index:3">No teu evento, o bar vai <em>ser…</em></h1>
     <div class="rule" style="top:772px"></div>
-    <div class="sub" style="top:812px;right:200px;z-index:3">Casamento, aniversário, formatura ou corporativo: <b>vota aí.</b></div>
+    <div class="sub" style="top:812px;right:200px;z-index:3">Com álcool, sem álcool ou os dois? <b>Vota aí.</b></div>
     ${foot(false)}
     ${box(150, 1080, 780, 430, 'Figurinha de enquete', '4 opções: Com álcool · Sem álcool · Os dois · Ainda não decidi')}
     ${bands(2)}
@@ -160,7 +162,7 @@
     <div class="kicker" style="top:396px">Post novo</div>
     <h1 style="top:448px;font-size:104px;line-height:1">Salva antes de fechar teu <em>open bar.</em></h1>
     ${stage(268, 752, 544, 680)}
-    <div class="abs" style="left:96px;right:96px;top:1478px;text-align:center;font:500 30px/1.3 var(--sans);color:rgba(244,239,230,.8);z-index:3">Quiz de hoje: <b style="color:var(--amber)">verdade.</b> A degustação vem incluída nos pacotes.</div>
+    <div class="abs" style="left:96px;right:96px;top:1478px;text-align:center;font:500 30px/1.3 var(--sans);color:rgba(244,239,230,.8);z-index:3">Quiz de hoje: <b style="color:var(--amber)">verdadeiro.</b> A degustação vem incluída nos pacotes.</div>
     ${foot(false)}
     ${box(268, 752, 544, 680, 'Post do carrossel', 'Avião > Adicionar ao story. Ajusta o tamanho pra cobrir os cantos âmbar.')}
     ${bands(4)}
@@ -183,10 +185,9 @@
   S.push(`<section class="story">${hdr()}
     ${stage(96, 580, 448, 796)}
     <div class="kicker" style="top:396px">Reels · 25.11</div>
-    <div class="abs" style="left:592px;top:560px;font:italic 400 240px/1 var(--serif);color:var(--amber)">“</div>
-    <h1 style="left:598px;top:740px;right:70px;font-size:80px;line-height:1.04">Provou, aprovou e <em>fechou na hora.</em></h1>
-    <div class="rule" style="left:598px;top:1124px"></div>
-    <div class="abs" style="left:598px;right:80px;top:1164px;font:400 38px/1.34 var(--sans);color:rgba(244,239,230,.86)">É pra isso que a <b style="color:var(--amber)">degustação</b> existe.</div>
+    <h1 style="left:598px;top:680px;right:70px;font-size:80px;line-height:1.04">Provou, aprovou e <em>fechou na hora.</em></h1>
+    <div class="rule" style="left:598px;top:1064px"></div>
+    <div class="abs" style="left:598px;right:80px;top:1104px;font:400 38px/1.34 var(--sans);color:rgba(244,239,230,.86)">É pra isso que a <b style="color:var(--amber)">degustação</b> existe.</div>
     ${foot(true)}
     ${box(96, 580, 448, 796, 'Reels de 25/11', 'Avião > Adicionar ao story. Ajusta pra cobrir os cantos âmbar.')}
     ${bands(6)}
@@ -204,7 +205,7 @@
     </div>
     ${foot(true)}
     ${box(96, 1290, 888, 210, 'Foto de drink (opcional)', 'Figurinha de foto por cima dos ícones. Só adultos ao fundo.')}
-    ${box(170, 950, 740, 300, 'Figurinha de perguntas', 'Texto: “Manda aqui que eu respondo”')}
+    ${box(170, 950, 740, 300, 'Figurinha de perguntas', 'Texto: “Manda aqui que a gente responde”')}
     ${bands(7)}
   </section>`);
 
@@ -213,16 +214,18 @@
     <div class="kicker" style="top:396px">Degustação</div>
     <h1 style="top:448px;font-size:140px;line-height:.98">Prova <em>antes</em> de fechar.</h1>
     <div class="rule" style="top:756px"></div>
-    <div class="sub" style="top:790px;font-size:38px;line-height:1.34">Vem incluída nos pacotes. E pra provar antes de decidir, <b>é cortesia:</b> até 4 pessoas, no nosso espaço, sem compromisso.</div>
+    <div class="sub" style="top:790px;font-size:38px;line-height:1.34">A degustação vem incluída nos pacotes. E pra provar antes de decidir, <b>é cortesia:</b> até 4 pessoas, no nosso espaço, sem compromisso.</div>
     <div class="panel" style="top:1050px;height:210px">
       <div class="it">${ICON('tasting',{size:150,sw:4})}</div>
       <div class="abs" style="display:none"></div>
       <div class="it" style="align-items:flex-start;gap:10px"><span style="font-size:40px">casamento · aniversário</span><span style="font-size:40px">formatura · festa · corporativo</span></div>
     </div>
-    <div class="abs" style="left:96px;right:96px;top:1430px;text-align:center;font:500 34px/1.2 var(--sans)">Ou manda <b style="font-weight:800;letter-spacing:.02em">DEGUSTAÇÃO</b> no direct.</div>
+    ${NOLINK
+      ? `<div class="abs" style="left:96px;right:96px;top:1318px;text-align:center;font:500 50px/1.2 var(--sans)">Manda <b style="font-weight:800;letter-spacing:.02em">DEGUSTAÇÃO</b><br>no direct.</div>`
+      : `<div class="abs" style="left:96px;right:96px;top:1430px;text-align:center;font:500 34px/1.2 var(--sans)">Ou manda <b style="font-weight:800;letter-spacing:.02em">DEGUSTAÇÃO</b> no direct.</div>`}
     ${foot(true)}
     ${box(96, 1050, 888, 210, 'Foto do espaço (opcional)', 'Mesa posta. Sem pessoas ou adultos que autorizaram.')}
-    ${box(220, 1290, 640, 110, 'Link: Quero minha degustação', '')}
+    ${NOLINK ? '' : box(220, 1290, 640, 110, 'Link: Quero minha degustação', '')}
     ${bands(8)}
   </section>`);
 

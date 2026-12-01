@@ -56,6 +56,17 @@ const fs = require('fs');
     await page.close();
   }
 
+  // S8 alternativa sem figurinha de link (versão postar)
+  {
+    const page = await ctx.newPage();
+    await page.goto('file://' + path.join(dir, 'index.html') + '?mode=postar&nolink=1', { waitUntil: 'networkidle' });
+    await page.evaluate(async () => { for (const s of window.FONT_CHECKS) await document.fonts.load(s); await document.fonts.ready; });
+    const st = await page.$$('.story');
+    await st[7].screenshot({ path: path.join(dir, 'postar', 'story-08-sem-link.png') });
+    console.log('story-08-sem-link.png salvo em postar/');
+    await page.close();
+  }
+
   // Prancha: 8 lado a lado (versão postar)
   const W = 360, H = 640, gap = 20, pad = 40;
   const imgs = Array.from({ length: 8 }, (_, i) => path.join(dir, 'postar', `story-${String(i + 1).padStart(2, '0')}.png`));
