@@ -2,9 +2,9 @@
 
 ## Negócio
 - O que vende (produto físico / digital / serviço): Serviço de open bar de drinks para eventos (casamentos, festas, aniversários, corporativos)
-- Preço / ticket médio:
-- Onde vende (site, checkout, loja, WhatsApp):
-- Link do site / perfil:
+- Preço / ticket médio: (a preencher) · Degustação: incluída nos pacotes; avulsa R$100 até 4 pessoas, descontada se fechar
+- Onde vende (site, checkout, loja, WhatsApp): orçamento pelo link na bio e direct; espaço próprio de degustação
+- Link do site / perfil: Instagram @whdrinks (WH Drinks), Florianópolis/SC; atende SC (ex.: Alfredo Wagner)
 
 ## Público
 - Quem compra (idade, gênero, região, renda):
@@ -29,5 +29,5 @@
 ## Contas conectadas
 - Conta de anúncios Meta (ID):
 - Conta TikTok Ads:
-- Instagram / TikTok / YouTube:
+- Instagram / TikTok / YouTube: Instagram @whdrinks conectado no Windsor.ai (id 17841469765096002, teste: 30 dias)
 - Pixel / dataset:
