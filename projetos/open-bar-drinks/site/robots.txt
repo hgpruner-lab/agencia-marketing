@@ -1,0 +1,4 @@
+# Versão de teste: liberar só depois da aprovação do Henrique
+User-agent: *
+Disallow: /
+# Sitemap: https://[PREENCHER-DOMINIO]/sitemap.xml
