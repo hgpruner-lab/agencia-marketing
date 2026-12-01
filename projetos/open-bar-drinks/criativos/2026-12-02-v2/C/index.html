@@ -36,7 +36,7 @@
   .circ{position:absolute;pointer-events:none;overflow:visible;filter:url(#wobble)}
   .tag{font:500 26px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase}
   .prog{position:absolute;left:68px;right:68px;bottom:170px}
-  .prog .lbl{font:500 22px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;opacity:.7;margin-bottom:18px;display:flex;justify-content:space-between}
+  .prog .lbl{font:500 22px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;opacity:.7;margin-bottom:38px;display:flex;justify-content:space-between}
   .prog .boxes{display:flex;gap:18px}
   .prog .b{width:44px;height:44px;border:3px solid var(--ink);position:relative;font:700 20px/38px var(--mono);text-align:center}
   .prog .b svg{position:absolute;left:-6px;top:-22px}
@@ -80,13 +80,13 @@
   // seta à mão
   const harrow = (w, h, d) => `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" style="overflow:visible;filter:url(#wobble)"><path d="${d}" fill="none" stroke="${PEN}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
   const SHORT = ['O que está incluso?','Quantos bartenders?','Quantas horas de bar?','Tem drink sem álcool?','Dá pra personalizar?','Atendem no meu local?','Dá pra provar antes?'];
-  const hd = () => `<div class="hd"><span>WH Drinks · Ficha de orçamento</span><span>Nº 007</span></div><div class="dash"></div>`;
+  const hd = () => `<div class="hd"><span>WH Drinks · Checklist do orçamento</span><span>7 perguntas</span></div><div class="dash"></div>`;
   const prog = (n) => `<div class="prog"><div class="lbl"><span>Perguntas feitas</span><span>${String(n).padStart(2,'0')} / 07</span></div><div class="boxes">${[1,2,3,4,5,6,7].map(k => `<div class="b">${k <= n ? check(50,6) : ''}</div>`).join('')}</div></div>`;
   const pfoot = (pg, warn) => `${warn ? `<div class="warn">${WARN}</div>` : ''}<div class="pfoot"><span>@whdrinks</span><span>${pg}/09</span></div>`;
 
   const Q = [
     ['O que exatamente está incluso no valor?', 'Bartenders, insumos, gelo, copos, montagem do bar. <mark>Pede tudo por escrito.</mark> “Open bar” sozinho não diz nada.', ['pede por escrito!!', 560, 860, -5, 'M10 6 C-20 -30 -60 -60 -110 -66 M-110 -66 l22 -14 M-110 -66 l18 18']],
-    ['Quantos bartenders para o número de convidados?', 'É isso que define <mark>se vai ter fila no bar.</mark> Fala quantos convidados e pergunta como eles dimensionam a equipe.', ['conta os convidados', 470, 880, -4, '']],
+    ['Quantos bartenders para o número de convidados?', 'É isso que define <mark>se vai ter fila no bar.</mark> Fala quantos convidados vão ser e pergunta como eles dimensionam a equipe.', ['conta os convidados', 470, 880, -4, '']],
     ['Quantas horas de bar, e se a festa esticar?', 'Confirma início e fim e <mark>como funciona se passar do combinado.</mark> Melhor saber agora do que no meio da pista.', ['e se esticar??', 380, 880, -3, '']],
     ['Tem drink sem álcool de verdade no cardápio?', 'Não é só refrigerante e água. <mark>Quem não bebe também quer brindar</mark> com um drink bonito.', ['quem não bebe brinda junto', 380, 800, -4, '']],
     ['Dá pra personalizar o cardápio?', 'Um drink com a cara de vocês muda o bar. Num casamento que a gente atendeu, <mark>o drink saiu com o monograma do casal.</mark>', ['a cara de vocês', 520, 830, -5, ''], true],
@@ -117,7 +117,7 @@
           <g filter="url(#rough)" fill="none" stroke="#B5212D">
             <circle cx="150" cy="150" r="140" stroke-width="8"/><circle cx="150" cy="150" r="104" stroke-width="3"/>
             <defs><path id="sp" d="M150,150 m-122,0 a122,122 0 1,1 244,0 a122,122 0 1,1 -244,0"/></defs>
-            <text fill="#B5212D" stroke="none" style="font:700 25px 'IBM Plex Mono'"><textPath href="#sp" textLength="760" lengthAdjust="spacing">PROVADO E APROVADO • WH DRINKS • </textPath></text>
+            <text fill="#B5212D" stroke="none" style="font:700 25px 'IBM Plex Mono'"><textPath href="#sp" textLength="760" lengthAdjust="spacing">DEGUSTAÇÃO • WH DRINKS • DEGUSTAÇÃO • WH DRINKS • </textPath></text>
             <text x="150" y="140" text-anchor="middle" fill="#B5212D" stroke="none" style="font:700 46px 'IBM Plex Mono'">PROVA</text>
             <text x="150" y="186" text-anchor="middle" fill="#B5212D" stroke="none" style="font:700 46px 'IBM Plex Mono'">ANTES</text>
           </g></svg>` : ''}

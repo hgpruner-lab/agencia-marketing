@@ -90,7 +90,7 @@
   const foot = (warn) => `<div class="foot"><div class="at">@whdrinks</div>${warn ? `<div class="warn">${WARN}</div>` : ''}</div>`;
   const Q = [
     ['01','O que <em>exatamente</em> está incluso no valor?','Bartenders, insumos, gelo, copos, montagem do bar. <b>Pede tudo por escrito.</b> “Open bar” sozinho não diz nada.','clipboard'],
-    ['02','Quantos bartenders para o número de <em>convidados?</em>','É isso que define <b>se vai ter fila no bar.</b> Fala quantos convidados e pergunta como eles dimensionam a equipe.','shakers'],
+    ['02','Quantos bartenders para o número de <em>convidados?</em>','É isso que define <b>se vai ter fila no bar.</b> Fala quantos convidados vão ser e pergunta como eles dimensionam a equipe.','shakers'],
     ['03','Quantas horas de bar, e se a festa <em>esticar?</em>','Confirma início e fim e <b>como funciona se passar do combinado.</b> Melhor saber agora do que no meio da pista.','clock'],
     ['04','Tem drink sem álcool <em>de verdade</em> no cardápio?','Não é só refrigerante e água. <b>Quem não bebe também quer brindar</b> com um drink bonito.','mint'],
     ['05','Dá pra <em>personalizar</em> o cardápio?','Um drink com a cara de vocês muda o bar. Num casamento que a gente atendeu, <b>o drink saiu com o monograma do casal.</b>','tag',true],
@@ -110,7 +110,7 @@
       <text style="font:700 21px 'Inter Tight'" fill="#F4EFE6"><textPath href="#c" textLength="624" lengthAdjust="spacing">SALVA PRA USAR NO ORÇAMENTO • </textPath></text>
     </svg>
     <div class="seal" style="pointer-events:none"><div class="glass">${ICON('coupe',{size:118,sw:5,color:'#E8B04B'})}</div></div>
-    <div class="foot"><div class="at">@whdrinks</div></div>
+    <div class="foot"><div class="at">@whdrinks</div><div class="warn">${WARN}</div></div>
     <div class="swipe">Arrasta ${ICON('arrow',{size:44,sw:12,color:'#E8B04B'})}</div>
   </section>`);
   Q.forEach((q, i) => {
