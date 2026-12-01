@@ -117,7 +117,7 @@ Tudo que não está nessa lista ficou como **[PREENCHER: ...]** ou **[CONFIRMAR:
 > 06. Vocês atendem no meu local?
 > 07. Dá pra provar antes de fechar?
 >
-> A sétima é a que mais gente esquece, e é a que mais evita surpresa. Aqui na WH a degustação vem incluída nos pacotes. Se tu quiser provar antes de decidir, a degustação avulsa é R$100 para até 4 pessoas, no nosso espaço, e o valor é descontado se tu fechar.
+> A sétima é a que mais gente esquece, e é a que mais evita surpresa. Aqui na WH a degustação vem incluída nos pacotes. E se tu vai casar e quer provar antes de decidir, a degustação é cortesia, no nosso espaço, sem compromisso.
 >
 > Comenta DEGUSTAÇÃO que a gente te chama no direct.
 > E manda esse post pra quem vai casar. 🥂
