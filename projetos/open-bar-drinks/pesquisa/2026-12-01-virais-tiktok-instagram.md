@@ -1,216 +1,259 @@
 # Varredura de virais: TikTok e Instagram, nicho Open Bar de Drinks
 
-**Projeto:** open-bar-drinks · **Data:** 2026-12-01 · **Responsável:** Espião
-**Pedido do Henrique:** lista dos vídeos mais virais do nicho, com análise de gancho, retenção, desenvolvimento e CTA, para servir de referência (não de cópia).
+**Projeto:** open-bar-drinks · **Data:** 2026-12-01 (versão 2: vídeos assistidos) · **Responsável:** Espião
+**Pedido do Henrique:** lista dos vídeos mais virais do nicho, com análise de gancho, retenção, desenvolvimento e CTA, para servir de referência (não de cópia). Na versão 2: "ele tem que ver o vídeo".
 
 ---
 
-## 0. Como a pesquisa foi feita e o que NÃO foi possível verificar (leia primeiro)
+## 0. Como a pesquisa foi feita (leia primeiro)
 
-- **Fontes usadas:** WebSearch (modos standard e extended, cerca de 30 buscas em português e inglês) e a Biblioteca de Anúncios da Meta (`ads_library_search`, Brasil, anúncios ativos).
-- **Leitura direta bloqueada:** nesta sessão, `tiktok.com`, `instagram.com`, `vinepair.com`, `businessinsider.in` e outros sites estão fora da rede liberada (erro de DNS). Por isso **nenhum número foi conferido abrindo o vídeo**. Cada número abaixo vem de uma de duas origens:
-  - **[Snippet TikTok]**: número que aparece no trecho indexado da própria página do TikTok pelo buscador (fonte primária, mas pode estar desatualizado);
-  - **[Citado por terceiros]**: número publicado por um veículo de imprensa sobre o vídeo, na data da matéria.
-- **Datas:** quando há o ID do vídeo do TikTok, a data foi calculada a partir do próprio ID (o ID carrega o horário de postagem), o que é confiável. Nos demais casos a data é a da matéria.
-- **Instagram:** a busca só trouxe perfis de empresas de open bar (sem números de Reels). **Não consegui nenhum Reel com visualizações verificáveis.** Para fechar essa lacuna é preciso liberar `instagram.com`/`tiktok.com` na rede da sessão, ou conectar Windsor.ai/Metricool a contas de referência, ou o Henrique abrir os perfis e anotar os números à mão.
-- **Lacuna principal:** há pouquíssimo conteúdo **brasileiro de open bar** com números públicos. A maior parte dos virais com números verificáveis é dos EUA/Reino Unido/Malásia ou é de nicho adjacente (bartender em geral). Está sinalizado em cada item.
-- **Sobre "não disponível":** onde aparece, significa que não achei o dado em nenhuma fonte. Nenhum número foi estimado.
-- **Sobre as análises (gancho, retenção, desenvolvimento, CTA):** como nenhum vídeo foi assistido, essas análises foram feitas a partir da descrição das matérias e dos trechos indexados. São **leitura do formato**, não observação segundo a segundo; o mesmo vale para o que se diz sobre comentários, salvo quando a fonte é citada. *(nota incluída pela Revisora)*
+**Método novo (versão 2): os vídeos do TikTok foram ASSISTIDOS.**
+- **Números:** abri a página de cada vídeo no TikTok e li os contadores que a própria página entrega (`playCount` = visualizações, `diggCount` = curtidas, `commentCount`, `shareCount` = compartilhamentos, `collectCount` = salvamentos), além da duração, data, país e áudio usado. Marcados **[Verificado na página, 01/12/2026]**. A data de postagem vem do próprio registro do vídeo.
+- **Imagem:** baixei cada vídeo (yt-dlp) e gerei folhas de quadros: os 3 primeiros segundos a 3 quadros por segundo (gancho) e o vídeo inteiro em 20–24 quadros (1 quadro a cada 1–12 s, conforme a duração). Nos vídeos longos do Rand, também os primeiros e os últimos 16 segundos a 1 quadro por segundo. Li texto na tela, enquadramento, cortes e legendas queimadas.
+- **Fala:** transcrição completa pelo Scriptivox em 2 vídeos (Kingston do @randbartender e @atlmixersmobilebartender). **O plano gratuito do Scriptivox bateu o limite de 3 transcrições por dia** (reinicia em 02/12/2026, 00h UTC). Para os demais, a fala foi lida **das legendas queimadas no vídeo** quando existiam (Rand, @ibelledutra, GGDrinks tacacá, @alwaysrookie, @kimquindlen só tem marcações de horário). Onde não havia legenda e não houve transcrição, está escrito **"fala não transcrita"**: a análise desses é pela imagem, pela legenda do post e pelo áudio informado na página. Tentei alternativas (legendas automáticas do TikTok e transcrição local), mas os servidores necessários estão bloqueados na rede da sessão.
+- **Ordem por visualizações:** listei todos os vídeos dos perfis @randbartender (574 vídeos), @ggdrinks (1.072), @cdbartending (803) e @benjispears (1.102) e ordenei por `playCount`.
+- **Assistidos: 15 vídeos** (8 brasileiros). Um vídeo do Rand (garotinha de 9 anos, 11 milhões de views) teve os números lidos, mas o download foi bloqueado pelo TikTok ("IP bloqueado para este post"); está marcado como não assistido.
+
+**Instagram continua sem acesso.** O Instagram exige login para abrir Reels e eu não burlei login nem usei APIs internas. Nenhum Reel foi assistido. Para incluir Reels: o Henrique manda os links (ou grava a tela), ou conectamos Windsor.ai/Metricool às contas de referência.
+
+**Concorrentes da Biblioteca de Anúncios no TikTok:** procurei os perfis. Open Bar DROP existe (@openbardrop: 104 seguidores, 21 vídeos, 312 curtidas no total) **[Verificado na página]**; Bartenders Brasil Cia (@bartendersbrasil: 253 seguidores, 4 vídeos) e Open Fest Drinks (@openfestdrinks: 11 seguidores). Los Bartenders, Prime Bartender e Tribos Bartender não foram encontrados com os @ testados (losbartenders, primebartender, tribosbartender e variações). **Conclusão: as empresas de open bar brasileiras quase não têm presença no TikTok.** Os virais brasileiros do nicho vêm de criadores bartenders (Rand, GGDrinks) e de noivas (conteúdo de cliente). Isso é uma oportunidade: o espaço está vazio.
+
+**Limitações que continuam:** a busca por hashtag/termo dentro do TikTok não funcionou daqui (página de descoberta não carrega a lista e o extrator de hashtag está quebrado), então os vídeos BR de noivas vieram da busca na web, não do ranking interno do TikTok. Os itens que só tinham matéria (parede de grama, soda bar, Starbucks, primeiro x último drink, Costco) **não tiveram o vídeo original localizado**: continuam como antes, marcados "NÃO ASSISTIDO". Nenhum número foi estimado; "não disponível" quer dizer que não achei o dado.
 
 ---
 
-## 1. Lista de vídeos virais e análise
+## 1. Vídeos virais e análise
 
 Legenda: **Nicho direto** = bar/drinks em casamento ou evento. **Adjacente** = bartender/drinks em geral, aplicável a open bar de eventos.
+**% comp.** = compartilhamentos ÷ visualizações; **% salv.** = salvamentos ÷ visualizações. Compartilhar e salvar indicam que a pessoa quer mostrar para alguém ou guardar como referência, que é o comportamento que interessa a um fornecedor de casamento.
 Nota de aplicabilidade para o open bar do Henrique: 1 (pouco) a 5 (muito).
 
-### 1. "Bar escondido" com parede de grama e luva branca (casamento)
-- **Link:** vídeo original não identificado; matéria: https://businessinsider.in/thelife/news/a-video-of-a-wedding-where-bar-staff-were-hidden-behind-a-grass-wall-caused-a-stir-on-tiktok-as-some-felt-it-was-dehumanizing/amp_articleshow/100944615.cms
-- **Plataforma / perfil:** TikTok / perfil não informado nas fontes
-- **Data:** fevereiro de 2023 (matéria de junho de 2023)
-- **Números:** mais de 7,4 milhões de visualizações e 600 comentários; um vídeo anterior com a mesma ideia teve mais de 2,1 milhões de views e 400 comentários **[Citado por terceiros: Business Insider]**. Likes: não disponível.
-- **Nicho:** direto (serviço de bebida em casamento)
-- **O que acontece:** o convidado toca um sino numa parede coberta de grama; uma portinhola abre e uma mão de luva branca entrega uma taça de espumante.
-- **Gancho (0–3s):** um objeto estranho e bonito (parede de grama com portinha) e a pergunta implícita "o que sai dali?". Gatilho: **curiosidade e novidade visual**.
-- **Retenção:** o vídeo é a revelação; a pessoa fica para ver a mão aparecer. Curto, com recompensa imediata.
-- **Desenvolvimento:** cena única: chegada, sino, porta abre, taça sai, reação do convidado.
-- **CTA / engajamento:** não houve CTA; o engajamento veio da **polêmica** (parte dos comentários chamou de "desumanizante" para os garçons, outra parte defendeu). Debate moral gera comentário e compartilhamento.
-- **Aplicabilidade: 5.** Uma "ativação" surpresa no bar (porta secreta, drink que "aparece") é diferencial vendável. Atenção: mostrar a equipe com dignidade para evitar a crítica.
+### Tabela-resumo dos vídeos ASSISTIDOS (ordem de visualizações) [Verificado na página, 01/12/2026]
 
-### 2. "Soda bar drunk": convidados enlouquecidos na pista sem álcool (Utah, EUA)
-- **Link:** matéria: https://www.aol.com/articles/utah-wedding-venue-owner-breaks-183755180.html (link do vídeo não disponível)
-- **Plataforma / perfil:** TikTok / Ariel Pettigrew, dona do espaço de casamentos The Fifth Floor
-- **Data:** vídeo de um casamento de maio de 2025
-- **Números:** 7,5 milhões de visualizações **[Citado por terceiros: People, republicado na AOL]**. Likes/comentários: não disponível.
-- **Nicho:** direto (bar de casamento, versão sem álcool)
-- **O que acontece:** convidados dançando de forma eufórica com o texto "All of the sugar + none of the alcohol = soda bar drunk" (todo o açúcar, nenhum álcool).
-- **Gancho:** contradição visual: "estão bêbados... sem beber?". Gatilho: **quebra de expectativa e identidade cultural** (casamentos de Utah).
-- **Retenção:** energia alta da pista e a vontade de entender o termo novo.
-- **Desenvolvimento:** clipe de festa + texto na tela que nomeia um fenômeno.
-- **CTA / engajamento:** nomear algo ("soda bar drunk") vira meme; as pessoas comentam "no meu casamento foi assim" e marcam amigos. Debate sobre casamento com ou sem álcool.
-- **Aplicabilidade: 4.** Abre a porta para o **cardápio sem álcool / mocktails** (público evangélico, 15 anos, corporativo) com um termo próprio em português.
+| # | Perfil | País | Views | Curtidas | Coment. | Compart. | Salv. | % comp. | % salv. | Duração | Postado |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| A1 | @randbartender (Kingston) | BR | 57.300.000 | 1.200.000 | 4.570 | 10.300 | 55.847 | 0,02 | 0,10 | 3min37 | 28/01/2023 |
+| A2 | @randbartender (Ari Falcão) | BR | 19.600.000 | 2.000.000 | 16.600 | 28.700 | 85.969 | 0,15 | 0,44 | 4min32 | 18/02/2025 |
+| A3 | @ggdrinks (charuto) | BR | 18.600.000 | 1.700.000 | 3.783 | 18.200 | 35.224 | 0,10 | 0,19 | 43s | 01/09/2021 |
+| A4 | @benjispears (amigo "alterado") | EUA | 14.300.000 | 1.300.000 | 1.480 | 9.430 | 35.412 | 0,07 | 0,25 | 20s | 27/04/2023 |
+| A5 | @cdbartending (rum com Coca "extra") | CA | 14.200.000 | 2.300.000 | 28.200 | 85.200 | 74.725 | 0,60 | 0,53 | 59s | 15/09/2020 |
+| A6 | @ggdrinks (sem álcool p/ família) | BR | 10.700.000 | 1.800.000 | 9.628 | 113.000 | 149.603 | 1,06 | 1,40 | 59s | 21/08/2020 |
+| A7 | @randbartender (Alicia X, evento) | BR | 10.000.000 | 866.500 | 3.257 | 2.698 | 35.663 | 0,03 | 0,36 | 2min51 | 25/11/2024 |
+| A8 | @atlmixersmobilebartender | EUA | 7.200.000 | 170.700 | 1.461 | 135.500 | 74.556 | **1,88** | 1,04 | 21s | 10/04/2025 |
+| A9 | @benjispears (casamento de 350) | EUA | 3.100.000 | 191.200 | 1.015 | 1.590 | 2.105 | 0,05 | 0,07 | 28s | 22/09/2024 |
+| A10 | @kimquindlen (POV bartender) | EUA | 521.200 | 69.000 | 446 | 13.800 | 2.111 | **2,65** | 0,41 | 59s | 19/09/2023 |
+| A11 | @ggdrinks (tacacá) | BR | 265.300 | 27.100 | 92 | 249 | 794 | 0,09 | 0,30 | 54s | 10/12/2023 |
+| A12 | @ibelledutra (preço do bar) | BR | 162.400 | 11.100 | 65 | 84 | 539 | 0,05 | 0,33 | 61s | 16/04/2024 |
+| A13 | @thalitamelo25 (carta de drinks) | BR | 77.600 | 1.745 | 34 | 255 | 1.145 | 0,33 | **1,48** | 24s | 04/04/2024 |
+| A14 | @highball901 (POV drinks) | EUA | 40.600 | 2.204 | 12 | 284 | 499 | 0,70 | 1,23 | 15s | 12/08/2024 |
+| A15 | @alwaysrookie (300 drinks) | EUA | 15.100 | 913 | 10 | 27 | 56 | 0,18 | 0,37 | 45s | 17/06/2025 |
 
-### 3. Caminhão da Starbucks no casamento (Malásia)
-- **Link:** matéria: https://says.com/my/amp/fun/newlywed-couple-spend-rm14000-hire-starbucks-truck-wedding
-- **Plataforma / perfil:** TikTok / Syafika, amiga do casal
-- **Data:** 2023 (data da matéria)
-- **Números:** mais de 4 milhões de visualizações e cerca de 450 mil likes **[Citado por terceiros: SAYS]**. Comentários: não disponível.
-- **Nicho:** direto (bar de bebidas como atração do casamento)
-- **O que acontece:** um caminhão da Starbucks na porta do salão servindo 700 copos aos convidados; custou RM14.000.
-- **Gancho:** marca conhecida num lugar inesperado. Gatilho: **"eu queria isso no meu casamento"** (desejo + status).
-- **Retenção:** passeio pelo caminhão, fila de convidados, copos personalizados.
-- **Desenvolvimento:** apresentação do caminhão > atendimento > convidados felizes. Valor gasto divulgado gerou mais conversa.
-- **CTA / engajamento:** compartilhamento entre noivas ("olha essa ideia"), comentários sobre o preço, salvamento como referência.
-- **Aplicabilidade: 5.** O bar como **atração/experiência** do evento, e não só "serviço de bebida". Mostrar preço ou "quanto custa" acelera o engajamento.
+Leitura rápida: **visualização alta não é o mesmo que compartilhamento alto.** O Kingston do Rand tem 57 milhões de views, mas só 0,02% de compartilhamento; o drink de bar móvel (A8) e o POV da bartender (A10) têm 1,9% e 2,7%. Os que mais são **salvos** são receita fácil (A6, A8) e cardápio de casamento (A13, A14).
 
-### 4. Trend "Primeiro drink x último drink" no casamento
-- **Links:** https://knowyourmeme.com/memes/first-drink-last-drink-challenge · caso "Marisela" (México): https://www.eltribuno.com/jujuy/nota/2021-6-10-18-2-0--marisela-el-video-de-un-casamiento-con-los-invitados-borrachos-que-se-volvio-viral-y-genero-polemica
-- **Plataforma / perfil:** TikTok / caso Marisela: perfil de Gianna Cristante; versões de casamento no Reino Unido em 2022 (vários perfis)
-- **Data:** origem junho de 2021; versões de casamento viralizaram no fim de maio de 2022 (Know Your Meme)
-- **Números:** caso Marisela: cerca de 4 milhões de reproduções segundo uma fonte e 10 milhões segundo outra **[Citado por terceiros, números divergentes]**. Demais versões: não disponível.
-- **Nicho:** direto
-- **O que acontece:** cada convidado aparece com o primeiro drink (arrumado, sério) e, em corte seco, com o último (descabelado, eufórico).
-- **Gancho:** o "antes" já promete o "depois". Gatilho: **transformação + humor**.
-- **Retenção:** formato em lista (convidado por convidado); a pessoa fica para ver quem está "pior".
-- **Desenvolvimento:** pares antes/depois em ritmo rápido, áudio em alta.
-- **CTA / engajamento:** "marca quem é o último drink do grupo"; os comentários defendem o pessoal ("festa é para isso"). Alta taxa de marcação de amigos.
-- **Aplicabilidade: 5.** Formato pronto para gravar em todo evento (com autorização dos convidados e sem incentivar excesso).
-- **Alerta de política (Revisora):** o formato original vende a embriaguez como piada ("último drink" = descabelado, alterado). Isso viola as regras da Meta/TikTok e do CONAR para álcool. Usar só a **estrutura** antes/depois, nunca mostrar convidado alterado; ver a ideia 2 da seção 4.
+---
 
-### 5. "POV: você é o bartender de um casamento" (comédia)
-- **Link:** https://www.tiktok.com/@kimquindlen/video/7280551058684874030
-- **Plataforma / perfil:** TikTok / @kimquindlen
-- **Data:** 19/09/2023 (calculada pelo ID do vídeo)
-- **Números:** cerca de 68,9 mil likes **[Snippet TikTok]**. Views/comentários: não disponível.
-- **Nicho:** direto
-- **O que acontece:** esquete de humor do ponto de vista do bartender durante um casamento (legenda: "Sooooo happy for them!").
-- **Gancho:** texto "POV" + situação que todo mundo conhece. Gatilho: **identificação**.
-- **Retenção:** expectativa da piada; vídeo curto.
-- **Desenvolvimento:** um único quadro de atuação, punchline no final.
-- **CTA / engajamento:** comentários com histórias pessoais ("eu já fui esse convidado"), compartilhamento com quem trabalha em evento.
-- **Aplicabilidade: 4.** Humor de bastidor humaniza a marca e gera alcance; vende pouco direto, mas cria lembrança.
+### A1. ASSISTIDO · "Kingston": bartender em POV conversa com o cliente e cria o drink
+- **Link:** https://www.tiktok.com/@randbartender/video/7193855395234876678
+- **Perfil / país:** @randbartender (Rand Marinho), Brasil · **Nicho:** adjacente BR (bar)
+- **Números [Verificado na página]:** 57,3 mi views · 1,2 mi curtidas · 4.570 comentários · 10.300 compartilhamentos · 55.847 salvamentos · 3min37 · 28/01/2023
+- **Áudio:** som original (voz do Rand e do cliente, ambiente de bar). Transcrição completa: Scriptivox.
+- **Gancho (0–3s):** câmera presa ao peito do bartender (grande-angular, de cima), mostrando o balcão de inox, as cubas de frutas e o cliente sentado do outro lado. Fala: "Boa noite, chefe." / "Opa, diga lá." Legenda queimada na tela repete a fala. O espectador **vira o bartender** desde o primeiro quadro.
+- **Retenção (o que acontece):** 0–28s: conversa ("Qual é o seu nome?", "Eu gosto de Negroni", "hoje tô a fim de algo diferente") e o Rand propõe "um drink que eu tô doido pra fazer há tempos" (loop aberto: qual é?). 28s–2min20: preparo explicado em tom de aula (rum envelhecido 30 ml, vermute rosso, Campari; "não existe Negroni sem Campari"; mexer para gelar e diluir) com a cara do cliente sempre no fundo do quadro. ~2min58: alguém entrega uma laranja e o cliente reage "Caramba, é uma mágica". 3min13–3min37: entrega, "Prove e diga o que você achou", cliente prova e reage.
+- **Desenvolvimento:** pedido do cliente > proposta do bartender > preparo didático > prova e reação. Sem cortes bruscos; é quase um plano contínuo.
+- **CTA:** nenhum CTA falado ou escrito para quem assiste. A legenda do post só explica o drink e opina ("eu particularmente acho esse drink melhor").
+- **Por que engajou:** (1) POV coloca o espectador atrás do balcão, coisa que ninguém vê; (2) diálogo real com cliente cria história com começo, meio e fim; (3) a pergunta "o que ele vai fazer?" só é respondida na prova. Observação: a taxa de curtidas (2,1% das views) e de compartilhamento (0,02%) é baixa para o tamanho; o vídeo foi muito distribuído, mas pouco repassado. Leitura do Espião, não dado.
+- **Aplicabilidade: 5.** É o formato que mais escala no Brasil e pode ser gravado em todo evento com câmera de peito: convidado pede, bartender cria.
 
-### 6. Drink de verão de bartender móvel (Atlanta, EUA)
+### A2. ASSISTIDO · Cantora de funk (Ari Falcão) pede drink com whisky no bar do evento
+- **Link:** https://www.tiktok.com/@randbartender/video/7472897869612141830
+- **Perfil / país:** @randbartender, Brasil · **Nicho:** direto BR (bar de evento/festa)
+- **Números [Verificado na página]:** 19,6 mi views · 2,0 mi curtidas · **16.600 comentários** (o maior número de comentários entre os assistidos) · 28.700 compartilhamentos · 85.969 salvamentos · 4min32 · 18/02/2025
+- **Áudio:** som original. Fala lida das legendas queimadas (transcrição não feita por limite do Scriptivox).
+- **Gancho (0–3s):** mesma câmera de peito; a cantora já está no balcão, com festa e balões ao fundo. Legendas: "Boa, meu parceiro" / "Tudo bem?" / "Ó, o bagulho é o seguinte". Ela fala do jeito dela, na gíria; o contraste com o bartender técnico é o tempero.
+- **Retenção:** 4–16s: o pedido em forma de desafio ("mano, eu sou maloqueira", "eu tô acostumado a tomar minha dose com whisky energético", "gelinho de coco", "tem um bagulho assim aí pra mim?"). O Rand responde: "aqui cê não vai conseguir isso, mas eu posso fazer algo mais sofisticado pra você" (conflito leve + promessa). Depois: preparo do whiskey sour explicado, com ela comentando ("só com whisky", "com xarope de açúcar", "tacou o negócio do ovo aí dentro"); uma amiga entra no quadro. Final (últimos 16s): ela prova em close, faz caretas e pausas, e reage falando (sem legenda nessa parte). A reação demora: a pessoa fica até o fim para ver se ela gostou.
+- **CTA:** a legenda do post pede para ficar: "Não perde o vídeo pra ver a reação dela e o passo a passo do drink! 👇". Nada falado.
+- **Por que engajou:** rosto famoso + choque de linguagens (funk x coquetelaria) + reação no final. Os 16,6 mil comentários indicam que a conversa é sobre a pessoa e a reação, não sobre o drink.
+- **Aplicabilidade: 4.** O Henrique não terá famosos em todo evento, mas tem sempre "as celebridades da noite": noivos, padrinhos, aniversariante, o tio que só bebe "dose". O formato "convidado pede do jeito dele, o bartender eleva" funciona com qualquer pessoa carismática (com autorização de imagem).
+
+### A3. ASSISTIDO · "Drink com charuto? Essa você tem que ver!"
+- **Link:** https://www.tiktok.com/@ggdrinks/video/7003099690799582469
+- **Perfil / país:** @ggdrinks (GGDrinks), Brasil, 4,1 mi seguidores **[Verificado na página]** · **Nicho:** adjacente BR
+- **Números [Verificado na página]:** 18,6 mi views · 1,7 mi curtidas · 3.783 comentários · 18.200 compartilhamentos · 35.224 salvamentos · 43s · 01/09/2021
+- **Áudio:** som original, ele fala para a câmera o tempo todo (**fala não transcrita**; sem legenda na tela).
+- **Gancho (0–3s):** close do criador segurando um copo com um encaixe lateral estranho, olhando o copo de perto e fazendo cara de dúvida. O objeto curioso responde ao título "drink com charuto?".
+- **Retenção (pela imagem):** acende o charuto (2–6s), apoia o charuto no encaixe do copo, prepara o drink no mixing glass (whisky, vermute, bitter de laranja), serve sobre gelo, coloca casca de limão, prova e encerra com o copo e o charuto em primeiro plano. Fundo neutro, câmera fixa, um plano com cortes secos a cada passo.
+- **CTA:** nenhum visível. O título no post é o gancho escrito.
+- **Por que engajou:** objeto inusitado + "essa você tem que ver" (promessa de novidade) + execução rápida (43s).
+- **Aplicabilidade: 3.** Mostra que um **acessório/apresentação diferente** (copo, fumaça, guarnição) vira o gancho. Usar com drinks do cardápio do evento. Fumo não entra em anúncio.
+
+### A4. ASSISTIDO · Benji: "quando o amigo alterado insiste em mais um drink"
+- **Link:** https://www.tiktok.com/@benjispears/video/7226794141567503658
+- **Perfil / país:** @benjispears (Benji Smith), EUA, 1,6 mi seguidores **[Verificado na página]** · **Nicho:** adjacente (bar)
+- **Números [Verificado na página]:** 14,3 mi views · 1,3 mi curtidas · 1.480 comentários · 9.430 compartilhamentos · 35.412 salvamentos · 20s · 27/04/2023
+- **Observação:** provavelmente é o vídeo citado pela Fox News em 2023 (mesmo tema e mesma época), mas não está confirmado; a matéria falava em 8,5 mi views.
+- **Áudio:** som original (ele fala; **fala não transcrita**, sem legenda na tela).
+- **O que se vê:** copo alto com gelo; nos quadros ele serve só da pistola de refrigerante (líquido claro e depois vermelho), vira de costas para a prateleira de garrafas, volta, espreme limão, mexe e entrega, falando com a câmera como se ela fosse o amigo. Nos quadros analisados não aparece garrafa de destilado sendo servida.
+- **Gancho (0–3s):** ele olhando para o lado e falando com o "amigo", já com o copo de gelo na frente; a legenda do post dá o contexto.
+- **Por que engajou:** cumplicidade ("todo mundo tem esse amigo") + truque de bastidor.
+- **Alerta de política:** o enquadramento é **embriaguez como piada** ("drunk bestie"). Não serve como referência para anúncio do Henrique; só a ideia de **cuidado com o convidado** (ideia 4) é aproveitável, sem falar em alguém alterado.
+- **Aplicabilidade: 3.**
+
+### A5. ASSISTIDO · Flair: "Is this EXTRA enough?" (rum com Coca a pedido de seguidor)
+- **Link:** https://www.tiktok.com/@cdbartending/video/6872823458489781506 (é o vídeo citado pela Wine Enthusiast: o número bate com "quase 14 milhões")
+- **Perfil / país:** @cdbartending (Zach Prohaska, "Cocktails & Dreams Luxury Mobile Bar"), Canadá (registro do vídeo), 1,0 mi seguidores **[Verificado na página]** · **Nicho:** adjacente, mas o perfil é de **bar móvel para eventos**
+- **Números [Verificado na página]:** 14,2 mi views · 2,3 mi curtidas (16,2% das views, a maior taxa de curtida dos assistidos) · 28.200 comentários · 85.200 compartilhamentos · 74.725 salvamentos · 59s · 15/09/2020
+- **Áudio:** "The Banjo Beat, Pt. 1" (Ricky Desktop), música de terceiro, sem fala.
+- **Gancho (0–3s):** figurinha de resposta a comentário no topo da tela: "Take the classic rum and coke and make it super extra" (pegue o clássico rum com Coca e deixe super extra); ele já aparece fazendo careta e jogando a garrafa.
+- **Retenção:** 59s de malabarismo contínuo com garrafa e coqueteleira, cada movimento mais ousado; a lata de Coca também é lançada; final com o copo **equilibrado na testa** e joinha. Cenário fixo com neon do logo da empresa ao fundo o vídeo todo.
+- **CTA:** nenhum falado; o próprio formato "responde a comentário" convida novos pedidos.
+- **Por que engajou:** drink banal + exagero assumido + humor no rosto + risco de cair. O logo da empresa aparece em 100% do vídeo sem parecer anúncio.
+- **Aplicabilidade: 4.** O logo no fundo é uma lição direta para a marca do Henrique.
+
+### A6. ASSISTIDO · "Manda pra família ou pra aquela pessoa que não bebe!" (drink sem álcool)
+- **Link:** https://www.tiktok.com/@ggdrinks/video/6863553594780601605
+- **Perfil / país:** @ggdrinks, Brasil · **Nicho:** adjacente BR, mas o tema (sem álcool) é central para eventos
+- **Números [Verificado na página]:** 10,7 mi views · 1,8 mi curtidas · 9.628 comentários · **113.000 compartilhamentos** · **149.603 salvamentos** (1,4% das views; o maior volume de salvamentos entre os assistidos) · 59s · 21/08/2020
+- **Áudio:** som original, fala para a câmera (**fala não transcrita**, sem legenda).
+- **Gancho (0–3s):** close do criador mostrando meio limão e um morango para a câmera, com cara de "olha isso".
+- **Retenção (pela imagem):** 3–9s: pega uma garrafa de vodka, cheira, dá um beijo na garrafa e **dispensa com um tchauzinho** (piada visual: "hoje não"). Depois: macera morango com limão e açúcar, gelo, xarope, coqueteleira, completa com refrigerante de lata (joga a lata de uma mão para a outra), mexe, guarnição de morango e limão, close final do copo vermelho cheio de gelo.
+- **CTA:** a própria legenda do post: "Manda pra família ou pra aquela pessoa que não bebe!" (pedido explícito de compartilhamento, e funcionou: 113 mil).
+- **Por que engajou:** resolve um problema real de festa (quem não bebe) + pede o compartilhamento com um destinatário claro + receita fácil para salvar.
+- **Aplicabilidade: 5.** Confirma com dado o ângulo "cardápio sem álcool" (ideia 5) e o CTA "manda para quem...".
+
+### A7. ASSISTIDO · Desafio em evento: "faz um drink da cor do meu cabelo"
+- **Link:** https://www.tiktok.com/@randbartender/video/7441364601263951159
+- **Perfil / país:** @randbartender, Brasil (evento "Clube da Influência") · **Nicho:** direto BR (bar em evento)
+- **Números [Verificado na página]:** 10,0 mi views · 866.500 curtidas · 3.257 comentários · 2.698 compartilhamentos · 35.663 salvamentos · 2min51 · 25/11/2024
+- **Áudio:** som original; fala lida das legendas queimadas.
+- **Gancho (0–3s):** câmera de peito; a convidada (cantora e atriz Alicia X) se debruça no balcão bem perto da lente. Legenda: "eu te desafio". Em seguida: "a fazer uma bebida inspirada no cabelo vermelho", "pra postar uma foto nos stories", "um drink da cor do seu cabelo?", "é, olha pro meu cabelo".
+- **Retenção:** desafio visual claro (vermelho) e prazo implícito (ela está esperando ali). Preparo com suco de goiaba, limão, chá de pitaya e grenadine, explicado; ela comenta e dança no fundo; o evento lotado ao fundo prova que é um bar de evento real. Final: "e esse aqui é o Alicia X" (o drink ganha o nome dela), ela prova e aprova ("não minto, tá").
+- **CTA:** nenhum para o público; o "postar nos stories" dela é o CTA embutido (o drink é feito para ser fotografado).
+- **Por que engajou:** desafio + personalização + nome do drink = pessoa homenageada.
+- **Aplicabilidade: 5.** Valida a ideia 1 ("drink com a história/cor de vocês") com um formato pronto para evento: convidado desafia, bartender cria e batiza.
+
+### A8. ASSISTIDO · "Summer Drink": empresa de bar móvel, receita com ingrediente de mercado
 - **Link:** https://www.tiktok.com/@atlmixersmobilebartender/video/7491688603752467754
-- **Plataforma / perfil:** TikTok / @atlmixersmobilebartender (empresa de bar móvel)
-- **Data:** 10/04/2025 (calculada pelo ID)
-- **Números:** 170,7 mil likes e 1.426 comentários **[Snippet TikTok]**. Views: não disponível.
-- **Nicho:** direto (empresa de bar para eventos)
-- **O que acontece:** preparo de um drink de verão com Tito's (vodka), hashtags #mobilebartender #poolparty #howtomakedrinksathome.
-- **Gancho:** cor e gelo em close. Gatilho: **satisfação visual / ASMR**.
-- **Retenção:** passo a passo; o espectador espera o drink pronto.
-- **Desenvolvimento:** ingredientes > montagem > drink pronto (receita).
-- **CTA / engajamento:** receita "dá para fazer em casa" gera **salvamento** e comentários de dúvida ("qual a medida?"), que a empresa responde, puxando a conversa.
-- **Aplicabilidade: 5.** É exatamente o negócio do Henrique: empresa de open bar crescendo com receita, não com anúncio de "faça seu orçamento".
+- **Perfil / país:** @atlmixersmobilebartender (ATL Mixers), EUA · **Nicho:** direto (empresa de bar para eventos)
+- **Números [Verificado na página]:** 7,2 mi views · 170.700 curtidas · 1.461 comentários · **135.500 compartilhamentos (1,88%)** · 74.556 salvamentos (1,04%) · 21s · 10/04/2025
+- **Áudio:** "Anxiety" (Doechii), música em alta; nenhuma fala (Scriptivox só captou a letra da música).
+- **Gancho (0–3s):** close de mãos de luva preta despejando um pacote de Kool-Aid de uva **dentro da garrafa de vodka**; texto rosa "Summer drink" e depois "Grape Kool-Aid". Gesto inesperado (misturar refresco em pó na garrafa) em 1 segundo.
+- **Retenção:** cada ingrediente tem **rótulo de texto no centro da tela** ("Vodka", "Lemonade", "Sprite"); a garrafa é sacudida e fica roxa; corte para o copo com o logo "ATL Mixers" estampado; guarnição de limão, mirtilo e flor branca; close final girando o copo. Ritmo de corte de cerca de 1 por segundo, no tempo da música.
+- **CTA:** nenhum falado ou escrito; a legenda do post tem #howtomakedrinksathome (como fazer em casa).
+- **Por que engajou:** receita barata e reproduzível em casa, cor forte, 21s, música em alta. O logo no copo e na camiseta faz o branding sozinho.
+- **Aplicabilidade: 5.** Formato curto, barato de gravar e com a maior taxa de compartilhamento entre as empresas de bar.
 
-### 7. "Fiz 300 drinks para o meu próprio casamento"
-- **Link:** https://www.tiktok.com/@alwaysrookie/video/7517023835187711263
-- **Plataforma / perfil:** TikTok / @alwaysrookie
-- **Data:** 17/06/2025
-- **Números:** 136,6 mil views e 911 likes **[Snippet TikTok]**. Comentários: não disponível.
-- **Nicho:** direto
-- **O que acontece:** a pessoa mostra o drink em lote (dirty martini) feito para 300 convidados; parte 3 de 3 de uma série.
-- **Gancho:** número grande + desafio pessoal ("300 drinks", "o que eu mais duvidei"). Gatilho: **escala e desafio**.
-- **Retenção:** série em partes (loop aberto entre vídeos) e receita com medidas na legenda.
-- **Desenvolvimento:** problema (escalar drink) > receita > resultado.
-- **CTA / engajamento:** "parte 3 de 3" puxa para os vídeos anteriores e para seguir o perfil.
-- **Aplicabilidade: 4.** Bastidor de produção em escala ("preparamos 800 drinks para um casamento de 250 pessoas") mostra competência e justifica preço.
+### A9. ASSISTIDO · Benji: "bartender de casamento é o que mais dá dinheiro" (casamento de 350 pessoas)
+- **Link:** https://www.tiktok.com/@benjispears/video/7417554093972966686
+- **Perfil / país:** @benjispears, EUA · **Nicho:** direto (bar de casamento)
+- **Números [Verificado na página]:** 3,1 mi views · 191.200 curtidas · 1.015 comentários · 1.590 compartilhamentos · 2.105 salvamentos · 28s · 22/09/2024
+- **Áudio:** som original, fala para a câmera (**fala não transcrita**).
+- **O que se vê:** 0–3s: selfie falando no salão de casamento ainda vazio; corte para o bar (um trailer de cavalo decorado com folhagens, letreiro "BAR" iluminado e placa "The drinks are on us / The hangover is on you"); ele conta notas de gorjeta na frente do bar; final com texto "350 person wedding" e o salão lotado.
+- **Por que engajou:** dinheiro + bastidor de profissão. Público majoritariamente de outros profissionais (poucos salvamentos e compartilhamentos).
+- **Alerta:** a placa do bar brinca com ressaca, o que não pode aparecer em peça do Henrique. O **visual do bar** (trailer decorado, letreiro iluminado) é a referência útil.
+- **Aplicabilidade: 2.** Fala com bartenders, não com noivos.
 
-### 8. Bartender que finge colocar álcool para cortar o cliente bêbado
-- **Link:** matéria: https://www.foxnews.com/lifestyle/bartender-tiktok-shows-secretly-cuts-people-alcohol-strong-one-coming-right-up
-- **Plataforma / perfil:** TikTok / Benji Smith (@benjispears)
-- **Data:** 2023 (data das matérias)
-- **Números:** 8,5 milhões de visualizações **[Citado por terceiros]**; perfil com mais de 1,5 milhão de seguidores (Fox News). Likes/comentários: não disponível.
-- **Nicho:** adjacente (bar em geral)
-- **O que acontece:** ele finge servir uma dose para alguém já alterado, fazendo mímica de servir o álcool.
-- **Gancho:** "segredo de bartender" (o que acontece atrás do balcão). Gatilho: **bastidor proibido / curiosidade**.
-- **Retenção:** espera para ver se o cliente percebe.
-- **Desenvolvimento:** pedido > truque > entrega sem o cliente perceber.
-- **CTA / engajamento:** debate ético (é cuidado ou fraude?), outros bartenders comentando que fazem igual. Polêmica gera comentário.
-- **Aplicabilidade: 4.** Ângulo de **segurança e cuidado com os convidados** ("como evitamos convidado passando mal no seu casamento") quebra uma objeção real dos noivos.
+### A10. ASSISTIDO · "POV: você é o bartender de um casamento" (comédia)
+- **Link:** https://www.tiktok.com/@kimquindlen/video/7280551058684874030
+- **Perfil / país:** @kimquindlen, EUA · **Nicho:** direto
+- **Números [Verificado na página]:** 521.200 views · 69.000 curtidas · 446 comentários · **13.800 compartilhamentos (2,65%, a maior taxa dos assistidos)** · 2.111 salvamentos · 59s · 19/09/2023. (Versão 1 tinha só os likes do snippet; o número de views é novo.)
+- **Áudio:** som original, monólogo (**fala não transcrita**).
+- **Gancho (0–3s):** selfie em close, texto fixo no topo "POV you're the bartender at a wedding" e um carimbo de horário **"7:02 pm"**. O espectador é o bartender; ela é a convidada falando com você.
+- **Retenção:** o horário avança a cada fala (7:48, 8:06, 8:18, 8:37, 8:41, 8:49, "also 8:50" três vezes seguidas, 9:01 ... 9:58 pm). O relógio vira a piada: a mesma convidada volta ao bar o tempo todo. A escalada do comportamento não foi confirmada porque o áudio não foi transcrito.
+- **CTA:** nenhum. A legenda "Sooooo happy for them!" é ironia.
+- **Por que engajou:** identificação de quem trabalha em evento ("é exatamente assim") gera **compartilhamento com colegas**.
+- **Aplicabilidade: 4.** O recurso de **horário na tela** é ótimo para mostrar a noite inteira de um evento (ideia 2 e ideia 8). Não copiar a personagem convidada que bebe demais.
 
-### 9. Flair: Cuba Libre "super extra" a pedido de seguidor
-- **Link:** perfil TikTok @cdbartending (vídeo exato não localizado); matérias: https://www.wineenthusiast.com/culture/spirits/flair-bartending-tiktok/ e https://vinepair.com/articles/tiktok-flair-bartending/
-- **Plataforma / perfil:** TikTok / Zach Prohaska (@cdbartending)
-- **Data:** cerca de 2020–2021 (matérias de 2021)
-- **Números:** quase 14 milhões de visualizações **[Citado por terceiros: Wine Enthusiast]**. Demais: não disponível.
-- **Nicho:** adjacente (flair bartending)
-- **O que acontece:** um seguidor desafia a fazer um rum com Coca "super extra"; ele faz com malabarismo de garrafas.
-- **Gancho:** drink simplório + promessa de exagero. Gatilho: **contraste e espetáculo**.
-- **Retenção:** cada movimento mais ousado que o anterior; medo de a garrafa cair.
-- **Desenvolvimento:** pedido do seguidor (texto) > sequência de flair > drink final.
-- **CTA / engajamento:** o formato "resposta a comentário" convida novos desafios nos comentários ("agora faz uma caipirinha").
-- **Aplicabilidade: 4.** Flair encanta convidados e filma bem. Ressalva das fontes: o drink precisa ser bom também (há críticas a "show sem qualidade").
+### A11. ASSISTIDO · Drink de tacacá (GGDrinks) [vídeo original localizado]
+- **Link:** https://www.tiktok.com/@ggdrinks/video/7311070144950750470 (matéria: https://www.oliberal.com/cultura/tiktoker-prepara-drink-de-tacaca-e-viraliza-nas-redes-sociais-video-1.756599)
+- **Números [Verificado na página]:** 265.300 views (a matéria falava em mais de 80 mil, na data dela) · 27.100 curtidas · 92 comentários · 249 compartilhamentos · 794 salvamentos · 54s · 10/12/2023
+- **Áudio:** som original; fala lida das legendas queimadas.
+- **Gancho (0–3s):** criador sorrindo para a câmera; legenda "Mas você sabe o que é um tacacá?" e, em seguida, a foto do prato aparece colada na tela ("Tacacá é um prato indígena muito consumido no Norte").
+- **Retenção:** ensina o prato (jambu, tucupi, caldo de mandioca) > "mas eu vou transformar em drink" > preparo com cachaça de jambu ("que faz a sua língua adormecer"), mel, maracujá, uma colher de tucupi > "Copo baixo, coloca um gelão" > "E se liga nessa corzinha, papai!" > camarão na guarnição "pra manter a origem" > "tá pronto seu tacacá" e prova. Legendas em todo o vídeo, bordões próprios ("papai", "Cetadoooido").
+- **CTA:** pergunta na legenda do post: "Curtiu?".
+- **Por que engajou:** orgulho regional e estranheza; desempenho bem abaixo dos vídeos de 10–18 mi do mesmo perfil.
+- **Aplicabilidade: 3.**
 
-### 10. Rand Bartender (Boa Vista, Brasil)
-- **Link:** https://www.tiktok.com/@randbartender · página de descoberta: https://www.tiktok.com/discover/rand-bartender · entrevista: https://mixologynews.com.br/08/2024/entrevistas/rand-bartender-entrevista-bartender/
-- **Plataforma / perfil:** TikTok e Instagram / @randbartender (Rand Marinho)
-- **Data:** perfil ativo; entrevista de agosto de 2024
-- **Números:** um vídeo listado com 444,7 mil likes **[Snippet TikTok, página de descoberta; vídeo exato não identificado]**; cerca de 1,2 milhão de seguidores no Instagram segundo o HypeAuditor (dado de jul/2026, a página tem inconsistências) **[Citado por terceiros]**. Views por vídeo: não disponível.
-- **Nicho:** adjacente brasileiro (bartender de rotina de bar e festa)
-- **O que acontece:** rotina de trabalho de bartender, cenas de coqueteleira, humor; viraram meme ("namorada do Rand Bartender" aparece como busca sugerida).
-- **Gancho:** personagem carismático + movimento de coqueteleira. Gatilho: **personalidade / rosto recorrente**.
-- **Retenção:** ritmo de trabalho real, humor, carisma.
-- **Desenvolvimento:** vlog curto do dia a dia.
-- **CTA / engajamento:** comentários sobre o próprio personagem, curiosidade pela vida pessoal (buscas sobre a namorada); fidelidade de seguidor.
-- **Aplicabilidade: 4.** Mostra que no Brasil o que escala é **o rosto do bartender**. O open bar do Henrique precisa de um "personagem" fixo.
+### A12. ASSISTIDO · Noiva BR: "Preço + incluso no bar de drinks do meu casamento"
+- **Link:** https://www.tiktok.com/@ibelledutra/video/7358507333342809350
+- **Perfil / país:** @ibelledutra (Isabelle), Brasil · **Nicho:** direto BR (cliente de bar de drinks de casamento)
+- **Números [Verificado na página]:** 162.400 views · 11.100 curtidas · 65 comentários · 84 compartilhamentos · 539 salvamentos · 61s · 16/04/2024
+- **Áudio:** som original (ela narra); fala lida das legendas queimadas.
+- **Gancho (0–3s):** selfie da noiva sorrindo, tomando um drink com chantilly; o noivo rindo atrás. Texto fixo no topo em caixa azul: "Preço + incluso no bar de drinks do meu casamento". Fala: "quanto vai custar e o que tá incluso no meu bar de drinks pro meu casamento".
+- **Retenção:** é a **degustação** com o fornecedor, gravada no celular. Ela lista em sequência, mostrando cada drink: "lembrando que **todos os drinks são sem álcool**", "são quatro horas de open bar", "pra todos os meus convidados, que no total vai ser oitenta", "caipirinhas sem álcool, feitas com água de coco, água com gás ou energético saborizado", "cinco sabores", "seis drinks maravilhosos", "taças pra frutas", "utensílios do bar e os ingredientes", "dois bartenders", "antes da gente fechar com esse fornecedor ... a degustação de todos os drinks". **O preço fica para o final:** "foi cobrado dezenove reais por pessoa", "a gente vai pagar mil quinhentos e vinte" (80 × R$19), "eu achei que ficou muito barato".
+- **CTA:** nenhum explícito; o próprio formato (preço revelado no fim) segura até o final.
+- **Por que engajou:** responde à pergunta que toda noiva pesquisa ("quanto custa e o que vem incluso") com número real.
+- **Achado importante:** esse bar viral de noiva brasileira é **100% sem álcool**, e a noiva destaca a **degustação** antes de fechar. Dado de mercado: R$19 por pessoa, 80 convidados, 4h, 2 bartenders (abril de 2024, cidade não informada).
+- **Aplicabilidade: 5.**
 
-### 11. Drink de tacacá (GGDrinks, Pará)
-- **Link:** matéria: https://www.oliberal.com/cultura/tiktoker-prepara-drink-de-tacaca-e-viraliza-nas-redes-sociais-video-1.756599
-- **Plataforma / perfil:** TikTok / GGDrinks (Felipe Guimarães)
-- **Data:** não disponível
-- **Números:** mais de 80 mil visualizações no vídeo; criador com mais de 4 milhões de seguidores **[Citado por terceiros: O Liberal]**.
-- **Nicho:** adjacente brasileiro
-- **O que acontece:** drink feito com tacacá, prato típico do Norte.
-- **Gancho:** combinação absurda e regional ("drink de tacacá?!"). Gatilho: **estranheza + orgulho regional**.
-- **Retenção:** "vai ficar bom ou não?" (loop aberto até a prova).
-- **Desenvolvimento:** ingrediente inusitado > preparo > prova e reação.
-- **CTA / engajamento:** comentários de gente da região (orgulho) e de fora (choque); compartilhamento regional.
-- **Aplicabilidade: 3.** Drink "regional/afetivo" no cardápio do evento (ex.: drink com a fruta da cidade dos noivos) é bom gancho.
+### A13. ASSISTIDO · Noiva BR: "Menu para o bar do meu casamento"
+- **Link:** https://www.tiktok.com/@thalitamelo25/video/7354050327903063302
+- **Números [Verificado na página]:** 77.600 views · 1.745 curtidas · 34 comentários · 255 compartilhamentos · **1.145 salvamentos (1,48%, a maior taxa de salvamento dos assistidos)** · 24s · 04/04/2024
+- **Áudio:** "Big God" (Terrian), música; sem fala.
+- **Gancho (0–3s):** imagem de um bar de casamento sofisticado (balcão verde, teto de orquídeas), com setas apontando os porta-cardápios, e o texto "Menu para o bar do meu casamento". (Pela aparência, a primeira imagem é uma referência/inspiração, não o bar real dela; não confirmado.)
+- **Retenção:** cortes do cardápio impresso em ângulos diferentes até o plano final legível. Drinks no cardápio: GT, Mojito, Moscow Mule, Da Roça (cachaça, maracujá, laranja, cravo e canela), Caipirinha & Caipiroska (morango, abacaxi, limão), Whisky Black Label e **Drink sem álcool** (laranja, groselha e soda limonada).
+- **CTA:** nenhum.
+- **Por que engajou:** é um **modelo para salvar**: noivas guardam como referência de cardápio e de arte. Poucas curtidas, muitos salvamentos.
+- **Aplicabilidade: 5.** O Henrique pode publicar "cardápios reais" (com autorização) e um cardápio-modelo para baixar.
 
-### 12. Hack "open bar barato no Costco"
-- **Link:** matéria: https://brobible.com/culture/article/costco-open-bar/
-- **Plataforma / perfil:** TikTok / @olivia.s54
-- **Data:** não disponível
-- **Números:** mais de 69 mil visualizações na data da matéria **[Citado por terceiros: BroBible]**.
-- **Nicho:** direto (custo de open bar)
-- **O que acontece:** a criadora conta que comprou toda a bebida do casamento no atacado ("qualquer coisa para economizar nesta economia de casamentos").
-- **Gancho:** promessa de economia num gasto grande. Gatilho: **dinheiro / esperteza**.
-- **Retenção:** lista do que comprou e dicas (guardar nota para devolver).
-- **Desenvolvimento:** promessa de economia > lista de compras > dica prática. *(inferido da matéria)*
-- **CTA / engajamento:** salvamento por noivas, comentários com preços.
-- **Aplicabilidade: 3.** Mostra que "quanto custa o open bar" é assunto quente. O Henrique pode responder com conteúdo de transparência de preço (por convidado, o que está incluso).
-
-### 13. "POV: os drinks do seu casamento" (bar móvel de Memphis)
+### A14. ASSISTIDO · "POV: os drinks do seu casamento" (bar móvel de Memphis)
 - **Link:** https://www.tiktok.com/@highball901/video/7402339952815623466
-- **Plataforma / perfil:** TikTok / @highball901 (empresa de bar móvel)
-- **Data:** 12/08/2024 (calculada pelo ID)
-- **Números:** cerca de 2.197 likes **[Snippet TikTok]**. Views: não disponível.
-- **Nicho:** direto
-- **O que acontece:** desfile dos drinks servidos num casamento, em POV do noivo/noiva.
-- **Gancho:** "POV" que coloca o espectador como noivo. Gatilho: **projeção / desejo**.
-- **Retenção:** sequência de drinks bonitos, um após o outro.
-- **Desenvolvimento:** texto POV > drinks em sequência > bar montado. *(inferido do título; vídeo não assistido)*
-- **CTA / engajamento:** salvamento como referência de cardápio. Engajamento modesto (não é viral; serve de comparação com os formatos que viralizaram).
-- **Aplicabilidade: 3.** Formato básico do nicho; funciona melhor com algo a mais (história, preço, bastidor).
+- **Números [Verificado na página]:** 40.600 views · 2.204 curtidas · 12 comentários · 284 compartilhamentos · 499 salvamentos (1,23%) · 15s · 12/08/2024
+- **Áudio:** "Just Can't Get Enough" (Black Eyed Peas); sem fala.
+- **Gancho (0–3s):** close de vários copos coloridos com frutas sob luz de fim de tarde; texto fixo "POV: the cocktails at your wedding".
+- **Retenção:** sequência de ~12 cenas de drinks prontos (flores comestíveis, borda de pimenta, melancia), placa "Signature drinks" com QR code, o trailer-bar.
+- **CTA:** nenhum.
+- **Por que engajou:** pouco; serve como **vitrine para salvar**, não para viralizar. Confirma a leitura da versão 1.
+- **Aplicabilidade: 3.**
 
-### 14. Noivas brasileiras mostrando "carta de drinks" e "quanto custou o bar" (TikTok BR)
-- **Links:** https://www.tiktok.com/@thalitamelo25/video/7354050327903063302 ("Carta de drinks do meu casamento", 04/04/2024) · https://www.tiktok.com/@ibelledutra/video/7358507333342809350 ("Qual valor e o que está incluso no bar de drink do meu casamento?", 16/04/2024)
-- **Plataforma / perfis:** TikTok / @thalitamelo25, @ibelledutra
-- **Data:** 04/04/2024 e 16/04/2024 (calculadas pelo ID)
-- **Números:** não disponível (a página não foi lida e o snippet não trouxe números)
-- **Nicho:** direto, Brasil
-- **O que acontece:** a noiva mostra o cardápio de drinks do casamento e, no outro, quanto pagou e o que estava incluso.
-- **Gancho:** "quanto custou" e "o que estava incluso". Gatilho: **curiosidade sobre preço + prova social de outra noiva**.
-- **Retenção:** lista de itens e o valor no final.
-- **Desenvolvimento:** pergunta ("quanto custou?") > itens do bar/cardápio > valor e opinião da noiva. *(inferido do título; vídeo não assistido)*
-- **CTA / engajamento:** comentários perguntando o nome do fornecedor e comparando preços (busca resumiu que "os comentários são bons para achar valores reais").
-- **Aplicabilidade: 5.** Conteúdo gerado por cliente (UGC) é o formato mais confiável para noiva. O Henrique pode pedir às noivas atendidas para gravar esse vídeo.
+### A15. ASSISTIDO · "Fiz 300 drinks para o meu próprio casamento" (parte 3 de 3)
+- **Link:** https://www.tiktok.com/@alwaysrookie/video/7517023835187711263
+- **Números [Verificado na página]:** **15.100 views** (a versão 1 dizia 136,6 mil pelo snippet da busca: estava errado) · 913 curtidas · 10 comentários · 27 compartilhamentos · 56 salvamentos · 45s · 17/06/2025
+- **Áudio:** som original, narração com legenda queimada.
+- **Gancho (0–3s):** ele segurando um dirty martini; legenda "I batched 300 cocktails for my own wedding" / "and this is the one I questioned most".
+- **Retenção:** receita em lote explicada; final com fotos do casamento (beijo, festa) e a frase "keep things simple and embrace the rough edges".
+- **Por que engajou:** não viralizou. Descartado como referência de alcance.
+- **Aplicabilidade: 2.**
 
-### Contexto adicional (não entram como vídeo de referência principal)
-- **Polêmica de preço de fornecedor de casamento no Brasil:** noiva Bruna Eloísa (escondeu da maquiadora que era o próprio casamento) passou de 6 milhões de visualizações **[Citado por terceiros: Jornal de Brasília / O Povo, jan/2024]**. Não é sobre bar, mas confirma que **"preço diferente para casamento"** é um assunto que viraliza no Brasil. https://jornaldebrasilia.com.br/entretenimento/noiva-viraliza-apos-golpe-em-maquiadora-para-pagar-preco-de-convidada-no-dia-do-casamento/
-- **Debate "casamento sem álcool / cash bar"** está forte entre a Geração Z nos EUA (Daily Dot / AOL). https://dailydot.com/gen-z-dry-weddings-cash-bars
-- **Escala do flair no TikTok:** hashtag #flairbartending citada com 36 milhões (VinePair) e 226 milhões (Wine Enthusiast) de views em datas diferentes; Wootak Kim (@barchemistry) com mais de 1,7 milhão de seguidores e 42 milhões de likes (VinePair). Mostra o tamanho do público de "show de bartender".
+---
+
+### Vídeos NÃO ASSISTIDOS (mantidos da versão 1)
+
+**N1. Rand: "você faz drink pra criança?" (garotinha de 9 anos, mocktail de piña colada) · NÃO ASSISTIDO (download bloqueado pelo TikTok)**
+- Link: https://www.tiktok.com/@randbartender/video/7511484149673266437
+- Números [Verificado na página]: 11,0 mi views · 788.300 curtidas · 5.112 comentários · 5.901 compartilhamentos · 36.941 salvamentos · 4min34 · 02/06/2025
+- Pela legenda do post: no evento @peladadodigital uma menina pergunta se ele faz drink para criança e ele prepara um mocktail. Outros vídeos sem álcool do Rand também passam de 6 mi (ex.: "drink sem álcool de morango e maracujá", 7,2 mi; "batida de maracujá sem álcool", 6,9 mi) **[lista do perfil, números do TikTok]**.
+- Alerta: envolve menor de idade; serve só como prova do interesse por sem álcool, nunca como referência de peça com criança em perfil que vende álcool.
+
+**N2. "Bar escondido" com parede de grama e luva branca (casamento) · NÃO ASSISTIDO (vídeo original não localizado)**
+- Matéria: https://businessinsider.in/thelife/news/a-video-of-a-wedding-where-bar-staff-were-hidden-behind-a-grass-wall-caused-a-stir-on-tiktok-as-some-felt-it-was-dehumanizing/amp_articleshow/100944615.cms
+- Números: mais de 7,4 mi views e 600 comentários; vídeo anterior com a mesma ideia, 2,1 mi e 400 comentários [Citado por terceiros: Business Insider]. Likes: não disponível.
+- Resumo: convidado toca um sino, uma portinhola na parede de grama abre e uma mão de luva branca entrega espumante. Engajamento veio da polêmica ("desumanizante" x "lindo"). Aplicabilidade 5 como ideia de ativação; mostrar a equipe com dignidade.
+
+**N3. "Soda bar drunk" (Utah, EUA) · NÃO ASSISTIDO (vídeo original não localizado)**
+- Matéria: https://www.aol.com/articles/utah-wedding-venue-owner-breaks-183755180.html · perfil: Ariel Pettigrew (The Fifth Floor)
+- Números: 7,5 mi views [Citado por terceiros: People/AOL]. Demais: não disponível.
+- Resumo: pista eufórica com o texto "todo o açúcar, nenhum álcool". Aplicabilidade 4 (cardápio sem álcool), sem usar termos de embriaguez.
+
+**N4. Caminhão da Starbucks no casamento (Malásia) · NÃO ASSISTIDO (vídeo original não localizado)**
+- Matéria: https://says.com/my/amp/fun/newlywed-couple-spend-rm14000-hire-starbucks-truck-wedding
+- Números: mais de 4 mi views e cerca de 450 mil likes [Citado por terceiros: SAYS].
+- Resumo: o bar como atração do evento; preço divulgado (RM14.000) gerou conversa. Aplicabilidade 5.
+
+**N5. Trend "Primeiro drink x último drink" · NÃO ASSISTIDO (vídeo original não localizado)**
+- Links: https://knowyourmeme.com/memes/first-drink-last-drink-challenge · https://www.eltribuno.com/jujuy/nota/2021-6-10-18-2-0--marisela-el-video-de-un-casamiento-con-los-invitados-borrachos-que-se-volvio-viral-y-genero-polemica
+- Números: caso Marisela, cerca de 4 mi segundo uma fonte e 10 mi segundo outra [Citado por terceiros, divergentes].
+- **Alerta de política (Revisora):** o formato original vende a embriaguez como piada. Viola as regras da Meta/TikTok e do CONAR para álcool. Usar só a estrutura antes/depois, nunca convidado alterado (ver ideia 2).
+
+**N6. Hack "open bar barato no Costco" · NÃO ASSISTIDO (vídeo original não localizado)**
+- Matéria: https://brobible.com/culture/article/costco-open-bar/ · perfil @olivia.s54
+- Números: mais de 69 mil views na data da matéria [Citado por terceiros: BroBible].
+- Resumo: "quanto custa o open bar" é assunto quente. Aplicabilidade 3.
+
+**Contexto adicional (não são vídeos de referência principal)**
+- Polêmica de preço de fornecedor de casamento no Brasil: noiva Bruna Eloísa passou de 6 mi de views [Citado por terceiros: Jornal de Brasília / O Povo, jan/2024]. https://jornaldebrasilia.com.br/entretenimento/noiva-viraliza-apos-golpe-em-maquiadora-para-pagar-preco-de-convidada-no-dia-do-casamento/
+- Debate "casamento sem álcool / cash bar" entre a Geração Z nos EUA: https://dailydot.com/gen-z-dry-weddings-cash-bars
+- Tamanho do público de "show de bartender": @cdbartending com 1,0 mi de seguidores e 12,7 mi de curtidas; @benjispears com 1,6 mi de seguidores e 75,2 mi de curtidas; @ggdrinks com 4,1 mi de seguidores e 94,4 mi de curtidas **[Verificado nas páginas dos perfis, 01/12/2026]**.
+- O vídeo mediano do @randbartender tem cerca de 518 mil views (574 vídeos listados) e os 20 mais vistos duram entre 2min37 e 4min34 **[lista do perfil]**.
 
 ---
 
@@ -241,87 +284,109 @@ A ferramenta funcionou, mas **ela devolve os anúncios mais recentes primeiro e 
 
 ---
 
-## 3. Padrões que se repetem
+## 3. Padrões que se repetem (revisado depois de ASSISTIR)
 
-**Ganchos que funcionam**
-1. **Curiosidade de objeto/ativação estranha** (parede de grama, caminhão de marca): "o que é isso?".
-2. **Antes x depois / transformação** (primeiro x último drink).
-3. **Contradição** ("bêbados sem álcool", "rum com Coca super extra", "drink de tacacá").
-4. **Bastidor / segredo de bartender** (fingir dose, produção de 300 drinks).
-5. **POV** que coloca o espectador no lugar do noivo ou do bartender.
-6. **Dinheiro**: "quanto custou", "o que está incluso", "hack para economizar".
+**O que mudou depois de assistir**
+1. **Vídeo longo funciona no Brasil.** Os três vídeos brasileiros mais vistos do nicho (Rand) têm de 2min51 a 4min32, e os 20 mais vistos do perfil duram de 2min37 a 4min34. A versão 1 dizia "vídeos curtos, 7 a 30s"; isso vale para receita e vitrine, não para história.
+2. **O formato que mais escala no Brasil é o POV do bartender com câmera no peito**, em diálogo real com um convidado que pede algo. Não é receita, não é flair: é **conversa + pedido + criação + prova/reação**.
+3. **O bar de noiva BR que viralizou é sem álcool** (A12), e o drink sem álcool do GGDrinks (A6) é o vídeo com mais salvamentos e um dos com mais compartilhamentos. Sem álcool deixou de ser nicho: é ângulo principal.
+4. **Os snippets de busca erraram números**: @alwaysrookie tinha 15,1 mil views, não 136,6 mil. Por isso, daqui em diante, só número lido na página.
+5. **Empresas de open bar BR praticamente não estão no TikTok** (Open Bar DROP com 104 seguidores). Não há concorrente local para copiar nem para disputar atenção lá.
 
-**O que segura a atenção**
-- Revelação no final (portinha abre, drink pronto, prova do sabor).
-- Satisfação visual e som (gelo, coqueteleira, cor do drink) em close.
-- Formato em lista ou série ("parte 3 de 3", convidado por convidado).
-- Risco/espetáculo (flair: "será que a garrafa cai?").
+**Ganchos que funcionam (vistos nos vídeos)**
+1. **Pedido/desafio de pessoa real no balcão**: "eu te desafio", "tem um bagulho assim aí pra mim?" (A2, A7). O conflito vem na primeira frase.
+2. **Resposta a comentário na tela** (figurinha do TikTok): "make it super extra" (A5).
+3. **Objeto ou gesto inesperado em 1 segundo**: refresco em pó dentro da garrafa (A8), copo com encaixe para charuto (A3), dispensar a garrafa de vodka com tchauzinho (A6).
+4. **Pergunta que a noiva pesquisa, escrita na tela**: "Preço + incluso no bar de drinks do meu casamento" (A12), "Menu para o bar do meu casamento" (A13).
+5. **POV com texto fixo**: "POV you're the bartender at a wedding" (A10), "POV: the cocktails at your wedding" (A14). Sozinho rende pouco (A14: 40 mil); com personagem e roteiro, rende mais (A10: 521 mil e 2,65% de compartilhamento).
+6. **Pergunta educativa**: "Você sabe o que é um tacacá?" (A11).
 
-**Estrutura típica:** gancho visual de 1–2s com texto na tela > ação contínua sem pausa > recompensa/revelação nos últimos segundos. Nos itens analisados, os vídeos parecem curtos (cerca de 7 a 30s), mas a duração **não foi verificada** (páginas bloqueadas).
+**O que segura a atenção (segundo a segundo)**
+- **A resposta fica para o fim:** a reação da cantora (A2), o preço (A12: R$19 por pessoa só aos 50s), o drink pronto (A8). Quem revela cedo perde o motivo para ficar.
+- **Legenda queimada em toda fala** (Rand, Isabelle, GGDrinks 2023): o vídeo funciona sem som.
+- **Rótulo de texto em cada ingrediente**, no ritmo da música (A8).
+- **Horário na tela que avança** (A10): cria progressão sem precisar de narração.
+- **Rosto da pessoa servida sempre no quadro** (A1, A2, A7): a expectativa da reação segura o vídeo.
+- **Risco/espetáculo** (A5: garrafas voando, copo na testa).
 
-**O que gera engajamento**
-- **Polêmica leve** (é desumano? é fraude? casamento sem álcool pode?) gera comentários.
-- **Marcação de amigos** ("o último drink do grupo", "mostra para sua noiva").
-- **Salvamento** quando há receita ou referência de cardápio/preço.
-- **Resposta a comentário** (desafio de seguidor) cria ciclo de novos vídeos.
-- **Personagem fixo** (Rand Bartender) cria seguidor fiel; no Brasil, rosto vende mais que logo.
+**Estrutura típica observada**
+- Viral de história (BR): conversa 0–15s > pedido/desafio > preparo explicado com o cliente no quadro > prova e reação no final. 2–4,5 min, som original.
+- Viral de receita/vitrine (EUA): gesto inesperado no 1º segundo > ingredientes com rótulo > copo pronto em close. 15–60s, música em alta.
+- Conteúdo de noiva: pergunta na tela > lista do que tem > número no final. 24–61s, voz própria ou música.
 
-**Ângulos de venda que aparecem nos anúncios BR:** personalização (drink com a história do casal), degustação, segurança na escolha, preço "a partir de", confraternização de fim de ano.
+**O que gera compartilhamento e salvamento (números da página)**
+- **Compartilhamento:** pedir com destinatário ("manda pra família ou pra quem não bebe": 113 mil compartilhamentos, A6); identificação profissional (A10: 2,65%); receita fácil de reproduzir (A8: 1,88%).
+- **Salvamento:** cardápio e receita (A13: 1,48%; A6: 1,40%; A14: 1,23%; A8: 1,04%).
+- **Comentário:** pessoa famosa ou polêmica (A2: 16,6 mil; A5: 28,2 mil com pedidos de novos desafios).
+- **Curtida alta não garante repasse:** Kingston (A1) tem 57 mi de views e 0,02% de compartilhamento.
 
-**Áudios:** não consegui verificar quais áudios foram usados (páginas bloqueadas). Os formatos POV e antes/depois normalmente usam áudio em alta da semana; o Social media deve conferir a lista de áudios em alta no próprio app na hora de postar.
+**Marca dentro do vídeo sem parecer anúncio:** logo em neon no fundo durante 100% do vídeo (A5), logo no copo e na camiseta (A8), letreiro "BAR" e bar decorado (A9). Nenhum dos virais tem CTA de venda falado.
+
+**Áudios usados (página do TikTok)**
+- Som original (fala): todos os brasileiros com história (Rand, GGDrinks, Isabelle) e as comédias (Benji, Kim).
+- Música de terceiros: "Anxiety" (Doechii) em A8; "The Banjo Beat, Pt. 1" (Ricky Desktop) em A5; "Just Can't Get Enough" (Black Eyed Peas) em A14; "Big God" (Terrian) em A13. São de anos diferentes; o Social media deve escolher o áudio em alta na semana da postagem.
+
+**Ângulos de venda que aparecem nos anúncios BR** (seção 2, sem mudança): personalização, degustação (a noiva do A12 também valoriza a degustação), segurança na escolha, preço "a partir de", confraternização de fim de ano.
 
 ---
 
-## 4. Oito ideias de criativos ORIGINAIS para o open bar do Henrique
+## 4. Oito ideias de criativos ORIGINAIS para o open bar do Henrique (ajustadas depois de assistir)
 
 > Todas usam o padrão, não o vídeo de ninguém. Regra: gravar sempre com autorização de noivos e convidados e nunca incentivar consumo excessivo (políticas da Meta/TikTok para álcool: público 18+).
 >
 > **Regras de álcool para virar anúncio (incluído pela Revisora):** (a) ninguém aparentando estar alterado, e nada de "ficar bêbado" como benefício ou piada; (b) nenhum menor de 18 anos em peça que mostre ou anuncie bebida alcoólica, e modelos/convidados em destaque com aparência adulta (o CONAR, Anexo A, pede que aparentem mais de 25 anos); (c) nada de associar álcool a direção, desempenho ou sucesso; (d) incluir a advertência "Beba com moderação. Venda proibida para menores de 18 anos." na legenda/arte; (e) segmentação 18+ na Meta; (f) **TikTok:** conferir na política de anúncios do TikTok se anúncio que mostra bebida alcoólica é aceito no Brasil antes de impulsionar; no orgânico, seguir as mesmas regras (a)–(d).
+>
+> **Complemento do Espião após assistir:** vários virais de referência têm elementos proibidos para o Henrique: "amigo bêbado" como piada (A4), placa "a ressaca é por sua conta" (A9), convidada que volta ao bar a noite toda como piada (A10), criança pedindo drink (N1) e fumo (A3). Usar só a estrutura; esses elementos ficam fora de qualquer peça.
 
-**1. "O drink que conta a história de vocês"** (padrão: personalização + revelação)
+**Prioridade sugerida pelo que foi visto:** 7, 1, 5 e 3 primeiro (formatos com prova mais forte no Brasil); depois 6, 8, 4 e 2.
+
+**1. "O drink que conta a história de vocês"** (padrão: personalização + revelação; **reforçado por A7**, em que o drink ganha o nome da convidada)
 - Gancho (texto na tela + fala): "Eles se conheceram num show de forró em Caruaru. Olha o drink que criamos pra eles." *(exemplo ilustrativo: usar a história real de um casal atendido, com autorização por escrito; não inventar história)*
-- Roteiro (20s): foto do casal > bartender explica os ingredientes ligados à história (fruta da cidade, cor do casamento) > preparo em close com som do gelo > noivos provando e reagindo.
+- Roteiro (20–40s): foto do casal > bartender explica os ingredientes ligados à história (fruta da cidade, cor do casamento) > preparo em close com som do gelo > **o drink é batizado com o nome do casal** > noivos provando e reagindo (a reação fica para o fim).
 - CTA: "Quer um drink com a história de vocês? Comenta 'MEU DRINK' que a gente te chama no direct."
 
-**2. "Primeiro brinde x último brinde"** (padrão: antes/depois, versão do bar)
-- Gancho: "Mesmos convidados. 19h e 2h da manhã."
+**2. "Primeiro brinde x último brinde"** (padrão: antes/depois, versão do bar; **ajuste por A10: usar horário na tela**)
+- Gancho: "Mesmos convidados. 19h e 2h da manhã." com o relógio no canto da tela avançando.
 - Roteiro (15s): cortes secos de 6 convidados recebendo o drink na chegada (arrumados) e depois na pista com o drink de fim de festa (água de coco / drink refrescante). Encerra com a equipe ainda sorrindo às 2h. O contraste é de **energia e diversão**, nunca de embriaguez: ninguém cambaleando, descabelado ou com aparência alterada.
 - CTA: "Marca o amigo que não sai da pista até o fim da festa."
+- Observação: o vídeo original da trend não foi assistido; prova fraca, por isso fica no fim da fila.
 
-**3. "Quanto custa um open bar de drinks para 150 convidados?"** (padrão: dinheiro + transparência)
-- Gancho: "Ninguém te fala isso antes de fechar o open bar."
-- Roteiro (30–45s): o Henrique ou bartender na frente do balcão listando: o que está incluso, quantos drinks por pessoa em média, quantos bartenders, faixa de valor por convidado (usar o preço REAL do Henrique, a definir no briefing). Fechar com "o que encarece" e "o que não vale a pena".
+**3. "Quanto custa um open bar de drinks para 150 convidados?"** (padrão: dinheiro + transparência; **validado por A12**)
+- Gancho (texto fixo no topo, como em A12): "Preço + o que está incluso no open bar de 150 convidados".
+- Roteiro (40–60s): o Henrique ou bartender na frente do balcão listando, com cada item mostrado em imagem: horas de bar, número de convidados, quantos bartenders, quantos drinks e quais, se tem opção sem álcool, utensílios e ingredientes, degustação antes de fechar. **O valor por convidado só no final** (é o que segura até o fim em A12). Usar o preço REAL do Henrique, a definir no briefing. Legenda queimada em todas as falas.
 - CTA: "Salva para mostrar no dia do orçamento. Quer a tabela completa? Comenta 'TABELA'."
 
 **4. "Segredos do balcão: como a gente cuida do seu convidado"** (padrão: bastidor + objeção de segurança)
 - Gancho: "Tem uma coisa que o bartender faz no seu casamento e você nem percebe."
-- Roteiro (20s): mostra a água entre drinks, o mocktail idêntico ao drink alcoólico para quem pede "mais fraco", água e comida oferecidas entre os drinks, gelo filtrado, controle de estoque. Tom acolhedor, não de "enganar".
+- Roteiro (20s): mostra a água entre drinks, o mocktail idêntico ao drink alcoólico para quem pede "mais fraco", água e comida oferecidas entre os drinks, gelo filtrado, controle de estoque. Tom acolhedor, não de "enganar". **Diferente de A4**: nada de "amigo bêbado"; o tema é cuidado.
 - CTA: "Noivos: essa é a pergunta que vocês devem fazer para qualquer open bar. Manda para quem vai casar."
 
-**5. "Bar da festa sem álcool que ninguém percebeu"** (padrão: contradição + tendência sem álcool)
-- Gancho: "Ninguém bebeu álcool nessa festa. Olha a pista."
-- Roteiro (15s): pista animada (15 anos, evento evangélico ou corporativo) > cortes rápidos dos mocktails coloridos com fumaça/flor > texto "zero álcool, 100% festa". Criar um nome próprio em português para o fenômeno, **sem termos de embriaguez** (evitar "pileque", "porre", "bêbado"; ex.: "festa zero álcool", "brinde zero"). Atenção: festa de 15 anos tem menores; usar imagem de menores só no orgânico, com autorização por escrito dos responsáveis, e **não** usar essas imagens em anúncio de empresa que também vende open bar alcoólico.
-- CTA: "Seu evento é sem álcool? A gente tem cardápio só para isso. Chama no direct."
+**5. "Bar sem álcool que ninguém percebeu"** (padrão: contradição + sem álcool; **fortemente reforçado por A6, A12 e N1**)
+- Gancho: "Esse bar de casamento não tem uma gota de álcool. Olha o cardápio." (ou, na linha de A6, o bartender afasta a garrafa de destilado com um gesto e começa o preparo).
+- Roteiro (20–30s): cortes rápidos dos drinks sem álcool coloridos (caipirinha de água de coco, soda de frutas, drink cremoso), com rótulo de texto em cada ingrediente; pista animada de evento adulto (casamento evangélico, corporativo). Criar um nome próprio em português para o cardápio, **sem termos de embriaguez** (evitar "pileque", "porre", "bêbado"; ex.: "festa zero álcool", "brinde zero"). Atenção: festa de 15 anos tem menores; usar imagem de menores só no orgânico, com autorização por escrito dos responsáveis, e **não** usar essas imagens em anúncio de empresa que também vende open bar alcoólico.
+- CTA (com destinatário, como em A6): "Manda para quem vai casar e não quer álcool na festa. A gente tem cardápio só para isso."
 
-**6. "Desafio do convidado"** (padrão: resposta a comentário + espetáculo)
-- Gancho: resposta a comentário real na tela: "Duvido fazer uma caipirinha que vire show."
-- Roteiro (15–20s): bartender faz flair simples e seguro com a caipirinha, termina com um detalhe visual (fumaça de alecrim, gelo esculpido). Série semanal com pedidos dos seguidores.
+**6. "Desafio do convidado"** (padrão: resposta a comentário + espetáculo; **confirmado por A5**)
+- Gancho: figurinha de resposta a comentário real na tela: "Duvido fazer uma caipirinha que vire show."
+- Roteiro (15–60s): bartender faz flair simples e seguro com a caipirinha, termina com um detalhe visual (fumaça de alecrim, gelo esculpido). **Logo do Henrique visível no fundo o vídeo todo** (lição de A5 e A8). Série semanal com pedidos dos seguidores.
 - CTA: "Comenta o drink mais simples que você conhece e a gente transforma no próximo vídeo."
 
-**7. "POV: você é a noiva e chegou no bar"** (padrão: POV + desejo)
-- Gancho: "POV: é seu casamento e você nem precisa pedir."
-- Roteiro (10–15s): câmera na altura dos olhos da noiva chegando ao balcão; bartender já entrega o drink favorito dela pelo nome; giro de câmera mostrando o bar montado e os convidados.
-- CTA: "Mostra para o noivo e diz que você quer isso. Datas de 2027 abertas, link na bio." *(confirmar com o Henrique se há datas de 2027 abertas e qual o link da bio antes de usar)*
+**7. NOVA: "POV: você é o bartender do casamento"** (padrão: câmera no peito + diálogo real; **o formato que mais escala no Brasil, A1, A2 e A7**; substitui a antiga ideia 7 "POV da noiva", cuja referência A14 rendeu só 40 mil views)
+- Gancho: abrir já no diálogo, com legenda queimada: o padrinho chega no balcão e diz "Me surpreende, mas eu só tomo caipirinha de limão." O espectador está atrás do balcão.
+- Roteiro (1min30–3min): câmera de peito (tipo GoPro) no bartender durante um evento real. Convidado pede do jeito dele > bartender propõe uma versão melhor e explica enquanto prepara (rosto do convidado sempre no quadro) > entrega > prova e reação no final. Pode render uma série ("o convidado pede, a gente cria"). Só convidados adultos e com autorização de imagem assinada; nada de convidado alterado; bebidas e reação sem exagero.
+- CTA: na legenda do post, não falado (nenhum viral visto tem CTA falado): "Quer esse bar no seu evento? Link na bio." *(confirmar com o Henrique datas abertas e link da bio)*
 
-**8. "A gente preparou X drinks em uma noite"** (padrão: escala + bastidor)
+**8. "A gente preparou X drinks em uma noite"** (padrão: escala + bastidor; **ajuste por A10: horário na tela**)
 - Gancho: "Casamento de 220 pessoas. Quantos drinks você acha que saíram?"
-- Roteiro (25s): timelapse da montagem do bar, frutas cortadas, caixas de gelo, contador na tela subindo ao longo da noite, número final real do evento (contar de verdade, não inventar), equipe brindando no fim.
+- Roteiro (25s): timelapse da montagem do bar, frutas cortadas, caixas de gelo, **relógio e contador na tela subindo ao longo da noite**, número final real do evento (contar de verdade, não inventar), equipe brindando no fim.
 - CTA: "Chuta nos comentários antes de ver o final. Quer saber quanto o seu evento vai precisar? Manda a quantidade de convidados no direct."
 
 ---
 
-## 5. Pendências e recomendações para fechar a lacuna
-1. **Liberar `tiktok.com` e `instagram.com` na rede da sessão** (ou o Henrique abrir os links) para conferir views/likes reais dos itens 5, 6, 7, 10, 13 e 14 e achar Reels brasileiros de open bar com números.
-2. **Preencher o briefing** (cidade, preço, @ do Henrique, concorrentes) para buscar concorrentes locais com precisão.
-3. **Rodar `competitor_ads_research` (Adspirer)** com Open Bar DROP, Los Bartenders, Prime Bartender e Tribos Bartender para ver criativos e tempo de veiculação.
-4. **Conectar Windsor.ai** às contas do Henrique para cruzar o que já performou no perfil dele.
+## 5. Pendências e recomendações
+1. **Instagram:** continua sem acesso (exige login). Para Reels: o Henrique manda links de 5 a 10 Reels de referência (ou gravações de tela), ou conectamos Windsor.ai/Metricool.
+2. **Transcrever as falas que faltaram** (A3, A4, A6, A9, A10) quando o Scriptivox liberar o limite (02/12/2026, 00h UTC) ou com plano pago. Não muda os números, mas pode refinar o gancho falado.
+3. **Achar mais virais de noivas e open bar BR no TikTok:** a busca interna do TikTok não abre daqui. Se o Henrique ou a equipe mandarem links de vídeos que viram no app, eu assisto e meço.
+4. **Preencher o briefing** (cidade, preço, @ do Henrique, concorrentes locais) para as ideias 3 e 7.
+5. **Rodar `competitor_ads_research` (Adspirer)** com Open Bar DROP, Los Bartenders, Prime Bartender e Tribos Bartender para ver criativos e tempo de veiculação.
+6. **Conectar Windsor.ai** às contas do Henrique para cruzar com o que já performou no perfil dele.
