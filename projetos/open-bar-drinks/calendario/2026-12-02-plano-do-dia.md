@@ -68,3 +68,8 @@ Carrossel às **18h00** (pico, 228), S4 às 18h15, e então S5 às 18h45, S6 às
 - **Henrique:** vídeo de bastidor S1 (até 08h30), escolha do depoimento S6, foto de drink S7, foto do espaço S8, link da bio.
 - **Revisora:** conferir tudo antes de ir ao Henrique.
 - **Aprovação:** Henrique aprova; se quiser agendar o carrossel, usar `createScheduledPostForReview` no Metricool (vai para revisão, não publica direto). Stories com enquete/quiz/caixa/link costumam ser postados manualmente pelo app.
+
+## Agendado (01/12/2026, a pedido do Henrique)
+- Carrossel A "7 perguntas" (9 telas) + legenda principal, agendado no Metricool para **01/12/2026 12:00 (America/Sao_Paulo)**, modo **notificação** (autoPublish=false): o Henrique recebe o aviso no app do Metricool, adiciona a música no Instagram e publica. Post id 449538436.
+- Imagens hospedadas no Google Drive do Henrique (9 PNGs, compartilhados por link) e copiadas pelo Metricool.
+- Stories: não serão usados; Henrique quer outro formato depois.
