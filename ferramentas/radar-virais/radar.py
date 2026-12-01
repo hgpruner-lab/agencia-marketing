@@ -303,7 +303,10 @@ def etapa_baixar(a):
     if not any("posicao" in v for v in dados["videos"]):
         raise SystemExit("Rode a etapa 'ranquear' antes de 'baixar'.")
     fonte = lambda v: "Apify" if v["plataforma"] == "instagram" else "Verificado na página do TikTok"
-    for v in [v for v in dados["videos"] if "posicao" in v][: a.top]:
+    ranqueados = [v for v in dados["videos"] if "posicao" in v]
+    extras = set(getattr(a, "posicoes", None) or [])
+    escolhidos = ranqueados[: a.top] + [v for v in ranqueados[a.top:] if v["posicao"] in extras]
+    for v in escolhidos:
         pasta = saida / "videos" / f"{v['posicao']:02d}-{v['plataforma']}-{v['perfil']}-{v['id']}"
         pasta.mkdir(parents=True, exist_ok=True)
         log(f"#{v['posicao']} @{v['perfil']} ({v['plataforma']})")
@@ -334,6 +337,9 @@ def main():
         s = sub.add_parser(nome)
         s.add_argument("--saida", required=True, help="pasta da coleta (ex.: projetos/x/pesquisa/radar-2026-12-01)")
         s.add_argument("--top", type=int, default=15, help="quantos vídeos do topo listar/baixar")
+        if nome in ("baixar", "tudo"):
+            s.add_argument("--posicoes", nargs="*", type=int,
+                           help="posições extras do ranking para baixar além do topo (ex.: perfis pequenos que saíram da curva)")
         if nome in ("coletar", "tudo"):
             s.add_argument("--instagram", nargs="*", help="perfis do Instagram")
             s.add_argument("--hashtag", nargs="*", help="hashtags do Instagram")
