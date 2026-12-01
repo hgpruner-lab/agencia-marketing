@@ -1,0 +1,152 @@
+﻿"atalho","mensagem"
+"/w1","Oi, {nome}! Que bom te ver por aqui 🍸 Aqui é o Henrique, da WH Drinks.
+
+Pra eu já separar um horário de degustação e montar uma proposta do teu jeito, me conta rapidinho:
+
+1. Que tipo de evento é? (casamento, aniversário, formatura, festa, empresa)
+2. Qual a data (ou mês, se ainda não tiver fechado)?
+3. Em que cidade vai ser?
+4. Mais ou menos quantos convidados?
+
+Pode responder tudo numa mensagem só, do jeito que vier 😉
+
+Ah, posso te mandar por aqui a proposta e os lembretes da degustação? Se em algum momento não quiser mais receber, é só me avisar."
+"/q1","Show, {nome}! {tipo_evento} em {cidade}, {data_evento}, uns {convidados} convidados. Anotado 🥂
+
+Só mais duas, pra eu não te mandar nada fora da realidade:
+
+1. Tu já tem outros orçamentos de open bar ou somos os primeiros?
+2. Quem mais decide junto contigo? (noivo/noiva, família, sócio, RH…) Pergunto porque a degustação é pra até 4 pessoas, então vale trazer quem decide."
+"/q2","Valeu, {nome}! Só me faltou {dado_faltante}. Se ainda não tiver certeza, me passa uma estimativa que já ajuda 🙂"
+"/q3","Atendemos todo o Sul, então {cidade} tá tranquilo 🥂
+
+A degustação é no nosso espaço em Florianópolis. Se tu tiver planos de vir pra cá, a gente encaixa num dia que fique bom pra ti. Se não der, sem problema: monto a proposta assim mesmo e te mostro tudo por aqui."
+"/q4","{nome}, obrigado por chamar! Pra esse caso a gente não vai conseguir te atender do jeito que tu merece, então prefiro ser sincero contigo. Se surgir outro evento aqui no Sul, conta com a gente 🥂"
+"/ag1","Bora marcar tua degustação, {nome} 🍸
+
+Lembrando: é cortesia, sem custo e sem compromisso, pra até 4 pessoas, aqui no nosso espaço em Florianópolis.
+
+Tenho esses horários:
+• {opcao_1}
+• {opcao_2}
+• {opcao_3}
+
+Qual fica melhor? Se nenhum der, me diz o dia e o turno que funcionam pra ti que eu me ajusto."
+"/ag2","Fechado! Tua degustação tá marcada ✅
+
+📅 {data_degustacao}, às {hora_degustacao}
+📍 [PREENCHER endereço + referência/estacionamento]
+👥 Até 4 pessoas, todas maiores de 18 anos
+
+Me confirma quem vem contigo (só os nomes), pra eu deixar tudo pronto. Se precisar mudar o horário, é só me avisar aqui."
+"/ag3","Oi, {nome}! Passando pra lembrar da tua degustação amanhã, {data_degustacao}, às {hora_degustacao} 🍸
+
+📍 [PREENCHER endereço]
+
+A degustação é só pra maiores de 18 anos. [CONFIRMAR: ""Se alguém da turma não toma álcool, avisa que a gente prepara opção sem álcool.""]
+
+Segue de pé? É só responder com um 👍"
+"/ag4","Hoje é dia, {nome}! Te espero às {hora_degustacao} 🥂
+
+📍 [PREENCHER endereço + link do Google Maps]
+
+Qualquer imprevisto, me chama aqui."
+"/ag5","Sem problema, {nome}! Me diz que dia e turno ficam melhores que eu te mando as opções 🙂"
+"/ag6","Oi, {nome}! Senti tua falta hoje 🙂 Imagino que tenha surgido algum imprevisto. Quer que eu remarque tua degustação? Me diz um dia bom que eu encaixo."
+"/fa1","Oi, {nome}! Sei que a rotina de quem organiza evento é corrida 😅 Pra facilitar: se tu me mandar só a data e a cidade, eu já te passo os horários de degustação. O resto a gente vê depois."
+"/fa3","{nome}, lembrei de ti: aquelas 7 perguntas do nosso post servem pra qualquer orçamento de open bar, não só o nosso. Uma que pesa muito no dia é a do número de bartenders pro número de convidados. Se quiser, me passa quantos convidados tu espera que eu te digo como a gente dimensionaria o bar 🍸"
+"/fa7","Oi, {nome}! Não vou ficar te enchendo de mensagem 🙂 Vou deixar tua degustação em aberto por aqui: quando fizer sentido, é só mandar ""quero marcar"" que eu te passo os horários. Boa organização do teu evento! 🥂"
+"/fp1","Oi, {nome}! Conseguiu dar uma olhada na proposta? Se alguma parte ficou confusa (o que está incluso, horas de bar, cardápio), me diz qual que eu te explico em 2 minutos, por aqui ou por áudio."
+"/fp3","{nome}, uma coisa que muita gente não sabe: a proposta não é fechada. Dá pra ajustar [CONFIRMAR: horas de bar, número de convidados e cardápio]. Se algo não encaixou no que tu imaginou, me diz o que mudaria que eu refaço sem compromisso."
+"/fp7a","{nome}, se ainda tá na dúvida, a melhor forma de decidir é provando. A degustação continua de pé pra ti: cortesia, sem compromisso, até 4 pessoas. Traz quem decide junto. Quer que eu te mande os horários dessa semana?"
+"/fp7b","{nome}, se ajudar na conversa com {quem_decide}, te mando um resumo da proposta em 5 linhas, fácil de encaminhar. Quer?"
+"/fp15","Oi, {nome}! Vou parar de te mandar mensagem pra não incomodar 🙂
+
+Se puder me ajudar com uma coisa rápida, me responde só com o número:
+1. Fechei com outro fornecedor
+2. O valor não coube no orçamento
+3. A data ou o evento mudou
+4. Ainda estou decidindo
+
+Isso me ajuda a melhorar. E se o teu evento (ou o próximo) precisar de open bar, conta com a gente 🥂"
+"/f1","{nome}, obrigado por virem hoje! Foi muito bom receber vocês 🥂
+
+Me conta: qual drink mais agradou? E teve algum que tu trocaria?
+
+Com isso eu já monto tua proposta do jeito que vocês gostaram e te mando até [PREENCHER: prazo, ex.: amanhã]."
+"/f2","{nome}, tua proposta tá pronta 🍸 [anexo PDF ou link]
+
+Resumo:
+• Evento: {tipo_evento}, {data_evento}, {cidade}
+• Convidados: {convidados}
+• Horas de bar: [PREENCHER]
+• Equipe: [PREENCHER nº de bartenders]
+• Cardápio: [PREENCHER, incluindo os drinks que tu escolheu na degustação]
+• Incluso: [PREENCHER]
+• Valor: [PREENCHER]
+[PREENCHER se houver: deslocamento / validade da proposta]
+
+Posso te ligar 10 minutos amanhã pra passar contigo e tirar dúvidas? Me diz um horário bom."
+"/f3","Que notícia boa, {nome}! 🥂
+
+Pra garantir tua data, o processo é:
+1. [PREENCHER: contrato, como é enviado/assinado]
+2. [PREENCHER: sinal, % ou valor, forma de pagamento]
+3. [PREENCHER: saldo, quando e como]
+
+Pro contrato eu vou precisar de alguns dados teus. Te mando a lista agora?"
+"/f4","Perfeito! Pro contrato preciso de:
+• Nome completo
+• CPF (ou CNPJ, se for evento de empresa)
+• E-mail
+• Endereço do local do evento
+
+Esses dados são usados só pro contrato [CONFIRMAR: e pra nota fiscal], nada mais.
+
+Sinal: [PREENCHER valor/percentual]
+Forma de pagamento: [PREENCHER: Pix (chave), cartão, parcelamento]
+
+Assim que o sinal cair, a data fica reservada pra ti ✅ [PREENCHER: como o contrato é enviado/assinado, igual ao F3]"
+"/f5","Recebido, {nome}! ✅ Sinal confirmado e tua data ({data_evento}) tá reservada com a WH Drinks.
+
+Já te mando o contrato [PREENCHER: assinado / para assinatura]."
+"/f6","Bem-vindo(a) à família WH, {nome}! 🍸🥂
+
+Daqui pra frente, funciona assim:
+• [PREENCHER: ex.: reunião de cardápio final, quando]
+• [PREENCHER: ex.: confirmação do número final de convidados, até quando]
+• [PREENCHER: ex.: contato da equipe no dia do evento]
+
+Qualquer dúvida até lá, é por aqui comigo. Vai ser um baita evento!"
+"/ob1","Entendo, {nome}, e obrigado por falar abertamente. Me diz: o valor ficou acima do que tu tinha planejado, ou ficou difícil comparar com outra proposta?
+
+Se for orçamento, dá pra ajustar [CONFIRMAR: menos horas de bar, cardápio mais enxuto ou outro número de convidados]. Prefiro montar algo que caiba do que tu ficar sem open bar bom no evento.
+[PREENCHER se existir: ""E dá pra parcelar em ___.""]
+
+Quer que eu te mande uma versão ajustada?"
+"/ob2","Claro, {nome}, decisão de evento é com calma mesmo 🙂
+
+Só pra eu te ajudar: o que ainda tá pesando mais? O valor, o cardápio, a data, ou falar com mais alguém?
+
+Se tu me disser qual, eu te mando exatamente a informação que falta."
+"/ob3","Faz muito bem em comparar, {nome}! É exatamente o que a gente falou no post das 7 perguntas.
+
+Pra comparar de igual pra igual, vale olhar nas duas propostas:
+• Quantos bartenders e quantas horas de bar
+• O que está incluso (insumos, gelo, copos, estrutura)
+• Se tem deslocamento à parte
+• Se dá pra provar antes
+
+Se quiser, me manda os itens da outra proposta (pode tirar nome e valor) que eu te mostro lado a lado o que muda. Se a nossa não fizer sentido, tudo bem também."
+"/ob4","Sem problema, {nome}! Dá pra adiantar tudo agora e só fechar quando a data sair:
+• A degustação tu já pode fazer (é cortesia e sem compromisso)
+• A proposta eu atualizo quando tu tiver a data
+
+Quando tu acha que confirma a data? Te chamo nessa semana pra gente ver."
+"/ob5","Super justo, {nome}! Decisão a dois (ou a mais) é melhor mesmo.
+
+Duas ideias que costumam ajudar:
+1. Trazer {quem_decide} na degustação: é pra até 4 pessoas, então dá pra virem juntos e decidir provando.
+2. Te mando um resumo curtinho da proposta pra tu encaminhar.
+
+Qual prefere? E quando tu acha que conseguem conversar? Te chamo depois disso."

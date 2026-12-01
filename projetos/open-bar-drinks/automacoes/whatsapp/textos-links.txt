@@ -1,0 +1,7 @@
+# Textos pre-preenchidos dos links wa.me (texto-base do Comercial, arquivo comercial/2026-12-01-funil-whatsapp.md).
+# Formato: ID|texto. O final "(deg)", "(bio)" etc. marca a ORIGEM para o Analista medir post -> contrato.
+# Todos contem "Vim pelo Instagram" (e o gatilho do W1).
+DEG|Oi! Vim pelo Instagram, quero agendar minha degustação 🍸 (deg)
+ORC_BIO|Oi! Vim pelo Instagram e quero um orçamento de open bar 🥂 (bio)
+ORC_DIRECT|Oi! Vim pelo Instagram e quero um orçamento de open bar 🥂 (dm)
+ORC_STORY|Oi! Vim pelo Instagram e quero um orçamento de open bar 🥂 (story)

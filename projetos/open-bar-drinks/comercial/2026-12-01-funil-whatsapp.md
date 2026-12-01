@@ -14,7 +14,7 @@
 ## Como usar este arquivo
 
 - Cada mensagem tem um **ID** (D1, W1, Q1, AG1, FA1, FP1, F1, OB1…). O Dev usa o ID como atalho de resposta rápida no WhatsApp Business (ex.: `/q1`) ou como nome do template na automação.
-- **Variáveis** entre chaves: `{nome}`, `{tipo_evento}`, `{data_evento}`, `{cidade}`, `{convidados}`, `{data_degustacao}`, `{hora_degustacao}`, `{link_whatsapp}`. Se a variável estiver vazia, a automação não deve enviar a mensagem (mandar para revisão manual).
+- **Variáveis** entre chaves: `{nome}`, `{tipo_evento}`, `{data_evento}`, `{cidade}`, `{convidados}`, `{data_degustacao}`, `{hora_degustacao}`, `{link_whatsapp}`, `{opcao_1}`/`{opcao_2}`/`{opcao_3}`, `{dado_faltante}`, `{quem_decide}`. Se a variável estiver vazia, a automação não deve enviar a mensagem (mandar para revisão manual).
 - **[PREENCHER]** = dado que o Henrique precisa me passar. Nenhuma mensagem com [PREENCHER] pode ir para o cliente.
 - **[CONFIRMAR]** = trecho que só deve ficar se for verdade na operação da WH. Se não for, apague o trecho.
 - **Quem envia é o Henrique** (ou automação que o Henrique aprovar com o Dev). Nada aqui dispara sozinho sem essa aprovação.
@@ -24,7 +24,7 @@
 | # | Dado | Onde aparece |
 |---|---|---|
 | 1 | Número do WhatsApp comercial (com DDD) | D1–D5 (link wa.me) |
-| 2 | Endereço do espaço de degustação + referência/estacionamento | AG2, AG3, AG4 |
+| 2 | Endereço do espaço de degustação + referência/estacionamento (confirmar se fica em Florianópolis, como dizem AG1 e Q3) | AG1, AG2, AG3, AG4, Q3 |
 | 3 | Dias e horários disponíveis para degustação + duração média | AG1 |
 | 4 | Preço/faixa dos pacotes (se o Henrique quiser falar valor antes da proposta) | D4, OB1 |
 | 5 | O que está incluso em cada pacote (bartenders, horas, cardápio, estrutura, insumos) | F2, OB1, OB3 |
@@ -81,7 +81,7 @@ Pra eu ver horário contigo, me chama no WhatsApp por esse link (a mensagem já 
 
 Ah, e me conta: o evento é casamento, aniversário, formatura, festa ou da empresa?
 ```
-Depois: se clicou e chamou no WhatsApp → W1. Se respondeu só no direct → D5. Se não respondeu em 24h → D6.
+Depois: se clicou e chamou no WhatsApp → W1. Se respondeu só no direct → D5. Se nunca respondeu → encerrar (o D1 é a única mensagem permitida).
 
 ### D2 · Direct para quem mandou mensagem espontânea (sem vir do comentário)
 Situação: pessoa chamou no direct pedindo informação, orçamento ou "quanto custa".
@@ -114,11 +114,11 @@ Depois: W1 se chamar. Se não responder, não fazer follow-up de story (é conta
 ### D4 · "Quanto custa?" no direct
 Situação: pessoa pede preço antes de qualquer coisa. Não inventar valor.
 ```
-Boa pergunta, {nome}! O valor depende de 3 coisas: número de convidados, horas de bar e cardápio. Por isso eu monto a proposta certinha pro teu evento, sem pacote engessado.
+Boa pergunta, {nome}! O valor depende do teu evento: número de convidados, horas de bar e cardápio [CONFIRMAR esses fatores com o Henrique]. Por isso eu monto a proposta certinha pra ti.
 
 [PREENCHER, opcional: "Pra tu ter uma ideia, os pacotes começam em R$ ___ para ___ convidados."]
 
-Me chama no WhatsApp que em poucos minutos te passo: {link_whatsapp}
+Me chama no WhatsApp que eu te explico tudo por lá: {link_whatsapp}
 ```
 Depois: W1. Se o Henrique não quiser falar faixa de preço, apagar a linha [PREENCHER].
 
@@ -129,8 +129,8 @@ Perfeito! Se preferir, posso seguir por aqui mesmo. Só que pelo WhatsApp fica m
 ```
 Depois: se continuar no direct, usar as mensagens Q1/Q2 e AG adaptadas no direct.
 
-### D6 · Direct sem resposta depois de 24h (só 1 vez)
-Situação: comentou DEGUSTAÇÃO, recebeu D1 e sumiu. Atenção, Dev: o Instagram só permite mensagem de empresa até 24h depois da última mensagem da pessoa; quem comentou e nunca respondeu no direct pode não ser alcançável. Se a plataforma não permitir, pular.
+### D6 · Lead parou de responder no direct (só 1 vez, dentro da janela)
+Situação: a pessoa **respondeu** no direct pelo menos uma vez e depois sumiu. Atenção, Dev: na API do Instagram a empresa só pode mandar mensagem até 24h depois da **última mensagem da pessoa** (a janela conta a partir da mensagem dela, não do D1). A resposta privada ao comentário (D1) é **uma única mensagem**: se a pessoa nunca respondeu, a automação **não pode** mandar o D6. Nesse caso, encerrar.
 ```
 Oi, {nome}! Só passando pra deixar o link da degustação à mão, caso tenha ficado perdido aqui 🍸 {link_whatsapp}
 ```
@@ -155,8 +155,10 @@ Pra eu já separar um horário de degustação e montar uma proposta do teu jeit
 4. Mais ou menos quantos convidados?
 
 Pode responder tudo numa mensagem só, do jeito que vier 😉
+
+Ah, posso te mandar por aqui a proposta e os lembretes da degustação? Se em algum momento não quiser mais receber, é só me avisar.
 ```
-Depois: etiqueta **Novo lead** + etiqueta de origem. Quando responder → Q1. Se não responder → FA1 (dia 1).
+Depois: etiqueta **Novo lead** + etiqueta de origem. Resposta positiva à última pergunta = **opt-in** (Dev registra data/hora; sem opt-in, nada de template proativo). Quando responder → Q1. Se não responder → FA1 (dia 1).
 
 ### Q1 · Segunda mensagem de qualificação (depois que respondeu W1)
 Gatilho: lead respondeu as 4 perguntas (ou parte delas).
@@ -221,7 +223,7 @@ Fechado! Tua degustação tá marcada ✅
 
 📅 {data_degustacao}, às {hora_degustacao}
 📍 [PREENCHER endereço + referência/estacionamento]
-👥 Até 4 pessoas
+👥 Até 4 pessoas, todas maiores de 18 anos
 
 Me confirma quem vem contigo (só os nomes), pra eu deixar tudo pronto. Se precisar mudar o horário, é só me avisar aqui.
 ```
@@ -270,9 +272,9 @@ Depois: respondeu → AG1. Não respondeu → FA3 e FA7 (a partir de amanhã). R
 
 Regras gerais:
 - Só envia se o lead **não respondeu** desde a última mensagem da WH. Se ele responder, a sequência para.
-- Horário: dias úteis e sábado, entre 9h e 19h. Nada de domingo à noite.
+- Horário: dias úteis e sábado, entre 9h e 19h. Nada aos domingos.
 - Cada mensagem traz **um motivo novo**. Nunca "e aí?" ou "viu minha mensagem?".
-- **Atenção, Dev:** no WhatsApp Business **API**, mensagem enviada mais de 24h depois da última mensagem do cliente precisa ser **modelo (template) aprovado pela Meta**. Os follow-ups abaixo foram escritos curtos e sem promoção para facilitar a aprovação como categoria "utilidade/serviço"; se a Meta classificar como "marketing", muda o custo por mensagem. No app WhatsApp Business comum (envio manual), não há essa regra.
+- **Atenção, Dev:** no WhatsApp Business **API**, mensagem enviada mais de 24h depois da última mensagem do cliente precisa ser **modelo (template) aprovado pela Meta**. Conte com a categoria **marketing** para FA1–FA7 e FP1–FP15 (são retomada de conversa, não aviso de algo que o cliente pediu); a Meta reclassifica sozinha template de "utilidade" que tenha esse perfil, e marketing custa mais e pode ter limite de entrega por pessoa. Lembretes AG3/AG4 cabem em **utilidade** (lembrete de agendamento). Mensagem proativa por template só para quem deu **opt-in** (ver W1). Qualquer mensagem manual na API fora da janela de 24h (ex.: F2 enviado no dia seguinte) também precisa de template. No app WhatsApp Business comum (envio manual), não há essa regra.
 
 ### Antes da degustação (lead que sumiu na qualificação ou no agendamento)
 
@@ -283,7 +285,7 @@ Oi, {nome}! Sei que a rotina de quem organiza evento é corrida 😅 Pra facilit
 
 #### FA3 · Dia 3: conteúdo útil (motivo novo)
 ```
-{nome}, lembrei de ti: aquelas 7 perguntas do nosso post servem pra qualquer orçamento de open bar, não só o nosso. A que mais pesa no dia é a do número de bartenders por convidado. Se quiser, me passa quantos convidados tu espera que eu te digo como a gente dimensionaria o bar 🍸
+{nome}, lembrei de ti: aquelas 7 perguntas do nosso post servem pra qualquer orçamento de open bar, não só o nosso. Uma que pesa muito no dia é a do número de bartenders pro número de convidados. Se quiser, me passa quantos convidados tu espera que eu te digo como a gente dimensionaria o bar 🍸
 ```
 
 #### FA7 · Dia 7: porta aberta (encerra a sequência)
@@ -301,7 +303,7 @@ Oi, {nome}! Conseguiu dar uma olhada na proposta? Se alguma parte ficou confusa 
 
 #### FP3 · Dia 3: ajuste da proposta (motivo novo)
 ```
-{nome}, uma coisa que muita gente não sabe: a proposta não é fechada. Dá pra ajustar horas de bar, número de convidados [CONFIRMAR: e cardápio]. Se algo não encaixou no que tu imaginou, me diz o que mudaria que eu refaço sem compromisso.
+{nome}, uma coisa que muita gente não sabe: a proposta não é fechada. Dá pra ajustar [CONFIRMAR: horas de bar, número de convidados e cardápio]. Se algo não encaixou no que tu imaginou, me diz o que mudaria que eu refaço sem compromisso.
 ```
 
 #### FP7 · Dia 7: degustação ou quem decide (motivo novo)
@@ -384,12 +386,12 @@ Perfeito! Pro contrato preciso de:
 • E-mail
 • Endereço do local do evento
 
-Esses dados são usados só pro contrato e pra nota, nada mais.
+Esses dados são usados só pro contrato [CONFIRMAR: e pra nota fiscal], nada mais.
 
 Sinal: [PREENCHER valor/percentual]
 Forma de pagamento: [PREENCHER: Pix (chave), cartão, parcelamento]
 
-Assim que o sinal cair, te mando o contrato assinado e a data fica reservada pra ti ✅
+Assim que o sinal cair, a data fica reservada pra ti ✅ [PREENCHER: como o contrato é enviado/assinado, igual ao F3]
 ```
 Atenção: a chave Pix e os dados bancários devem ser **conferidos pelo Henrique** antes de virar resposta rápida. Nunca deixar a automação mudar dados de pagamento.
 
@@ -422,7 +424,7 @@ Regra para todas: **não dar desconto que o Henrique não aprovou, não inventar
 ```
 Entendo, {nome}, e obrigado por falar abertamente. Me diz: o valor ficou acima do que tu tinha planejado, ou ficou difícil comparar com outra proposta?
 
-Se for orçamento, dá pra ajustar sem perder qualidade: menos horas de bar, cardápio mais enxuto, ou ajustar o número de convidados. Prefiro montar algo que caiba do que tu ficar sem open bar bom no evento.
+Se for orçamento, dá pra ajustar [CONFIRMAR: menos horas de bar, cardápio mais enxuto ou outro número de convidados]. Prefiro montar algo que caiba do que tu ficar sem open bar bom no evento.
 [PREENCHER se existir: "E dá pra parcelar em ___."]
 
 Quer que eu te mande uma versão ajustada?
@@ -492,7 +494,7 @@ O WhatsApp Business permite até 20 etiquetas. Usar **8 de etapa** (o lead tem s
 | Verde-escuro | 7 · Fechado | Sinal confirmado (F5) | (fim) |
 | Cinza | 8 · Perdido | Q4, FA7 sem resposta, FP15 com motivo, ou recusa | Novo lead, se voltar a chamar |
 | — | Origem: comentário | Veio do D1 (comentou DEGUSTAÇÃO) | fixa |
-| — | Origem: direct | Veio do D2/D4/D5 | fixa |
+| — | Origem: direct | Veio do D2/D4 | fixa |
 | — | Origem: story | Veio do D3 | fixa |
 
 **Planilha do funil (fica com o Henrique, não em pasta pública, LGPD).** Colunas mínimas para o Analista medir post → contrato:
@@ -513,7 +515,7 @@ Legenda de "Quem": **Auto** = pode ser automatizado se o Henrique aprovar; **Man
 | D3 | Direct | Imediato | Resposta ou reação a story | W1 | Auto |
 | D4 | Direct | Imediato | Mensagem no direct contém "preço", "valor", "quanto custa", "orçamento" | W1 | Auto (após preencher) |
 | D5 | Direct | Na 2ª resposta no direct sem ir ao WhatsApp | Lead responde no direct e não clicou no link | Q1/AG no direct | Manual |
-| D6 | Direct | 23h após D1 (dentro da janela de 24h) | D1 sem resposta | Encerrar | Auto |
+| D6 | Direct | Até 23h após a **última mensagem da pessoa** no direct | Lead respondeu no direct e parou (nunca enviar se só comentou) | Encerrar | Auto |
 | W1 | Primeiro contato | Imediato | Mensagem no WhatsApp contém "Vim pelo Instagram" | Q1 / FA1 | Auto |
 | Q1 | Qualificação | Após resposta | Lead respondeu W1 | AG1 | Manual (ler resposta) |
 | Q2 | Qualificação | Após resposta | Faltou data, cidade ou convidados | Q1 / AG1 | Manual |
@@ -521,8 +523,8 @@ Legenda de "Quem": **Auto** = pode ser automatizado se o Henrique aprovar; **Man
 | Q4 | Qualificação | Após resposta | Evento fora do perfil | Perdido | Manual |
 | AG1 | Agendamento | Logo após qualificar | Etiqueta Qualificado | AG2 / FA1 | Manual (horários) |
 | AG2 | Agendamento | Imediato | Lead escolheu horário | AG3, AG4 | Manual |
-| AG3 | Lembrete | Véspera, 10h–18h | data_degustacao − 1 dia | AG4 / AG5 | Auto |
-| AG4 | Lembrete | No dia, 2–3h antes (mín. 8h) | data_degustacao, hora − 2h | F1 / AG6 | Auto |
+| AG3 | Lembrete | Véspera, 10h–18h | data_degustacao − 1 dia | AG4 / AG5 | Auto (template utilidade) |
+| AG4 | Lembrete | No dia, 2–3h antes (mín. 8h) | data_degustacao, hora − 2h | F1 / AG6 | Auto (template utilidade) |
 | AG5 | Agendamento | Imediato | Lead pediu para remarcar | AG1 | Manual |
 | AG6 | No-show | 1h após o horário | Lead não compareceu | AG1 / FA3 | Manual |
 | FA1 | Follow-up pré-degustação | 1 dia sem resposta | Última msg da WH sem resposta (Novo lead/Qualificado) | FA3 | Auto (template) |
@@ -546,8 +548,9 @@ Legenda de "Quem": **Auto** = pode ser automatizado se o Henrique aprovar; **Man
 
 **Regras para o Dev:**
 1. Toda sequência de follow-up **para** na hora em que o lead responde.
-2. Não enviar mensagens entre 20h e 9h nem aos domingos (follow-ups e lembretes).
+2. Follow-ups (FA/FP): só de segunda a sábado, entre 9h e 19h. Lembretes AG3/AG4 seguem a data da degustação (podem cair no domingo se a degustação for no domingo), nunca antes das 8h nem depois das 20h.
 3. Nenhuma mensagem com [PREENCHER] ou [CONFIRMAR] vai ao ar.
 4. Dados de pagamento (Pix, valores) nunca entram em automação sem conferência do Henrique.
 5. Respeitar pedido de "não quero mais receber": tirar da sequência na hora e marcar Perdido.
 6. Nada de mensagem em massa para quem nunca falou com a WH no WhatsApp.
+7. Template proativo (fora da janela de 24h) só para quem deu opt-in no W1.
