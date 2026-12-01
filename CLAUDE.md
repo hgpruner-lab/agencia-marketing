@@ -78,3 +78,12 @@ Fale sempre em português do Brasil, de forma direta, como um CEO falando com o 
 - **Google Drive** (`mcp__Google_Drive__*`): arquivos do Henrique.
 - **Scriptivox** (`mcp__Scriptivox__*`): transcrever vídeos (ex.: VSL de concorrente).
 - **WebSearch / web-fetch**: pesquisa na internet.
+
+## Escritório ao vivo (dashboard)
+
+O Henrique acompanha o time em https://claude.ai/artifact/DHB9ES6hgLxgytEXf15Nif (código em `escritorio/escritorio.html`).
+**Sempre que acionar ou liberar um funcionário, atualize o escritório** com a ferramenta `ArtifactData` (url acima), num `batch` só:
+- Ao acionar: `equipe/<id-do-agente>` com `status: "trabalhando"`, `tarefa` (frase curta do que ele está fazendo), `projeto`, `desde` e `atualizado` (ISO UTC); e um doc novo em `atividade` (`quando`, `quem`, `tipo: "inicio"`, `texto` começando com verbo, ex.: "começou a pesquisar virais de open bar").
+- Ao terminar: `status: "livre"`, `ultima` (o que entregou), `atualizado`; e `atividade` com `tipo: "fim"`.
+- Quando algo depende do Henrique (aprovação, material): `status: "aguardando"` e a `tarefa` dizendo o que falta.
+- O `<id-do-agente>` é o nome do agente (`espiao`, `copywriter`, `designer`…); o CEO é `ceo`. Leia o doc antes (ou use o `version` da última escrita) para passar `if_version`.

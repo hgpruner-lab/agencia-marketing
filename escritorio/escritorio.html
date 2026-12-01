@@ -1,0 +1,209 @@
+<title>Escritório da Agência</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Planta baixa de um escritório à noite: salas por área, cada funcionário numa mesa;
+   monitor acende e bolinha verde pulsa quando está trabalhando. Visual único (escuro), por escolha. */
+:root{
+  --floor:#15161d; --floor-line:#1d1f29; --room:#1b1d26; --room-edge:#2a2d3b;
+  --ink:#ecebf2; --muted:#9a9cb0; --faint:#5f6276;
+  --lamp:#f2b84b; --work:#3ddc84; --work-glow:rgba(61,220,132,.35); --wait:#f2b84b; --off:#4a4d5e;
+  --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
+  --body:"Inter",ui-sans-serif,system-ui,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  color-scheme:dark;
+}
+body{margin:0;background:var(--floor);color:var(--ink);font-family:var(--body);font-size:14px;line-height:1.45;
+  background-image:linear-gradient(var(--floor-line) 1px,transparent 1px),linear-gradient(90deg,var(--floor-line) 1px,transparent 1px);
+  background-size:32px 32px}
+.wrap{max-width:1240px;margin:0 auto;padding-block:28px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:22px}
+header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(1.7rem,4vw,2.4rem);margin:0;letter-spacing:-.01em;text-wrap:balance}
+.sub{color:var(--muted);margin:4px 0 0}
+.counts{display:flex;gap:8px;flex-wrap:wrap}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border-radius:999px;background:var(--room);border:1px solid var(--room-edge);font-weight:600;font-variant-numeric:tabular-nums}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--off);flex:none}
+.dot.trabalhando{background:var(--work);box-shadow:0 0 0 0 var(--work-glow);animation:pulse 1.6s infinite}
+.dot.aguardando{background:var(--wait)}
+@keyframes pulse{0%{box-shadow:0 0 0 0 var(--work-glow)}70%{box-shadow:0 0 0 9px rgba(61,220,132,0)}100%{box-shadow:0 0 0 0 rgba(61,220,132,0)}}
+.note{font-size:.85rem;color:var(--muted);font-family:var(--mono)}
+.note[data-tone="warn"]{color:var(--wait)}
+
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:22px;align-items:start}
+@media (max-width:980px){.layout{grid-template-columns:1fr}}
+.floor{display:flex;flex-direction:column;gap:18px;min-width:0}
+
+/* CEO: sala de vidro */
+.ceo{position:relative;border:1px solid var(--room-edge);border-radius:6px;background:linear-gradient(135deg,rgba(242,184,75,.08),transparent 60%),var(--room);padding:18px;display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center}
+.ceo::before{content:"SALA DO CEO";position:absolute;top:-9px;left:14px;background:var(--floor);padding:0 8px;font:500 .7rem var(--mono);letter-spacing:.14em;color:var(--lamp)}
+
+.room{position:relative;border:1px solid var(--room-edge);border-radius:6px;background:var(--room);padding:22px 14px 14px}
+.room>h2{position:absolute;top:-9px;left:14px;margin:0;background:var(--floor);padding:0 8px;font:500 .7rem var(--mono);letter-spacing:.14em;color:var(--muted);text-transform:uppercase}
+.desks{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+
+.desk{position:relative;border-radius:5px;padding:12px;background:#20222d;border:1px solid transparent;display:flex;flex-direction:column;gap:8px;min-width:0;transition:border-color .3s,background .3s}
+.desk.trabalhando{border-color:rgba(61,220,132,.45);background:linear-gradient(180deg,rgba(61,220,132,.07),transparent 70%),#20222d}
+.desk.aguardando{border-color:rgba(242,184,75,.4)}
+.scene{height:74px;display:flex;align-items:flex-end;justify-content:center}
+.scene svg{width:150px;height:74px;overflow:visible}
+.who{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.name{font-family:var(--display);font-weight:700;font-size:1.05rem}
+.role{color:var(--muted);font-size:.8rem}
+.status{display:inline-flex;align-items:center;gap:6px;font-size:.75rem;font-weight:600;color:var(--muted);white-space:nowrap}
+.desk.trabalhando .status{color:var(--work)}
+.desk.aguardando .status{color:var(--wait)}
+.task{font-size:.85rem;color:var(--ink);overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;min-height:1.2em}
+.desk.livre .task{color:var(--faint)}
+.meta{display:flex;justify-content:space-between;gap:8px;font:400 .72rem var(--mono);color:var(--faint)}
+
+/* monitor do SVG */
+.screen{fill:#2b2e3c;transition:fill .3s}
+.desk.trabalhando .screen,.ceo.trabalhando .screen{fill:var(--work)}
+.desk.aguardando .screen{fill:var(--wait)}
+.glow{opacity:0;transition:opacity .3s}
+.desk.trabalhando .glow,.ceo.trabalhando .glow{opacity:.35}
+.hands{transform-origin:center}
+.desk.trabalhando .hands,.ceo.trabalhando .hands{animation:type .5s steps(2) infinite}
+@keyframes type{50%{transform:translateY(-1.5px)}}
+@media (prefers-reduced-motion:reduce){.dot.trabalhando,.desk.trabalhando .hands,.ceo.trabalhando .hands{animation:none}}
+
+/* mural de atividade */
+aside{position:sticky;top:calc(env(safe-area-inset-top,0px) + 16px);border:1px solid var(--room-edge);border-radius:6px;background:var(--room);padding:16px;display:flex;flex-direction:column;gap:12px;min-width:0}
+@media (max-width:980px){aside{position:static}}
+aside h2{margin:0;font-family:var(--display);font-size:1.1rem}
+.feed{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px;max-height:70vh;overflow:auto}
+.feed li{border-left:2px solid var(--room-edge);padding-left:10px;display:flex;flex-direction:column;gap:2px;min-width:0}
+.feed li.inicio{border-left-color:var(--work)}
+.feed li.fim{border-left-color:var(--lamp)}
+.feed .t{font:400 .72rem var(--mono);color:var(--faint)}
+.feed .x{overflow-wrap:anywhere}
+.feed .x b{font-weight:600}
+.empty{color:var(--muted);font-size:.9rem}
+</style>
+
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Escritório da Agência</h1>
+      <p class="sub">Quem está trabalhando agora, em quê e para qual projeto.</p>
+    </div>
+    <div class="counts" aria-live="polite">
+      <span class="pill"><span class="dot trabalhando"></span><span id="c-trab">0</span> trabalhando</span>
+      <span class="pill"><span class="dot aguardando"></span><span id="c-agu">0</span> aguardando você</span>
+      <span class="pill"><span class="dot"></span><span id="c-liv">0</span> livres</span>
+    </div>
+  </header>
+  <p class="note" id="note">Conectando ao escritório…</p>
+
+  <div class="layout">
+    <div class="floor" id="floor"></div>
+    <aside>
+      <h2>Mural de atividade</h2>
+      <ul class="feed" id="feed"><li class="empty">Assim que alguém começar ou terminar uma tarefa, aparece aqui.</li></ul>
+    </aside>
+  </div>
+</div>
+
+<script>
+const EQUIPE = [
+  {id:"ceo", nome:"CEO", area:"Coordena o time e fala com o Henrique", cor:"#f2b84b", sala:"ceo"},
+  {id:"espiao", nome:"Espião", area:"Virais e concorrentes", cor:"#8b7cf6", sala:"Pesquisa e estratégia"},
+  {id:"analista", nome:"Analista", area:"Números e resultados", cor:"#5ab0f2", sala:"Pesquisa e estratégia"},
+  {id:"master-skill", nome:"Master de skill", area:"Treina o time", cor:"#c08cf0", sala:"Pesquisa e estratégia"},
+  {id:"copywriter", nome:"Copywriter", area:"Ofertas, roteiros e legendas", cor:"#f27b6b", sala:"Criação"},
+  {id:"designer", nome:"Designer", area:"Carrosséis, stories e identidade", cor:"#f29bc4", sala:"Criação"},
+  {id:"editor-video", nome:"Editor de vídeo", area:"Reels e páginas de venda", cor:"#f2a35a", sala:"Criação"},
+  {id:"diretor-captacao", nome:"Diretor de captação", area:"O que gravar nos eventos", cor:"#e8d25a", sala:"Criação"},
+  {id:"social-media", nome:"Social media", area:"Calendário e postagens", cor:"#4fd1c5", sala:"Distribuição e vendas"},
+  {id:"gestor-trafego", nome:"Gestor de tráfego", area:"Campanhas e orçamento", cor:"#6bd17a", sala:"Distribuição e vendas"},
+  {id:"comercial", nome:"Comercial", area:"Direct, follow-up e fechamento", cor:"#9be15d", sala:"Distribuição e vendas"},
+  {id:"parcerias", nome:"Parcerias", area:"Cerimonialistas e espaços", cor:"#5ad1a0", sala:"Distribuição e vendas"},
+  {id:"revisora", nome:"Revisora", area:"Confere tudo antes de entregar", cor:"#d6d6e2", sala:"Qualidade e operações"},
+  {id:"dev", nome:"Dev", area:"Automações e integrações", cor:"#7f8cf2", sala:"Qualidade e operações"},
+];
+const STATUS_TXT = {trabalhando:"Trabalhando", aguardando:"Aguardando você", livre:"Livre"};
+let estado = {}; // id -> doc data
+let atividade = [];
+
+function avatar(cor){
+  return `<svg viewBox="0 0 150 74" aria-hidden="true">
+    <ellipse class="glow" cx="75" cy="30" rx="44" ry="26" fill="var(--work)"/>
+    <rect x="49" y="10" width="52" height="32" rx="3" fill="#0f1016"/>
+    <rect class="screen" x="52" y="13" width="46" height="26" rx="1.5"/>
+    <rect x="72" y="42" width="6" height="7" fill="#0f1016"/>
+    <circle cx="75" cy="44" r="9" fill="${cor}" opacity=".95"/>
+    <path d="M57 74c0-11 8-19 18-19s18 8 18 19z" fill="${cor}"/>
+    <g class="hands"><rect x="58" y="60" width="9" height="5" rx="2.5" fill="${cor}"/><rect x="83" y="60" width="9" height="5" rx="2.5" fill="${cor}"/></g>
+    <rect x="10" y="64" width="130" height="10" rx="2" fill="#2f3242"/>
+  </svg>`;
+}
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function ha(iso){
+  if(!iso) return "";
+  const d = new Date(iso); if(isNaN(d)) return "";
+  const m = Math.round((Date.now()-d.getTime())/60000);
+  if(m < 1) return "agora";
+  if(m < 60) return `há ${m} min`;
+  const h = Math.floor(m/60);
+  if(h < 24) return `há ${h} h`;
+  return d.toLocaleDateString("pt-BR",{day:"2-digit",month:"2-digit"});
+}
+function hora(iso){ const d=new Date(iso); return isNaN(d)?"":d.toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}); }
+
+function cardHTML(p){
+  const s = estado[p.id] || {};
+  const st = STATUS_TXT[s.status] ? s.status : "livre";
+  const tarefa = st === "livre" ? (s.ultima ? `Última: ${s.ultima}` : "Sem tarefa agora") : (s.tarefa || "");
+  return { st, html: `
+    <div class="scene">${avatar(p.cor)}</div>
+    <div class="who"><div style="min-width:0"><div class="name">${esc(p.nome)}</div><div class="role">${esc(p.area)}</div></div>
+      <span class="status"><span class="dot ${st}"></span>${STATUS_TXT[st]}</span></div>
+    <div class="task">${esc(tarefa)}</div>
+    <div class="meta"><span>${esc(s.projeto || "")}</span><span>${esc(st==="livre" ? ha(s.atualizado) : ha(s.desde))}</span></div>` };
+}
+
+function render(){
+  const floor = document.getElementById("floor");
+  const salas = [...new Set(EQUIPE.filter(p=>p.sala!=="ceo").map(p=>p.sala))];
+  let html = "";
+  const ceo = EQUIPE[0]; const c = cardHTML(ceo);
+  html += `<section class="ceo ${c.st}" aria-label="Sala do CEO"><div class="scene">${avatar(ceo.cor)}</div><div class="desk ${c.st}" style="background:transparent;border:0;padding:0">${c.html.replace(/<div class="scene">[\s\S]*?<\/svg>\s*<\/div>/,"")}</div></section>`;
+  for(const sala of salas){
+    html += `<section class="room"><h2>${esc(sala)}</h2><div class="desks">`;
+    for(const p of EQUIPE.filter(x=>x.sala===sala)){ const k = cardHTML(p); html += `<article class="desk ${k.st}">${k.html}</article>`; }
+    html += `</div></section>`;
+  }
+  floor.innerHTML = html;
+  let t=0,a=0,l=0;
+  for(const p of EQUIPE){ const st=(estado[p.id]||{}).status; if(st==="trabalhando")t++; else if(st==="aguardando")a++; else l++; }
+  document.getElementById("c-trab").textContent=t; document.getElementById("c-agu").textContent=a; document.getElementById("c-liv").textContent=l;
+  const feed = document.getElementById("feed");
+  if(!atividade.length){ feed.innerHTML = `<li class="empty">Assim que alguém começar ou terminar uma tarefa, aparece aqui.</li>`; return; }
+  feed.innerHTML = atividade.map(x=>{
+    const p = EQUIPE.find(e=>e.id===x.quem); const nome = p ? p.nome : (x.quem||"");
+    return `<li class="${x.tipo==="inicio"?"inicio":x.tipo==="fim"?"fim":""}"><span class="t">${esc(hora(x.quando))}</span><span class="x"><b>${esc(nome)}</b> ${esc(x.texto)}</span></li>`;
+  }).join("");
+}
+
+function setNote(txt, tone){ const n=document.getElementById("note"); n.textContent=txt; if(tone) n.dataset.tone=tone; else delete n.dataset.tone; n.hidden=!txt; }
+
+render();
+setInterval(render, 30000); // só atualiza os "há X min", não grava nada
+
+(async () => {
+  const db = await (window.claude?.use ? window.claude.use("db") : null);
+  if(!db){ setNote("Entre no claude.ai para ver o escritório ao vivo.", "warn"); return; }
+  let timer = setTimeout(()=>setNote("O escritório ainda não respondeu. Os dados podem estar desatualizados.","warn"), 10000);
+  let ok1=false, ok2=false;
+  const pronto = () => { if(ok1&&ok2){ clearTimeout(timer); setNote(""); } };
+  db.collection("equipe").onSnapshot(snap => {
+    const novo = {}; for(const d of snap.docs){ const v=d.data(); if(v) novo[d.id]=v; }
+    estado = novo; if(!snap.metadata.fromCache){ ok1=true; pronto(); } render();
+  }, () => { clearTimeout(timer); setNote("Não consegui ler o status do time agora.","warn"); });
+  db.collection("atividade").orderBy("quando","desc").limit(25).onSnapshot(snap => {
+    atividade = snap.docs.map(d=>d.data()).filter(Boolean);
+    if(!snap.metadata.fromCache){ ok2=true; pronto(); } render();
+  }, () => { clearTimeout(timer); setNote("Não consegui ler o mural agora.","warn"); });
+})();
+</script>
