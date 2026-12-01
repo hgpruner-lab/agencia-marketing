@@ -1,209 +1,314 @@
 <title>Escritório da Agência</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Inter:wght@400;500;600&display=swap">
 <style>
-/* Planta baixa de um escritório à noite: salas por área, cada funcionário numa mesa;
-   monitor acende e bolinha verde pulsa quando está trabalhando. Visual único (escuro), por escolha. */
+/* Escritório em pixel art visto de cima (estilo jogo). Canvas no topo, painel do funcionário
+   selecionado e mural ao lado; lista do time embaixo para celular. Visual único escuro, por escolha. */
 :root{
-  --floor:#15161d; --floor-line:#1d1f29; --room:#1b1d26; --room-edge:#2a2d3b;
-  --ink:#ecebf2; --muted:#9a9cb0; --faint:#5f6276;
-  --lamp:#f2b84b; --work:#3ddc84; --work-glow:rgba(61,220,132,.35); --wait:#f2b84b; --off:#4a4d5e;
-  --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
-  --body:"Inter",ui-sans-serif,system-ui,sans-serif;
-  --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  --bg:#0f1017; --panel:#191a24; --edge:#2b2d3d; --ink:#eeedf5; --muted:#9a9cb2; --faint:#62657a;
+  --work:#3ddc84; --wait:#f2b84b; --off:#5a5d70;
+  --pixel:"Silkscreen",ui-monospace,monospace; --body:"Inter",ui-sans-serif,system-ui,sans-serif;
   color-scheme:dark;
 }
-body{margin:0;background:var(--floor);color:var(--ink);font-family:var(--body);font-size:14px;line-height:1.45;
-  background-image:linear-gradient(var(--floor-line) 1px,transparent 1px),linear-gradient(90deg,var(--floor-line) 1px,transparent 1px);
-  background-size:32px 32px}
-.wrap{max-width:1240px;margin:0 auto;padding-block:28px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:22px}
-header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px}
-h1{font-family:var(--display);font-weight:800;font-size:clamp(1.7rem,4vw,2.4rem);margin:0;letter-spacing:-.01em;text-wrap:balance}
-.sub{color:var(--muted);margin:4px 0 0}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:14px;line-height:1.45}
+.wrap{max-width:1320px;margin:0 auto;padding-block:20px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:16px}
+header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+h1{font-family:var(--pixel);font-weight:700;font-size:clamp(1.3rem,3.2vw,1.9rem);margin:0;letter-spacing:.02em}
 .counts{display:flex;gap:8px;flex-wrap:wrap}
-.pill{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border-radius:999px;background:var(--room);border:1px solid var(--room-edge);font-weight:600;font-variant-numeric:tabular-nums}
-.dot{width:9px;height:9px;border-radius:50%;background:var(--off);flex:none}
-.dot.trabalhando{background:var(--work);box-shadow:0 0 0 0 var(--work-glow);animation:pulse 1.6s infinite}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 11px;background:var(--panel);border:2px solid var(--edge);font:700 .8rem var(--pixel);font-variant-numeric:tabular-nums}
+.dot{width:9px;height:9px;background:var(--off);flex:none}
+.dot.trabalhando{background:var(--work);animation:blink 1.2s steps(2) infinite}
 .dot.aguardando{background:var(--wait)}
-@keyframes pulse{0%{box-shadow:0 0 0 0 var(--work-glow)}70%{box-shadow:0 0 0 9px rgba(61,220,132,0)}100%{box-shadow:0 0 0 0 rgba(61,220,132,0)}}
-.note{font-size:.85rem;color:var(--muted);font-family:var(--mono)}
-.note[data-tone="warn"]{color:var(--wait)}
-
-.layout{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:22px;align-items:start}
-@media (max-width:980px){.layout{grid-template-columns:1fr}}
-.floor{display:flex;flex-direction:column;gap:18px;min-width:0}
-
-/* CEO: sala de vidro */
-.ceo{position:relative;border:1px solid var(--room-edge);border-radius:6px;background:linear-gradient(135deg,rgba(242,184,75,.08),transparent 60%),var(--room);padding:18px;display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center}
-.ceo::before{content:"SALA DO CEO";position:absolute;top:-9px;left:14px;background:var(--floor);padding:0 8px;font:500 .7rem var(--mono);letter-spacing:.14em;color:var(--lamp)}
-
-.room{position:relative;border:1px solid var(--room-edge);border-radius:6px;background:var(--room);padding:22px 14px 14px}
-.room>h2{position:absolute;top:-9px;left:14px;margin:0;background:var(--floor);padding:0 8px;font:500 .7rem var(--mono);letter-spacing:.14em;color:var(--muted);text-transform:uppercase}
-.desks{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
-
-.desk{position:relative;border-radius:5px;padding:12px;background:#20222d;border:1px solid transparent;display:flex;flex-direction:column;gap:8px;min-width:0;transition:border-color .3s,background .3s}
-.desk.trabalhando{border-color:rgba(61,220,132,.45);background:linear-gradient(180deg,rgba(61,220,132,.07),transparent 70%),#20222d}
-.desk.aguardando{border-color:rgba(242,184,75,.4)}
-.scene{height:74px;display:flex;align-items:flex-end;justify-content:center}
-.scene svg{width:150px;height:74px;overflow:visible}
-.who{display:flex;align-items:center;justify-content:space-between;gap:8px}
-.name{font-family:var(--display);font-weight:700;font-size:1.05rem}
-.role{color:var(--muted);font-size:.8rem}
-.status{display:inline-flex;align-items:center;gap:6px;font-size:.75rem;font-weight:600;color:var(--muted);white-space:nowrap}
-.desk.trabalhando .status{color:var(--work)}
-.desk.aguardando .status{color:var(--wait)}
-.task{font-size:.85rem;color:var(--ink);overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;min-height:1.2em}
-.desk.livre .task{color:var(--faint)}
-.meta{display:flex;justify-content:space-between;gap:8px;font:400 .72rem var(--mono);color:var(--faint)}
-
-/* monitor do SVG */
-.screen{fill:#2b2e3c;transition:fill .3s}
-.desk.trabalhando .screen,.ceo.trabalhando .screen{fill:var(--work)}
-.desk.aguardando .screen{fill:var(--wait)}
-.glow{opacity:0;transition:opacity .3s}
-.desk.trabalhando .glow,.ceo.trabalhando .glow{opacity:.35}
-.hands{transform-origin:center}
-.desk.trabalhando .hands,.ceo.trabalhando .hands{animation:type .5s steps(2) infinite}
-@keyframes type{50%{transform:translateY(-1.5px)}}
-@media (prefers-reduced-motion:reduce){.dot.trabalhando,.desk.trabalhando .hands,.ceo.trabalhando .hands{animation:none}}
-
-/* mural de atividade */
-aside{position:sticky;top:calc(env(safe-area-inset-top,0px) + 16px);border:1px solid var(--room-edge);border-radius:6px;background:var(--room);padding:16px;display:flex;flex-direction:column;gap:12px;min-width:0}
-@media (max-width:980px){aside{position:static}}
-aside h2{margin:0;font-family:var(--display);font-size:1.1rem}
-.feed{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px;max-height:70vh;overflow:auto}
-.feed li{border-left:2px solid var(--room-edge);padding-left:10px;display:flex;flex-direction:column;gap:2px;min-width:0}
-.feed li.inicio{border-left-color:var(--work)}
-.feed li.fim{border-left-color:var(--lamp)}
-.feed .t{font:400 .72rem var(--mono);color:var(--faint)}
-.feed .x{overflow-wrap:anywhere}
-.feed .x b{font-weight:600}
-.empty{color:var(--muted);font-size:.9rem}
+@keyframes blink{50%{opacity:.35}}
+.note{font-size:.82rem;color:var(--wait);margin:0}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}
+@media (max-width:1000px){.layout{grid-template-columns:1fr}}
+.game{border:3px solid var(--edge);background:#000;min-width:0;position:relative}
+canvas{display:block;width:100%;height:auto;image-rendering:pixelated;image-rendering:crisp-edges;cursor:pointer}
+.hint{position:absolute;right:8px;bottom:6px;font:400 .7rem var(--pixel);color:#cfd0dc;background:rgba(0,0,0,.55);padding:2px 6px;pointer-events:none}
+.side{display:flex;flex-direction:column;gap:16px;min-width:0}
+.card{background:var(--panel);border:2px solid var(--edge);padding:14px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.card h2{margin:0;font:700 .95rem var(--pixel)}
+.sel-name{font:700 1.1rem var(--pixel)}
+.sel-role{color:var(--muted);font-size:.85rem}
+.sel-status{display:inline-flex;align-items:center;gap:7px;font-weight:600;font-size:.85rem}
+.sel-task{overflow-wrap:anywhere}
+.sel-meta{color:var(--faint);font-size:.8rem}
+.feed{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px;max-height:46vh;overflow:auto}
+.feed li{border-left:3px solid var(--edge);padding-left:9px;display:flex;flex-direction:column;min-width:0}
+.feed li.inicio{border-left-color:var(--work)} .feed li.fim{border-left-color:var(--wait)}
+.feed .t{font-size:.72rem;color:var(--faint)} .feed .x{overflow-wrap:anywhere}
+.roster{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px}
+.row{display:flex;gap:10px;align-items:flex-start;background:var(--panel);border:2px solid var(--edge);padding:9px 11px;min-width:0;cursor:pointer;text-align:left;color:inherit;font:inherit}
+.row:focus-visible{outline:2px solid var(--work);outline-offset:2px}
+.row .dot{margin-top:6px}
+.row b{font-family:var(--pixel);font-weight:700;font-size:.85rem}
+.row span.t{display:block;color:var(--muted);font-size:.8rem;overflow-wrap:anywhere}
+@media (prefers-reduced-motion:reduce){.dot.trabalhando{animation:none}}
 </style>
 
 <div class="wrap">
   <header>
-    <div>
-      <h1>Escritório da Agência</h1>
-      <p class="sub">Quem está trabalhando agora, em quê e para qual projeto.</p>
-    </div>
+    <h1>Escritório da Agência</h1>
     <div class="counts" aria-live="polite">
       <span class="pill"><span class="dot trabalhando"></span><span id="c-trab">0</span> trabalhando</span>
-      <span class="pill"><span class="dot aguardando"></span><span id="c-agu">0</span> aguardando você</span>
+      <span class="pill"><span class="dot aguardando"></span><span id="c-agu">0</span> esperando você</span>
       <span class="pill"><span class="dot"></span><span id="c-liv">0</span> livres</span>
     </div>
   </header>
-  <p class="note" id="note">Conectando ao escritório…</p>
-
+  <p class="note" id="note" hidden></p>
   <div class="layout">
-    <div class="floor" id="floor"></div>
-    <aside>
-      <h2>Mural de atividade</h2>
-      <ul class="feed" id="feed"><li class="empty">Assim que alguém começar ou terminar uma tarefa, aparece aqui.</li></ul>
-    </aside>
+    <div class="game"><canvas id="cv" width="704" height="448" aria-label="Escritório em pixel art com os funcionários da agência"></canvas><span class="hint">Toque num funcionário</span></div>
+    <div class="side">
+      <div class="card" id="sel" aria-live="polite">
+        <h2>Funcionário</h2>
+        <div class="sel-name" id="s-name">Toque em alguém</div>
+        <div class="sel-role" id="s-role">No escritório ou na lista abaixo.</div>
+        <div class="sel-status" id="s-status"></div>
+        <div class="sel-task" id="s-task"></div>
+        <div class="sel-meta" id="s-meta"></div>
+      </div>
+      <div class="card"><h2>Mural</h2><ul class="feed" id="feed"><li class="t">As tarefas que começam e terminam aparecem aqui.</li></ul></div>
+    </div>
   </div>
+  <div class="roster" id="roster"></div>
 </div>
 
 <script>
+// ---------- time ----------
 const EQUIPE = [
-  {id:"ceo", nome:"CEO", area:"Coordena o time e fala com o Henrique", cor:"#f2b84b", sala:"ceo"},
-  {id:"espiao", nome:"Espião", area:"Virais e concorrentes", cor:"#8b7cf6", sala:"Pesquisa e estratégia"},
-  {id:"analista", nome:"Analista", area:"Números e resultados", cor:"#5ab0f2", sala:"Pesquisa e estratégia"},
-  {id:"master-skill", nome:"Master de skill", area:"Treina o time", cor:"#c08cf0", sala:"Pesquisa e estratégia"},
-  {id:"copywriter", nome:"Copywriter", area:"Ofertas, roteiros e legendas", cor:"#f27b6b", sala:"Criação"},
-  {id:"designer", nome:"Designer", area:"Carrosséis, stories e identidade", cor:"#f29bc4", sala:"Criação"},
-  {id:"editor-video", nome:"Editor de vídeo", area:"Reels e páginas de venda", cor:"#f2a35a", sala:"Criação"},
-  {id:"diretor-captacao", nome:"Diretor de captação", area:"O que gravar nos eventos", cor:"#e8d25a", sala:"Criação"},
-  {id:"social-media", nome:"Social media", area:"Calendário e postagens", cor:"#4fd1c5", sala:"Distribuição e vendas"},
-  {id:"gestor-trafego", nome:"Gestor de tráfego", area:"Campanhas e orçamento", cor:"#6bd17a", sala:"Distribuição e vendas"},
-  {id:"comercial", nome:"Comercial", area:"Direct, follow-up e fechamento", cor:"#9be15d", sala:"Distribuição e vendas"},
-  {id:"parcerias", nome:"Parcerias", area:"Cerimonialistas e espaços", cor:"#5ad1a0", sala:"Distribuição e vendas"},
-  {id:"revisora", nome:"Revisora", area:"Confere tudo antes de entregar", cor:"#d6d6e2", sala:"Qualidade e operações"},
-  {id:"dev", nome:"Dev", area:"Automações e integrações", cor:"#7f8cf2", sala:"Qualidade e operações"},
+  {id:"ceo",nome:"CEO",area:"Coordena o time e fala com o Henrique",cor:"#e8b04b",cabelo:"#2b1d14",pele:"#e9b48a",seat:[4,3]},
+  {id:"espiao",nome:"Espião",area:"Virais e concorrentes",cor:"#7c6cf0",cabelo:"#111",pele:"#c98e62",seat:[14,3]},
+  {id:"analista",nome:"Analista",area:"Números e resultados",cor:"#4fa6ee",cabelo:"#5a3a22",pele:"#f0c39b",seat:[19,3]},
+  {id:"master-skill",nome:"Master de skill",area:"Treina o time",cor:"#b77fea",cabelo:"#c9c9d1",pele:"#d9a27a",seat:[24,3]},
+  {id:"revisora",nome:"Revisora",area:"Confere tudo antes de entregar",cor:"#e6e6ef",cabelo:"#7a2e1f",pele:"#f3c9a6",seat:[31,3]},
+  {id:"dev",nome:"Dev",area:"Automações e integrações",cor:"#6676ea",cabelo:"#1d1d1d",pele:"#8d5a3b",seat:[37,3]},
+  {id:"copywriter",nome:"Copywriter",area:"Ofertas, roteiros e legendas",cor:"#ef6f5e",cabelo:"#e2b04a",pele:"#f0c39b",seat:[4,16]},
+  {id:"designer",nome:"Designer",area:"Carrosséis, stories e identidade",cor:"#ef8fbd",cabelo:"#2a2a6a",pele:"#e9b48a",seat:[12,16]},
+  {id:"editor-video",nome:"Editor de vídeo",area:"Reels e páginas de venda",cor:"#ef9d4f",cabelo:"#111",pele:"#b07650",seat:[4,22]},
+  {id:"diretor-captacao",nome:"Diretor de captação",area:"O que gravar nos eventos",cor:"#e0cb4e",cabelo:"#4b2e1a",pele:"#f0c39b",seat:[12,22]},
+  {id:"social-media",nome:"Social media",area:"Calendário e postagens",cor:"#45c9bd",cabelo:"#8a3b20",pele:"#f3c9a6",seat:[26,16]},
+  {id:"gestor-trafego",nome:"Gestor de tráfego",area:"Campanhas e orçamento",cor:"#5fcc6f",cabelo:"#222",pele:"#d9a27a",seat:[34,16]},
+  {id:"comercial",nome:"Comercial",area:"Direct, follow-up e fechamento",cor:"#93db55",cabelo:"#3a2416",pele:"#8d5a3b",seat:[26,22]},
+  {id:"parcerias",nome:"Parcerias",area:"Cerimonialistas e espaços",cor:"#4fcf98",cabelo:"#d8b15a",pele:"#f0c39b",seat:[34,22]},
 ];
-const STATUS_TXT = {trabalhando:"Trabalhando", aguardando:"Aguardando você", livre:"Livre"};
-let estado = {}; // id -> doc data
-let atividade = [];
+const STATUS_TXT={trabalhando:"Trabalhando",aguardando:"Esperando você",livre:"Livre"};
+let estado={}, atividade=[];
 
-function avatar(cor){
-  return `<svg viewBox="0 0 150 74" aria-hidden="true">
-    <ellipse class="glow" cx="75" cy="30" rx="44" ry="26" fill="var(--work)"/>
-    <rect x="49" y="10" width="52" height="32" rx="3" fill="#0f1016"/>
-    <rect class="screen" x="52" y="13" width="46" height="26" rx="1.5"/>
-    <rect x="72" y="42" width="6" height="7" fill="#0f1016"/>
-    <circle cx="75" cy="44" r="9" fill="${cor}" opacity=".95"/>
-    <path d="M57 74c0-11 8-19 18-19s18 8 18 19z" fill="${cor}"/>
-    <g class="hands"><rect x="58" y="60" width="9" height="5" rx="2.5" fill="${cor}"/><rect x="83" y="60" width="9" height="5" rx="2.5" fill="${cor}"/></g>
-    <rect x="10" y="64" width="130" height="10" rx="2" fill="#2f3242"/>
-  </svg>`;
-}
-const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-function ha(iso){
-  if(!iso) return "";
-  const d = new Date(iso); if(isNaN(d)) return "";
-  const m = Math.round((Date.now()-d.getTime())/60000);
-  if(m < 1) return "agora";
-  if(m < 60) return `há ${m} min`;
-  const h = Math.floor(m/60);
-  if(h < 24) return `há ${h} h`;
-  return d.toLocaleDateString("pt-BR",{day:"2-digit",month:"2-digit"});
-}
-function hora(iso){ const d=new Date(iso); return isNaN(d)?"":d.toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}); }
+// ---------- mapa (44 x 28 tiles de 16px) ----------
+const T=16, W=44, H=28;
+const cv=document.getElementById("cv"), ctx=cv.getContext("2d");
+const grid=[...Array(H)].map(()=>Array(W).fill(0)); // 0 chão, 1 parede, 2 móvel
+const floorType=[...Array(H)].map(()=>Array(W).fill("hall"));
+function rect(x0,y0,x1,y1,fn){for(let y=y0;y<=y1;y++)for(let x=x0;x<=x1;x++)fn(x,y)}
+// paredes externas e internas
+rect(0,0,W-1,H-1,(x,y)=>{if(x===0||y===0||x===W-1||y===H-1)grid[y][x]=1});
+rect(0,8,W-1,8,(x,y)=>grid[y][x]=1); rect(0,12,W-1,12,(x,y)=>grid[y][x]=1);
+rect(11,0,11,8,(x,y)=>grid[y][x]=1); rect(27,0,27,8,(x,y)=>grid[y][x]=1); rect(21,12,21,H-1,(x,y)=>grid[y][x]=1);
+for(const [x,y] of [[5,8],[6,8],[19,8],[20,8],[34,8],[35,8],[9,12],[10,12],[31,12],[32,12]]) grid[y][x]=0; // portas
+const ROOMS=[
+  {nome:"Sala do CEO",x0:1,y0:1,x1:10,y1:7,piso:"ceo"},
+  {nome:"Pesquisa e estratégia",x0:12,y0:1,x1:26,y1:7,piso:"wood"},
+  {nome:"Qualidade e operações",x0:28,y0:1,x1:42,y1:7,piso:"tile"},
+  {nome:"Criação",x0:1,y0:13,x1:20,y1:26,piso:"wood2"},
+  {nome:"Distribuição e vendas",x0:22,y0:13,x1:42,y1:26,piso:"wood"},
+];
+for(const r of ROOMS) rect(r.x0,r.y0,r.x1,r.y1,(x,y)=>floorType[y][x]=r.piso);
+// mesas (2 tiles abaixo do assento)
+for(const p of EQUIPE){const [sx,sy]=p.seat; grid[sy+1][sx]=2; grid[sy+1][sx+1]=2;}
+// móveis e pontos de passeio
+const FURN=[], POI=[];
+function furn(type,x,y,w=1,h=1){FURN.push({type,x,y,w,h}); rect(x,y,x+w-1,y+h-1,(a,b)=>grid[b][a]=2)}
+furn("cafe",15,9); POI.push({x:15,y:10,icone:"cafe"});
+furn("agua",25,9); POI.push({x:25,y:10,icone:"agua"});
+furn("sofa",38,9,3,1); POI.push({x:38,y:10,icone:"papo"},{x:40,y:10,icone:"papo"});
+furn("planta",1,9); furn("planta",42,11); furn("planta",20,26); furn("planta",42,26); furn("planta",10,1); furn("planta",26,7);
+furn("estante",13,1,4,1); furn("estante",20,1,3,1); POI.push({x:14,y:2,icone:"livro"});
+furn("servidor",41,1,1,2); furn("arquivo",29,1,2,1); POI.push({x:29,y:2,icone:"livro"});
+furn("quadro",3,13,6,1); POI.push({x:5,y:14,icone:"ideia"});
+furn("tripe",17,19); POI.push({x:16,y:19,icone:"ideia"});
+furn("sofa",7,6,3,1);
+furn("mesa-reuniao",28,19,4,2); POI.push({x:30,y:21,icone:"papo"},{x:28,y:18,icone:"papo"});
+furn("planta",22,13);
+const isFree=(x,y)=>x>=0&&y>=0&&x<W&&y<H&&grid[y][x]===0;
+function roomOf(x,y){return ROOMS.find(r=>x>=r.x0&&x<=r.x1&&y>=r.y0&&y<=r.y1)}
 
-function cardHTML(p){
-  const s = estado[p.id] || {};
-  const st = STATUS_TXT[s.status] ? s.status : "livre";
-  const tarefa = st === "livre" ? (s.ultima ? `Última: ${s.ultima}` : "Sem tarefa agora") : (s.tarefa || "");
-  return { st, html: `
-    <div class="scene">${avatar(p.cor)}</div>
-    <div class="who"><div style="min-width:0"><div class="name">${esc(p.nome)}</div><div class="role">${esc(p.area)}</div></div>
-      <span class="status"><span class="dot ${st}"></span>${STATUS_TXT[st]}</span></div>
-    <div class="task">${esc(tarefa)}</div>
-    <div class="meta"><span>${esc(s.projeto || "")}</span><span>${esc(st==="livre" ? ha(s.atualizado) : ha(s.desde))}</span></div>` };
+// ---------- fundo estático ----------
+const bg=document.createElement("canvas"); bg.width=W*T; bg.height=H*T; const b=bg.getContext("2d");
+const PISO={ceo:["#5b3b2a","#55372a"],wood:["#6b4a32","#64452f"],wood2:["#5e4535","#58412f"],tile:["#3a4150","#353b49"],hall:["#3b3445","#363040"]};
+for(let y=0;y<H;y++)for(let x=0;x<W;x++){
+  const pal=PISO[floorType[y][x]]; b.fillStyle=pal[(x+y)%2]; b.fillRect(x*T,y*T,T,T);
+  if(floorType[y][x].startsWith("wood")||floorType[y][x]==="ceo"){b.fillStyle="rgba(0,0,0,.12)";b.fillRect(x*T,y*T+(x%2?5:11),T,1)}
 }
-
-function render(){
-  const floor = document.getElementById("floor");
-  const salas = [...new Set(EQUIPE.filter(p=>p.sala!=="ceo").map(p=>p.sala))];
-  let html = "";
-  const ceo = EQUIPE[0]; const c = cardHTML(ceo);
-  html += `<section class="ceo ${c.st}" aria-label="Sala do CEO"><div class="scene">${avatar(ceo.cor)}</div><div class="desk ${c.st}" style="background:transparent;border:0;padding:0">${c.html.replace(/<div class="scene">[\s\S]*?<\/svg>\s*<\/div>/,"")}</div></section>`;
-  for(const sala of salas){
-    html += `<section class="room"><h2>${esc(sala)}</h2><div class="desks">`;
-    for(const p of EQUIPE.filter(x=>x.sala===sala)){ const k = cardHTML(p); html += `<article class="desk ${k.st}">${k.html}</article>`; }
-    html += `</div></section>`;
+// tapete do CEO
+b.fillStyle="#7a2f2f"; b.fillRect(2*T,5*T+4,7*T,1*T); b.fillStyle="#9a4a3a"; b.fillRect(2*T+3,5*T+7,7*T-6,T-6);
+// paredes
+for(let y=0;y<H;y++)for(let x=0;x<W;x++) if(grid[y][x]===1){
+  b.fillStyle="#22202c"; b.fillRect(x*T,y*T,T,T); b.fillStyle="#2f2c3c"; b.fillRect(x*T,y*T,T,5);
+  if(y===0&&x%6===3){b.fillStyle="#7fb4d8";b.fillRect(x*T+2,y*T+6,T*2-4,7);b.fillStyle="#a9d3ee";b.fillRect(x*T+4,y*T+7,4,3)}
+}
+function px(c,x,y,w,h){b.fillStyle=c;b.fillRect(x,y,w,h)}
+for(const f of FURN){const X=f.x*T,Y=f.y*T;
+  switch(f.type){
+    case "cafe": px("#2a2a33",X+2,Y+1,12,14); px("#c23b3b",X+4,Y+3,8,4); px("#ddd",X+6,Y+10,4,4); break;
+    case "agua": px("#cfe7f5",X+4,Y,8,7); px("#e8e8ee",X+3,Y+7,10,9); px("#4fa6ee",X+6,Y+10,4,2); break;
+    case "sofa": px("#3d5a80",X,Y+3,f.w*T,13); px("#4f6f99",X+2,Y+5,f.w*T-4,6); break;
+    case "planta": px("#8a5a3a",X+4,Y+10,8,6); px("#2f8f4e",X+2,Y+2,12,9); px("#3fb463",X+5,Y,6,6); break;
+    case "estante": px("#4a3426",X,Y,f.w*T,T); for(let i=0;i<f.w*4;i++){px(["#c94f4f","#4f8fc9","#e0b44f","#6fc97a"][i%4],X+2+i*4,Y+3,3,5);px(["#9a6fd0","#c98a4f","#4fc9b8","#d0d0d0"][i%4],X+2+i*4,Y+10,3,4)} break;
+    case "servidor": px("#15161c",X+1,Y,14,32); for(let i=0;i<6;i++){px(i%2?"#3ddc84":"#2b6",X+3,Y+3+i*5,3,2);px("#333",X+7,Y+3+i*5,6,2)} break;
+    case "arquivo": px("#6b7280",X,Y+1,32,15); px("#4b5260",X+2,Y+5,28,1); px("#4b5260",X+2,Y+10,28,1); break;
+    case "quadro": px("#e9eef2",X,Y+1,f.w*T,11); px("#3b82c4",X+8,Y+3,20,1); px("#c43b3b",X+8,Y+6,34,1); px("#2f8f4e",X+50,Y+4,22,4); break;
+    case "tripe": px("#222",X+7,Y+4,2,12); px("#111",X+3,Y+1,10,6); px("#c23b3b",X+11,Y+2,2,2); break;
+    case "mesa-reuniao": px("#4a3426",X,Y+2,f.w*T,f.h*T-6); px("#5c4231",X+2,Y+4,f.w*T-4,f.h*T-10); break;
   }
-  floor.innerHTML = html;
-  let t=0,a=0,l=0;
-  for(const p of EQUIPE){ const st=(estado[p.id]||{}).status; if(st==="trabalhando")t++; else if(st==="aguardando")a++; else l++; }
-  document.getElementById("c-trab").textContent=t; document.getElementById("c-agu").textContent=a; document.getElementById("c-liv").textContent=l;
-  const feed = document.getElementById("feed");
-  if(!atividade.length){ feed.innerHTML = `<li class="empty">Assim que alguém começar ou terminar uma tarefa, aparece aqui.</li>`; return; }
-  feed.innerHTML = atividade.map(x=>{
-    const p = EQUIPE.find(e=>e.id===x.quem); const nome = p ? p.nome : (x.quem||"");
-    return `<li class="${x.tipo==="inicio"?"inicio":x.tipo==="fim"?"fim":""}"><span class="t">${esc(hora(x.quando))}</span><span class="x"><b>${esc(nome)}</b> ${esc(x.texto)}</span></li>`;
-  }).join("");
+}
+// mesas de trabalho
+for(const p of EQUIPE){const [sx,sy]=p.seat, X=sx*T, Y=(sy+1)*T;
+  px("#2a1d15",X-1,Y+12,34,4); px("#7a5236",X,Y,32,13); px("#8e6343",X+1,Y+1,30,4);
+  px("#c9c9d4",X+9,Y+3,14,1); // borda do notebook
 }
 
-function setNote(txt, tone){ const n=document.getElementById("note"); n.textContent=txt; if(tone) n.dataset.tone=tone; else delete n.dataset.tone; n.hidden=!txt; }
 
-render();
-setInterval(render, 30000); // só atualiza os "há X min", não grava nada
+// ---------- personagens ----------
+const chars=EQUIPE.map((p,i)=>({p,x:(p.seat[0]+.5)*T,y:(p.seat[1]+.5)*T,path:[],wait:Math.random()*3,mode:"livre",frame:0,dir:1,icone:null,seed:i}));
+function bfs(sx,sy,tx,ty){
+  if(sx===tx&&sy===ty) return [];
+  const prev=new Map(), q=[[sx,sy]], k=(x,y)=>y*W+x; prev.set(k(sx,sy),null);
+  while(q.length){const [x,y]=q.shift();
+    for(const [dx,dy] of [[1,0],[-1,0],[0,1],[0,-1]]){const nx=x+dx,ny=y+dy,kk=k(nx,ny);
+      if(prev.has(kk)) continue; const alvo=nx===tx&&ny===ty;
+      if(!alvo&&!isFree(nx,ny)) continue; prev.set(kk,[x,y]);
+      if(alvo){const out=[];let c=[nx,ny];while(c&&!(c[0]===sx&&c[1]===sy)){out.unshift(c);c=prev.get(k(c[0],c[1]))}return out}
+      q.push([nx,ny])}}
+  return null;
+}
+const tileOf=c=>[Math.floor(c.x/T),Math.floor(c.y/T)];
+function goTo(c,tx,ty){const [sx,sy]=tileOf(c); const p=bfs(sx,sy,tx,ty); if(p){c.path=p;return true}return false}
+function pickWander(c){
+  const r=Math.random();
+  if(r<.55){const poi=POI[Math.floor(Math.random()*POI.length)]; c.nextIcon=poi.icone; return [poi.x,poi.y]}
+  for(let i=0;i<30;i++){const x=1+Math.floor(Math.random()*(W-2)),y=1+Math.floor(Math.random()*(H-2)); if(isFree(x,y)){c.nextIcon=null;return [x,y]}}
+  return tileOf(c);
+}
+function statusOf(id){const s=(estado[id]||{}).status; return STATUS_TXT[s]?s:"livre"}
+function update(dt){
+  for(const c of chars){
+    const st=statusOf(c.p.id); const [sx,sy]=c.p.seat;
+    if(st!==c.mode){c.mode=st; c.path=[]; c.wait=0; c.icone=null; if(st!=="livre") goTo(c,sx,sy)}
+    if(c.path.length){
+      const [tx,ty]=c.path[0], gx=(tx+.5)*T, gy=(ty+.5)*T, dx=gx-c.x, dy=gy-c.y, d=Math.hypot(dx,dy), sp=34*dt;
+      if(Math.abs(dx)>.5) c.dir=dx>0?1:-1;
+      if(d<=sp){c.x=gx;c.y=gy;c.path.shift(); if(!c.path.length&&c.mode==="livre"){c.wait=2+Math.random()*5;c.icone=c.nextIcon}}
+      else {c.x+=dx/d*sp; c.y+=dy/d*sp}
+      c.frame+=dt*8;
+    } else if(c.mode==="livre"){
+      c.wait-=dt; if(c.wait<=0){c.icone=null; const [tx,ty]=pickWander(c); if(!goTo(c,tx,ty)) c.wait=1}
+    } else { // na mesa
+      const [tx,ty]=tileOf(c); if(tx!==sx||ty!==sy){ if(!goTo(c,sx,sy)){c.x=(sx+.5)*T;c.y=(sy+.5)*T} }
+      c.dir=1;
+    }
+  }
+}
+const sentado=c=>c.mode!=="livre"&&!c.path.length;
+const cx=c=>sentado(c)?(c.p.seat[0]+1)*T:Math.round(c.x);
+function drawChar(c,t){
+  const sitting=sentado(c), walking=c.path.length>0;
+  const x=cx(c), y=Math.round(c.y)+(sitting?7:2), P=c.p;
+  const f=(text,X,Y,w,h)=>{ctx.fillStyle=text;ctx.fillRect(X,Y,w,h)};
+  f("rgba(0,0,0,.28)",x-6,y+5,12,3); // sombra
+  const step=walking?Math.floor(c.frame)%2:0;
+  if(!sitting){f("#2b2f45",x-4,y-1+(step?1:0),3,6);f("#2b2f45",x+1,y-1+(step?0:1),3,6)}
+  f(P.cor,x-5,y-9,10,9);                 // camisa
+  const typing=sitting&&c.mode==="trabalhando"&&Math.floor(t*6+c.seed)%2;
+  f(P.pele,x-7,y-8+(typing?1:0),2,5); f(P.pele,x+5,y-8+(typing?0:1),2,5); // braços
+  f(P.pele,x-4,y-17,8,8);               // cabeça
+  f(P.cabelo,x-4,y-18,8,3); f(P.cabelo,x+(c.dir>0?-4:2),y-16,2,3);
+  f("#1a1a1a",x+(c.dir>0?0:-2),y-14,1,2); f("#1a1a1a",x+(c.dir>0?2:0),y-14,1,2); // olhos
+}
+function bubble(c,t){
+  const x=cx(c), y=Math.round(c.y)-(sentado(c)?18:24);
+  let txt=null, col="#fff", fg="#111";
+  if(c.mode==="trabalhando"&&!c.path.length){const n=Math.floor(t*3)%4; txt=".".repeat(n)||" "; }
+  else if(c.mode==="aguardando"&&!c.path.length){txt="!"; col="#f2b84b"}
+  else if(c.icone){txt={cafe:"cafe",agua:"agua",papo:"papo",livro:"lendo",ideia:"ideia"}[c.icone]}
+  if(!txt) return;
+  ctx.font="8px Silkscreen, monospace"; const w=Math.max(12,ctx.measureText(txt).width+8);
+  ctx.fillStyle=col; ctx.fillRect(x-w/2,y-12,w,11); ctx.fillRect(x-1,y-1,3,3);
+  ctx.fillStyle=fg; ctx.textBaseline="top"; ctx.textAlign="center"; ctx.fillText(txt,x,y-11); ctx.textAlign="left";
+}
+function nameTag(c,sel){
+  const x=cx(c), y=Math.round(c.y)+(sentado(c)?17:10);
+  ctx.font="8px Silkscreen, monospace"; const n=c.p.nome, w=ctx.measureText(n).width+6;
+  ctx.fillStyle=sel?"#fff":"rgba(10,10,16,.72)"; ctx.fillRect(x-w/2,y,w,10);
+  const st=statusOf(c.p.id); ctx.fillStyle=st==="trabalhando"?"#3ddc84":st==="aguardando"?"#f2b84b":"#8a8da0"; ctx.fillRect(x-w/2,y,2,10);
+  ctx.fillStyle=sel?"#111":"#e9e9f2"; ctx.textBaseline="top"; ctx.textAlign="center"; ctx.fillText(n,x+1,y+1); ctx.textAlign="left";
+}
+let selected=null;
+function draw(t){
+  ctx.drawImage(bg,0,0);
+  ctx.font="8px Silkscreen, monospace"; ctx.textBaseline="top"; ctx.fillStyle="rgba(255,255,255,.3)";
+  for(const r of ROOMS) ctx.fillText(r.nome.toUpperCase(),r.x0*T+4,r.y1*T+5);
+  // notebooks acesos
+  for(const p of EQUIPE){const [sx,sy]=p.seat, X=sx*T, Y=(sy+1)*T, st=statusOf(p.id);
+    ctx.fillStyle="#9fa3b3"; ctx.fillRect(X+9,Y+4,14,7);
+    if(st==="trabalhando"){ctx.fillStyle="rgba(61,220,132,.22)";ctx.fillRect(X-4,Y-6,40,24);ctx.fillStyle="#3ddc84";ctx.fillRect(X+14,Y+6,4,3)}
+    else if(st==="aguardando"){ctx.fillStyle="#f2b84b";ctx.fillRect(X+14,Y+6,4,3)}
+  }
+  const order=[...chars].sort((a,b2)=>a.y-b2.y);
+  for(const c of order){
+    const [sx,sy]=c.p.seat, sitting=c.mode!=="livre"&&!c.path.length;
+    drawChar(c,t);
+    if(sitting){const X=sx*T,Y=(sy+1)*T; ctx.fillStyle="#7a5236";ctx.fillRect(X,Y,32,13);ctx.fillStyle="#8e6343";ctx.fillRect(X+1,Y+1,30,4);ctx.fillStyle="#9fa3b3";ctx.fillRect(X+9,Y+4,14,7);
+      const st=statusOf(c.p.id); if(st==="trabalhando"){ctx.fillStyle="#3ddc84";ctx.fillRect(X+14,Y+6,4,3)} else if(st==="aguardando"){ctx.fillStyle="#f2b84b";ctx.fillRect(X+14,Y+6,4,3)}}
+  }
+  for(const c of order){nameTag(c,selected===c.p.id); bubble(c,t)}
+}
+let last=performance.now();
+const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
+function loop(now){const dt=Math.min(.05,(now-last)/1000); last=now; update(reduced?dt*.5:dt); draw(now/1000); requestAnimationFrame(loop)}
+document.fonts.load("8px Silkscreen").finally(()=>{ // redesenha nomes das salas com a fonte certa
+  b.font="8px Silkscreen, monospace"; requestAnimationFrame(loop);
+});
 
-(async () => {
-  const db = await (window.claude?.use ? window.claude.use("db") : null);
-  if(!db){ setNote("Entre no claude.ai para ver o escritório ao vivo.", "warn"); return; }
-  let timer = setTimeout(()=>setNote("O escritório ainda não respondeu. Os dados podem estar desatualizados.","warn"), 10000);
-  let ok1=false, ok2=false;
-  const pronto = () => { if(ok1&&ok2){ clearTimeout(timer); setNote(""); } };
-  db.collection("equipe").onSnapshot(snap => {
-    const novo = {}; for(const d of snap.docs){ const v=d.data(); if(v) novo[d.id]=v; }
-    estado = novo; if(!snap.metadata.fromCache){ ok1=true; pronto(); } render();
-  }, () => { clearTimeout(timer); setNote("Não consegui ler o status do time agora.","warn"); });
-  db.collection("atividade").orderBy("quando","desc").limit(25).onSnapshot(snap => {
-    atividade = snap.docs.map(d=>d.data()).filter(Boolean);
-    if(!snap.metadata.fromCache){ ok2=true; pronto(); } render();
-  }, () => { clearTimeout(timer); setNote("Não consegui ler o mural agora.","warn"); });
+// ---------- interação e painéis ----------
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function ha(iso){if(!iso)return"";const d=new Date(iso);if(isNaN(d))return"";const m=Math.round((Date.now()-d)/60000);if(m<1)return"agora";if(m<60)return`há ${m} min`;const h=Math.floor(m/60);if(h<24)return`há ${h} h`;return d.toLocaleDateString("pt-BR",{day:"2-digit",month:"2-digit"})}
+function hora(iso){const d=new Date(iso);return isNaN(d)?"":d.toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"})}
+function linha(p){const s=estado[p.id]||{}, st=statusOf(p.id); return st==="livre"?(s.ultima?`Última: ${s.ultima}`:"Sem tarefa agora"):(s.tarefa||"")}
+function select(id){
+  selected=id; const p=EQUIPE.find(e=>e.id===id); if(!p) return; const s=estado[id]||{}, st=statusOf(id);
+  document.getElementById("s-name").textContent=p.nome;
+  document.getElementById("s-role").textContent=p.area;
+  const ss=document.getElementById("s-status"); ss.innerHTML=`<span class="dot ${st}"></span>`; ss.append(STATUS_TXT[st]);
+  document.getElementById("s-task").textContent=linha(p);
+  document.getElementById("s-meta").textContent=[s.projeto, st==="livre"?ha(s.atualizado):ha(s.desde)].filter(Boolean).join(" · ");
+}
+cv.addEventListener("click",e=>{
+  const r=cv.getBoundingClientRect(), mx=(e.clientX-r.left)*cv.width/r.width, my=(e.clientY-r.top)*cv.height/r.height;
+  let best=null,bd=1e9; for(const c of chars){const d=Math.hypot(cx(c)-mx,(c.y-8)-my); if(d<bd){bd=d;best=c}}
+  if(best&&bd<22) select(best.p.id);
+});
+function renderPanels(){
+  let t=0,a=0,l=0; for(const p of EQUIPE){const st=statusOf(p.id); if(st==="trabalhando")t++; else if(st==="aguardando")a++; else l++}
+  document.getElementById("c-trab").textContent=t; document.getElementById("c-agu").textContent=a; document.getElementById("c-liv").textContent=l;
+  const ordem={trabalhando:0,aguardando:1,livre:2};
+  document.getElementById("roster").innerHTML=[...EQUIPE].sort((x,y)=>ordem[statusOf(x.id)]-ordem[statusOf(y.id)]).map(p=>
+    `<button class="row" type="button" data-id="${esc(p.id)}"><span class="dot ${statusOf(p.id)}"></span><span style="min-width:0"><b>${esc(p.nome)}</b><span class="t">${esc(linha(p))}</span></span></button>`).join("");
+  const feed=document.getElementById("feed");
+  feed.innerHTML=atividade.length?atividade.map(x=>{const p=EQUIPE.find(e=>e.id===x.quem);return `<li class="${x.tipo==="inicio"?"inicio":x.tipo==="fim"?"fim":""}"><span class="t">${esc(hora(x.quando))}</span><span class="x"><b>${esc(p?p.nome:x.quem)}</b> ${esc(x.texto)}</span></li>`}).join(""):`<li class="t">As tarefas que começam e terminam aparecem aqui.</li>`;
+  if(selected) select(selected);
+}
+document.getElementById("roster").addEventListener("click",e=>{const b2=e.target.closest(".row"); if(b2){select(b2.dataset.id); document.getElementById("sel").scrollIntoView({behavior:"smooth",block:"nearest"})}});
+renderPanels(); setInterval(renderPanels,30000);
+
+function setNote(t){const n=document.getElementById("note"); n.textContent=t; n.hidden=!t}
+(async()=>{
+  const db=await (window.claude?.use?window.claude.use("db"):null);
+  if(!db){setNote("Abra no claude.ai para ver o time ao vivo. Por enquanto todo mundo aparece livre.");return}
+  const timer=setTimeout(()=>setNote("O escritório ainda não respondeu; o que aparece pode estar desatualizado."),10000);
+  let ok1=false,ok2=false; const pronto=()=>{if(ok1&&ok2){clearTimeout(timer);setNote("")}};
+  db.collection("equipe").onSnapshot(s=>{const n={};for(const d of s.docs){const v=d.data();if(v)n[d.id]=v}estado=n;if(!s.metadata.fromCache){ok1=true;pronto()}renderPanels()},()=>{clearTimeout(timer);setNote("Não consegui ler o status do time agora.")});
+  db.collection("atividade").orderBy("quando","desc").limit(25).onSnapshot(s=>{atividade=s.docs.map(d=>d.data()).filter(Boolean);if(!s.metadata.fromCache){ok2=true;pronto()}renderPanels()},()=>{clearTimeout(timer);setNote("Não consegui ler o mural agora.")});
 })();
 </script>
