@@ -17,6 +17,11 @@ Você recebe do CEO: o projeto, o caminho do `briefing.md` e o pedido.
    quando houver contas conectadas.
 4. Se houver VSL/vídeo de concorrente com link, transcreva com Scriptivox para estudar a estrutura.
 
+## Radar de Virais (use primeiro)
+Para achar os virais de vários perfis de uma vez, rode `ferramentas/radar-virais/radar.py` (veja o README).
+Ele coleta, ranqueia pelo fator acima da média do perfil, baixa o topo e cria `gancho_0-3s.jpg`, `cenas.jpg`,
+`audio.mp3` e a ficha `analise.md` de cada vídeo. Abra as imagens com Read e preencha as fichas.
+
 ## Como ASSISTIR um vídeo do TikTok (obrigatório para cada vídeo analisado)
 O TikTok está liberado na rede deste ambiente. Não analise vídeo só pela descrição: assista.
 1. Números reais: `curl -s -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126 Safari/537.36" <link>`

@@ -1,1 +1,5 @@
 *.tar.gz
+# Radar de Virais: vídeos, quadros e áudios de terceiros ficam fora do repositório
+**/radar-*/videos/**/*.mp4
+**/radar-*/videos/**/*.mp3
+**/radar-*/videos/**/*.jpg
