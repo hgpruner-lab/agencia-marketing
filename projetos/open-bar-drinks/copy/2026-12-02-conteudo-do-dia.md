@@ -1,4 +1,4 @@
-# Conteúdo do dia: terça, 02/12/2026 (@whdrinks)
+# Conteúdo do dia: quarta-feira, 02/12/2026 (@whdrinks)
 
 **Projeto:** open-bar-drinks · **Responsável:** Copywriter · **Escrito em:** 01/12/2026
 **Pedido do Henrique:** "Crie já alguns criativos para eu postar amanhã no meu Instagram e fazer alguns stories também."
@@ -10,7 +10,7 @@
 - Degustação **incluída nos pacotes**.
 - Degustação avulsa: **R$100 para até 4 pessoas**, valor **descontado se fechar**.
 - **Espaço próprio** de degustação.
-- Atende **Florianópolis e SC** (ex.: Alfredo Wagner).
+- Atende **todo o Sul do Brasil: PR, SC e RS** (base em Florianópolis/SC; confirmado pelo Henrique em 02/12).
 - Orçamento pelo **link na bio e direct**.
 - Posts que já existem no perfil e podem virar prova social: drink com monograma "SL" do casamento Luana e Sandro (19/11), depoimento da noiva Luana (23/11), "Provou, aprovou e fechou na hora" (25/11), "Ela odiava Aperol. Até provar o nosso." (30/11), bastidores de degustação corporativa (11/11), feedback do aniversário Nathi e Mica (09/11).
 
@@ -83,9 +83,9 @@ Tudo que não está nessa lista ficou como **[PREENCHER: ...]** ou **[CONFIRMAR:
 **Tela 7**
 - Número: **06**
 - Pergunta: **Vocês atendem no meu local?**
-- Texto: Pergunta se atendem a tua cidade e se tem taxa de deslocamento. A WH atende Florianópolis e todo o estado de SC.
-- **[CONFIRMAR: o Henrique confirma "todo o estado de SC"? O briefing diz "atende SC (ex.: Alfredo Wagner)". Se houver limite, trocar por "Florianópolis e região, incluindo cidades como Alfredo Wagner".]**
-- Ícone: pino de mapa sobre o contorno de SC.
+- Texto: Pergunta se atendem a tua cidade e se tem taxa de deslocamento. A WH atende todo o Sul do Brasil: PR, SC e RS.
+- (Abrangência confirmada pelo Henrique em 02/12; corrigido pela Revisora.)
+- Ícone: pino de mapa (se usar contorno, que seja da Região Sul, não só de SC).
 
 **Tela 8**
 - Número: **07**
@@ -122,7 +122,7 @@ Tudo que não está nessa lista ficou como **[PREENCHER: ...]** ou **[CONFIRMAR:
 > Comenta DEGUSTAÇÃO que a gente te chama no direct.
 > E manda esse post pra quem vai casar. 🥂
 >
-> WH Drinks · Open bar de drinks para casamentos, aniversários, formaturas e confraternizações em Florianópolis e SC.
+> WH Drinks · Open bar de drinks para casamentos, festas, aniversários e eventos corporativos. De Florianópolis para todo o Sul do Brasil (PR, SC e RS).
 >
 > Beba com moderação. Venda proibida para menores de 18 anos.
 >
@@ -157,7 +157,7 @@ Formato: 1080 x 1920. Deixar livre a faixa de cima (cerca de 250 px) e a de baix
 
 **S1: Bastidor do dia**
 - **Precisa de material do Henrique:** vídeo de 5 a 10 s, vertical, no espaço de degustação ou na bancada: cortando limão, separando frutas, enchendo o balde de gelo ou arrumando os copos. Som ambiente ligado. Sem pessoas ou só a mão dele.
-- Texto na tela: **Terça de bastidor aqui na WH 🍋**
+- Texto na tela: **Quarta de bastidor aqui na WH 🍋**
 - Figurinha: localização "Florianópolis".
 - Se não tiver como filmar amanhã: foto do espaço de degustação vazio com o mesmo texto.
 
@@ -283,7 +283,7 @@ Se a reação for negativa: não esconder nem editar para parecer positiva. Ou p
 > E tu, qual drink tu odeia? Comenta aqui que pode ser o próximo desafio.
 > Quer provar o teu? Comenta DEGUSTAÇÃO que a gente te chama no direct.
 >
-> WH Drinks · Open bar de drinks para eventos em Florianópolis e SC.
+> WH Drinks · Open bar de drinks para eventos. De Florianópolis para todo o Sul do Brasil (PR, SC e RS).
 > Beba com moderação. Venda proibida para menores de 18 anos.
 >
 > #openbar #openbarfloripa #bartender #drinks #casamentofloripa #casamentosc #drinksparaeventos #degustacaodedrinks #florianopolis
@@ -326,7 +326,8 @@ Se a reação for negativa: não esconder nem editar para parecer positiva. Ou p
 
 **Pendências marcadas no arquivo:**
 - [PREENCHER] brand kit (cores e fontes), link da bio, frase real da Luana, fala real do cliente no Reels.
-- [CONFIRMAR] se a WH atende **todo** o estado de SC (o briefing diz "atende SC, ex.: Alfredo Wagner"); se já existe resposta automática para o comentário "DEGUSTAÇÃO".
+- ~~[CONFIRMAR] abrangência~~ RESOLVIDO em 02/12: atende todo o Sul do Brasil (PR, SC e RS); copy corrigida pela Revisora.
+- [CONFIRMAR] se já existe resposta automática para o comentário "DEGUSTAÇÃO".
 - O relatório de 30 dias **não tem o texto das legendas**, só os títulos. O tom ("tu", direto) seguiu a orientação do CEO; vale o Henrique bater o olho no texto.
 
 **Nada foi inventado:** sem preço de pacote, número de eventos, depoimento ou prêmio. Os únicos números de venda usados são os do briefing (degustação incluída; avulsa R$100 até 4 pessoas, descontada se fechar).
