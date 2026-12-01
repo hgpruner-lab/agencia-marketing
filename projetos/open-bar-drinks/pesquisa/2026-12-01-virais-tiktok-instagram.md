@@ -15,6 +15,7 @@
 - **Instagram:** a busca só trouxe perfis de empresas de open bar (sem números de Reels). **Não consegui nenhum Reel com visualizações verificáveis.** Para fechar essa lacuna é preciso liberar `instagram.com`/`tiktok.com` na rede da sessão, ou conectar Windsor.ai/Metricool a contas de referência, ou o Henrique abrir os perfis e anotar os números à mão.
 - **Lacuna principal:** há pouquíssimo conteúdo **brasileiro de open bar** com números públicos. A maior parte dos virais com números verificáveis é dos EUA/Reino Unido/Malásia ou é de nicho adjacente (bartender em geral). Está sinalizado em cada item.
 - **Sobre "não disponível":** onde aparece, significa que não achei o dado em nenhuma fonte. Nenhum número foi estimado.
+- **Sobre as análises (gancho, retenção, desenvolvimento, CTA):** como nenhum vídeo foi assistido, essas análises foram feitas a partir da descrição das matérias e dos trechos indexados. São **leitura do formato**, não observação segundo a segundo; o mesmo vale para o que se diz sobre comentários, salvo quando a fonte é citada. *(nota incluída pela Revisora)*
 
 ---
 
@@ -74,6 +75,7 @@ Nota de aplicabilidade para o open bar do Henrique: 1 (pouco) a 5 (muito).
 - **Desenvolvimento:** pares antes/depois em ritmo rápido, áudio em alta.
 - **CTA / engajamento:** "marca quem é o último drink do grupo"; os comentários defendem o pessoal ("festa é para isso"). Alta taxa de marcação de amigos.
 - **Aplicabilidade: 5.** Formato pronto para gravar em todo evento (com autorização dos convidados e sem incentivar excesso).
+- **Alerta de política (Revisora):** o formato original vende a embriaguez como piada ("último drink" = descabelado, alterado). Isso viola as regras da Meta/TikTok e do CONAR para álcool. Usar só a **estrutura** antes/depois, nunca mostrar convidado alterado; ver a ideia 2 da seção 4.
 
 ### 5. "POV: você é o bartender de um casamento" (comédia)
 - **Link:** https://www.tiktok.com/@kimquindlen/video/7280551058684874030
@@ -175,6 +177,7 @@ Nota de aplicabilidade para o open bar do Henrique: 1 (pouco) a 5 (muito).
 - **O que acontece:** a criadora conta que comprou toda a bebida do casamento no atacado ("qualquer coisa para economizar nesta economia de casamentos").
 - **Gancho:** promessa de economia num gasto grande. Gatilho: **dinheiro / esperteza**.
 - **Retenção:** lista do que comprou e dicas (guardar nota para devolver).
+- **Desenvolvimento:** promessa de economia > lista de compras > dica prática. *(inferido da matéria)*
 - **CTA / engajamento:** salvamento por noivas, comentários com preços.
 - **Aplicabilidade: 3.** Mostra que "quanto custa o open bar" é assunto quente. O Henrique pode responder com conteúdo de transparência de preço (por convidado, o que está incluso).
 
@@ -187,17 +190,20 @@ Nota de aplicabilidade para o open bar do Henrique: 1 (pouco) a 5 (muito).
 - **O que acontece:** desfile dos drinks servidos num casamento, em POV do noivo/noiva.
 - **Gancho:** "POV" que coloca o espectador como noivo. Gatilho: **projeção / desejo**.
 - **Retenção:** sequência de drinks bonitos, um após o outro.
+- **Desenvolvimento:** texto POV > drinks em sequência > bar montado. *(inferido do título; vídeo não assistido)*
 - **CTA / engajamento:** salvamento como referência de cardápio. Engajamento modesto (não é viral; serve de comparação com os formatos que viralizaram).
 - **Aplicabilidade: 3.** Formato básico do nicho; funciona melhor com algo a mais (história, preço, bastidor).
 
 ### 14. Noivas brasileiras mostrando "carta de drinks" e "quanto custou o bar" (TikTok BR)
 - **Links:** https://www.tiktok.com/@thalitamelo25/video/7354050327903063302 ("Carta de drinks do meu casamento", 04/04/2024) · https://www.tiktok.com/@ibelledutra/video/7358507333342809350 ("Qual valor e o que está incluso no bar de drink do meu casamento?", 16/04/2024)
 - **Plataforma / perfis:** TikTok / @thalitamelo25, @ibelledutra
+- **Data:** 04/04/2024 e 16/04/2024 (calculadas pelo ID)
 - **Números:** não disponível (a página não foi lida e o snippet não trouxe números)
 - **Nicho:** direto, Brasil
 - **O que acontece:** a noiva mostra o cardápio de drinks do casamento e, no outro, quanto pagou e o que estava incluso.
 - **Gancho:** "quanto custou" e "o que estava incluso". Gatilho: **curiosidade sobre preço + prova social de outra noiva**.
 - **Retenção:** lista de itens e o valor no final.
+- **Desenvolvimento:** pergunta ("quanto custou?") > itens do bar/cardápio > valor e opinião da noiva. *(inferido do título; vídeo não assistido)*
 - **CTA / engajamento:** comentários perguntando o nome do fornecedor e comparando preços (busca resumiu que "os comentários são bons para achar valores reais").
 - **Aplicabilidade: 5.** Conteúdo gerado por cliente (UGC) é o formato mais confiável para noiva. O Henrique pode pedir às noivas atendidas para gravar esse vídeo.
 
@@ -251,7 +257,7 @@ A ferramenta funcionou, mas **ela devolve os anúncios mais recentes primeiro e 
 - Formato em lista ou série ("parte 3 de 3", convidado por convidado).
 - Risco/espetáculo (flair: "será que a garrafa cai?").
 
-**Estrutura típica:** gancho visual de 1–2s com texto na tela > ação contínua sem pausa > recompensa/revelação nos últimos segundos. Vídeos de 7 a 30s dominam.
+**Estrutura típica:** gancho visual de 1–2s com texto na tela > ação contínua sem pausa > recompensa/revelação nos últimos segundos. Nos itens analisados, os vídeos parecem curtos (cerca de 7 a 30s), mas a duração **não foi verificada** (páginas bloqueadas).
 
 **O que gera engajamento**
 - **Polêmica leve** (é desumano? é fraude? casamento sem álcool pode?) gera comentários.
@@ -269,16 +275,18 @@ A ferramenta funcionou, mas **ela devolve os anúncios mais recentes primeiro e 
 ## 4. Oito ideias de criativos ORIGINAIS para o open bar do Henrique
 
 > Todas usam o padrão, não o vídeo de ninguém. Regra: gravar sempre com autorização de noivos e convidados e nunca incentivar consumo excessivo (políticas da Meta/TikTok para álcool: público 18+).
+>
+> **Regras de álcool para virar anúncio (incluído pela Revisora):** (a) ninguém aparentando estar alterado, e nada de "ficar bêbado" como benefício ou piada; (b) nenhum menor de 18 anos em peça que mostre ou anuncie bebida alcoólica, e modelos/convidados em destaque com aparência adulta (o CONAR, Anexo A, pede que aparentem mais de 25 anos); (c) nada de associar álcool a direção, desempenho ou sucesso; (d) incluir a advertência "Beba com moderação. Venda proibida para menores de 18 anos." na legenda/arte; (e) segmentação 18+ na Meta; (f) **TikTok:** conferir na política de anúncios do TikTok se anúncio que mostra bebida alcoólica é aceito no Brasil antes de impulsionar; no orgânico, seguir as mesmas regras (a)–(d).
 
 **1. "O drink que conta a história de vocês"** (padrão: personalização + revelação)
-- Gancho (texto na tela + fala): "Eles se conheceram num show de forró em Caruaru. Olha o drink que criamos pra eles."
+- Gancho (texto na tela + fala): "Eles se conheceram num show de forró em Caruaru. Olha o drink que criamos pra eles." *(exemplo ilustrativo: usar a história real de um casal atendido, com autorização por escrito; não inventar história)*
 - Roteiro (20s): foto do casal > bartender explica os ingredientes ligados à história (fruta da cidade, cor do casamento) > preparo em close com som do gelo > noivos provando e reagindo.
 - CTA: "Quer um drink com a história de vocês? Comenta 'MEU DRINK' que a gente te chama no direct."
 
 **2. "Primeiro brinde x último brinde"** (padrão: antes/depois, versão do bar)
 - Gancho: "Mesmos convidados. 19h e 2h da manhã."
-- Roteiro (15s): cortes secos de 6 convidados recebendo o drink na chegada (arrumados) e depois na pista com o drink de fim de festa (água de coco/ drink refrescante). Encerra com a equipe ainda sorrindo às 2h.
-- CTA: "Marca o amigo que é o 'último brinde' da sua turma."
+- Roteiro (15s): cortes secos de 6 convidados recebendo o drink na chegada (arrumados) e depois na pista com o drink de fim de festa (água de coco / drink refrescante). Encerra com a equipe ainda sorrindo às 2h. O contraste é de **energia e diversão**, nunca de embriaguez: ninguém cambaleando, descabelado ou com aparência alterada.
+- CTA: "Marca o amigo que não sai da pista até o fim da festa."
 
 **3. "Quanto custa um open bar de drinks para 150 convidados?"** (padrão: dinheiro + transparência)
 - Gancho: "Ninguém te fala isso antes de fechar o open bar."
@@ -287,12 +295,12 @@ A ferramenta funcionou, mas **ela devolve os anúncios mais recentes primeiro e 
 
 **4. "Segredos do balcão: como a gente cuida do seu convidado"** (padrão: bastidor + objeção de segurança)
 - Gancho: "Tem uma coisa que o bartender faz no seu casamento e você nem percebe."
-- Roteiro (20s): mostra a água entre drinks, o mocktail idêntico ao drink alcoólico para quem pede "mais fraco", o cuidado com a tia que exagerou, gelo filtrado, controle de estoque. Tom acolhedor, não de "enganar".
+- Roteiro (20s): mostra a água entre drinks, o mocktail idêntico ao drink alcoólico para quem pede "mais fraco", água e comida oferecidas entre os drinks, gelo filtrado, controle de estoque. Tom acolhedor, não de "enganar".
 - CTA: "Noivos: essa é a pergunta que vocês devem fazer para qualquer open bar. Manda para quem vai casar."
 
 **5. "Bar da festa sem álcool que ninguém percebeu"** (padrão: contradição + tendência sem álcool)
 - Gancho: "Ninguém bebeu álcool nessa festa. Olha a pista."
-- Roteiro (15s): pista animada (15 anos, evento evangélico ou corporativo) > cortes rápidos dos mocktails coloridos com fumaça/flor > texto "zero álcool, 100% festa". Criar um nome próprio em português para o fenômeno (ex.: "pileque de mocktail").
+- Roteiro (15s): pista animada (15 anos, evento evangélico ou corporativo) > cortes rápidos dos mocktails coloridos com fumaça/flor > texto "zero álcool, 100% festa". Criar um nome próprio em português para o fenômeno, **sem termos de embriaguez** (evitar "pileque", "porre", "bêbado"; ex.: "festa zero álcool", "brinde zero"). Atenção: festa de 15 anos tem menores; usar imagem de menores só no orgânico, com autorização por escrito dos responsáveis, e **não** usar essas imagens em anúncio de empresa que também vende open bar alcoólico.
 - CTA: "Seu evento é sem álcool? A gente tem cardápio só para isso. Chama no direct."
 
 **6. "Desafio do convidado"** (padrão: resposta a comentário + espetáculo)
@@ -303,7 +311,7 @@ A ferramenta funcionou, mas **ela devolve os anúncios mais recentes primeiro e 
 **7. "POV: você é a noiva e chegou no bar"** (padrão: POV + desejo)
 - Gancho: "POV: é seu casamento e você nem precisa pedir."
 - Roteiro (10–15s): câmera na altura dos olhos da noiva chegando ao balcão; bartender já entrega o drink favorito dela pelo nome; giro de câmera mostrando o bar montado e os convidados.
-- CTA: "Mostra para o noivo e diz que você quer isso. Datas de 2027 abertas, link na bio."
+- CTA: "Mostra para o noivo e diz que você quer isso. Datas de 2027 abertas, link na bio." *(confirmar com o Henrique se há datas de 2027 abertas e qual o link da bio antes de usar)*
 
 **8. "A gente preparou X drinks em uma noite"** (padrão: escala + bastidor)
 - Gancho: "Casamento de 220 pessoas. Quantos drinks você acha que saíram?"
