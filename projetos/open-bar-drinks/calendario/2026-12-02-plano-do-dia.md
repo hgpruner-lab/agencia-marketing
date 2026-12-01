@@ -1,4 +1,4 @@
-# Plano do dia: terça, 02/12/2026 (@whdrinks)
+# Plano do dia: quarta, 02/12/2026 (@whdrinks)
 
 **Projeto:** open-bar-drinks · **Responsável:** Social media · **Feito em:** 01/12/2026
 **Conteúdo:** `copy/2026-12-02-conteudo-do-dia.md` (1 carrossel "7 perguntas antes de contratar o open bar" + 8 stories). O Reels "Me diz um drink que tu odeia" fica para gravar depois.
@@ -11,7 +11,7 @@ Horários em hora de Florianópolis (America/Sao_Paulo, UTC-3).
 
 ### Fonte 1: Metricool (usada, com ressalva)
 - Marca encontrada: **whdrinks** (Metricool, fuso America/Sao_Paulo, Instagram "whdrinks" conectado em 30/11/2026).
-- `getBestTimeToPostByNetwork`, Instagram, semana de 24 a 30/11/2026. Curva de terça (pontuação, quanto maior melhor):
+- `getBestTimeToPostByNetwork`, Instagram, semana de 24 a 30/11/2026. Curva de quarta (igual em todos os dias) (pontuação, quanto maior melhor):
 
 | Hora | 06h | 07h | 08h | 09h | 10h | 11h | 12h | 13h | 14h | 15h | 16h | 17h | **18h** | 19h | **20h** | 21h | 22h | 23h |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -22,7 +22,7 @@ Horários em hora de Florianópolis (America/Sao_Paulo, UTC-3).
 
 ### Fonte 2: relatório de 30 dias do Instagram (sem horário)
 - O relatório `relatorios/2026-12-01-instagram-whdrinks-30d.md` traz **só a data** de cada post, **não a hora** (não há timestamp UTC no arquivo). Por isso **não dá para cruzar horário com views**. Para ter isso, o Analista precisa puxar no Windsor o campo de data/hora de publicação de cada mídia.
-- O que o relatório permite dizer sobre o dia: houve dois posts em terça (11/11, bastidores de degustação corporativa: 535 views; 25/11, "Provou, aprovou e fechou na hora": 317 views), ambos no meio da tabela. São poucos posts para tirar conclusão sobre dia ou horário.
+- O que o relatório permite dizer sobre o dia: houve dois posts em quarta (11/11, bastidores de degustação corporativa: 535 views; 25/11, "Provou, aprovou e fechou na hora": 317 views), ambos no meio da tabela. São poucos posts para tirar conclusão sobre dia ou horário.
 
 ### Conclusão
 Como a curva é plana entre 10h e 20h, **quem decide a ordem é a lógica dos stories** (S4 só depois do carrossel no ar; S4 e S5 depois do carrossel), não a diferença de pontuação. Escolhi o carrossel no fim da manhã para que a prova social da tarde e o CTA da noite venham depois dele, como o Copywriter desenhou.
