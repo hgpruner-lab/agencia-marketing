@@ -31,3 +31,6 @@
 - Conta TikTok Ads:
 - Instagram / TikTok / YouTube: Instagram @whdrinks conectado no Windsor.ai (id 17841469765096002, teste: 30 dias)
 - Pixel / dataset:
+
+## Identidade visual (provisória, escolhida pelo Henrique em 02/12)
+- Estilo "Revista à meia-luz" (carrossel 7 perguntas, direção A): fundo #1E1A1F com grão, destaque âmbar #E8B04B, Playfair Display (títulos) + Inter Tight (texto). Arquivos: projetos/open-bar-drinks/criativos/2026-12-02-v2/A/
