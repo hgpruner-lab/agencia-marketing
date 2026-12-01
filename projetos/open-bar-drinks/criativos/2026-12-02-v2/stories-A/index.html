@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>WH Drinks · Stories 02.12 · Direção A</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,900;1,400;1,500&family=Inter+Tight:wght@400;500;600;700;800&display=block" rel="stylesheet">
+<script src="../shared/icons.js"></script>
+<!--
+  Stories do dia 02/12 (S1–S8) no estilo A do carrossel ("Revista à meia-luz").
+  1080x1920. Faixas livres: topo 0–250 px e base 1620–1920 px (interface do Instagram).
+  Modo: index.html?mode=postar (padrão, limpa) ou index.html?mode=guia (com as áreas das figurinhas/fotos).
+  Gerar PNG: node render-stories.js (de dentro desta pasta).
+-->
+<style>
+  :root{
+    --bg:#1E1A1F; --ink:#F4EFE6; --amber:#E8B04B; --red:#B5212D; --guide:#3FD0FF;
+    --serif:'Playfair Display', serif; --sans:'Inter Tight', sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#000;width:1080px}
+  .story{position:relative;width:1080px;height:1920px;overflow:hidden;color:var(--ink);font-family:var(--sans);
+    background:radial-gradient(1000px 900px at 6% 22%, rgba(232,176,75,.16), rgba(232,176,75,0) 70%),
+               radial-gradient(900px 800px at 100% 92%, rgba(232,176,75,.14), rgba(232,176,75,0) 70%), var(--bg)}
+  .story::after{content:"";position:absolute;inset:0;pointer-events:none;background-image:var(--grain);background-size:260px;mix-blend-mode:overlay;opacity:.38;z-index:50}
+  .abs{position:absolute}
+
+  /* cabeçalho (abaixo da faixa de 250 px do Instagram) */
+  .top{position:absolute;left:96px;right:96px;top:292px;display:flex;justify-content:space-between;align-items:center;font:700 24px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;z-index:5}
+  .top .brand span{color:var(--amber)}
+  .top .day{opacity:.6;font-weight:500;letter-spacing:.12em}
+  .kicker{position:absolute;left:96px;font:700 26px/1 var(--sans);letter-spacing:.2em;color:var(--amber);text-transform:uppercase;display:flex;align-items:center;gap:18px}
+  .kicker::before{content:"";width:56px;height:2px;background:currentColor}
+  h1{position:absolute;left:96px;right:96px;font-family:var(--serif);font-weight:400;letter-spacing:-.02em}
+  h1 em{font-style:italic;color:var(--amber);font-weight:500}
+  .rule{position:absolute;left:96px;width:120px;height:2px;background:var(--amber)}
+  .sub{position:absolute;left:96px;right:96px;font:400 42px/1.36 var(--sans);color:rgba(244,239,230,.86)}
+  .sub b{color:var(--amber);font-weight:700}
+
+  /* rodapé (acima da faixa de 300 px do Instagram) */
+  .foot{position:absolute;left:96px;right:96px;bottom:322px;display:flex;flex-direction:column-reverse;gap:12px;font:500 28px/1.2 var(--sans);z-index:5}
+  .foot .at{opacity:.8}
+  .warn{font:400 24px/1.3 var(--sans);opacity:.66;white-space:nowrap}
+
+  /* número/sinal gigante vazado, como nos números do carrossel */
+  .ghost{position:absolute;font:900 1000px/1 var(--serif);color:transparent;-webkit-text-stroke:3px var(--amber);opacity:.5;letter-spacing:-.05em;font-variant-numeric:lining-nums;z-index:1}
+
+  /* painel de ilustração (onde a foto entraria) */
+  .panel{position:absolute;left:96px;right:96px;
+    background:radial-gradient(closest-side, rgba(232,176,75,.20), rgba(232,176,75,0));
+    display:flex;align-items:center;justify-content:space-around;padding:0 40px;color:var(--amber);z-index:2}
+  .panel .it{display:flex;flex-direction:column;align-items:center;gap:6px}
+  .panel .it span{font:italic 400 36px/1 var(--serif);color:var(--ink)}
+
+  /* "palco" onde o app coloca o post/Reels compartilhado */
+  .stage{position:absolute;z-index:2}
+  .stage::before{content:"";position:absolute;inset:-60px;background:radial-gradient(closest-side, rgba(232,176,75,.22), rgba(232,176,75,0));}
+  .stage i{position:absolute;width:64px;height:64px;border:0 solid var(--amber)}
+  .stage i:nth-child(1){left:-22px;top:-22px;border-left-width:3px;border-top-width:3px}
+  .stage i:nth-child(2){right:-22px;top:-22px;border-right-width:3px;border-top-width:3px}
+  .stage i:nth-child(3){left:-22px;bottom:-22px;border-left-width:3px;border-bottom-width:3px}
+  .stage i:nth-child(4){right:-22px;bottom:-22px;border-right-width:3px;border-bottom-width:3px}
+
+  /* S8 vermelha (a degustação, como a tela 8 do carrossel) */
+  .story.red{background:radial-gradient(1000px 900px at 8% 18%, rgba(255,210,150,.18), rgba(255,210,150,0) 70%), radial-gradient(900px 800px at 100% 100%, rgba(0,0,0,.22), rgba(0,0,0,0) 70%), var(--red)}
+  .red .kicker,.red h1 em,.red .sub b{color:var(--ink)}
+  .red .top .brand span{color:var(--ink)}
+  .red .rule{background:var(--ink)}
+  .red .sub{color:var(--ink)}
+  .red .panel{color:var(--ink);background:radial-gradient(closest-side, rgba(255,220,170,.20), rgba(255,220,170,0))}
+  .red h1 em{text-decoration:none}
+
+  /* ===== modo guia ===== */
+  .g{display:none}
+  body.guia .g{display:block}
+  .gbox{position:absolute;border:4px dashed var(--guide);border-radius:22px;background:rgba(6,24,32,.88);z-index:60}
+  .gbox .lab{position:absolute;left:18px;top:18px;right:18px;font:800 26px/1.2 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:#06232D}
+  .gbox .lab b{display:inline-block;background:var(--guide);padding:10px 16px;border-radius:10px}
+  .gbox .lab small{display:block;margin-top:12px;font:600 26px/1.3 var(--sans);letter-spacing:0;text-transform:none;color:var(--guide);text-shadow:0 2px 8px rgba(0,0,0,.6)}
+  .gband{position:absolute;left:0;right:0;z-index:59;background:repeating-linear-gradient(135deg, rgba(63,208,255,.16) 0 16px, rgba(63,208,255,0) 16px 32px);border:0 dashed rgba(63,208,255,.7)}
+  .gband span{position:absolute;left:50%;transform:translate(-50%,-50%);top:50%;font:700 24px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--guide);background:rgba(6,20,26,.85);padding:10px 16px;border-radius:8px;white-space:nowrap}
+  .gtag{position:absolute;right:28px;top:28px;z-index:61;font:800 24px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#06232D;background:var(--guide);padding:10px 14px;border-radius:8px}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+  const MODE = (new URLSearchParams(location.search).get('mode') || 'postar');
+  if (MODE === 'guia') document.body.classList.add('guia');
+  window.FONT_CHECKS = [
+    "400 80px 'Playfair Display'", "italic 400 80px 'Playfair Display'", "italic 500 80px 'Playfair Display'", "900 80px 'Playfair Display'",
+    "400 40px 'Inter Tight'", "500 40px 'Inter Tight'", "700 40px 'Inter Tight'", "800 40px 'Inter Tight'"
+  ];
+  document.documentElement.style.setProperty('--grain', GRAIN(0.9, 1));
+
+  // ícones extras, no mesmo grid 200x200 e mesmo traço dos ícones do carrossel
+  const X = {
+    lemon: `<circle cx="100" cy="100" r="70"/><circle cx="100" cy="100" r="56" opacity=".55"/>
+      ${[0,60,120,180,240,300].map(a=>{const r=a*Math.PI/180;return `<path d="M100 100 L${(100+52*Math.cos(r)).toFixed(1)} ${(100+52*Math.sin(r)).toFixed(1)}"/>`}).join('')}`,
+    ice: `<path d="M50 78 L112 58 L150 92 L88 112 Z"/><path d="M50 78 V140 L88 174 V112"/><path d="M88 174 L150 154 V92"/>`,
+    tumbler: `<path d="M50 50 L62 170 H138 L150 50"/><path d="M58 128 H142" opacity=".55"/><path d="M64 160 H136" opacity=".55"/>`,
+  };
+  const XI = (n, size, sw, color) => `<svg width="${size}" height="${size}" viewBox="0 0 200 200" fill="none" stroke="${color||'currentColor'}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round" style="overflow:visible">${X[n]}</svg>`;
+
+  const WARN = 'Beba com moderação. Venda proibida para menores de 18 anos.';
+  const hdr = () => `<div class="top"><div class="brand">WH <span>Drinks</span></div><div class="day">Quarta · 02.12</div></div>`;
+  const foot = (warn, at = '@whdrinks') => `<div class="foot"><div class="at">${at}</div>${warn ? `<div class="warn">${WARN}</div>` : ''}</div>`;
+  const box = (x, y, w, h, title, note) => `<div class="g gbox" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px"><div class="lab"><b>${title}</b>${note ? `<small>${note}</small>` : ''}</div></div>`;
+  const bands = (n) => `<div class="g gband" style="top:0;height:250px;border-bottom-width:3px"><span>Interface do Instagram · não usar</span></div>
+    <div class="g gband" style="bottom:0;height:300px;border-top-width:3px"><span>Interface do Instagram · não usar</span></div>
+    <div class="g gtag">Guia S${n}</div>`;
+  const stage = (x, y, w, h) => `<div class="stage" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px"><i></i><i></i><i></i><i></i></div>`;
+
+  const S = [];
+
+  // S1 · bastidor (08h30)
+  S.push(`<section class="story">${hdr()}
+    <div class="kicker" style="top:396px">Bastidor</div>
+    <h1 style="top:452px;font-size:150px;line-height:.98">Quarta de <em>bastidor</em> aqui na&nbsp;WH.</h1>
+    <div class="rule" style="top:938px"></div>
+    <div class="sub" style="top:978px;right:150px">Limão, gelo, copo no lugar. <b>O bar começa bem antes da festa.</b></div>
+    <div class="panel" style="top:1222px;height:300px">
+      <div class="it">${XI('lemon',150,4)}<span>limão</span></div>
+      <div class="it">${XI('ice',150,4)}<span>gelo</span></div>
+      <div class="it">${XI('tumbler',150,4)}<span>copo</span></div>
+    </div>
+    ${foot(false, '@whdrinks · Florianópolis/SC')}
+    ${box(96, 1222, 888, 300, 'Foto/vídeo de bastidor (opcional)', 'Figurinha de foto do app por cima dos ícones. Ou: posta o vídeo em tela cheia e escreve o título no app.')}
+    ${box(96, 1118, 520, 84, 'Localização: Florianópolis', '')}
+    ${bands(1)}
+  </section>`);
+
+  // S2 · enquete (09h30)
+  S.push(`<section class="story">${hdr()}
+    <div class="ghost" style="right:-150px;top:700px">?</div>
+    <div class="kicker" style="top:396px">Enquete</div>
+    <h1 style="top:452px;font-size:132px;line-height:1;z-index:3">No teu evento, o bar vai <em>ser…</em></h1>
+    <div class="rule" style="top:772px"></div>
+    <div class="sub" style="top:812px;right:200px;z-index:3">Casamento, aniversário, formatura ou corporativo: <b>vota aí.</b></div>
+    ${foot(false)}
+    ${box(150, 1080, 780, 430, 'Figurinha de enquete', '4 opções: Com álcool · Sem álcool · Os dois · Ainda não decidi')}
+    ${bands(2)}
+  </section>`);
+
+  // S3 · quiz (10h30)
+  S.push(`<section class="story">${hdr()}
+    <div class="ghost" style="left:250px;top:1080px;font-size:430px;font-style:italic;font-weight:400;opacity:.42;letter-spacing:0">V/F</div>
+    <div class="kicker" style="top:396px">Quiz</div>
+    <h1 style="top:452px;font-size:150px;line-height:.98;z-index:3">Verdadeiro ou <em>falso?</em></h1>
+    <div class="rule" style="top:780px"></div>
+    <div class="abs" style="left:96px;right:120px;top:822px;font:italic 400 68px/1.16 var(--serif);z-index:3">“Na WH, a degustação já vem incluída nos pacotes.”</div>
+    ${foot(false)}
+    ${box(150, 1160, 780, 350, 'Figurinha de quiz', 'Opções: Verdadeiro (marcar como certa) · Falso')}
+    ${bands(3)}
+  </section>`);
+
+  // S4 · repost do carrossel (11h15, só depois do carrossel no ar)
+  S.push(`<section class="story">${hdr()}
+    <div class="kicker" style="top:396px">Post novo</div>
+    <h1 style="top:448px;font-size:104px;line-height:1">Salva antes de fechar teu <em>open bar.</em></h1>
+    ${stage(268, 752, 544, 680)}
+    <div class="abs" style="left:96px;right:96px;top:1478px;text-align:center;font:500 30px/1.3 var(--sans);color:rgba(244,239,230,.8);z-index:3">Quiz de hoje: <b style="color:var(--amber)">verdade.</b> A degustação vem incluída nos pacotes.</div>
+    ${foot(false)}
+    ${box(268, 752, 544, 680, 'Post do carrossel', 'Avião > Adicionar ao story. Ajusta o tamanho pra cobrir os cantos âmbar.')}
+    ${bands(4)}
+  </section>`);
+
+  // S5 · Reels "Ela odiava Aperol" (14h00)
+  S.push(`<section class="story">${hdr()}
+    <div class="kicker" style="top:396px">Reels · 30.11</div>
+    <h1 style="top:600px;right:auto;width:420px;font-size:104px;line-height:1.02">Ela odiava <em>Aperol.</em></h1>
+    <div class="rule" style="top:960px"></div>
+    <div class="abs" style="left:96px;top:1000px;width:390px;font:700 40px/1.3 var(--sans)">Toca pra ver o final.</div>
+    <div class="abs" style="left:96px;top:1060px;color:var(--amber)">${ICON('arrow',{size:120,sw:7,color:'#E8B04B'})}</div>
+    ${stage(536, 580, 448, 796)}
+    ${foot(true)}
+    ${box(536, 580, 448, 796, 'Reels de 30/11', 'Avião > Adicionar ao story. Ajusta pra cobrir os cantos âmbar.')}
+    ${bands(5)}
+  </section>`);
+
+  // S6 · depoimento "Provou, aprovou e fechou na hora" (16h00)
+  S.push(`<section class="story">${hdr()}
+    ${stage(96, 580, 448, 796)}
+    <div class="kicker" style="top:396px">Reels · 25.11</div>
+    <div class="abs" style="left:592px;top:560px;font:italic 400 240px/1 var(--serif);color:var(--amber)">“</div>
+    <h1 style="left:598px;top:740px;right:70px;font-size:80px;line-height:1.04">Provou, aprovou e <em>fechou na hora.</em></h1>
+    <div class="rule" style="left:598px;top:1124px"></div>
+    <div class="abs" style="left:598px;right:80px;top:1164px;font:400 38px/1.34 var(--sans);color:rgba(244,239,230,.86)">É pra isso que a <b style="color:var(--amber)">degustação</b> existe.</div>
+    ${foot(true)}
+    ${box(96, 580, 448, 796, 'Reels de 25/11', 'Avião > Adicionar ao story. Ajusta pra cobrir os cantos âmbar.')}
+    ${bands(6)}
+  </section>`);
+
+  // S7 · caixa de perguntas (18h00)
+  S.push(`<section class="story">${hdr()}
+    <div class="kicker" style="top:396px">Caixa de perguntas</div>
+    <h1 style="top:452px;font-size:118px;line-height:1">Qual tua maior dúvida sobre <em>open bar?</em></h1>
+    <div class="sub" style="top:832px;font-size:38px">Tua pergunta pode virar <b>o próximo story.</b></div>
+    <div class="panel" style="top:1290px;height:210px">
+      <div class="it">${ICON('coupe',{size:150,sw:4})}</div>
+      <div class="it">${ICON('rocks',{size:150,sw:4})}</div>
+      <div class="it">${ICON('mint',{size:150,sw:4})}</div>
+    </div>
+    ${foot(true)}
+    ${box(96, 1290, 888, 210, 'Foto de drink (opcional)', 'Figurinha de foto por cima dos ícones. Só adultos ao fundo.')}
+    ${box(170, 950, 740, 300, 'Figurinha de perguntas', 'Texto: “Manda aqui que eu respondo”')}
+    ${bands(7)}
+  </section>`);
+
+  // S8 · CTA degustação cortesia (20h00)
+  S.push(`<section class="story red">${hdr()}
+    <div class="kicker" style="top:396px">Degustação</div>
+    <h1 style="top:448px;font-size:140px;line-height:.98">Prova <em>antes</em> de fechar.</h1>
+    <div class="rule" style="top:756px"></div>
+    <div class="sub" style="top:790px;font-size:38px;line-height:1.34">Vem incluída nos pacotes. E pra provar antes de decidir, <b>é cortesia:</b> até 4 pessoas, no nosso espaço, sem compromisso.</div>
+    <div class="panel" style="top:1050px;height:210px">
+      <div class="it">${ICON('tasting',{size:150,sw:4})}</div>
+      <div class="abs" style="display:none"></div>
+      <div class="it" style="align-items:flex-start;gap:10px"><span style="font-size:40px">casamento · aniversário</span><span style="font-size:40px">formatura · festa · corporativo</span></div>
+    </div>
+    <div class="abs" style="left:96px;right:96px;top:1430px;text-align:center;font:500 34px/1.2 var(--sans)">Ou manda <b style="font-weight:800;letter-spacing:.02em">DEGUSTAÇÃO</b> no direct.</div>
+    ${foot(true)}
+    ${box(96, 1050, 888, 210, 'Foto do espaço (opcional)', 'Mesa posta. Sem pessoas ou adultos que autorizaram.')}
+    ${box(220, 1290, 640, 110, 'Link: Quero minha degustação', '')}
+    ${bands(8)}
+  </section>`);
+
+  document.getElementById('root').innerHTML = S.join('');
+</script>
+</body>
+</html>
