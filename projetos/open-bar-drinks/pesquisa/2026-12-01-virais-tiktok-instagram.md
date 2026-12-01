@@ -10,7 +10,7 @@
 **Método novo (versão 2): os vídeos do TikTok foram ASSISTIDOS.**
 - **Números:** abri a página de cada vídeo no TikTok e li os contadores que a própria página entrega (`playCount` = visualizações, `diggCount` = curtidas, `commentCount`, `shareCount` = compartilhamentos, `collectCount` = salvamentos), além da duração, data, país e áudio usado. Marcados **[Verificado na página, 01/12/2026]**. A data de postagem vem do próprio registro do vídeo.
 - **Imagem:** baixei cada vídeo (yt-dlp) e gerei folhas de quadros: os 3 primeiros segundos a 3 quadros por segundo (gancho) e o vídeo inteiro em 20–24 quadros (1 quadro a cada 1–12 s, conforme a duração). Nos vídeos longos do Rand, também os primeiros e os últimos 16 segundos a 1 quadro por segundo. Li texto na tela, enquadramento, cortes e legendas queimadas.
-- **Fala:** transcrição completa pelo Scriptivox em 2 vídeos (Kingston do @randbartender e @atlmixersmobilebartender). **O plano gratuito do Scriptivox bateu o limite de 3 transcrições por dia** (reinicia em 02/12/2026, 00h UTC). Para os demais, a fala foi lida **das legendas queimadas no vídeo** quando existiam (Rand, @ibelledutra, GGDrinks tacacá, @alwaysrookie, @kimquindlen só tem marcações de horário). Onde não havia legenda e não houve transcrição, está escrito **"fala não transcrita"**: a análise desses é pela imagem, pela legenda do post e pelo áudio informado na página. Tentei alternativas (legendas automáticas do TikTok e transcrição local), mas os servidores necessários estão bloqueados na rede da sessão.
+- **Fala:** transcrição completa pelo Scriptivox em 2 vídeos (Kingston do @randbartender e @atlmixersmobilebartender). **O plano gratuito do Scriptivox bateu o limite de 3 transcrições por dia** (reinicia em 02/12/2026, 00h UTC). Para os demais, a fala foi lida **das legendas queimadas no vídeo** quando existiam (Rand, @ibelledutra, GGDrinks tacacá e @alwaysrookie; o vídeo da @kimquindlen só tem marcações de horário na tela, não a fala). Onde não havia legenda e não houve transcrição, está escrito **"fala não transcrita"**: a análise desses é pela imagem, pela legenda do post e pelo áudio informado na página. Tentei alternativas (legendas automáticas do TikTok e transcrição local), mas os servidores necessários estão bloqueados na rede da sessão.
 - **Ordem por visualizações:** listei todos os vídeos dos perfis @randbartender (574 vídeos), @ggdrinks (1.072), @cdbartending (803) e @benjispears (1.102) e ordenei por `playCount`.
 - **Assistidos: 15 vídeos** (8 brasileiros). Um vídeo do Rand (garotinha de 9 anos, 11 milhões de views) teve os números lidos, mas o download foi bloqueado pelo TikTok ("IP bloqueado para este post"); está marcado como não assistido.
 
@@ -67,10 +67,11 @@ Leitura rápida: **visualização alta não é o mesmo que compartilhamento alto
 ### A2. ASSISTIDO · Cantora de funk (Ari Falcão) pede drink com whisky no bar do evento
 - **Link:** https://www.tiktok.com/@randbartender/video/7472897869612141830
 - **Perfil / país:** @randbartender, Brasil · **Nicho:** direto BR (bar de evento/festa)
-- **Números [Verificado na página]:** 19,6 mi views · 2,0 mi curtidas · **16.600 comentários** (o maior número de comentários entre os assistidos) · 28.700 compartilhamentos · 85.969 salvamentos · 4min32 · 18/02/2025
+- **Números [Verificado na página]:** 19,6 mi views · 2,0 mi curtidas · **16.600 comentários** (o segundo maior número de comentários entre os assistidos, atrás de A5 com 28.200) · 28.700 compartilhamentos · 85.969 salvamentos · 4min32 · 18/02/2025
 - **Áudio:** som original. Fala lida das legendas queimadas (transcrição não feita por limite do Scriptivox).
 - **Gancho (0–3s):** mesma câmera de peito; a cantora já está no balcão, com festa e balões ao fundo. Legendas: "Boa, meu parceiro" / "Tudo bem?" / "Ó, o bagulho é o seguinte". Ela fala do jeito dela, na gíria; o contraste com o bartender técnico é o tempero.
 - **Retenção:** 4–16s: o pedido em forma de desafio ("mano, eu sou maloqueira", "eu tô acostumado a tomar minha dose com whisky energético", "gelinho de coco", "tem um bagulho assim aí pra mim?"). O Rand responde: "aqui cê não vai conseguir isso, mas eu posso fazer algo mais sofisticado pra você" (conflito leve + promessa). Depois: preparo do whiskey sour explicado, com ela comentando ("só com whisky", "com xarope de açúcar", "tacou o negócio do ovo aí dentro"); uma amiga entra no quadro. Final (últimos 16s): ela prova em close, faz caretas e pausas, e reage falando (sem legenda nessa parte). A reação demora: a pessoa fica até o fim para ver se ela gostou.
+- **Desenvolvimento:** pedido-desafio da convidada > contraproposta do bartender (conflito leve) > preparo explicado com ela comentando > prova com a reação adiada até o fim. *(síntese da Revisora a partir da sequência descrita acima)*
 - **CTA:** a legenda do post pede para ficar: "Não perde o vídeo pra ver a reação dela e o passo a passo do drink! 👇". Nada falado.
 - **Por que engajou:** rosto famoso + choque de linguagens (funk x coquetelaria) + reação no final. Os 16,6 mil comentários indicam que a conversa é sobre a pessoa e a reação, não sobre o drink.
 - **Aplicabilidade: 4.** O Henrique não terá famosos em todo evento, mas tem sempre "as celebridades da noite": noivos, padrinhos, aniversariante, o tio que só bebe "dose". O formato "convidado pede do jeito dele, o bartender eleva" funciona com qualquer pessoa carismática (com autorização de imagem).
@@ -82,6 +83,7 @@ Leitura rápida: **visualização alta não é o mesmo que compartilhamento alto
 - **Áudio:** som original, ele fala para a câmera o tempo todo (**fala não transcrita**; sem legenda na tela).
 - **Gancho (0–3s):** close do criador segurando um copo com um encaixe lateral estranho, olhando o copo de perto e fazendo cara de dúvida. O objeto curioso responde ao título "drink com charuto?".
 - **Retenção (pela imagem):** acende o charuto (2–6s), apoia o charuto no encaixe do copo, prepara o drink no mixing glass (whisky, vermute, bitter de laranja), serve sobre gelo, coloca casca de limão, prova e encerra com o copo e o charuto em primeiro plano. Fundo neutro, câmera fixa, um plano com cortes secos a cada passo.
+- **Desenvolvimento:** objeto curioso > acender o charuto > preparo passo a passo em cortes secos > prova e copo final em destaque. *(síntese da Revisora a partir da sequência descrita acima)*
 - **CTA:** nenhum visível. O título no post é o gancho escrito.
 - **Por que engajou:** objeto inusitado + "essa você tem que ver" (promessa de novidade) + execução rápida (43s).
 - **Aplicabilidade: 3.** Mostra que um **acessório/apresentação diferente** (copo, fumaça, guarnição) vira o gancho. Usar com drinks do cardápio do evento. Fumo não entra em anúncio.
@@ -94,6 +96,8 @@ Leitura rápida: **visualização alta não é o mesmo que compartilhamento alto
 - **Áudio:** som original (ele fala; **fala não transcrita**, sem legenda na tela).
 - **O que se vê:** copo alto com gelo; nos quadros ele serve só da pistola de refrigerante (líquido claro e depois vermelho), vira de costas para a prateleira de garrafas, volta, espreme limão, mexe e entrega, falando com a câmera como se ela fosse o amigo. Nos quadros analisados não aparece garrafa de destilado sendo servida.
 - **Gancho (0–3s):** ele olhando para o lado e falando com o "amigo", já com o copo de gelo na frente; a legenda do post dá o contexto.
+- **Desenvolvimento:** contexto dado pela legenda > "preparo" só com refrigerante (o truque) > entrega ao "amigo". *(síntese da Revisora a partir da sequência descrita acima)*
+- **CTA:** nenhum visível nos quadros analisados (fala não transcrita).
 - **Por que engajou:** cumplicidade ("todo mundo tem esse amigo") + truque de bastidor.
 - **Alerta de política:** o enquadramento é **embriaguez como piada** ("drunk bestie"). Não serve como referência para anúncio do Henrique; só a ideia de **cuidado com o convidado** (ideia 4) é aproveitável, sem falar em alguém alterado.
 - **Aplicabilidade: 3.**
@@ -101,10 +105,11 @@ Leitura rápida: **visualização alta não é o mesmo que compartilhamento alto
 ### A5. ASSISTIDO · Flair: "Is this EXTRA enough?" (rum com Coca a pedido de seguidor)
 - **Link:** https://www.tiktok.com/@cdbartending/video/6872823458489781506 (é o vídeo citado pela Wine Enthusiast: o número bate com "quase 14 milhões")
 - **Perfil / país:** @cdbartending (Zach Prohaska, "Cocktails & Dreams Luxury Mobile Bar"), Canadá (registro do vídeo), 1,0 mi seguidores **[Verificado na página]** · **Nicho:** adjacente, mas o perfil é de **bar móvel para eventos**
-- **Números [Verificado na página]:** 14,2 mi views · 2,3 mi curtidas (16,2% das views, a maior taxa de curtida dos assistidos) · 28.200 comentários · 85.200 compartilhamentos · 74.725 salvamentos · 59s · 15/09/2020
+- **Números [Verificado na página]:** 14,2 mi views · 2,3 mi curtidas (16,2% das views, a segunda maior taxa de curtida dos assistidos, atrás de A6 com 16,8%) · 28.200 comentários · 85.200 compartilhamentos · 74.725 salvamentos · 59s · 15/09/2020
 - **Áudio:** "The Banjo Beat, Pt. 1" (Ricky Desktop), música de terceiro, sem fala.
 - **Gancho (0–3s):** figurinha de resposta a comentário no topo da tela: "Take the classic rum and coke and make it super extra" (pegue o clássico rum com Coca e deixe super extra); ele já aparece fazendo careta e jogando a garrafa.
 - **Retenção:** 59s de malabarismo contínuo com garrafa e coqueteleira, cada movimento mais ousado; a lata de Coca também é lançada; final com o copo **equilibrado na testa** e joinha. Cenário fixo com neon do logo da empresa ao fundo o vídeo todo.
+- **Desenvolvimento:** pedido do seguidor na tela > malabarismos em escalada > desfecho com o copo equilibrado na testa. *(síntese da Revisora a partir da sequência descrita acima)*
 - **CTA:** nenhum falado; o próprio formato "responde a comentário" convida novos pedidos.
 - **Por que engajou:** drink banal + exagero assumido + humor no rosto + risco de cair. O logo da empresa aparece em 100% do vídeo sem parecer anúncio.
 - **Aplicabilidade: 4.** O logo no fundo é uma lição direta para a marca do Henrique.
@@ -116,6 +121,7 @@ Leitura rápida: **visualização alta não é o mesmo que compartilhamento alto
 - **Áudio:** som original, fala para a câmera (**fala não transcrita**, sem legenda).
 - **Gancho (0–3s):** close do criador mostrando meio limão e um morango para a câmera, com cara de "olha isso".
 - **Retenção (pela imagem):** 3–9s: pega uma garrafa de vodka, cheira, dá um beijo na garrafa e **dispensa com um tchauzinho** (piada visual: "hoje não"). Depois: macera morango com limão e açúcar, gelo, xarope, coqueteleira, completa com refrigerante de lata (joga a lata de uma mão para a outra), mexe, guarnição de morango e limão, close final do copo vermelho cheio de gelo.
+- **Desenvolvimento:** ingredientes na mão > piada da vodka dispensada > preparo da receita > copo pronto em close. *(síntese da Revisora a partir da sequência descrita acima)*
 - **CTA:** a própria legenda do post: "Manda pra família ou pra aquela pessoa que não bebe!" (pedido explícito de compartilhamento, e funcionou: 113 mil).
 - **Por que engajou:** resolve um problema real de festa (quem não bebe) + pede o compartilhamento com um destinatário claro + receita fácil para salvar.
 - **Aplicabilidade: 5.** Confirma com dado o ângulo "cardápio sem álcool" (ideia 5) e o CTA "manda para quem...".
@@ -127,6 +133,7 @@ Leitura rápida: **visualização alta não é o mesmo que compartilhamento alto
 - **Áudio:** som original; fala lida das legendas queimadas.
 - **Gancho (0–3s):** câmera de peito; a convidada (cantora e atriz Alicia X) se debruça no balcão bem perto da lente. Legenda: "eu te desafio". Em seguida: "a fazer uma bebida inspirada no cabelo vermelho", "pra postar uma foto nos stories", "um drink da cor do seu cabelo?", "é, olha pro meu cabelo".
 - **Retenção:** desafio visual claro (vermelho) e prazo implícito (ela está esperando ali). Preparo com suco de goiaba, limão, chá de pitaya e grenadine, explicado; ela comenta e dança no fundo; o evento lotado ao fundo prova que é um bar de evento real. Final: "e esse aqui é o Alicia X" (o drink ganha o nome dela), ela prova e aprova ("não minto, tá").
+- **Desenvolvimento:** desafio da convidada > preparo explicado com ela no quadro > drink batizado com o nome dela > prova e aprovação. *(síntese da Revisora a partir da sequência descrita acima)*
 - **CTA:** nenhum para o público; o "postar nos stories" dela é o CTA embutido (o drink é feito para ser fotografado).
 - **Por que engajou:** desafio + personalização + nome do drink = pessoa homenageada.
 - **Aplicabilidade: 5.** Valida a ideia 1 ("drink com a história/cor de vocês") com um formato pronto para evento: convidado desafia, bartender cria e batiza.
@@ -138,6 +145,7 @@ Leitura rápida: **visualização alta não é o mesmo que compartilhamento alto
 - **Áudio:** "Anxiety" (Doechii), música em alta; nenhuma fala (Scriptivox só captou a letra da música).
 - **Gancho (0–3s):** close de mãos de luva preta despejando um pacote de Kool-Aid de uva **dentro da garrafa de vodka**; texto rosa "Summer drink" e depois "Grape Kool-Aid". Gesto inesperado (misturar refresco em pó na garrafa) em 1 segundo.
 - **Retenção:** cada ingrediente tem **rótulo de texto no centro da tela** ("Vodka", "Lemonade", "Sprite"); a garrafa é sacudida e fica roxa; corte para o copo com o logo "ATL Mixers" estampado; guarnição de limão, mirtilo e flor branca; close final girando o copo. Ritmo de corte de cerca de 1 por segundo, no tempo da música.
+- **Desenvolvimento:** gesto inesperado > ingredientes com rótulo > mistura muda de cor > copo com logo e guarnição em close. *(síntese da Revisora a partir da sequência descrita acima)*
 - **CTA:** nenhum falado ou escrito; a legenda do post tem #howtomakedrinksathome (como fazer em casa).
 - **Por que engajou:** receita barata e reproduzível em casa, cor forte, 21s, música em alta. O logo no copo e na camiseta faz o branding sozinho.
 - **Aplicabilidade: 5.** Formato curto, barato de gravar e com a maior taxa de compartilhamento entre as empresas de bar.
@@ -148,6 +156,8 @@ Leitura rápida: **visualização alta não é o mesmo que compartilhamento alto
 - **Números [Verificado na página]:** 3,1 mi views · 191.200 curtidas · 1.015 comentários · 1.590 compartilhamentos · 2.105 salvamentos · 28s · 22/09/2024
 - **Áudio:** som original, fala para a câmera (**fala não transcrita**).
 - **O que se vê:** 0–3s: selfie falando no salão de casamento ainda vazio; corte para o bar (um trailer de cavalo decorado com folhagens, letreiro "BAR" iluminado e placa "The drinks are on us / The hangover is on you"); ele conta notas de gorjeta na frente do bar; final com texto "350 person wedding" e o salão lotado.
+- **Desenvolvimento:** selfie no salão vazio > bar decorado > contagem de gorjeta > salão lotado com "350 person wedding". *(síntese da Revisora a partir da sequência descrita acima)*
+- **CTA:** nenhum visível nos quadros analisados (fala não transcrita).
 - **Por que engajou:** dinheiro + bastidor de profissão. Público majoritariamente de outros profissionais (poucos salvamentos e compartilhamentos).
 - **Alerta:** a placa do bar brinca com ressaca, o que não pode aparecer em peça do Henrique. O **visual do bar** (trailer decorado, letreiro iluminado) é a referência útil.
 - **Aplicabilidade: 2.** Fala com bartenders, não com noivos.
@@ -159,6 +169,7 @@ Leitura rápida: **visualização alta não é o mesmo que compartilhamento alto
 - **Áudio:** som original, monólogo (**fala não transcrita**).
 - **Gancho (0–3s):** selfie em close, texto fixo no topo "POV you're the bartender at a wedding" e um carimbo de horário **"7:02 pm"**. O espectador é o bartender; ela é a convidada falando com você.
 - **Retenção:** o horário avança a cada fala (7:48, 8:06, 8:18, 8:37, 8:41, 8:49, "also 8:50" três vezes seguidas, 9:01 ... 9:58 pm). O relógio vira a piada: a mesma convidada volta ao bar o tempo todo. A escalada do comportamento não foi confirmada porque o áudio não foi transcrito.
+- **Desenvolvimento:** premissa POV no texto fixo > falas da convidada em horários crescentes > a repetição do horário é a escalada da piada (conteúdo da fala não confirmado). *(síntese da Revisora a partir da sequência descrita acima)*
 - **CTA:** nenhum. A legenda "Sooooo happy for them!" é ironia.
 - **Por que engajou:** identificação de quem trabalha em evento ("é exatamente assim") gera **compartilhamento com colegas**.
 - **Aplicabilidade: 4.** O recurso de **horário na tela** é ótimo para mostrar a noite inteira de um evento (ideia 2 e ideia 8). Não copiar a personagem convidada que bebe demais.
@@ -169,6 +180,7 @@ Leitura rápida: **visualização alta não é o mesmo que compartilhamento alto
 - **Áudio:** som original; fala lida das legendas queimadas.
 - **Gancho (0–3s):** criador sorrindo para a câmera; legenda "Mas você sabe o que é um tacacá?" e, em seguida, a foto do prato aparece colada na tela ("Tacacá é um prato indígena muito consumido no Norte").
 - **Retenção:** ensina o prato (jambu, tucupi, caldo de mandioca) > "mas eu vou transformar em drink" > preparo com cachaça de jambu ("que faz a sua língua adormecer"), mel, maracujá, uma colher de tucupi > "Copo baixo, coloca um gelão" > "E se liga nessa corzinha, papai!" > camarão na guarnição "pra manter a origem" > "tá pronto seu tacacá" e prova. Legendas em todo o vídeo, bordões próprios ("papai", "Cetadoooido").
+- **Desenvolvimento:** pergunta educativa > explicação do prato > "vou transformar em drink" > preparo com bordões > guarnição e prova. *(síntese da Revisora a partir da sequência descrita acima)*
 - **CTA:** pergunta na legenda do post: "Curtiu?".
 - **Por que engajou:** orgulho regional e estranheza; desempenho bem abaixo dos vídeos de 10–18 mi do mesmo perfil.
 - **Aplicabilidade: 3.**
@@ -180,6 +192,7 @@ Leitura rápida: **visualização alta não é o mesmo que compartilhamento alto
 - **Áudio:** som original (ela narra); fala lida das legendas queimadas.
 - **Gancho (0–3s):** selfie da noiva sorrindo, tomando um drink com chantilly; o noivo rindo atrás. Texto fixo no topo em caixa azul: "Preço + incluso no bar de drinks do meu casamento". Fala: "quanto vai custar e o que tá incluso no meu bar de drinks pro meu casamento".
 - **Retenção:** é a **degustação** com o fornecedor, gravada no celular. Ela lista em sequência, mostrando cada drink: "lembrando que **todos os drinks são sem álcool**", "são quatro horas de open bar", "pra todos os meus convidados, que no total vai ser oitenta", "caipirinhas sem álcool, feitas com água de coco, água com gás ou energético saborizado", "cinco sabores", "seis drinks maravilhosos", "taças pra frutas", "utensílios do bar e os ingredientes", "dois bartenders", "antes da gente fechar com esse fornecedor ... a degustação de todos os drinks". **O preço fica para o final:** "foi cobrado dezenove reais por pessoa", "a gente vai pagar mil quinhentos e vinte" (80 × R$19), "eu achei que ficou muito barato".
+- **Desenvolvimento:** pergunta na tela > lista do que está incluso, item a item > preço revelado no final. *(síntese da Revisora a partir da sequência descrita acima)*
 - **CTA:** nenhum explícito; o próprio formato (preço revelado no fim) segura até o final.
 - **Por que engajou:** responde à pergunta que toda noiva pesquisa ("quanto custa e o que vem incluso") com número real.
 - **Achado importante:** esse bar viral de noiva brasileira é **100% sem álcool**, e a noiva destaca a **degustação** antes de fechar. Dado de mercado: R$19 por pessoa, 80 convidados, 4h, 2 bartenders (abril de 2024, cidade não informada).
@@ -191,6 +204,7 @@ Leitura rápida: **visualização alta não é o mesmo que compartilhamento alto
 - **Áudio:** "Big God" (Terrian), música; sem fala.
 - **Gancho (0–3s):** imagem de um bar de casamento sofisticado (balcão verde, teto de orquídeas), com setas apontando os porta-cardápios, e o texto "Menu para o bar do meu casamento". (Pela aparência, a primeira imagem é uma referência/inspiração, não o bar real dela; não confirmado.)
 - **Retenção:** cortes do cardápio impresso em ângulos diferentes até o plano final legível. Drinks no cardápio: GT, Mojito, Moscow Mule, Da Roça (cachaça, maracujá, laranja, cravo e canela), Caipirinha & Caipiroska (morango, abacaxi, limão), Whisky Black Label e **Drink sem álcool** (laranja, groselha e soda limonada).
+- **Desenvolvimento:** imagem de bar de inspiração > cortes do cardápio impresso > plano final legível. *(síntese da Revisora a partir da sequência descrita acima)*
 - **CTA:** nenhum.
 - **Por que engajou:** é um **modelo para salvar**: noivas guardam como referência de cardápio e de arte. Poucas curtidas, muitos salvamentos.
 - **Aplicabilidade: 5.** O Henrique pode publicar "cardápios reais" (com autorização) e um cardápio-modelo para baixar.
@@ -201,6 +215,7 @@ Leitura rápida: **visualização alta não é o mesmo que compartilhamento alto
 - **Áudio:** "Just Can't Get Enough" (Black Eyed Peas); sem fala.
 - **Gancho (0–3s):** close de vários copos coloridos com frutas sob luz de fim de tarde; texto fixo "POV: the cocktails at your wedding".
 - **Retenção:** sequência de ~12 cenas de drinks prontos (flores comestíveis, borda de pimenta, melancia), placa "Signature drinks" com QR code, o trailer-bar.
+- **Desenvolvimento:** texto POV fixo > sequência de ~12 drinks prontos > placa com QR code e trailer-bar. *(síntese da Revisora a partir da sequência descrita acima)*
 - **CTA:** nenhum.
 - **Por que engajou:** pouco; serve como **vitrine para salvar**, não para viralizar. Confirma a leitura da versão 1.
 - **Aplicabilidade: 3.**
@@ -211,6 +226,8 @@ Leitura rápida: **visualização alta não é o mesmo que compartilhamento alto
 - **Áudio:** som original, narração com legenda queimada.
 - **Gancho (0–3s):** ele segurando um dirty martini; legenda "I batched 300 cocktails for my own wedding" / "and this is the one I questioned most".
 - **Retenção:** receita em lote explicada; final com fotos do casamento (beijo, festa) e a frase "keep things simple and embrace the rough edges".
+- **Desenvolvimento:** dúvida sobre o drink no gancho > receita em lote explicada > fotos do casamento e frase de encerramento. *(síntese da Revisora a partir da sequência descrita acima)*
+- **CTA:** nenhum visível nos quadros analisados.
 - **Por que engajou:** não viralizou. Descartado como referência de alcance.
 - **Aplicabilidade: 2.**
 
@@ -287,7 +304,7 @@ A ferramenta funcionou, mas **ela devolve os anúncios mais recentes primeiro e 
 ## 3. Padrões que se repetem (revisado depois de ASSISTIR)
 
 **O que mudou depois de assistir**
-1. **Vídeo longo funciona no Brasil.** Os três vídeos brasileiros mais vistos do nicho (Rand) têm de 2min51 a 4min32, e os 20 mais vistos do perfil duram de 2min37 a 4min34. A versão 1 dizia "vídeos curtos, 7 a 30s"; isso vale para receita e vitrine, não para história.
+1. **Vídeo longo funciona no Brasil.** Os três vídeos do Rand assistidos (A1, A2 e A7, de 10 a 57 mi de views) têm de 2min51 a 4min32, e os 20 mais vistos do perfil duram de 2min37 a 4min34. A versão 1 dizia "vídeos curtos, 7 a 30s"; isso vale para receita e vitrine, não para história.
 2. **O formato que mais escala no Brasil é o POV do bartender com câmera no peito**, em diálogo real com um convidado que pede algo. Não é receita, não é flair: é **conversa + pedido + criação + prova/reação**.
 3. **O bar de noiva BR que viralizou é sem álcool** (A12), e o drink sem álcool do GGDrinks (A6) é o vídeo com mais salvamentos e um dos com mais compartilhamentos. Sem álcool deixou de ser nicho: é ângulo principal.
 4. **Os snippets de busca erraram números**: @alwaysrookie tinha 15,1 mil views, não 136,6 mil. Por isso, daqui em diante, só número lido na página.
@@ -372,13 +389,13 @@ A ferramenta funcionou, mas **ela devolve os anúncios mais recentes primeiro e 
 - CTA: "Comenta o drink mais simples que você conhece e a gente transforma no próximo vídeo."
 
 **7. NOVA: "POV: você é o bartender do casamento"** (padrão: câmera no peito + diálogo real; **o formato que mais escala no Brasil, A1, A2 e A7**; substitui a antiga ideia 7 "POV da noiva", cuja referência A14 rendeu só 40 mil views)
-- Gancho: abrir já no diálogo, com legenda queimada: o padrinho chega no balcão e diz "Me surpreende, mas eu só tomo caipirinha de limão." O espectador está atrás do balcão.
-- Roteiro (1min30–3min): câmera de peito (tipo GoPro) no bartender durante um evento real. Convidado pede do jeito dele > bartender propõe uma versão melhor e explica enquanto prepara (rosto do convidado sempre no quadro) > entrega > prova e reação no final. Pode render uma série ("o convidado pede, a gente cria"). Só convidados adultos e com autorização de imagem assinada; nada de convidado alterado; bebidas e reação sem exagero.
+- Gancho: abrir já no diálogo, com legenda queimada: o padrinho chega no balcão e diz "Me surpreende, mas eu só tomo caipirinha de limão." O espectador está atrás do balcão. *(exemplo ilustrativo: usar a fala real gravada no evento; não roteirizar convidado nem apresentar fala ensaiada como espontânea)*
+- Roteiro (1min30–3min): câmera de peito (tipo GoPro) no bartender durante um evento real. Convidado pede do jeito dele > bartender propõe uma versão melhor e explica enquanto prepara (rosto do convidado sempre no quadro) > entrega > prova e reação no final. Pode render uma série ("o convidado pede, a gente cria"). Só convidados adultos e com autorização de imagem e voz assinada (a câmera de peito grava a conversa); para anúncio, convidado em destaque com aparência de mais de 25 anos (regra b); nada de convidado alterado; bebidas e reação sem exagero. **Conferir o fundo do quadro** antes de publicar: sem criança, sem convidado aparentando estar alterado, sem cigarro/charuto; quem aparecer identificável sem autorização deve ser cortado ou desfocado (LGPD).
 - CTA: na legenda do post, não falado (nenhum viral visto tem CTA falado): "Quer esse bar no seu evento? Link na bio." *(confirmar com o Henrique datas abertas e link da bio)*
 
 **8. "A gente preparou X drinks em uma noite"** (padrão: escala + bastidor; **ajuste por A10: horário na tela**)
 - Gancho: "Casamento de 220 pessoas. Quantos drinks você acha que saíram?"
-- Roteiro (25s): timelapse da montagem do bar, frutas cortadas, caixas de gelo, **relógio e contador na tela subindo ao longo da noite**, número final real do evento (contar de verdade, não inventar), equipe brindando no fim.
+- Roteiro (25s): timelapse da montagem do bar, frutas cortadas, caixas de gelo, **relógio e contador na tela subindo ao longo da noite**, número final real do evento (contar de verdade, não inventar), equipe brindando no fim (com copo sem álcool: equipe em serviço não aparece bebendo).
 - CTA: "Chuta nos comentários antes de ver o final. Quer saber quanto o seu evento vai precisar? Manda a quantidade de convidados no direct."
 
 ---
