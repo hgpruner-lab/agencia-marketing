@@ -9,9 +9,9 @@
 
 1. Em ~16 a 24h, o carrossel teve **41 contas alcançadas, 131 views, 4 curtidas, 0 comentários, 0 compartilhamentos, 0 salvamentos, 5 visitas ao perfil e 0 seguidores** (Windsor; o Metricool confirma).
 2. **Nenhum comentário "DEGUSTAÇÃO"**: o post tem 0 comentários nas duas fontes. Por enquanto o CTA não gerou nenhum lead.
-3. O único sinal bom é proporcional: **12,2% de quem viu foi ao perfil** (5/41), contra 2,5%, 0,6% e 0% nos outros carrosséis. E **3,2 views por pessoa alcançada**, a maior proporção do período: quem viu passou os slides e voltou.
+3. O único sinal bom é proporcional: **12,2% das contas alcançadas foram ao perfil** (5/41), contra 2,5%, 0,6% e 0% nos outros carrosséis. E **3,2 views por pessoa alcançada**, a maior proporção do período: sinal de que quem viu passou pelos slides ou voltou ao post (o dado não separa os dois).
 4. O alcance ainda é pequeno demais para concluir qualquer coisa. Os outros posts estão com números de dias ou semanas no ar, e só o Reels de 30/11 tem um retrato parecido de ~1 dia (66 contas alcançadas, 150 views, no relatório de 01/12). Ou seja, em ~1 dia o carrossel alcançou 38% menos que esse Reels.
-5. Decisão: **CONTINUAR o formato** (carrossel educativo) e **reler em 08/12 (7 dias)**, sem gerar variações ainda. O CTA "Comenta DEGUSTAÇÃO" fica **em observação**. Achado à parte e urgente: existe uma **resposta automática nos comentários repetindo a mesma resposta várias vezes** para a mesma pessoa, o que infla a contagem de comentários dos Reels.
+5. Decisão: **CONTINUAR o formato** (carrossel educativo) e **reler em 08/12 (7 dias)**, sem gerar variações ainda. O CTA "Comenta DEGUSTAÇÃO" fica **em observação**. Achado à parte e urgente: a conta está **respondendo a mesma pessoa várias vezes nos comentários, em intervalo regular (padrão de automação)**, o que infla a contagem de comentários dos Reels.
 
 ## Números do post (snapshot de ~16 a 24h)
 
@@ -77,6 +77,6 @@ Ação: descobrir qual ferramenta está respondendo (não há automação de com
 
 - **Analista (eu):** reler o post em **08/12 (7 dias)**, de preferência com um retrato diário entre hoje e lá. Comparar com os carrosséis anteriores em taxas por alcance e contar só os comentários de terceiros.
 - **Dev / Comercial:** achar e corrigir a automação que responde o mesmo comentário de hora em hora. Isso é prioridade porque afeta a imagem no perfil.
-- **Social media:** se o Henrique aprovar, repostar o carrossel nos stories com uma caixa de pergunta ou enquete ("Qual dessas perguntas você não tinha pensado?"). A ideia é dar alcance ao post sem gastar dinheiro. Depende de aprovação, porque é publicação.
+- **Social media:** se o Henrique aprovar, repostar o carrossel nos stories com uma caixa de pergunta ou enquete ("Em qual dessas perguntas tu ainda não tinha pensado?"). A ideia é dar alcance ao post sem gastar dinheiro. Depende de aprovação, porque é publicação.
 - **Copywriter:** sem mudar nada no post agora. Deixar pronta uma variação do CTA com menos atrito para testar no próximo checklist, por exemplo pedir para salvar e mandar no direct a palavra-chave. Na legenda e no CTA, usar "degustação cortesia, sem compromisso, até 4 pessoas" (mudou em 02/12, não usar mais "R$100").
 - **Espião / Editor:** nada novo por enquanto, até sair a leitura de 7 dias.

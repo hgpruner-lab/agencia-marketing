@@ -35,10 +35,9 @@ Toda imagem gerada tem a legenda pequena **"Imagem ilustrativa"** e o rodapé av
 **Problemas na geração (importante):**
 - **Vídeo não foi gerado**: a ElevenLabs respondeu que vídeo exige plano pago. A abertura usa imagem com zoom lento + fumaça animada no lugar do vídeo. Quando houver vídeo real (5 a 8 s, horizontal, sem som), ele entra no lugar da imagem da abertura e no quadro "Vídeo real do evento [PREENCHER]" da galeria.
 - **Só 3 das 6 imagens saíram**: o plano grátis da ElevenLabs bateu o limite diário. Faltaram: mesa de evento com luzes, mesa de degustação com 4 taças e close de guarnição. A seção de degustação usa uma arte em CSS (4 taças vistas de cima) no lugar.
-- **O download foi bloqueado pela rede desta sessão** (host `elevenlabsusercontent.com`). Por isso os arquivos **não estão** em `assets/img/`. O site está configurado para puxar as URLs geradas (só para o teste) e elas **expiram hoje, 01/12/2026, por volta das 21h UTC (18h de Brasília)**. Depois disso, ou se não carregarem, o site mostra sozinho a arte em CSS (taça, coqueteleira e copo em traço âmbar). Foi essa versão (só arte) que aparece nos screenshots.
-- **As imagens geradas não foram conferidas a olho** (o bloqueio impediu de abrir). Antes de mostrar a alguém, confirmar que não há rosto identificável, rótulo ou marca.
+- **Imagens:** as 3 imagens geradas já estão em `assets/img/` (hero.jpg, shaker.jpg, sem-alcool.jpg) e o site usa `var FOTOS = 'locais';` no `assets/js/site.js`. As URLs remotas da ElevenLabs expiraram e ficam só como registro (`data-remote`).
+- **Imagens conferidas a olho pela Revisora (02/12):** sem rosto identificável, rótulo ou marca; garrafas do fundo desfocadas.
 
-**Para usar as 3 imagens geradas:** abrir o projeto na ElevenLabs (flow `RsFRnRLH9W5HgNZyqETg`, em elevenlabs.io → Flows), baixar as 3 imagens, salvar como `hero.jpg`, `shaker.jpg` e `sem-alcool.jpg` em `site/assets/img/` (de preferência convertidas para JPG/WebP com até ~250 KB cada) e trocar no `assets/js/site.js` a linha `var FOTOS = 'remotas';` por `var FOTOS = 'locais';`.
 
 ## O que falta ([PREENCHER] / [CONFIRMAR])
 | # | Item | Onde |
@@ -65,7 +64,7 @@ Preço de pacote **não aparece** em lugar nenhum (não foi informado). O FAQ di
 - SEO: title e description, headings em ordem, dados estruturados LocalBusiness (Florianópolis, área PR/SC/RS), Open Graph com imagem própria `assets/img/og.jpg` (1200×630, feita em CSS, sem foto), favicon, `sitemap.xml`.
 - Acessibilidade: textos alternativos nas imagens, foco visível, link "Pular para o conteúdo", contraste alto, respeito a "reduzir movimento".
 - LGPD: o site não tem formulário; o contato é todo pelo WhatsApp. Link para a política de privacidade no rodapé.
-- Teste (Playwright, 390×844 e 1440×900): sem rolagem lateral; **console sem erros** no modo arte. No modo `remotas` os únicos erros são as 6 imagens bloqueadas pela rede desta sessão (`elevenlabsusercontent.com`), que no navegador do Henrique devem carregar até expirarem.
+- Teste (Playwright, 390×844 e 1440×900, revisão de 02/12): sem rolagem lateral, console sem erros, as 3 fotos locais carregando.
 - Screenshots: `screenshots/celular-*.png` e `screenshots/desktop-*.png` (13 de cada, uma por seção).
 
 ## Como publicar (SÓ depois do "aprovado" do Henrique)
