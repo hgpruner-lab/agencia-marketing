@@ -1,0 +1,393 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="fonts/local.css" rel="stylesheet">
+<!-- Lote 1 (Editor A): C01, C02, C03, C09, C10-modelo. Abrir com ?v=C01 etc. Base: fonte-motion do anúncio do flair (rodada 4). -->
+<style>
+:root{--bg:#1E1A1F;--amber:#E8B04B;--ink:#F6EFE6}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg)}
+#cv{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#fx{position:absolute;left:0;top:0;width:1080px;height:1920px;pointer-events:none}
+#ui{position:absolute;inset:0;font-family:'Inter Tight',sans-serif;color:var(--ink)}
+.g{position:absolute;left:0;top:0;opacity:0;display:none}
+.on{display:block}
+.pf{font-family:'Playfair Display',serif}
+.caps{text-transform:uppercase}
+.it{font-style:italic}
+.amber{color:var(--amber)}
+.mask{display:block;overflow:hidden;padding:0 .06em .1em}
+.mask>span{display:inline-block}
+.sh{text-shadow:0 6px 40px rgba(0,0,0,.6),0 2px 8px rgba(0,0,0,.4)}
+.tarja{display:inline-block;background:rgba(30,26,31,.86);padding:16px 26px 18px;font-weight:500;font-size:44px;line-height:1.22;border-left:5px solid var(--amber)}
+.brush{position:absolute;overflow:visible}
+.brush path{fill:none;stroke:var(--amber);stroke-linecap:round}
+.pill{display:inline-flex;align-items:center;gap:18px;background:var(--amber);color:#1E1A1F;font-weight:700;font-size:42px;padding:24px 46px;border-radius:999px;box-shadow:0 10px 40px rgba(232,176,75,.35)}
+.pill svg{width:46px;height:46px}
+#end{position:absolute;inset:0;opacity:0;background:var(--bg);display:none}
+.e{position:absolute;left:0;right:0;text-align:center}
+#logoBox{position:absolute;left:50%;top:330px;width:600px;height:521px;margin-left:-300px}
+#logoBox img{width:100%;height:100%;display:block}
+#sheen{position:absolute;inset:0;-webkit-mask-image:url(assets/logo-wh.png);-webkit-mask-size:100% 100%;mask-image:url(assets/logo-wh.png);mask-size:100% 100%;mix-blend-mode:screen}
+#wm{position:absolute;left:936px;top:272px;width:84px;opacity:0}
+/* poll sticker (C03) - desenhado na identidade WH, sem interface do Instagram */
+.poll{width:860px;background:rgba(246,239,230,.97);border-radius:40px;padding:40px 40px 44px;box-shadow:0 24px 80px rgba(0,0,0,.5);color:#1E1A1F}
+.poll .q{font-family:'Playfair Display',serif;font-weight:700;font-style:italic;font-size:54px;text-align:center;margin-bottom:28px;color:#1E1A1F}
+.opt{position:relative;height:104px;border-radius:52px;background:#E9DFD2;margin-top:20px;overflow:hidden}
+.opt .fill{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--amber);border-radius:52px}
+.opt .lab{position:absolute;left:36px;top:0;bottom:0;display:flex;align-items:center;font-weight:700;font-size:44px;gap:18px}
+.opt .lab b{display:inline-flex;width:62px;height:62px;border-radius:50%;background:#1E1A1F;color:var(--amber);align-items:center;justify-content:center;font-size:36px}
+.opt .ck{position:absolute;right:34px;top:50%;width:56px;height:56px;margin-top:-28px;opacity:0}
+#tap{position:absolute;width:140px;height:140px;border-radius:50%;border:10px solid #1E1A1F;background:rgba(232,176,75,.55);box-shadow:0 0 0 6px rgba(232,176,75,.8);opacity:0;pointer-events:none}
+/* counter (C09) */
+.ctr{display:inline-block;height:1em;overflow:hidden;vertical-align:top;line-height:1}
+.ctr>span{display:block;line-height:1}
+#tag{position:absolute;left:72px;top:150px;display:none;font-weight:700;font-size:30px;letter-spacing:.08em;color:#1E1A1F;background:#F0C878;padding:10px 20px;border-radius:8px}
+.ph{color:#FFD98A}
+.panel{display:inline-block;background:rgba(30,26,31,.82);padding:20px 30px 24px;border-left:6px solid var(--amber)}
+.pf{font-variant-numeric:lining-nums}
+</style></head>
+<body>
+<canvas id="cv" width="1080" height="1920"></canvas>
+<canvas id="fx" width="1080" height="1920"></canvas>
+<div id="ui">
+<svg width="0" height="0" style="position:absolute"><defs><symbol id="wa" viewBox="0 0 24 24"><path fill="#1E1A1F" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></symbol></defs></svg>
+
+<!-- ===================== C01 ===================== -->
+<div id="c01h" class="g" data-v="C01" style="left:72px;top:300px;width:940px">
+  <div class="pf caps sh" data-fx="pop" data-d="-0.06" style="display:inline-block;font-weight:900;font-size:132px;line-height:1;letter-spacing:.01em;transform-origin:left center">Isso é</div>
+  <div class="pf it amber sh" data-fx="pop" data-d="-0.03" style="font-weight:900;font-size:250px;line-height:1;margin-top:-6px;transform-origin:left center">flair.</div>
+</div>
+<div id="c01s" class="g" data-v="C01" style="left:72px;top:1380px"><div data-fx="tarja" data-d="0.14"><span class="tarja" style="font-size:52px">E pode ser no teu evento.</span></div></div>
+
+<!-- ===================== C02 ===================== -->
+<div id="c02h" class="g" data-v="C02" style="left:72px;top:300px;width:940px">
+  <div class="pf it amber sh" data-fx="pop" data-d="-0.08" style="display:inline-block;font-weight:900;font-size:150px;line-height:1;transform-origin:left center">POV:</div>
+  <div style="margin-top:22px" data-fx="tarja" data-d="0.08"><div class="panel pf" style="font-weight:700;font-size:66px;line-height:1.12">tu pega o drink<br>e vê a logo <span class="it amber">da tua turma.</span></div></div>
+</div>
+<div id="c02b1" class="g" data-v="C02" style="left:72px;top:1130px;width:940px">
+  <div class="pf caps sh" style="font-weight:700;font-size:96px;line-height:1"><span class="mask"><span data-fx="mask" data-d="0.02">Papel de arroz</span></span></div>
+  <div style="margin-top:26px" data-fx="tarja" data-d="0.12"><span class="tarja">com a logo, as cores<br>e a história de vocês.</span></div>
+</div>
+<div id="c02b2" class="g" data-v="C02" style="left:72px;top:1170px;width:940px">
+  <div class="pf caps sh" style="font-weight:700;font-size:112px;line-height:1"><span class="mask"><span data-fx="mask" data-d="0.02">Equipe</span></span></div>
+  <div class="pf it amber sh" style="font-weight:700;font-size:120px;line-height:1;position:relative;display:inline-block"><span class="mask"><span data-fx="mask" data-d="0.08">no balcão</span></span>
+    <svg class="brush" data-fx="brush" data-d="0.2" style="left:10px;top:122px;width:540px;height:36px" viewBox="0 0 540 36"><path d="M6 22 C 120 8, 300 8, 420 14 S 520 20, 534 12" stroke-width="8"/></svg></div>
+  <div style="margin-top:34px" data-fx="tarja" data-d="0.14"><span class="tarja">Montada para o teu evento.<br>Sem fila.</span></div>
+</div>
+<div id="c02b3" class="g" data-v="C02" style="left:72px;top:1040px;width:940px">
+  <div class="pf sh" style="font-weight:700;font-size:84px;line-height:1.05"><span class="mask"><span data-fx="mask" data-d="0.02">E no meio da festa…</span></span></div>
+  <div class="pf it amber sh" data-fx="blur" data-d="0.16" style="font-weight:900;font-size:230px;line-height:1;margin-top:4px;display:inline-block">flair.</div>
+</div>
+<div id="c02b4" class="g" data-v="C02" style="left:0;top:640px;width:1080px;text-align:center">
+  <div class="pf it sh" style="font-weight:700;font-size:112px;line-height:1.2">
+    <span class="mask"><span data-fx="mask" data-d="0.04">Formaturas</span></span>
+    <span class="mask amber"><span data-fx="mask" data-d="0.12">Casamentos</span></span>
+    <span class="mask"><span data-fx="mask" data-d="0.20">Aniversários</span></span>
+    <span class="mask amber"><span data-fx="mask" data-d="0.28">Empresas</span></span>
+  </div>
+</div>
+
+<!-- ===================== C03 ===================== -->
+<div id="c03h" class="g" data-v="C03" style="left:110px;top:300px;width:860px">
+  <div class="pf sh" data-fx="pop" data-d="-0.08" style="display:inline-block;font-weight:900;font-size:104px;line-height:1;transform-origin:left center;margin-bottom:34px">No teu evento:</div>
+  <div class="poll" id="poll" data-fx="pop" data-d="-0.02" style="transform-origin:center top">
+    <div class="q">Qual tu escolhe?</div>
+    <div class="opt" id="optA"><div class="fill" id="fillA"></div><div class="lab"><b>A</b>Drink comum</div></div>
+    <div class="opt" id="optB"><div class="fill" id="fillB"></div><div class="lab"><b>B</b>Drink com a logo de vocês</div>
+      <svg class="ck" id="ckB" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#1E1A1F"/><path d="M7 12.5l3.2 3.2L17.5 8.5" fill="none" stroke="#E8B04B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  </div>
+  <div id="tap"></div>
+</div>
+<div id="c03b1" class="g" data-v="C03" style="left:72px;top:1250px;width:940px">
+  <div class="pf it amber sh" style="font-weight:900;font-size:150px;line-height:1"><span class="mask"><span data-fx="mask" data-d="0.02">Opção B.</span></span></div>
+  <div style="margin-top:28px" data-fx="tarja" data-d="0.12"><span class="tarja">Papel de arroz com a logo,<br>as cores e a história de vocês.</span></div>
+</div>
+<div id="c03b2" class="g" data-v="C03" style="left:0;top:720px;width:1080px;text-align:center">
+  <div class="pf it sh" style="font-weight:700;font-size:104px;line-height:1.18">
+    <span class="mask"><span data-fx="mask" data-d="0.02">Formatura, <span class="amber">casamento,</span></span></span>
+    <span class="mask"><span data-fx="mask" data-d="0.06">aniversário</span></span>
+    <span class="mask"><span data-fx="mask" data-d="0.10">ou <span class="amber">empresa.</span></span></span>
+  </div>
+</div>
+<div id="c03b3" class="g" data-v="C03" style="left:72px;top:1220px;width:940px">
+  <div class="pf sh" style="font-weight:700;font-size:92px;line-height:1.04"><span class="mask"><span data-fx="mask" data-d="0.02">Equipe montada</span></span><span class="mask"><span data-fx="mask" data-d="0.08" class="it amber">para o teu evento.</span></span></div>
+  <div style="margin-top:28px" data-fx="tarja" data-d="0.16"><span class="tarja">Do começo ao fim, sem fila.</span></div>
+</div>
+
+<!-- ===================== C09 ===================== -->
+<div id="c09h" class="g" data-v="C09" style="left:0;top:430px;width:1080px;text-align:center">
+  <div class="pf caps sh" style="font-weight:900;font-size:300px;line-height:.98;letter-spacing:-.01em"><span class="mask" style="padding:0 .04em .04em"><span data-fx="maskback" data-d="-0.12">Zero</span></span></div>
+  <div class="pf caps it amber sh" style="font-weight:900;font-size:300px;line-height:.98"><span class="mask" style="padding:0 .08em .06em"><span data-fx="maskback" data-d="0.10">Fila.</span></span></div>
+  <div class="sh" style="font-weight:600;font-size:68px;margin-top:40px"><span class="mask"><span data-fx="mask" data-d="0.42">no bar do teu evento.</span></span></div>
+</div>
+<div id="c09k" class="g" data-v="C09" style="left:0;top:930px;width:1080px;text-align:center">
+  <div class="pf sh" style="font-weight:900;font-size:240px;line-height:1;white-space:nowrap">
+    <span class="ctr amber" id="ctr"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>0</span><span>1</span></span>
+    <span style="display:inline-block;position:relative;width:560px;height:1.1em;vertical-align:top;text-align:left">
+      <span class="mask it" id="kw1" style="position:absolute;left:0;top:0"><span data-fx2="w1">drink</span></span>
+      <span class="mask it" id="kw2" style="position:absolute;left:0;top:0"><span data-fx2="w2">show</span></span>
+    </span>
+  </div>
+  <div class="sh" style="position:relative;height:80px;font-weight:600;font-size:60px;margin-top:20px">
+    <span class="mask" style="position:absolute;left:0;right:0;top:0"><span data-fx2="s1">com a logo de vocês.</span></span>
+    <span class="mask" style="position:absolute;left:0;right:0;top:0"><span data-fx2="s2">no balcão: <span class="amber pf it" style="font-weight:700">flair.</span></span></span>
+  </div>
+</div>
+
+<!-- ===================== C10 (MODELO) ===================== -->
+<div id="c10h" class="g" data-v="C10" style="left:72px;top:290px;width:940px">
+  <div class="pf amber" data-fx="pop" data-d="-0.08" style="font-weight:900;font-size:440px;line-height:.75;height:230px;transform-origin:left top;text-shadow:0 8px 40px rgba(0,0,0,.6)">“</div>
+  <div data-fx="tarja" data-d="0.10"><div class="panel"><div class="pf it" style="font-weight:700;font-size:80px;line-height:1.08"><span class="ph">[DEPOIMENTO REAL<br>DO CLIENTE AQUI]</span>”</div>
+  <div style="font-weight:500;font-size:32px;margin-top:14px;color:rgba(246,239,230,.8)">frase 1 · até 8 palavras · fala real, com autorização</div></div></div>
+</div>
+<div id="c10b1" class="g" data-v="C10" style="left:72px;top:1180px;width:940px">
+  <div class="pf sh ph" style="font-weight:700;font-size:72px;line-height:1.08"><span class="mask"><span data-fx="mask" data-d="0.02">[NOME DO CLIENTE</span></span><span class="mask"><span data-fx="mask" data-d="0.08">AUTORIZADO]</span></span></div>
+  <div style="margin-top:26px" data-fx="tarja" data-d="0.14"><span class="tarja">[TIPO DE EVENTO] · [CIDADE], SC</span></div>
+</div>
+<div id="c10b2" class="g" data-v="C10" style="left:72px;top:1060px;width:940px">
+  <div class="pf amber" data-fx="pop" data-d="-0.02" style="font-weight:900;font-size:320px;line-height:.75;height:160px;transform-origin:left top;text-shadow:0 8px 40px rgba(0,0,0,.6)">“</div>
+  <div data-fx="tarja" data-d="0.08"><div class="panel"><div class="pf it" style="font-weight:700;font-size:76px;line-height:1.08"><span class="ph">[DEPOIMENTO REAL<br>DO CLIENTE AQUI]</span>”</div>
+  <div style="font-weight:500;font-size:32px;margin-top:14px;color:rgba(246,239,230,.8)">frase 2 · de preferência sobre a equipe</div></div></div>
+</div>
+<div id="c10b3" class="g" data-v="C10" style="left:72px;top:1000px;width:940px">
+  <div class="pf sh" style="font-weight:700;font-size:80px;line-height:1.08"><span class="mask"><span data-fx="mask" data-d="0.02">Papel de arroz,</span></span><span class="mask"><span data-fx="mask" data-d="0.08">equipe montada</span></span><span class="mask"><span data-fx="mask" data-d="0.14">para o teu evento</span></span><span class="mask"><span data-fx="mask" data-d="0.20">e <span class="it amber">flair.</span></span></span></div>
+  <div style="margin-top:28px" data-fx="tarja" data-d="0.3"><span class="tarja" style="letter-spacing:.06em">PREMIUM COCKTAILING</span></div>
+</div>
+<div id="tag">MODELO · trocar o depoimento antes de subir</div>
+
+<img id="wm" src="assets/mono.png">
+
+<!-- ===================== END CARD ===================== -->
+<div id="end">
+  <canvas id="endglow" width="1080" height="1920" style="position:absolute;inset:0"></canvas>
+  <div id="logoBox"><img id="logoImg" src="assets/logo-wh.png"><div id="sheen"></div></div>
+  <div class="e" id="e1" style="top:950px"><div class="pf" id="e1t" style="font-weight:700;font-size:84px;line-height:1.08"></div></div>
+  <div class="e" id="e3" style="top:1090px"><span class="pill" id="pill"><svg><use href="#wa"/></svg>Chama no WhatsApp</span></div>
+  <div class="e" id="e4" style="top:1262px;font-size:31px;font-weight:500;letter-spacing:.06em;color:rgba(246,239,230,.88)">Open bar de drinks <span style="color:var(--amber)">·</span> Santa Catarina</div>
+  <div class="e" id="e5" style="top:1462px;font-size:31px;font-weight:500;color:rgba(246,239,230,.88)">Beba com moderação. Venda proibida para menores de 18 anos.</div>
+</div>
+</div>
+<script>
+const FPS=30, W=1080, H=1920, BG='#1E1A1F';
+const V=(new URLSearchParams(location.search).get('v')||'C01').toUpperCase();
+const cv=$('cv'), ctx=cv.getContext('2d'), fx=$('fx').getContext('2d');
+function $(id){return document.getElementById(id)}
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const lerp=(a,b,t)=>a+(b-a)*t;
+const eOutExpo=t=>t>=1?1:1-Math.pow(2,-10*t);
+const eOutCubic=t=>1-Math.pow(1-t,3);
+const eInOut=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+const eOutBack=t=>{const c1=1.6,c3=c1+1;return 1+c3*Math.pow(t-1,3)+c1*Math.pow(t-1,2)};
+const prog=(t,s,d,e=eOutExpo)=>e(clamp((t-s)/d));
+// Clipes extraídos do bruto (extract.sh, 120 qps interpolados; tempo no bruto entre parênteses)
+// foam (6.00-6.90): NUNCA passar de 0.64 (depois vem o corte com Aperol) · pour (3.62-4.72) · team (4.82-5.95)
+// lantern (6.90-8.15, todo desfocado) · flair (10.42-13.02, máscara + desfoque à direita) · serve (8.60-9.40)
+const CLIPS={foam:{n:108},pour:{n:132},team:{n:136},lantern:{n:150},serve:{n:96},flair:{n:312}};
+const FOAM_MAX=0.62, FLAIR_MAX=1.22; // flair: depois de ~1,25 s o letreiro da geladeira fica atrás do bartender
+const cache=new Map();
+function img(clip,i){i=Math.max(1,Math.min(CLIPS[clip].n,Math.round(i)));const k=clip+i;
+  if(cache.has(k))return cache.get(k);
+  const im=new Image(); const p=new Promise(r=>{im.onload=()=>r(im);im.onerror=()=>r(null)}); im.src=`clips/${clip}/${String(i).padStart(4,'0')}.jpg`;
+  cache.set(k,p); if(cache.size>80){cache.delete(cache.keys().next().value)} return p;}
+function pw(keys,t){if(t<=keys[0][0])return keys[0][1];for(let i=1;i<keys.length;i++){if(t<=keys[i][0]){const [a,b]=keys[i-1],[c,d]=keys[i];return lerp(b,d,(t-a)/(c-a))}}return keys[keys.length-1][1]}
+
+// ================== CONCEITOS ==================
+// shots: t0,t1 (s no vídeo) · keys [[t local, s no clipe]] (velocidade/congelamento) · z zoom ini/fim · c centro ini/fim
+// intro: 'whip' | 'dissolve' | 'match' · dark: escurecer · rb: desfoque à direita (geladeira) · sway: balanço de câmera na mão
+// TX: grupos de texto [id, entra, sai]
+const C={
+ C01:{dur:7.0,end:3.75,endDis:0.35,wm:null,head:'Chama no WhatsApp<br><span class="it amber">e reserva tua data.</span>',
+   shots:[{t0:0,t1:3.9,clip:'flair',keys:[[0,0.36],[0.3,0.62],[2.4,1.0],[3.9,1.20]],z:[1.32,1.24],c:[[.38,.33],[.42,.35]],rb:1}],
+   TX:[['c01h',0,3.62],['c01s',0,3.62]]},
+ C02:{dur:18.0,end:14.6,endDis:0.4,wm:[3.5,14.5],head:'Agende <span class="it amber">sua degustação</span>',
+   shots:[
+    {t0:0,t1:3.4,clip:'foam',keys:[[0,0.10],[2.0,FOAM_MAX]],z:[1.18,1.42],c:[[.47,.55],[.47,.56]],sway:1},
+    {t0:3.4,t1:6.0,clip:'pour',keys:[[0,0.18],[2.6,0.95]],z:[1.22,1.10],c:[[.42,.48],[.45,.47]],intro:'match'},
+    {t0:6.0,t1:8.6,clip:'team',keys:[[0,0.16],[2.6,0.92]],z:[1.10,1.15],c:[[.38,.42],[.58,.42]],intro:'dissolve',filt:'hue-rotate(-12deg) saturate(.82) brightness(1.04) contrast(1.05)'},
+    {t0:8.6,t1:11.6,clip:'flair',keys:[[0,0.30],[0.4,0.56],[2.4,0.98],[3.0,1.16]],z:[1.30,1.24],c:[[.40,.33],[.44,.35]],rb:1,intro:'whip'},
+    {t0:11.6,t1:15.0,clip:'lantern',keys:[[0,0.05],[3.4,1.2]],z:[1.0,1.10],c:[[.5,.45],[.5,.42]],dark:.40,intro:'dissolve'}],
+   TX:[['c02h',0,3.28],['c02b1',3.4,5.88],['c02b2',6.0,8.48],['c02b3',8.6,11.48],['c02b4',11.6,14.5]]},
+ C03:{dur:15.0,end:11.6,endDis:0.4,wm:[3.3,11.5],head:'Manda <span class="it amber">“DRINK”</span><br>no WhatsApp.',
+   shots:[
+    {t0:0,t1:3.2,clip:'pour',keys:[[0,0.10],[3.2,1.0]],z:[1.26,1.14],c:[[.42,.47],[.44,.50]],dark:.30},
+    {t0:3.2,t1:6.2,clip:'foam',keys:[[0,0.12],[2.0,FOAM_MAX]],z:[1.05,1.32],c:[[.47,.53],[.47,.55]],intro:'burst'},
+    {t0:6.2,t1:8.8,clip:'lantern',keys:[[0,0.05],[2.6,1.1]],z:[1.0,1.10],c:[[.5,.45],[.5,.42]],dark:.38,intro:'dissolve'},
+    {t0:8.8,t1:12.0,clip:'team',keys:[[0,0.12],[3.2,0.96]],z:[1.10,1.15],c:[[.38,.42],[.58,.42]],intro:'dissolve',filt:'hue-rotate(-12deg) saturate(.82) brightness(1.04) contrast(1.05)'}],
+   TX:[['c03h',0,3.15],['c03b1',3.32,6.08],['c03b2',6.2,8.68],['c03b3',8.8,11.48]]},
+ C09:{dur:12.0,end:8.6,endDis:0.4,wm:null,small:1,head:'Me conta a data<br><span class="it amber">do teu evento</span><br>no WhatsApp.',
+   shots:[],TX:[['c09h',0,2.98],['c09k',2.9,8.52]]},
+ C10:{dur:18.0,end:13.8,endDis:0.4,wm:[3.5,13.7],head:'Agende <span class="it amber">sua degustação</span>',
+   shots:[
+    {t0:0,t1:3.4,clip:'foam',keys:[[0,0.10],[2.0,FOAM_MAX]],z:[1.18,1.40],c:[[.47,.55],[.47,.56]]},
+    {t0:3.4,t1:6.4,clip:'pour',keys:[[0,0.15],[3.0,1.0]],z:[1.22,1.10],c:[[.42,.48],[.45,.47]],intro:'dissolve'},
+    {t0:6.4,t1:9.8,clip:'team',keys:[[0,0.10],[3.4,1.0]],z:[1.10,1.16],c:[[.38,.42],[.58,.42]],intro:'dissolve',filt:'hue-rotate(-12deg) saturate(.82) brightness(1.04) contrast(1.05)'},
+    {t0:9.8,t1:11.9,clip:'flair',keys:[[0,0.40],[0.3,0.60],[1.8,0.95],[2.1,1.10]],z:[1.30,1.24],c:[[.40,.33],[.44,.35]],rb:1,intro:'dissolve',dark:.12},
+    {t0:11.9,t1:14.2,clip:'lantern',keys:[[0,0.05],[2.3,1.0]],z:[1.0,1.08],c:[[.5,.45],[.5,.42]],dark:.38,intro:'dissolve'}],
+   TX:[['c10h',0,3.28],['c10b1',3.4,6.28],['c10b2',6.4,9.68],['c10b3',9.8,13.7]]},
+};
+const K=C[V]; const SHOTS=K.shots; const DUR=K.dur;
+document.querySelectorAll('[data-v]').forEach(e=>{if(e.dataset.v===V)e.classList.add('on')});
+$('e1t').innerHTML=K.head;
+if(V==='C10') $('tag').style.display='block';
+// layout da tela final por conceito
+(function(){const lb=$('logoBox');
+  if(V==='C01'||V==='C03'){lb.style.width='520px';lb.style.height='452px';lb.style.marginLeft='-260px';lb.style.top='320px';
+    $('e1').style.top='850px';$('e3').style.top='1090px';$('e4').style.top='1262px';}
+  if(V==='C09'){lb.style.width='380px';lb.style.height='330px';lb.style.marginLeft='-190px';lb.style.top='300px';
+    $('e1').style.top='700px';$('e1t').style.fontSize='88px';$('e3').style.top='1060px';$('e4').style.top='1230px';}
+})();
+
+// ================== VÍDEO ==================
+let SPOT=null, FILT='none', SO=null;
+function coverDraw(im,x,y,w,h,zoom,cx,cy,alpha=1,dx=0,dy=0){
+  if(!im)return; const iw=im.width,ih=im.height; const s=Math.max(w/iw,h/ih)*zoom;
+  const dw=iw*s,dh=ih*s; let ox=x+w/2-cx*dw, oy=y+h/2-cy*dh;
+  ox=Math.min(x,Math.max(x+w-dw,ox)); oy=Math.min(y,Math.max(y+h-dh,oy));
+  ctx.globalAlpha=alpha; ctx.filter=FILT; ctx.drawImage(im,ox+dx,oy+dy,dw,dh); ctx.filter='none';
+  if(SPOT){ // desfoque que acompanha a estampa do tapete de bar (sem texto legível)
+    if(!SO){SO=document.createElement('canvas');SO.width=W;SO.height=H}
+    const o=SO.getContext('2d'); o.globalCompositeOperation='source-over'; o.clearRect(0,0,W,H);
+    o.filter='blur(22px)'; o.drawImage(im,ox+dx,oy+dy,dw,dh); o.filter='none';
+    const ex=ox+dx+SPOT.u*dw, ey=oy+dy+SPOT.v*dh, rx=SPOT.rw*dw*1.3, ry=SPOT.rh*dh*1.3;
+    o.globalCompositeOperation='destination-in'; o.save(); o.translate(ex,ey); o.scale(1,ry/rx);
+    const g=o.createRadialGradient(0,0,0,0,0,rx); g.addColorStop(0,'rgba(0,0,0,1)'); g.addColorStop(0.6,'rgba(0,0,0,1)'); g.addColorStop(1,'rgba(0,0,0,0)');
+    o.fillStyle=g; o.fillRect(-rx,-rx,2*rx,2*rx); o.restore(); o.globalCompositeOperation='source-over';
+    ctx.save(); ctx.beginPath(); ctx.rect(x,y,w,h); ctx.clip(); ctx.globalAlpha=alpha; ctx.drawImage(SO,0,0); ctx.restore();
+  }
+  ctx.globalAlpha=1;}
+function spotFor(clip,src){return clip==='pour'?{u:0.61+0.15*src,v:0.80,rw:0.07,rh:0.085}:null}
+function srcOf(sh,t){let s=pw(sh.keys,t-sh.t0); if(sh.clip==='foam')s=Math.min(s,FOAM_MAX); if(sh.clip==='flair')s=Math.min(s,FLAIR_MAX); return s}
+async function shotImg(sh,t){return img(sh.clip,srcOf(sh,t)*120+1);}
+function shotParams(sh,t){const p=clamp((t-sh.t0)/(sh.t1-sh.t0)); const e=eInOut(p);
+  const z=lerp(sh.z[0],sh.z[1],e); const cx=lerp(sh.c[0][0],sh.c[1][0],e), cy=lerp(sh.c[0][1],sh.c[1][1],e);
+  return {z,cx,cy};}
+let OC=null;
+function rightDefocus(){ if(!OC){OC=document.createElement('canvas');OC.width=W;OC.height=H}
+  const o=OC.getContext('2d'); o.globalCompositeOperation='source-over'; o.clearRect(0,0,W,H);
+  o.filter='blur(26px) brightness(.5) saturate(.6)'; o.drawImage(cv,0,0); o.filter='none';
+  o.globalCompositeOperation='destination-in'; const g=o.createLinearGradient(W*0.76,0,W*0.90,0); g.addColorStop(0,'rgba(0,0,0,0)'); g.addColorStop(1,'rgba(0,0,0,1)'); o.fillStyle=g; o.fillRect(0,0,W,H);
+  o.globalCompositeOperation='source-over'; ctx.drawImage(OC,0,0);}
+async function drawShot(sh,t,opt={}){const im=await shotImg(sh,t); const {z,cx,cy}=shotParams(sh,t);
+  SPOT=spotFor(sh.clip,srcOf(sh,t)); FILT=sh.filt||'none';
+  const zz=z*(opt.zmul||1); let dx=opt.dx||0, dy=0;
+  if(sh.sway){dx+=14*Math.sin(t*2.1)+6*Math.sin(t*5.3); dy=10*Math.sin(t*1.7+1)+4*Math.sin(t*4.1);}
+  if(opt.whip){const n=9; for(let k=0;k<n;k++){const off=opt.whip*(k/(n-1)-.5); coverDraw(im,0,0,W,H,zz*1.02,cx,cy,k==0?1:1/(k+1),dx+off,dy)}}
+  else coverDraw(im,0,0,W,H,zz*(sh.sway?1.03:1),cx,cy,opt.alpha??1,dx,dy);
+  SPOT=null; FILT='none';
+  if(sh.rb) rightDefocus();
+  if(sh.dark){ctx.fillStyle=`rgba(30,26,31,${sh.dark*(opt.alpha??1)})`;ctx.fillRect(0,0,W,H)}
+}
+function scrimTop(a){const g=ctx.createLinearGradient(0,0,0,1000);g.addColorStop(0,`rgba(20,16,20,${a})`);g.addColorStop(1,'rgba(20,16,20,0)');ctx.fillStyle=g;ctx.fillRect(0,0,W,1000)}
+function scrimBottom(a,from=860){const g=ctx.createLinearGradient(0,from,0,H);g.addColorStop(0,'rgba(20,16,20,0)');g.addColorStop(1,`rgba(20,16,20,${a})`);ctx.fillStyle=g;ctx.fillRect(0,from,W,H-from)}
+function vign(){const g=ctx.createRadialGradient(W/2,H*0.46,H*0.25,W/2,H*0.5,H*0.78);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(10,6,10,.55)');ctx.fillStyle=g;ctx.fillRect(0,0,W,H)}
+function leak(a,x){ if(a<=0)return; const g=ctx.createRadialGradient(x,H*0.42,0,x,H*0.42,900);g.addColorStop(0,`rgba(255,196,110,${a})`);g.addColorStop(.5,`rgba(232,150,60,${a*.45})`);g.addColorStop(1,'rgba(232,140,60,0)');ctx.globalCompositeOperation='screen';ctx.fillStyle=g;ctx.fillRect(0,0,W,H);ctx.globalCompositeOperation='source-over'}
+const TR=0.24, DIS=0.4;
+async function drawVideo(t){
+  ctx.fillStyle=BG;ctx.fillRect(0,0,W,H);
+  if(V==='C09') return drawC09(t);
+  let i=SHOTS.findIndex(s=>t>=s.t0&&t<s.t1); if(i<0)i=SHOTS.length-1; const sh=SHOTS[i];
+  const into=t-sh.t0;
+  if(sh.intro==='whip'&&into<TR&&i>0){const p=into/TR; const prev=SHOTS[i-1]; const e=eInOut(p);
+    await drawShot(prev,Math.min(t,prev.t1-0.001),{dx:-e*W,whip:260*Math.sin(p*Math.PI)});
+    await drawShot(sh,t,{dx:(1-e)*W,whip:260*Math.sin(p*Math.PI)});
+  } else if(sh.intro==='match'&&into<0.34&&i>0){const p=into/0.34; const prev=SHOTS[i-1];
+    // match cut suave: espuma da taça -> espuma caindo da coqueteleira (zoom contínuo + dissolve curto)
+    await drawShot(prev,prev.t1-0.001,{zmul:1+0.18*eInOut(p)}); await drawShot(sh,t,{alpha:eInOut(p),zmul:1.14-0.14*eOutCubic(p)}); leak(0.28*Math.sin(p*Math.PI),W*0.5);
+  } else if(sh.intro==='burst'&&into<0.36&&i>0){const p=into/0.36; const prev=SHOTS[i-1];
+    await drawShot(prev,prev.t1-0.001,{zmul:1+0.05*p}); await drawShot(sh,t,{alpha:eInOut(p),zmul:1.08-0.08*eOutCubic(p)}); leak(0.35*Math.sin(p*Math.PI),W*0.5);
+  } else if(sh.intro==='dissolve'&&into<DIS&&i>0){const p=into/DIS; const prev=SHOTS[i-1];
+    await drawShot(prev,Math.min(t,prev.t1+0.3),{zmul:1+0.05*p}); await drawShot(sh,t,{alpha:eInOut(p),zmul:1.05-0.05*eOutCubic(p)});
+  } else await drawShot(sh,t);
+}
+// ---- C09: tipográfico com janelas do bruto ----
+async function drawC09(t){
+  // fundo: equipe a ~14% de opacidade, desfocada (gancho)
+  const bgA=0.15*(1-prog(t,2.8,0.5,eInOut));
+  if(bgA>0.003){const im=await img('team',(0.15+t*0.25)*120+1); FILT='blur(10px) saturate(.8)'; coverDraw(im,0,0,W,H,1.12-0.03*t/3,.48,.42,bgA); FILT='none';}
+  // janela: círculo (papel de arroz) que vira retângulo vertical (flair)
+  if(t>=2.95&&t<8.7){
+    const a=prog(t,3.0,0.45,eOutBack), m=prog(t,5.6,0.5,eInOut), o=Math.min(prog(t,2.95,0.25,eOutCubic),1-prog(t,8.35,0.25,eInOut));
+    const w=lerp(560,520,m)*(0.6+0.4*a), h=lerp(560,640,m)*(0.6+0.4*a), r=lerp(280,30,m)*(0.6+0.4*a);
+    const cx=540, cy=lerp(600,590,m); const x=cx-w/2, y=cy-h/2;
+    ctx.save(); ctx.globalAlpha=o; ctx.beginPath(); ctx.roundRect(x,y,w,h,r); ctx.clip();
+    const fsrc=Math.min(FOAM_MAX,0.12+(t-3.0)*0.20); const fim=await img('foam',fsrc*120+1);
+    FILT='none'; coverDraw(fim,x,y,w,h,1.25+0.1*clamp((t-3)/2.8),.47,.56,o);
+    if(m>0){const fl=await img('flair',Math.min(1.15,0.45+Math.max(0,t-5.5)*0.24)*120+1); coverDraw(fl,x,y,w,h,1.28,.36,.34,o*m);
+      // garrafas/geladeira à direita do flair: escurecer a borda direita da janela
+      const g=ctx.createLinearGradient(x+w*0.62,0,x+w,0); g.addColorStop(0,'rgba(20,16,20,0)'); g.addColorStop(1,`rgba(20,16,20,${.85*m*o})`); ctx.fillStyle=g; ctx.fillRect(x,y,w,h);}
+    ctx.restore(); ctx.globalAlpha=1;
+    // borda âmbar fina
+    ctx.save(); ctx.globalAlpha=o*0.9; ctx.strokeStyle='#E8B04B'; ctx.lineWidth=4; ctx.beginPath(); ctx.roundRect(x-10,y-10,w+20,h+20,r+10); ctx.stroke(); ctx.restore();
+  }
+}
+// ================== TEXTO ==================
+const OUT=0.12;
+function out(t,t1,d=OUT){return 1-clamp((t-(t1-d))/d)}
+function outBlur(t,t1,d=OUT){return `blur(${clamp((t-(t1-d))/d)*12}px)`}
+function fxEl(el,t,s){const k=el.dataset.fx;
+  if(k==='mask'){const p=prog(t,s,.35);el.style.transform=`translateY(${(1-p)*110}%)`;}
+  else if(k==='maskback'){const p=prog(t,s,.42,eOutBack);el.style.transform=`translateY(${(1-p)*105}%)`;}
+  else if(k==='blur'){const p=prog(t,s,.3,eOutCubic);el.style.opacity=p;el.style.filter=`blur(${(1-p)*16}px)`;el.style.transform=`scale(${1.06-0.06*p})`;el.style.transformOrigin='left bottom';}
+  else if(k==='pop'){const p=prog(t,s,.3,eOutBack);el.style.opacity=clamp((t-s)/0.06+0.75);el.style.transform=`scale(${1.10-0.10*p})`;}
+  else if(k==='fade'){el.style.opacity=prog(t,s,.25,eOutCubic);}
+  else if(k==='tarja'){const p=prog(t,s,.3);(el.querySelector('.tarja')||el).style.clipPath=`inset(0 ${(1-p)*100}% 0 0)`;}
+  else if(k==='brush'){const p=prog(t,s,.3,eOutCubic);const path=el.querySelector('path');const L=path.getTotalLength();path.style.strokeDasharray=L;path.style.strokeDashoffset=L*(1-p);}
+}
+function drawUI(t){
+  for(const [id,a,b] of K.TX){const g=$(id); if(t<a-0.05||t>=b){g.style.opacity=0;continue}
+    g.style.opacity=out(t,b); g.style.filter=outBlur(t,b);
+    g.querySelectorAll('[data-fx]').forEach(el=>fxEl(el,t,a+(+el.dataset.d||0)));}
+  if(V==='C03') pollFx(t);
+  if(V==='C09') kinetic(t);
+  // marca d'água discreta (monograma) durante o corpo
+  $('wm').style.opacity=K.wm&&t>=K.wm[0]&&t<K.wm[1]?0.62*Math.min(prog(t,K.wm[0],.4,eOutCubic),out(t,K.wm[1],.2)):0;
+  if(V==='C10') $('tag').style.opacity=t<K.end?1:0;
+  drawEnd(t);
+}
+function pollFx(t){ // toque cai na opção B aos 2,0 s e a barra B enche
+  const tp=$('tap'); const ta=prog(t,1.85,0.22,eOutCubic); const tr=prog(t,2.1,0.45,eOutCubic);
+  tp.style.left='600px'; tp.style.top='402px';
+  tp.style.opacity=t<1.85?0:(t<2.1?ta:1-tr); tp.style.transform=`scale(${t<2.1?lerp(1.8,0.8,ta):lerp(0.8,1.8,tr)})`;
+  const fB=prog(t,2.05,0.55,eOutCubic); $('fillB').style.width=(fB*100)+'%'; $('ckB').style.opacity=prog(t,2.4,.2,eOutCubic);
+  $('optB').style.transform=`scale(${1+0.03*Math.sin(clamp((t-2.05)/0.3)*Math.PI)})`;
+  $('optA').style.opacity=1-0.35*prog(t,2.1,.3);
+  // estouro do sticker em partículas âmbar (3,05-3,6 s)
+  const pe=$('poll'); if(t>=3.0){const q=prog(t,3.0,0.14,eOutCubic); pe.style.opacity=1-q; pe.style.transform=`scale(${1+0.08*q})`; pe.style.filter=`blur(${q*10}px)`;}
+  fx.clearRect(0,0,W,H);
+  if(t>=3.0&&t<3.75){const p=clamp((t-3.0)/0.75); let sd=7;
+    const rnd=()=>{sd=(sd*16807)%2147483647;return sd/2147483647};
+    for(let k=0;k<140;k++){const x0=110+rnd()*860, y0=440+rnd()*400; const ang=Math.atan2(y0-640,x0-540)+(rnd()-.5)*0.8; const sp=300+rnd()*700;
+      const x=x0+Math.cos(ang)*sp*eOutCubic(p), y=y0+Math.sin(ang)*sp*eOutCubic(p)+260*p*p; const r=(3+rnd()*9)*(1-p*0.6);
+      fx.globalAlpha=(1-p)*(0.6+0.4*rnd()); fx.fillStyle=rnd()<0.75?'#E8B04B':'#F6EFE6'; fx.beginPath(); fx.arc(x,y,r,0,Math.PI*2); fx.fill();}
+    fx.globalAlpha=1;}
+}
+function kinetic(t){ $('c09h').style.transform=`scale(${1+0.04*clamp(t/3)})`; $('c09h').style.transformOrigin='center 40%'; // contador 0 -> 1 -> (giro) 1, palavras com máscara
+  const ctr=$('ctr'); const lh=240; let idx;
+  if(t<3.0) idx=0; else if(t<5.75) idx=lerp(0,1,prog(t,3.0,0.45,eOutBack)); else idx=lerp(1,11,prog(t,5.65,0.55,eInOut));
+  ctr.querySelectorAll('span').forEach(s=>s.style.transform=`translateY(${-idx*lh}px)`);
+  ctr.style.filter=(t>5.8&&t<6.3)?`blur(${4*Math.sin(clamp((t-5.75)/0.6)*Math.PI)}px)`:'none';
+  ctr.style.opacity=prog(t,2.92,0.12,eOutCubic);
+  const W1=document.querySelector('[data-fx2=w1]'),W2=document.querySelector('[data-fx2=w2]'),S1=document.querySelector('[data-fx2=s1]'),S2=document.querySelector('[data-fx2=s2]');
+  const io=(el,a,b)=>{const pin=prog(t,a,.38,eOutBack), pout=prog(t,b,.3,eInOut); el.style.transform=`translateY(${(1-pin)*110 - pout*110}%)`;};
+  io(W1,3.05,5.55); io(S1,3.12,5.57); io(W2,5.72,99); io(S2,5.80,99);
+}
+function drawEnd(t){const E=K.end, D=K.endDis; const e=$('end');
+  if(t<E-D){e.style.display='none';cv.style.filter='none';$('fx').style.filter='none';return}
+  e.style.display='block';
+  const p=prog(t,E-D,D,eInOut); e.style.opacity=p;
+  // dissolve com borrão para a tela escura
+  cv.style.filter=`blur(${18*p}px)`;
+  const g=$('endglow').getContext('2d'); g.clearRect(0,0,W,H); g.fillStyle=BG; g.fillRect(0,0,W,H);
+  const ly=K.small?460:600;
+  const gg=g.createRadialGradient(W/2,ly,0,W/2,ly,780); gg.addColorStop(0,'rgba(232,176,75,.13)');gg.addColorStop(1,'rgba(232,176,75,0)'); g.fillStyle=gg; g.fillRect(0,0,W,H);
+  const q=prog(t,E-0.1,.5,eOutCubic); const lb=$('logoBox'); lb.style.opacity=q; lb.style.filter=`blur(${(1-q)*12}px)`; lb.style.transform=`scale(${1.06-0.06*q+0.015*clamp((t-E)/2.5)})`;
+  const sx=lerp(-60,160,clamp((t-(E+0.45))/0.9)); $('sheen').style.background=`linear-gradient(105deg, rgba(255,226,160,0) ${sx-30}%, rgba(255,236,190,.85) ${sx}%, rgba(255,226,160,0) ${sx+30}%)`;
+  const seq=[['e5',E-0.05],['e1',E+0.0],['e3',E+0.08],['e4',E+0.14]];
+  for(const [id,s] of seq){const r=prog(t,s,.3,eOutCubic); const el=$(id); el.style.opacity=r; el.style.transform=`translateY(${(1-r)*22}px)`; el.style.filter=`blur(${(1-r)*7}px)`;}
+  const pl=$('pill'); const ph=t>=E+0.8?((t-E-0.8)%1.0):1; pl.style.transform=`scale(${1+0.04*Math.sin(clamp(ph/0.35)*Math.PI)})`;
+  pl.style.boxShadow=`0 10px 40px rgba(232,176,75,${.3+.3*Math.sin(clamp(ph/0.35)*Math.PI)}), 0 0 0 ${clamp(ph/0.6)*24}px rgba(232,176,75,${.35*(1-clamp(ph/0.6))})`;
+}
+window.DUR=DUR;
+window.renderFrame=async function(f){const t=f/FPS; await drawVideo(t);
+  if(V!=='C09'&&t<K.end){const hook=t<SHOTS[0].t1; scrimTop(hook?0.6:0.3); scrimBottom(0.62,860);} vign(); drawUI(t); return true;};
+</script></body></html>
