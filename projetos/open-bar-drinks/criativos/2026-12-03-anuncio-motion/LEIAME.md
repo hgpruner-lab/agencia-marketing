@@ -23,7 +23,7 @@ A versão B antiga (`anuncio-B*`, `capa-B.png`) foi substituída pela `anuncio-f
 
 1. **3,6–6,4 s:** papel de arroz na espuma, com **PERSONALIZADO** + "Papel de arroz com a logo, / as cores e a história de vocês."
 2. **6,4–9,2 s:** equipe, com **EQUIPE no balcão** + "Montada para o teu evento. / Do começo ao fim, sem fila." ("10 anos de experiência" não entrou porque ainda não foi confirmado.)
-3. **9,2–12,0 s:** salão desfocado, com **Formaturas · Casamentos · Aniversários · Empresas** + "Social e muito mais".
+3. **9,2–12,0 s:** salão desfocado, com **Formaturas / Casamentos / Aniversários / Empresas / Social** (5 linhas no mesmo estilo e na mesma animação, alternando branco e âmbar) + "e muito mais", menor, embaixo.
 4. **12,0–15,2 s:** oferta numa tela dividida em 3 colunas (papel de arroz, coqueteleira, mãos preparando), com **PROVA ANTES de fechar.** + "Agende tua degustação / no nosso espaço." + selo "degustação · agende" + botão "Chama no WhatsApp ↓". A cena "Show / O bar vira atração." saiu, porque repetia o gancho.
 5. **15,2–18,6 s:** tela final com o logo oficial da WH (fade, escala leve e brilho dourado só sobre o desenho do logo), **Solicite seu orçamento**, botão **Chama no WhatsApp**, "Open bar de drinks · Santa Catarina" e a advertência em 31 px.
 
@@ -56,7 +56,7 @@ Os textos saem em 0,12 s com desfoque logo antes de cada transição e entram de
 | | selo "degustação · agende" / Agende tua degustação. | 1,25 s / 1,40 s | 3,48 s | 2,1–2,2 s |
 | Corpo | PERSONALIZADO + Papel de arroz com a logo, as cores e a história de vocês. | 4,02 s | 6,28 s | 2,26 s |
 | | EQUIPE no balcão + Montada para o teu evento. Do começo ao fim, sem fila. | 6,84 s | 9,08 s | 2,24 s |
-| | Formaturas · Casamentos · Aniversários · Empresas + Social e muito mais | 9,71 s | 11,88 s | 2,17 s |
+| | Formaturas / Casamentos / Aniversários / Empresas / Social + e muito mais | 9,75 s | 11,88 s | 2,13 s |
 | | PROVA ANTES de fechar. + Agende tua degustação no nosso espaço. + botão + selo | 12,62 s | 15,05 s | 2,43 s |
 | Tela final | Logo WH + Solicite seu orçamento + botão Chama no WhatsApp + Open bar de drinks · Santa Catarina + advertência | 15,66 s | até o fim (18,6 s) | 2,94 s |
 

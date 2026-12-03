@@ -74,14 +74,15 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg)}
     <div id="b2s" style="margin-top:34px"><span class="tarja">Montada para o teu evento.<br>Do começo ao fim, sem fila.</span></div>
   </div>
   <!-- B3 EVENTOS -->
-  <div id="b3" class="g" style="left:0;top:660px;width:1080px;text-align:center">
+  <div id="b3" class="g" style="left:0;top:600px;width:1080px;text-align:center">
     <div class="pf it sh" style="font-weight:700;font-size:104px;line-height:1.16">
       <span class="mask"><span id="b3a">Formaturas</span></span>
       <span class="mask amber"><span id="b3b">Casamentos</span></span>
       <span class="mask"><span id="b3c">Aniversários</span></span>
       <span class="mask amber"><span id="b3d">Empresas</span></span>
+      <span class="mask"><span id="b3e">Social</span></span>
     </div>
-    <div class="sh" style="margin-top:22px;font-weight:500;font-size:42px;letter-spacing:.04em;color:rgba(246,239,230,.92)"><span class="mask"><span id="b3t">Social e muito mais</span></span></div>
+    <div class="sh" style="margin-top:22px;font-weight:500;font-size:42px;letter-spacing:.04em;color:rgba(246,239,230,.92)"><span class="mask"><span id="b3t">e muito mais</span></span></div>
   </div>
   <!-- B5 SHOW -->
   <div id="b5" class="g" style="left:0;top:1010px;width:1080px">
@@ -238,7 +239,7 @@ function drawUI(t){
     const p=prog(t,a+0.05,.35); const k=$('b1k'); k.style.letterSpacing=`${lerp(.36,.035,p)}em`; k.style.opacity=clamp((t-a-0.05)/0.15); k.style.filter=`blur(${(1-p)*8}px)`;
     tarja('b1',t,a+0.12);}
   [a,b]=T.b2; if(t>=a&&t<b){setG('b2',out(t,b),'',outBlur(t,b)); maskIn('b2a',t,a+0.02); maskIn('b2b',t,a+0.08); brush('b2u',t,a+0.2,.25); tarja('b2',t,a+0.14);}
-  [a,b]=T.b3; if(t>=a&&t<b){setG('b3',out(t,b),'',outBlur(t,b)); ['b3a','b3b','b3c','b3d','b3t'].forEach((id,j)=>maskIn(id,t,a+0.05+j*0.04,.3));}
+  [a,b]=T.b3; if(t>=a&&t<b){setG('b3',out(t,b),'',outBlur(t,b)); ['b3a','b3b','b3c','b3d','b3e','b3t'].forEach((id,j)=>maskIn(id,t,a+0.05+j*0.04,.3));}
   [a,b]=T.split; if(t>=a&&t<b){const o=out(t,b,.15); setG('b6',o,'',outBlur(t,b,.15)); maskIn('b6a',t,a+0.08); maskIn('b6b',t,a+0.14); tarja('b6',t,a+0.22);
     setG('b6p',o); tarja('b6p',t,a+0.32,.3); const pl=$('b6p').querySelector('.pill'); const ph=t>a+1.0?((t-a-1.0)%1.0):1; pl.style.transform=`scale(${1+0.04*Math.sin(clamp(ph/0.35)*Math.PI)})`;
     seal(t,a+0.3,b,800,300,10);}
