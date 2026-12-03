@@ -39,9 +39,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg)}
 .opt .ck{position:absolute;right:34px;top:50%;width:56px;height:56px;margin-top:-28px;opacity:0}
 #tap{position:absolute;width:140px;height:140px;border-radius:50%;border:10px solid #1E1A1F;background:rgba(232,176,75,.55);box-shadow:0 0 0 6px rgba(232,176,75,.8);opacity:0;pointer-events:none}
 /* counter (C09) */
-.ctr{display:inline-block;height:1em;overflow:hidden;vertical-align:top;line-height:1}
-.ctr>span{display:block;line-height:1}
-#tag{position:absolute;left:72px;top:150px;display:none;font-weight:700;font-size:30px;letter-spacing:.08em;color:#1E1A1F;background:#F0C878;padding:10px 20px;border-radius:8px}
+#tag{position:absolute;z-index:10;left:72px;top:150px;display:none;font-weight:700;font-size:30px;letter-spacing:.08em;color:#1E1A1F;background:#F0C878;padding:10px 20px;border-radius:8px}
 .ph{color:#FFD98A}
 .panel{display:inline-block;background:rgba(30,26,31,.82);padding:20px 30px 24px;border-left:6px solid var(--amber)}
 .pf{font-variant-numeric:lining-nums}
@@ -57,7 +55,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg)}
   <div class="pf caps sh" data-fx="pop" data-d="-0.06" style="display:inline-block;font-weight:900;font-size:132px;line-height:1;letter-spacing:.01em;transform-origin:left center">Isso é</div>
   <div class="pf it amber sh" data-fx="pop" data-d="-0.03" style="font-weight:900;font-size:250px;line-height:1;margin-top:-6px;transform-origin:left center">flair.</div>
 </div>
-<div id="c01s" class="g" data-v="C01" style="left:72px;top:1380px"><div data-fx="tarja" data-d="0.14"><span class="tarja" style="font-size:52px">E pode ser no teu evento.</span></div></div>
+<div id="c01s" class="g" data-v="C01" style="left:72px;top:1380px"><div data-fx="tarja" data-d="0.14"><span class="tarja" style="font-size:58px">E pode ser no teu evento.</span></div></div>
 
 <!-- ===================== C02 ===================== -->
 <div id="c02h" class="g" data-v="C02" style="left:72px;top:300px;width:940px">
@@ -121,16 +119,13 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg)}
   <div class="sh" style="font-weight:600;font-size:68px;margin-top:40px"><span class="mask"><span data-fx="mask" data-d="0.42">no bar do teu evento.</span></span></div>
 </div>
 <div id="c09k" class="g" data-v="C09" style="left:0;top:930px;width:1080px;text-align:center">
-  <div class="pf sh" style="font-weight:900;font-size:240px;line-height:1;white-space:nowrap">
-    <span class="ctr amber" id="ctr"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>0</span><span>1</span></span>
-    <span style="display:inline-block;position:relative;width:560px;height:1.1em;vertical-align:top;text-align:left">
-      <span class="mask it" id="kw1" style="position:absolute;left:0;top:0"><span data-fx2="w1">drink</span></span>
-      <span class="mask it" id="kw2" style="position:absolute;left:0;top:0"><span data-fx2="w2">show</span></span>
-    </span>
+  <div class="pf it amber sh" style="position:relative;height:290px;font-weight:900;font-size:250px;line-height:1.1">
+    <span class="mask" style="position:absolute;left:0;right:0;top:0"><span data-fx2="w1">Drink</span></span>
+    <span class="mask" style="position:absolute;left:0;right:0;top:0"><span data-fx2="w2">Flair</span></span>
   </div>
-  <div class="sh" style="position:relative;height:80px;font-weight:600;font-size:60px;margin-top:20px">
+  <div class="sh" style="position:relative;height:90px;font-weight:600;font-size:64px;margin-top:6px">
     <span class="mask" style="position:absolute;left:0;right:0;top:0"><span data-fx2="s1">com a logo de vocês.</span></span>
-    <span class="mask" style="position:absolute;left:0;right:0;top:0"><span data-fx2="s2">no balcão: <span class="amber pf it" style="font-weight:700">flair.</span></span></span>
+    <span class="mask" style="position:absolute;left:0;right:0;top:0"><span data-fx2="s2">no balcão do teu evento.</span></span>
   </div>
 </div>
 
@@ -341,7 +336,7 @@ function drawUI(t){
   if(V==='C09') kinetic(t);
   // marca d'água discreta (monograma) durante o corpo
   $('wm').style.opacity=K.wm&&t>=K.wm[0]&&t<K.wm[1]?0.62*Math.min(prog(t,K.wm[0],.4,eOutCubic),out(t,K.wm[1],.2)):0;
-  if(V==='C10') $('tag').style.opacity=t<K.end?1:0;
+  if(V==='C10') $('tag').style.opacity=1; // etiqueta MODELO fica até o último quadro, inclusive na tela final
   drawEnd(t);
 }
 function pollFx(t){ // toque cai na opção B aos 2,0 s e a barra B enche
@@ -361,15 +356,11 @@ function pollFx(t){ // toque cai na opção B aos 2,0 s e a barra B enche
       fx.globalAlpha=(1-p)*(0.6+0.4*rnd()); fx.fillStyle=rnd()<0.75?'#E8B04B':'#F6EFE6'; fx.beginPath(); fx.arc(x,y,r,0,Math.PI*2); fx.fill();}
     fx.globalAlpha=1;}
 }
-function kinetic(t){ $('c09h').style.transform=`scale(${1+0.04*clamp(t/3)})`; $('c09h').style.transformOrigin='center 40%'; // contador 0 -> 1 -> (giro) 1, palavras com máscara
-  const ctr=$('ctr'); const lh=240; let idx;
-  if(t<3.0) idx=0; else if(t<5.75) idx=lerp(0,1,prog(t,3.0,0.45,eOutBack)); else idx=lerp(1,11,prog(t,5.65,0.55,eInOut));
-  ctr.querySelectorAll('span').forEach(s=>s.style.transform=`translateY(${-idx*lh}px)`);
-  ctr.style.filter=(t>5.8&&t<6.3)?`blur(${4*Math.sin(clamp((t-5.75)/0.6)*Math.PI)}px)`:'none';
-  ctr.style.opacity=prog(t,2.92,0.12,eOutCubic);
+function kinetic(t){ $('c09h').style.transform=`scale(${1+0.04*clamp(t/3)})`; $('c09h').style.transformOrigin='center 40%';
+  // troca de blocos com máscara de baixo para cima (sem contador): Drink -> Flair
   const W1=document.querySelector('[data-fx2=w1]'),W2=document.querySelector('[data-fx2=w2]'),S1=document.querySelector('[data-fx2=s1]'),S2=document.querySelector('[data-fx2=s2]');
   const io=(el,a,b)=>{const pin=prog(t,a,.38,eOutBack), pout=prog(t,b,.3,eInOut); el.style.transform=`translateY(${(1-pin)*110 - pout*110}%)`;};
-  io(W1,3.05,5.55); io(S1,3.12,5.57); io(W2,5.72,99); io(S2,5.80,99);
+  io(W1,3.02,5.55); io(S1,3.10,5.57); io(W2,5.72,99); io(S2,5.80,99);
 }
 function drawEnd(t){const E=K.end, D=K.endDis; const e=$('end');
   if(t<E-D){e.style.display='none';cv.style.filter='none';$('fx').style.filter='none';return}

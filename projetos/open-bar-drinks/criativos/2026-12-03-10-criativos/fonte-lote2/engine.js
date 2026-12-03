@@ -98,7 +98,8 @@ async function drawScene(sc,t,c,w,h){
       c.save();c.globalCompositeOperation='screen';const R=rx*2.6;const gg=c.createRadialGradient(x,y,0,x,y,R);gg.addColorStop(0,`rgba(255,205,130,${0.42*lv})`);gg.addColorStop(0.4,`rgba(240,170,80,${0.16*lv})`);gg.addColorStop(1,'rgba(240,160,70,0)');c.fillStyle=gg;c.fillRect(0,0,w,h);c.restore();
       if(L.sheen&&tau>L.on+0.5) FX.sheen(c,{u:L.u,v:L.v,rx:L.rx*0.9,ry:L.ry*0.9,t:L.on+0.55,d:0.9,per:9,o:0.3},tau,m);
     } else {
-      c.filter=sc.filt||'none';c.drawImage(im,m.ox,m.oy,m.dw,m.dh);c.filter='none';
+      let F=sc.filt||'none'; if(sc.lights){const g0=lampLevel(tau,sc.lights.on);F=(F==='none'?'':F+' ')+`brightness(${lerp(0.42,1,g0)})`;}
+      c.filter=F;c.drawImage(im,m.ox,m.oy,m.dw,m.dh);c.filter='none';
       if(sc.clip==='pour'){const src=pw(sc.keys,tau);const S={u:0.61+0.15*src,v:0.80,rw:0.07,rh:0.085};
         const o=tmp('SPOT',w,h),oc=o.getContext('2d');oc.globalCompositeOperation='source-over';oc.clearRect(0,0,w,h);oc.filter='blur(22px)';oc.drawImage(im,m.ox,m.oy,m.dw,m.dh);oc.filter='none';
         const ex=m.ox+S.u*m.dw,ey=m.oy+S.v*m.dh,rx=S.rw*m.dw*1.3,ry=S.rh*m.dh*1.3;oc.globalCompositeOperation='destination-in';oc.save();oc.translate(ex,ey);oc.scale(1,ry/rx);
@@ -108,6 +109,8 @@ async function drawScene(sc,t,c,w,h){
       oc.filter='blur(24px) brightness(.62) saturate(.6)';oc.drawImage(im,m.ox,m.oy,m.dw,m.dh);oc.filter='none';const [x0,y0]=P(m,D.u0??0,D.v0??0),[x1,y1]=P(m,D.u1??0,D.v1??0);
       oc.globalCompositeOperation='destination-in';const g=D.v0!==undefined?oc.createLinearGradient(0,y0,0,y1):oc.createLinearGradient(x0,0,x1,0);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(0,0,0,1)');oc.fillStyle=g;oc.fillRect(0,0,w,h);
       oc.globalCompositeOperation='source-over';c.drawImage(o,0,0)}
+    if(sc.lights){c.save();c.globalCompositeOperation='screen';sc.lights.pts.forEach(([u,v,r],k)=>{const lv=lampLevel(tau,sc.lights.on+k*(sc.lights.step??0.2));if(lv<=0)return;
+        const [x,y]=P(m,u,v);const R=r*m.dw;const g=c.createRadialGradient(x,y,0,x,y,R);g.addColorStop(0,`rgba(255,214,140,${0.55*lv})`);g.addColorStop(0.35,`rgba(245,175,85,${0.22*lv})`);g.addColorStop(1,'rgba(240,160,70,0)');c.fillStyle=g;c.fillRect(x-R,y-R,2*R,2*R)});c.restore()}
     if(sc.fx)for(const f of sc.fx)FX[f.k](c,f,tau,m,w,h);
   }
   else if(sc.type==='still'){

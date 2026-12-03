@@ -13,7 +13,7 @@ Todos em 1080x1920 (9:16), 30 qps, H.264. Cada vídeo tem uma versão com o som 
 | `C01.mp4` / `C01-sem-audio.mp4` | Isso é flair (bumper) | 7,0 s | 4,1 MB | `C01-capa.png` (1,5 s) |
 | `C02.mp4` / `C02-sem-audio.mp4` | POV da comissão | 18,0 s | 10,3 MB | `C02-capa.png` (1,5 s) |
 | `C03.mp4` / `C03-sem-audio.mp4` | Enquete A ou B | 15,0 s | 8,8 MB | `C03-capa.png` (2,8 s, com a opção B marcada) |
-| `C09.mp4` / `C09-sem-audio.mp4` | Zero fila (tipográfico) | 12,0 s | 6,8 MB | `C09-capa.png` (1,7 s) |
+| `C09.mp4` / `C09-sem-audio.mp4` | Zero fila (tipográfico) | 12,0 s | 6,4 MB | `C09-capa.png` (1,7 s) |
 | `C10-modelo.mp4` / `C10-modelo-sem-audio.mp4` | Depoimento, **só o modelo** | 18,0 s | 10,2 MB | `C10-modelo-capa.png` (1,5 s) |
 
 ## O que é cada um e tempos de cada texto
@@ -27,7 +27,7 @@ Flair do começo ao fim, com a garrafa já girando no quadro 0 e uma speed ramp:
 | Texto | Legível a partir de | Sai | Parado |
 |---|---|---|---|
 | ISSO É / *flair.* (quadro 0) | 0,0–0,2 s | 3,50 s | 3,3 s |
-| tarja "E pode ser no teu evento." | 0,44 s | 3,50 s | 3,1 s |
+| tarja "E pode ser no teu evento." (58 px desde a revisão de 03/12) | 0,44 s | 3,50 s | 3,1 s |
 | Tela final: logo, **Chama no WhatsApp / e reserva tua data.**, botão, "Open bar de drinks · Santa Catarina", advertência (31 px) | 3,95 s | fim (7,0 s) | 3,05 s |
 
 ### C02: "POV da comissão" (morno, 18 s)
@@ -56,18 +56,18 @@ Enquete desenhada na identidade da WH (sem logo nem interface do Instagram). O t
 
 ### C09: "Zero fila" (tipográfico, morno/quente, 12 s)
 
-Fundo #1E1A1F com grão e a equipe a cerca de 15% de opacidade, desfocada. Uma janela redonda com o papel de arroz vira, num morph suave, um retângulo vertical com o flair. O contador gira de 0 para 1 e, na troca, dá uma volta completa até cair de novo no 1.
+Fundo #1E1A1F com grão e a equipe a cerca de 15% de opacidade, desfocada. Uma janela redonda com o papel de arroz vira, num morph suave, um retângulo vertical com o flair. **Revisão de 03/12:** o contador 0→1→1 saiu. "1 drink" virou "Drink" e "1 show" virou "Flair", decisão da Revisora. As palavras trocam com uma máscara de baixo para cima.
 
 | Tempo | Texto | Legível → sai | Parado |
 |---|---|---|---|
 | 0,0–3,0 s | **ZERO** (quadro 0) / ***FILA.*** / "no bar do teu evento." (com push-in lento) | 0,1 / 0,4 / 0,62 → 2,86 s | 2,2–2,7 s |
-| 3,0–5,7 s | **1 *drink*** / "com a logo de vocês." + janela redonda (papel de arroz) | 3,40 → 5,55 s | 2,15 s |
-| 5,7–8,6 s | **1 *show*** / "no balcão: *flair.*" + janela vertical (flair) | 6,15 → 8,40 s | 2,25 s |
+| 3,0–5,7 s | ***Drink*** / "com a logo de vocês." + janela redonda (papel de arroz) | 3,40 → 5,55 s | 2,15 s |
+| 5,7–8,6 s | ***Flair*** / "no balcão do teu evento." + janela vertical (flair) | 6,10 → 8,40 s | 2,3 s |
 | 8,6–12,0 s | Logo pequeno no topo · **Me conta a data / *do teu evento* / no WhatsApp.** · botão · Santa Catarina · advertência | 8,80 → fim | 3,2 s |
 
 ### C10: "Depoimento", MODELO (quente/remarketing, 18 s)
 
-**Não sobe como está.** Todas as falas aparecem como "[DEPOIMENTO REAL DO CLIENTE AQUI]", e uma etiqueta no topo diz "MODELO · trocar o depoimento antes de subir" (fora da área segura, sai junto quando o texto for trocado). Nenhuma fala foi inventada.
+**Não sobe como está.** Todas as falas aparecem como "[DEPOIMENTO REAL DO CLIENTE AQUI]", e uma etiqueta no topo diz "MODELO · trocar o depoimento antes de subir". Ela fica do quadro 0 até o último quadro, inclusive na tela final, está fora da área segura e sai junto quando o texto for trocado. A capa `C10-modelo-capa.png` também é só modelo e não pode ser usada. Nenhuma fala foi inventada.
 
 | Tempo | Cena | Texto | Legível → sai | Parado |
 |---|---|---|---|---|
@@ -75,7 +75,7 @@ Fundo #1E1A1F com grão e a equipe a cerca de 15% de opacidade, desfocada. Uma j
 | 3,4–6,4 s | Dissolve para o drink coado | **[NOME DO CLIENTE AUTORIZADO]** + "[TIPO DE EVENTO] · [CIDADE], SC" | 3,70 → 6,16 s | 2,5 s |
 | 6,4–9,8 s | Dissolve para a equipe | aspas + painel "[DEPOIMENTO REAL DO CLIENTE AQUI]" + "frase 2 · de preferência sobre a equipe" | 6,63 → 9,56 s | 2,9 s |
 | 9,8–13,8 s | Flair (9,8–11,9 s) com dissolve para o salão desfocado (11,9 s) | "Papel de arroz, / equipe montada / para o teu evento / e *flair.*" + PREMIUM COCKTAILING | 10,25 → 13,58 s | 3,3 s |
-| 13,8–18,0 s | Tela final | Logo · **Agende *sua degustação*** · botão · Santa Catarina · advertência | 14,00 → fim | 4,0 s |
+| 13,8–18,0 s | Tela final | Logo · **Agende *sua degustação*** · botão · Santa Catarina · advertência. A etiqueta MODELO continua no topo (revisão de 03/12) | 14,00 → fim | 4,0 s |
 
 **Para trocar o depoimento:** em `fonte-lote1/comp.html`, procure `c10h`, `c10b1` e `c10b2` e troque o texto dentro de `<span class="ph">`. Depois apague a linha `if(V==='C10') $('tag').style.display='block';` (é ela que mostra a etiqueta MODELO) e rode o `fazer-tudo.sh`. Se o depoimento vier em vídeo, a cena de 0–3,4 s pode ser trocada por ele.
 
@@ -92,7 +92,7 @@ Fundo #1E1A1F com grão e a equipe a cerca de 15% de opacidade, desfocada. Uma j
 - **Texto:**
   - Só "Santa Catarina".
   - Sem "cortesia", "sem compromisso", "até 4 pessoas", preço ou escassez.
-  - Usa "flair", não "show". A exceção é o "1 show" do C09, que vem do conceito; veja as pendências.
+  - Usa "flair", não "show", em todos.
 - **Advertência:** "Beba com moderação. Venda proibida para menores de 18 anos." em 31 px, na tela final, parada até o último quadro.
 - **Áreas seguras:** os textos ficam entre y ≈ 290 e y ≈ 1570, fora da faixa direita dos botões. A exceção é a etiqueta de modelo do C10.
 - **Transições:**
@@ -117,6 +117,17 @@ Fundo #1E1A1F com grão e a equipe a cerca de 15% de opacidade, desfocada. Uma j
      - Ganhou um push-in lento no gancho, para não parecer template parado.
      - O apoio ficou maior: de 58 para 68 px.
 
+## Ajustes da revisão (03/12)
+
+Parecer: `../../revisoes/2026-12-03-10-criativos.md`. C01, C02 e C03 foram aprovados. Foram refeitos só o C01, o C09 e o C10-modelo:
+
+- **C09:** "1 drink" virou "Drink / com a logo de vocês." e "1 show" virou "Flair / no balcão do teu evento.". O contador saiu, e com ele o "9" que aparecia durante o giro. A sequência ficou ZERO FILA. → Drink → Flair → tela final, e cada texto fica ≥ 2,15 s parado.
+- **C10-modelo:** a etiqueta MODELO fica também na tela final, até o último quadro.
+- **C01 (opcional):** a tarja "E pode ser no teu evento." passou de 52 para 58 px no CSS. Visualmente, a altura das letras minúsculas ficava em cerca de 40 px.
+- **Textos dos anúncios** em `conceitos.md`:
+  - C01: "fazendo malabarismo com as garrafas" e o gancho alternativo "Ele faz flair.".
+  - C09: "Drink com a logo de vocês em papel de arroz. Flair no balcão.".
+
 ## Mensagem pronta no WhatsApp (para o Gestor de tráfego)
 
 | Criativo | Mensagem |
@@ -134,8 +145,6 @@ Os ganchos alternativos de cada conceito estão em `conceitos.md`. Neste lote sa
 ## Pendências
 
 - **C10:** precisa de um depoimento real, com autorização por escrito (texto, nome e imagem) guardada na pasta do projeto. Sem isso, não sobe.
-- **C09, "1 drink":** a Revisora deve conferir se soa como "1 drink por pessoa". Se soar, a troca é por "Drink / com a logo de vocês".
-- **C09, "1 show":** é a palavra "show" do conceito. Se a Revisora preferir seguir à risca a regra do "flair, não show", a troca é por "1 *flair*" + "no balcão do teu evento.".
 - **C03:**
   - O Gestor precisa configurar a mensagem pronta como "DRINK".
   - O Comercial precisa da resposta para quem manda "DRINK".

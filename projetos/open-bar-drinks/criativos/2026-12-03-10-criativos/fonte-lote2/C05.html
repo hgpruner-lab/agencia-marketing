@@ -4,7 +4,7 @@
 <!-- Metade de cima: tratamento grafico generico (sem empresa, sem pessoa, sem foto de terceiros). Quando a IA N4 existir, trocar drawSempre() pela imagem (ver LEIAME-lote2.md). -->
 <link href="fonts/local.css" rel="stylesheet"><link href="common.css" rel="stylesheet">
 <style>
-.cold{color:#C5CDD3;font-weight:600}
+.cold{color:#E6E8EA;font-weight:600}
 .lbl{font-size:26px;font-weight:700;letter-spacing:.22em}
 #div{position:absolute;left:0;width:1080px;height:4px;background:var(--amber);box-shadow:0 0 22px rgba(232,176,75,.7)}
 </style></head><body>
@@ -48,7 +48,7 @@
 <script src="engine.js"></script>
 <script>
 const BOT=[
-  {t0:0,t1:3.4,type:'clip',clip:'flair',defocus:{u0:.60,u1:.70},keys:[[0,0.30],[0.25,0.38],[1.4,0.62],[1.8,0.78],[3.4,1.45]],z:[1.0,1.04],c:[[.42,.38],[.44,.38]]},
+  {t0:0,t1:3.4,type:'clip',clip:'flair',defocus:{u0:.64,u1:.74},keys:[[0,0.20],[0.3,0.32],[1.6,0.64],[3.4,0.90]],z:[1.0,1.04],c:[[.42,.38],[.44,.38]]},
   {t0:3.4,t1:6.4,type:'clip',clip:'foam',keys:[[0,0.14],[3.0,0.62]],z:[1.0,1.08],c:[[.48,.60],[.48,.60]],intro:'dissolve'},
   {t0:6.4,t1:9.4,type:'clip',clip:'team',keys:[[0,0.16],[3.0,0.96]],z:[1.0,1.06],c:[[.40,.36],[.50,.36]],intro:'dissolve',filt:'hue-rotate(-12deg) saturate(.82) brightness(1.04) contrast(1.05)'},
   {t0:9.4,t1:12.4,type:'clip',clip:'pour',keys:[[0,0.10],[3.0,1.0]],z:[1.22,1.10],c:[[.42,.46],[.44,.50]],intro:'dissolve'},

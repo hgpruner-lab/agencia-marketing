@@ -121,9 +121,9 @@ Ganchos: flair, POV, pergunta/enquete, número, contraste, som/ASMR, luz/luxo, e
 
 - **CTA final:** "Chama no WhatsApp e reserva tua data." (sem escassez: não diz que as datas estão acabando)
 - **Ganchos alternativos para teste:**
-  1. "Ele não só serve drink. / Ele faz show."
+  1. "Ele não só serve drink. / Ele faz flair."
   2. "O bar do teu evento / vai ter isso?"
-- **Texto do anúncio:** "Flair: o bartender fazendo show com as garrafas, no balcão do teu evento. Open bar de drinks da WH em Santa Catarina. Chama no WhatsApp e reserva tua data. Beba com moderação. Venda proibida para menores de 18 anos." · **Título:** "Flair no teu evento"
+- **Texto do anúncio:** "Flair: o bartender fazendo malabarismo com as garrafas, no balcão do teu evento. Open bar de drinks da WH em Santa Catarina. Chama no WhatsApp e reserva tua data. Beba com moderação. Venda proibida para menores de 18 anos." · **Título:** "Flair no teu evento"
 - **Mensagem pronta no WhatsApp:** "Oi! Vi o vídeo do flair e quero ver a data do meu evento."
 - **Conformidade:** rótulos e geladeira desfocados (reaproveitar o tratamento do `anuncio-flair`); só o bartender aparece; advertência parada na tela final.
 
@@ -430,8 +430,8 @@ Ganchos: flair, POV, pergunta/enquete, número, contraste, som/ASMR, luz/luxo, e
 | Tempo | Texto (kinetic) | Janela de vídeo | Parado |
 |---|---|---|---|
 | 0,0–3,0 s | ZERO FILA. / no bar do teu evento. | Equipe ao fundo, 12% de opacidade | 2,6 s |
-| 3,0–5,8 s | **1 drink** / com a logo de vocês. (o "1" gira do "0" anterior, como um contador) | Círculo de 520 px no centro com o bruto 7,0–8,0 s (papel de arroz) | 2,3 s |
-| 5,8–8,6 s | **1 show** / no balcão: flair. | Retângulo vertical com o bruto 11,0–13,4 s (flair) | 2,3 s |
+| 3,0–5,8 s | **Drink** / com a logo de vocês. (revisão de 03/12: sem número nem contador) | Círculo de 520 px no centro com o bruto 7,0–8,0 s (papel de arroz) | 2,3 s |
+| 5,8–8,6 s | **Flair** / no balcão do teu evento. (revisão de 03/12) | Retângulo vertical com o bruto 11,0–13,4 s (flair) | 2,3 s |
 | 8,6–12,0 s | Logo WH pequeno no topo · **Me conta a data / do teu evento no WhatsApp.** · botão "Chama no WhatsApp" · "Open bar de drinks · Santa Catarina" · advertência | | 3,0 s |
 
 **Motion:**
@@ -442,13 +442,13 @@ Ganchos: flair, POV, pergunta/enquete, número, contraste, som/ASMR, luz/luxo, e
 
 - **CTA final:** "Me conta a data do teu evento no WhatsApp."
 - **Ganchos alternativos:**
-  1. "0 fila. / 1 drink com a logo de vocês." (as duas ideias juntas)
+  1. "Zero fila. / Drink com a logo de vocês." (as duas ideias juntas)
   2. "Não é só open bar." (em kinetic type, palavra a palavra)
-- **Texto do anúncio:** "Zero fila: equipe montada para o teu evento, do começo ao fim. Um drink com a logo de vocês em papel de arroz. Um show no balcão: flair. Me conta a data do teu evento no WhatsApp. Beba com moderação. Venda proibida para menores de 18 anos." · **Título:** "Zero fila no bar do teu evento"
+- **Texto do anúncio:** "Zero fila: equipe montada para o teu evento, do começo ao fim. Drink com a logo de vocês em papel de arroz. Flair no balcão. Me conta a data do teu evento no WhatsApp. Beba com moderação. Venda proibida para menores de 18 anos." · **Título:** "Zero fila no bar do teu evento"
 - **Mensagem pronta no WhatsApp:** "Oi! Meu evento é dia ___ e quero saber do open bar."
 - **Conformidade:**
   - "Sem fila" está no briefing como promessa de equipe montada para o evento. O texto não promete outra coisa.
-  - O "1 drink" fala do drink personalizado, não de limite de consumo. Ainda assim, a Revisora deve conferir se não soa como "1 drink por pessoa". Se soar, trocar por "**Drink** / com a logo de vocês."
+  - Revisão de 03/12: "1 drink" podia ser lido como limite de consumo, então foi trocado por "**Drink** / com a logo de vocês." e o "1 show" por "**Flair** / no balcão do teu evento.".
 
 ---
 
