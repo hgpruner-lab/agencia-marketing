@@ -13,120 +13,102 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg)}
 .it{font-style:italic}
 .amber{color:var(--amber)}
 .mask{display:block;overflow:hidden;padding:0 .06em .08em}
-.mask>span{display:inline-block;will-change:transform}
+.mask>span{display:inline-block}
 .sh{text-shadow:0 6px 40px rgba(0,0,0,.55),0 2px 8px rgba(0,0,0,.35)}
-.tarja{display:inline-block;background:rgba(30,26,31,.82);padding:14px 22px 16px;font-weight:500;font-size:38px;line-height:1.25;letter-spacing:.005em;border-left:4px solid var(--amber)}
+.tarja{display:inline-block;background:rgba(30,26,31,.84);padding:16px 26px 18px;font-weight:500;font-size:44px;line-height:1.22;border-left:5px solid var(--amber)}
 .brush{position:absolute;overflow:visible}
 .brush path{fill:none;stroke:var(--amber);stroke-linecap:round}
 .seal{position:absolute;width:210px;height:210px}
-.pill{display:inline-flex;align-items:center;gap:18px;background:var(--amber);color:#1E1A1F;font-weight:700;font-size:40px;padding:24px 44px;border-radius:999px;box-shadow:0 10px 40px rgba(232,176,75,.35)}
-.pill svg{width:44px;height:44px}
-.dots{display:flex;gap:14px;justify-content:center}
-.dots i{display:block;width:44px;height:4px;background:rgba(246,239,230,.3);border-radius:2px}
-.dots i.on{background:var(--amber)}
+.pill{display:inline-flex;align-items:center;gap:18px;background:var(--amber);color:#1E1A1F;font-weight:700;font-size:42px;padding:24px 46px;border-radius:999px;box-shadow:0 10px 40px rgba(232,176,75,.35)}
+.pill svg{width:46px;height:46px}
 #end{position:absolute;inset:0;opacity:0;background:var(--bg)}
-#logo{position:absolute;left:0;right:0;top:360px;text-align:center}
-.wm-wh{font-family:'Playfair Display',serif;font-weight:900;font-size:230px;line-height:.9;letter-spacing:-.02em;color:var(--ink)}
-.wm-wh em{font-style:italic;font-weight:400;color:var(--amber)}
-.wm-row{display:flex;align-items:center;justify-content:center;gap:26px;margin-top:22px}
-.wm-row b{display:block;height:2px;width:120px;background:var(--amber)}
-.wm-drinks{font-weight:600;font-size:40px;letter-spacing:.55em;margin-right:-.55em;color:var(--ink)}
 .e{position:absolute;left:0;right:0;text-align:center}
+#logoBox{position:absolute;left:50%;top:330px;width:600px;height:521px;margin-left:-300px}
+#logoBox img{width:100%;height:100%;display:block}
+#sheen{position:absolute;inset:0;-webkit-mask-image:url(assets/logo-wh.png);-webkit-mask-size:100% 100%;mask-image:url(assets/logo-wh.png);mask-size:100% 100%;mix-blend-mode:screen}
+#wm{position:absolute;left:936px;top:272px;width:84px;opacity:0}
 </style></head>
 <body>
 <canvas id="cv" width="1080" height="1920"></canvas>
 <div id="ui">
   <!-- HOOK A -->
-  <div id="hA" class="g" style="left:72px;top:290px;width:900px">
-    <div class="pf caps sh" style="font-weight:700;font-size:92px;letter-spacing:.03em;line-height:1.02;white-space:nowrap">
-      <span class="mask"><span id="hA1">O logo da turma</span></span></div>
+  <div id="hA" class="g" style="left:72px;top:290px;width:960px">
+    <div class="pf caps sh" style="font-weight:700;font-size:92px;letter-spacing:.03em;line-height:1.02;white-space:nowrap"><span class="mask"><span id="hA1">O logo da turma</span></span></div>
     <div class="pf it amber sh" id="hA2" style="font-weight:700;font-size:200px;line-height:1;margin-top:-6px;position:relative;display:inline-block">no drink.
-      <svg class="brush" id="hAu" style="left:282px;top:190px;width:470px;height:44px" viewBox="0 0 420 40"><path d="M6 26 C 90 12, 200 10, 300 16 S 400 22, 414 14" stroke-width="9"/></svg></div>
+      <svg class="brush" id="hAu" style="left:282px;top:190px;width:470px;height:44px" viewBox="0 0 470 44"><path d="M6 28 C 100 14, 220 12, 330 18 S 450 24, 464 16" stroke-width="9"/></svg></div>
   </div>
-  <div id="hA3" class="g" style="left:72px;top:1430px"><span class="tarja">Feito só pra vocês.</span></div>
-
+  <div id="hA3" class="g" style="left:72px;top:1400px"><span class="tarja">Feito só pra vocês.</span></div>
   <!-- HOOK B -->
-  <div id="hB" class="g" style="left:72px;top:290px;width:900px">
+  <div id="hB" class="g" style="left:72px;top:290px;width:960px">
     <div id="hB1" class="pf caps sh" style="display:inline-block;font-weight:900;font-size:126px;letter-spacing:.01em;line-height:1;transform-origin:left center">Bartender</div>
     <div class="pf it amber sh" id="hB2" style="font-weight:700;font-size:150px;line-height:1.05;margin-top:2px">ou atração?</div>
   </div>
-  <div id="hB3" class="g" style="left:72px;top:1430px"><span class="tarja">Show no balcão, drink na mão.</span></div>
-
+  <div id="hB3" class="g" style="left:72px;top:1400px"><span class="tarja">Show no balcão.</span></div>
   <!-- HOOK C -->
-  <div id="hC" class="g" style="left:72px;top:290px;width:900px">
-    <div class="pf caps sh" style="font-weight:700;font-size:112px;letter-spacing:.015em;line-height:1">
-      <span class="mask" style="padding-bottom:.12em"><span id="hC1">Prova antes</span></span></div>
+  <div id="hC" class="g" style="left:72px;top:290px;width:960px">
+    <div class="pf caps sh" style="font-weight:700;font-size:112px;letter-spacing:.015em;line-height:1"><span class="mask" style="padding-bottom:.12em"><span id="hC1">Prova antes</span></span></div>
     <div class="pf it amber sh" id="hC2" style="font-weight:700;font-size:172px;line-height:1;margin-top:-8px;position:relative;display:inline-block">de fechar.
       <svg class="brush" id="hCu" style="left:20px;top:166px;width:620px;height:40px" viewBox="0 0 620 40"><path d="M6 24 C 140 10, 320 8, 460 16 S 590 24, 612 14" stroke-width="9"/></svg></div>
   </div>
-  <div id="hC3" class="g" style="left:72px;top:1430px"><span class="tarja">Degustação cortesia. Sem compromisso.</span></div>
-
-  <!-- SEAL (C hook + split) -->
+  <div id="hC3" class="g" style="left:72px;top:1400px"><span class="tarja">Agende sua degustação.</span></div>
+  <!-- SEAL -->
   <svg id="seal" class="seal g" viewBox="0 0 210 210" style="left:770px;top:640px">
     <defs><path id="cp" d="M105,105 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
     <circle cx="105" cy="105" r="100" fill="#E8B04B"/>
     <circle cx="105" cy="105" r="92" fill="none" stroke="#1E1A1F" stroke-width="2"/>
     <text font-family="Inter Tight" font-weight="700" font-size="22" letter-spacing="7.2" fill="#1E1A1F"><textPath href="#cp">DEGUSTAÇÃO · DEGUSTAÇÃO · </textPath></text>
-    <text x="105" y="114" text-anchor="middle" font-family="Playfair Display" font-style="italic" font-weight="700" font-size="34" fill="#1E1A1F">cortesia</text>
+    <text x="105" y="114" text-anchor="middle" font-family="Playfair Display" font-style="italic" font-weight="700" font-size="36" fill="#1E1A1F">agende</text>
   </svg>
-
-  <!-- BODY 1: PERSONALIZADO -->
-  <div id="b1" class="g" style="left:72px;top:1196px;width:920px">
-    <div id="b1k" class="pf caps sh" style="font-weight:700;font-size:86px;line-height:1;white-space:nowrap">Personalizado</div>
-    <div id="b1s" style="margin-top:26px"><span class="tarja">Logo, cores e a história da tua turma<br>ou do teu casamento.</span></div>
+  <!-- WATERMARK (monograma oficial) -->
+  <img id="wm" src="assets/mono.png">
+  <!-- B1 PERSONALIZADO -->
+  <div id="b1" class="g" style="left:72px;top:1180px;width:940px">
+    <div id="b1k" class="pf caps sh" style="font-weight:700;font-size:90px;line-height:1;white-space:nowrap">Personalizado</div>
+    <div id="b1s" style="margin-top:28px"><span class="tarja">Logo, cores e a história de vocês.</span></div>
   </div>
-  <!-- BODY 2: EQUIPE -->
-  <div id="b2" class="g" style="left:72px;top:1150px;width:920px">
+  <!-- B2 EQUIPE -->
+  <div id="b2" class="g" style="left:72px;top:1130px;width:940px">
     <div class="pf caps sh" style="font-weight:700;font-size:112px;line-height:1"><span class="mask"><span id="b2a">Equipe</span></span></div>
     <div class="pf it amber sh" style="font-weight:700;font-size:120px;line-height:1;position:relative;display:inline-block"><span class="mask"><span id="b2b">no balcão</span></span>
       <svg class="brush" id="b2u" style="left:10px;top:122px;width:540px;height:36px" viewBox="0 0 540 36"><path d="M6 22 C 120 8, 300 8, 420 14 S 520 20, 534 12" stroke-width="8"/></svg></div>
-    <div id="b2s" style="margin-top:30px"><span class="tarja">Bartenders do começo ao fim da festa.</span></div>
+    <div id="b2s" style="margin-top:34px"><span class="tarja">Do começo ao fim da festa.</span></div>
   </div>
-  <!-- BODY 3: EVENTS -->
-  <div id="b3" class="g" style="left:0;top:780px;width:1080px;text-align:center">
-    <div style="font-weight:600;font-size:36px;letter-spacing:.42em;margin-right:-.42em;color:rgba(246,239,230,.85)" class="sh">PARA</div>
-    <div id="b3w" class="pf it sh" style="font-weight:700;font-size:150px;line-height:1.15;margin-top:6px">Formatura</div>
-    <div class="dots" style="margin-top:22px"><i></i><i></i><i></i><i></i></div>
+  <!-- B3 EVENTOS -->
+  <div id="b3" class="g" style="left:0;top:640px;width:1080px;text-align:center">
+    <div class="sh" style="font-weight:600;font-size:38px;letter-spacing:.42em;margin-right:-.42em;color:rgba(246,239,230,.9)"><span class="mask"><span id="b3t">PARA</span></span></div>
+    <div class="pf it sh" style="font-weight:700;font-size:104px;line-height:1.16;margin-top:10px">
+      <span class="mask"><span id="b3a">Formatura</span></span>
+      <span class="mask amber"><span id="b3b">Casamento</span></span>
+      <span class="mask"><span id="b3c">Aniversário</span></span>
+      <span class="mask amber"><span id="b3d">Empresa</span></span>
+    </div>
   </div>
-  <!-- BODY 4: E O DRINK NA MÃO -->
-  <div id="b4" class="g" style="left:72px;top:290px;width:900px">
-    <div class="pf caps sh" style="font-weight:700;font-size:70px;line-height:1.05"><span class="mask"><span id="b4a">E o drink</span></span></div>
-    <div class="pf it amber sh" style="font-weight:700;font-size:96px;line-height:1"><span class="mask"><span id="b4b">na mão.</span></span></div>
-  </div>
-  <!-- BODY 5: SHOW -->
+  <!-- B5 SHOW -->
   <div id="b5" class="g" style="left:0;top:1010px;width:1080px">
-    <div id="b5k" class="pf it amber" style="font-weight:900;font-size:288px;line-height:1;letter-spacing:-.01em;text-align:left;padding-left:40px;text-shadow:0 10px 60px rgba(0,0,0,.5)"><span class="mask" style="display:inline-block;padding:0 .08em"><span id="b5a">S</span></span><span class="mask" style="display:inline-block;padding:0 .02em"><span id="b5b">h</span></span><span class="mask" style="display:inline-block;padding:0 .02em"><span id="b5c">o</span></span><span class="mask" style="display:inline-block;padding:0 .08em 0 .02em"><span id="b5d">w</span></span></div>
-    <div id="b5s" style="margin-top:6px;padding-left:72px"><span class="tarja">O bar vira atração da festa.</span></div>
+    <div id="b5k" class="pf it amber" style="font-weight:900;font-size:288px;line-height:1;letter-spacing:-.01em;padding-left:40px;text-shadow:0 10px 60px rgba(0,0,0,.5)"><span class="mask" style="display:inline-block;padding:0 .08em"><span id="b5a">S</span></span><span class="mask" style="display:inline-block;padding:0 .02em"><span id="b5b">h</span></span><span class="mask" style="display:inline-block;padding:0 .02em"><span id="b5c">o</span></span><span class="mask" style="display:inline-block;padding:0 .08em 0 .02em"><span id="b5d">w</span></span></div>
+    <div id="b5s" style="margin-top:8px;padding-left:72px"><span class="tarja">O bar vira atração.</span></div>
   </div>
-  <!-- BODY 6: SPLIT -->
-  <div id="b6" class="g" style="left:72px;top:1040px;width:936px">
-    <div class="pf caps sh" style="font-weight:700;font-size:92px;line-height:1"><span class="mask"><span id="b6a">Prova antes</span></span></div>
-    <div class="pf it amber sh" style="font-weight:700;font-size:112px;line-height:1.02"><span class="mask"><span id="b6b">de fechar.</span></span></div>
-    <div id="b6s" style="margin-top:18px"><span class="tarja" style="font-size:34px">Degustação cortesia, sem compromisso,<br>até 4 pessoas.</span></div>
+  <!-- B6 SPLIT -->
+  <div id="b6" class="g" style="left:72px;top:1000px;width:940px">
+    <div class="pf caps sh" style="font-weight:700;font-size:96px;line-height:1"><span class="mask"><span id="b6a">Prova antes</span></span></div>
+    <div class="pf it amber sh" style="font-weight:700;font-size:118px;line-height:1.02"><span class="mask"><span id="b6b">de fechar.</span></span></div>
+    <div id="b6s" style="margin-top:20px"><span class="tarja" style="font-size:42px">Agende sua degustação.</span></div>
   </div>
-  <div id="b6p" class="g" style="left:72px;top:1430px"><span class="pill" style="font-size:34px;padding:18px 34px"><svg viewBox="0 0 24 24"><path fill="#1E1A1F" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Chama no WhatsApp&nbsp;↓</span></div>
-
+  <div id="b6p" class="g" style="left:72px;top:1420px"><span class="pill" style="font-size:38px;padding:20px 38px"><svg viewBox="0 0 24 24"><path fill="#1E1A1F" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.200 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Chama no WhatsApp&nbsp;↓</span></div>
   <!-- END CARD -->
   <div id="end">
     <canvas id="endglow" width="1080" height="1920" style="position:absolute;inset:0"></canvas>
-    <!-- LOGO: para trocar pelo logo oficial, coloque o arquivo em assets/logo-wh.png e mude LOGO_SRC no script -->
-    <div id="logo">
-      <div id="wordmark">
-        <div class="wm-wh" id="wmWH"><span class="mask" style="display:inline-block;padding:0 .04em .04em"><span id="wmW">W</span></span><span class="mask" style="display:inline-block;padding:0 .06em .04em 0"><span id="wmH"><em>H</em></span></span></div>
-        <div class="wm-row" id="wmRow"><b id="wmL"></b><span class="wm-drinks" id="wmD">DRINKS</span><b id="wmR"></b></div>
-      </div>
-      <img id="logoImg" style="display:none;max-width:620px;max-height:360px">
-    </div>
-    <div class="e" id="e1" style="top:840px"><div class="pf" style="font-weight:700;font-size:84px;line-height:1.05">Prova antes <span class="it amber">de fechar</span></div></div>
-    <div class="e" id="e2" style="top:964px;font-size:35px;font-weight:500;color:var(--amber);letter-spacing:.01em">Degustação cortesia · sem compromisso · até 4 pessoas</div>
-    <div class="e" id="e3" style="top:1066px"><span class="pill" id="pill"><svg viewBox="0 0 24 24"><path fill="#1E1A1F" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Chama no WhatsApp</span></div>
-    <div class="e" id="e4" style="top:1236px;font-size:30px;font-weight:500;letter-spacing:.06em;color:rgba(246,239,230,.86)">Open bar de drinks para eventos <span style="color:var(--amber)">·</span> PR · SC · RS</div>
-    <div class="e" id="e5" style="top:1466px;font-size:31px;font-weight:500;color:rgba(246,239,230,.82)">Beba com moderação. Venda proibida para menores de 18 anos.</div>
+    <!-- LOGO OFICIAL: assets/logo-wh.png (trocar o arquivo mantém a animação) -->
+    <div id="logoBox"><img id="logoImg" src="assets/logo-wh.png"><div id="sheen"></div></div>
+    <div class="e" id="e1" style="top:930px"><div class="pf" style="font-weight:700;font-size:80px;line-height:1.05">Prova antes <span class="it amber">de fechar</span></div></div>
+    <div class="e" id="e2" style="top:1044px;font-size:42px;font-weight:600;color:var(--amber);letter-spacing:.01em">Agende sua degustação</div>
+    <div class="e" id="e3" style="top:1126px"><span class="pill" id="pill"><svg viewBox="0 0 24 24"><path fill="#1E1A1F" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Chama no WhatsApp</span></div>
+    <div class="e" id="e4" style="top:1290px;font-size:31px;font-weight:500;letter-spacing:.06em;color:rgba(246,239,230,.88)">Open bar de drinks <span style="color:var(--amber)">·</span> Santa Catarina</div>
+    <div class="e" id="e5" style="top:1462px;font-size:31px;font-weight:500;color:rgba(246,239,230,.85)">Beba com moderação. Venda proibida para menores de 18 anos.</div>
   </div>
 </div>
 <script>
-const LOGO_SRC = ''; // ex.: 'assets/logo-wh.png' (PNG transparente). Vazio = wordmark "WH DRINKS".
-const FPS=30, W=1080, H=1920, BG='#1E1A1F';
+const FPS=30, W=1080, H=1920, BG='#1E1A1F', DUR=20.0;
 const V = new URLSearchParams(location.search).get('v') || 'A';
 const cv=document.getElementById('cv'), ctx=cv.getContext('2d');
 const $=id=>document.getElementById(id);
@@ -137,29 +119,29 @@ const eOutCubic=t=>1-Math.pow(1-t,3);
 const eInOut=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
 const eOutBack=t=>{const c1=1.5,c3=c1+1;return 1+c3*Math.pow(t-1,3)+c1*Math.pow(t-1,2)};
 const prog=(t,s,d,e=eOutExpo)=>e(clamp((t-s)/d));
-// clip info: frames at 120fps; src seconds relative to extract start
 const CLIPS={foam:{n:108},pour:{n:132},team:{n:136},lantern:{n:150},serve:{n:96},flair:{n:312}};
 const cache=new Map();
 function img(clip,i){i=Math.max(1,Math.min(CLIPS[clip].n,Math.round(i)));const k=clip+i;
   if(cache.has(k))return cache.get(k);
   const im=new Image(); const p=new Promise(r=>{im.onload=()=>r(im);im.onerror=()=>r(null)}); im.src=`clips/${clip}/${String(i).padStart(4,'0')}.jpg`;
   cache.set(k,p); if(cache.size>60){cache.delete(cache.keys().next().value)} return p;}
-// piecewise map out-time -> src seconds
 function pw(keys,t){if(t<=keys[0][0])return keys[0][1];for(let i=1;i<keys.length;i++){if(t<=keys[i][0]){const [a,b]=keys[i-1],[c,d]=keys[i];return lerp(b,d,(t-a)/(c-a))}}return keys[keys.length-1][1]}
-// SHOTS: [t0,t1, clip, keys(local t -> src sec), zoom(from,to), center from/to (normalized of clip)]
+// ===== TIMELINE (s) =====
+const T={hook:3.6, b1:[3.6,6.2], b2:[6.2,8.8], b3:[8.8,11.4], serve:[11.4,12.0], b5:[12.0,14.6], split:[14.6,17.5], end:17.5};
+// foam clip: never past src 0.64 (the next shot in the raw file starts right after)
 const HOOKS={
- A:[ {t0:0,t1:1.8,clip:'foam',keys:[[0,0.10],[1.8,0.64]],z:[1.30,1.52],c:[[.46,.53],[.46,.53]],pulse:1.5},
-     {t0:1.8,t1:3.0,clip:'pour',keys:[[0,0.16],[1.2,0.74]],z:[1.18,1.08],c:[[.42,.50],[.45,.47]],intro:'zoom'} ],
- B:[ {t0:0,t1:1.8,clip:'flair',keys:[[0,0.30],[0.22,0.38],[1.05,0.58],[1.25,0.70],[1.8,0.86]],z:[1.32,1.27],c:[[.36,.32],[.44,.33]],rb:1},
-     {t0:1.8,t1:3.0,clip:'pour',keys:[[0,0.16],[1.2,0.74]],z:[1.18,1.08],c:[[.42,.50],[.45,.47]],intro:'whip'} ],
- C:[ {t0:0,t1:3.0,clip:'pour',keys:[[0,0.10],[3.0,1.02]],z:[1.28,1.12],c:[[.42,.46],[.44,.50]]} ]
+ A:[ {t0:0,t1:2.0,clip:'foam',keys:[[0,0.10],[2.0,0.62]],z:[1.30,1.50],c:[[.46,.53],[.46,.53]],pulse:1.6},
+     {t0:2.0,t1:3.6,clip:'pour',keys:[[0,0.14],[1.6,0.80]],z:[1.18,1.08],c:[[.42,.50],[.45,.47]],intro:'zoom'} ],
+ B:[ {t0:0,t1:2.0,clip:'flair',keys:[[0,0.30],[0.25,0.38],[1.2,0.58],[1.45,0.70],[2.0,0.86]],z:[1.32,1.27],c:[[.36,.32],[.44,.33]],rb:1},
+     {t0:2.0,t1:3.6,clip:'pour',keys:[[0,0.14],[1.6,0.80]],z:[1.18,1.08],c:[[.42,.50],[.45,.47]],intro:'whip'} ],
+ C:[ {t0:0,t1:3.6,clip:'pour',keys:[[0,0.10],[3.6,1.02]],z:[1.28,1.12],c:[[.42,.46],[.44,.50]]} ]
 };
 const BODY=[
- {t0:3.0,t1:4.3,clip:'foam',keys:[[0,0.14],[1.3,0.64]],z:[1.0,1.08],c:[[.5,.5],[.48,.48]],intro:'whip'},
- {t0:4.3,t1:5.5,clip:'team',keys:[[0,0.16],[1.2,1.10]],z:[1.10,1.12],c:[[.40,.42],[.60,.42]],intro:'push',filt:'hue-rotate(-12deg) saturate(.82) brightness(1.04) contrast(1.05)'},
- {t0:5.5,t1:6.7,clip:'lantern',keys:[[0,0.02],[1.2,0.98]],z:[1.0,1.10],c:[[.5,.45],[.5,.42]],dark:.28},
- {t0:6.7,t1:7.5,clip:'serve',keys:[[0,0.05],[0.8,0.78]],z:[1.22,1.30],c:[[.36,.56],[.38,.54]],filt:'hue-rotate(-6deg) saturate(.9)'},
- {t0:7.5,t1:10.0,clip:'flair',keys:[[0,0.95],[0.85,1.20],[2.5,2.55]],z:[1.10,1.16],c:[[.44,.5],[.46,.48]],intro:'whip'},
+ {t0:3.6,t1:6.2,clip:'foam',keys:[[0,0.14],[2.6,0.63]],z:[1.0,1.10],c:[[.5,.5],[.48,.5]],intro:'whip'},
+ {t0:6.2,t1:8.8,clip:'team',keys:[[0,0.16],[2.6,1.10]],z:[1.10,1.14],c:[[.38,.42],[.60,.42]],intro:'push',filt:'hue-rotate(-12deg) saturate(.82) brightness(1.04) contrast(1.05)'},
+ {t0:8.8,t1:11.4,clip:'lantern',keys:[[0,0.02],[2.6,0.98]],z:[1.0,1.10],c:[[.5,.45],[.5,.42]],dark:.36},
+ {t0:11.4,t1:12.0,clip:'serve',keys:[[0,0.05],[0.6,0.68]],z:[1.22,1.30],c:[[.36,.56],[.38,.54]],filt:'hue-rotate(-6deg) saturate(.9)'},
+ {t0:12.0,t1:14.6,clip:'flair',keys:[[0,0.95],[0.9,1.20],[2.6,2.55]],z:[1.10,1.16],c:[[.44,.5],[.46,.48]],intro:'whip'},
 ];
 const SHOTS=[...HOOKS[V],...BODY];
 let SPOT=null, FILT='none', SO=null;
@@ -168,130 +150,116 @@ function coverDraw(im,x,y,w,h,zoom,cx,cy,alpha=1,dx=0){
   const dw=iw*s,dh=ih*s; let ox=x+w/2-cx*dw, oy=y+h/2-cy*dh;
   ox=Math.min(x,Math.max(x+w-dw,ox)); oy=Math.min(y,Math.max(y+h-dh,oy));
   ctx.globalAlpha=alpha; ctx.filter=FILT; ctx.drawImage(im,ox+dx,oy,dw,dh); ctx.filter='none';
-  if(SPOT){ // feathered, heavily blurred patch that follows the object (no hard edges)
+  if(SPOT){ // feathered blur patch that follows the bar-mat print (no legible text)
     if(!SO){SO=document.createElement('canvas');SO.width=W;SO.height=H}
     const o=SO.getContext('2d'); o.globalCompositeOperation='source-over'; o.clearRect(0,0,W,H);
-    o.filter=`blur(${SPOT.strong?44:22}px)`; o.drawImage(im,ox+dx,oy,dw,dh); o.filter='none';
-    const ex=ox+dx+SPOT.u*dw, ey=oy+SPOT.v*dh, rx=SPOT.rw*dw*(SPOT.strong?1.25:1.3), ry=SPOT.rh*dh*(SPOT.strong?1.25:1.3);
+    o.filter='blur(22px)'; o.drawImage(im,ox+dx,oy,dw,dh); o.filter='none';
+    const ex=ox+dx+SPOT.u*dw, ey=oy+SPOT.v*dh, rx=SPOT.rw*dw*1.3, ry=SPOT.rh*dh*1.3;
     o.globalCompositeOperation='destination-in'; o.save(); o.translate(ex,ey); o.scale(1,ry/rx);
-    const g=o.createRadialGradient(0,0,0,0,0,rx); g.addColorStop(0,'rgba(0,0,0,1)'); g.addColorStop(SPOT.strong?0.72:0.6,'rgba(0,0,0,1)'); g.addColorStop(1,'rgba(0,0,0,0)');
-    o.fillStyle=g; o.fillRect(-rx,-rx,2*rx,2*rx); o.restore(); o.globalCompositeOperation='source-over';
-    if(SPOT.strong){ctx.drawImage(SO,0,0);} ctx.drawImage(SO,0,0);
+    const g=o.createRadialGradient(0,0,0,0,0,rx); g.addColorStop(0,'rgba(0,0,0,1)'); g.addColorStop(0.6,'rgba(0,0,0,1)'); g.addColorStop(1,'rgba(0,0,0,0)');
+    o.fillStyle=g; o.fillRect(-rx,-rx,2*rx,2*rx); o.restore(); o.globalCompositeOperation='source-over'; ctx.drawImage(SO,0,0);
   }
   ctx.globalAlpha=1;}
-function spotFor(clip,src){if(clip==='pour')return {u:0.61+0.15*src,v:0.80,rw:0.07,rh:0.085};
- if(clip==='foam'&&NOLOGO){const q=(src-0.15)/0.5;return {u:0.462+0.03*q,v:0.527+0.017*q,rw:0.175,rh:0.1,strong:1}} return null}
-async function shotImg(sh,t){const lt=t-sh.t0; const src=pw(sh.keys,lt); return img(sh.clip,src*120+1);}
+function spotFor(clip,src){return clip==='pour'?{u:0.61+0.15*src,v:0.80,rw:0.07,rh:0.085}:null}
+async function shotImg(sh,t){return img(sh.clip,pw(sh.keys,t-sh.t0)*120+1);}
 function shotParams(sh,t){const p=clamp((t-sh.t0)/(sh.t1-sh.t0)); const e=eInOut(p);
   let z=lerp(sh.z[0],sh.z[1],e); const cx=lerp(sh.c[0][0],sh.c[1][0],e), cy=lerp(sh.c[0][1],sh.c[1][1],e);
   if(sh.pulse!==undefined){const q=clamp((t-sh.pulse)/0.3); z*=1+0.04*Math.sin(q*Math.PI)}
   return {z,cx,cy};}
-async function drawShot(sh,t,opt={}){const im=await shotImg(sh,t); const {z,cx,cy}=shotParams(sh,t);
-  SPOT=spotFor(sh.clip,pw(sh.keys,t-sh.t0)); FILT=sh.filt||'none';
-  const zz=z*(opt.zmul||1);
-  if(opt.whip){ // motion blur samples
-    const n=9; for(let k=0;k<n;k++){const off=opt.whip*(k/(n-1)-.5)*1; coverDraw(im,0,0,W,H,zz,cx,cy,k==0?1:1/(k+1),opt.dx+off)}
-  } else coverDraw(im,0,0,W,H,zz,cx,cy,opt.alpha??1,opt.dx||0);
-  SPOT=null; FILT='none';
-  if(sh.rb) rightDefocus();
-  if(sh.dark){ctx.fillStyle=`rgba(30,26,31,${sh.dark})`;ctx.fillRect(0,0,W,H)}
-}
 let OC=null;
 function rightDefocus(){ if(!OC){OC=document.createElement('canvas');OC.width=W;OC.height=H}
   const o=OC.getContext('2d'); o.globalCompositeOperation='source-over'; o.clearRect(0,0,W,H);
   o.filter='blur(26px) brightness(.5) saturate(.6)'; o.drawImage(cv,0,0); o.filter='none';
   o.globalCompositeOperation='destination-in'; const g=o.createLinearGradient(W*0.62,0,W*0.80,0); g.addColorStop(0,'rgba(0,0,0,0)'); g.addColorStop(1,'rgba(0,0,0,1)'); o.fillStyle=g; o.fillRect(0,0,W,H);
   o.globalCompositeOperation='source-over'; ctx.drawImage(OC,0,0);}
+async function drawShot(sh,t,opt={}){const im=await shotImg(sh,t); const {z,cx,cy}=shotParams(sh,t);
+  SPOT=spotFor(sh.clip,pw(sh.keys,t-sh.t0)); FILT=sh.filt||'none';
+  const zz=z*(opt.zmul||1);
+  if(opt.whip){const n=9; for(let k=0;k<n;k++){const off=opt.whip*(k/(n-1)-.5); coverDraw(im,0,0,W,H,zz,cx,cy,k==0?1:1/(k+1),opt.dx+off)}}
+  else coverDraw(im,0,0,W,H,zz,cx,cy,opt.alpha??1,opt.dx||0);
+  SPOT=null; FILT='none';
+  if(sh.rb) rightDefocus();
+  if(sh.dark){ctx.fillStyle=`rgba(30,26,31,${sh.dark})`;ctx.fillRect(0,0,W,H)}
+}
 function scrimTop(a){const g=ctx.createLinearGradient(0,0,0,900);g.addColorStop(0,`rgba(20,16,20,${a})`);g.addColorStop(1,'rgba(20,16,20,0)');ctx.fillStyle=g;ctx.fillRect(0,0,W,900)}
 function scrimBottom(a,from=900){const g=ctx.createLinearGradient(0,from,0,H);g.addColorStop(0,'rgba(20,16,20,0)');g.addColorStop(1,`rgba(20,16,20,${a})`);ctx.fillStyle=g;ctx.fillRect(0,from,W,H-from)}
 function vign(){const g=ctx.createRadialGradient(W/2,H*0.46,H*0.25,W/2,H*0.5,H*0.78);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(10,6,10,.55)');ctx.fillStyle=g;ctx.fillRect(0,0,W,H)}
 function leak(a,x){ if(a<=0)return; const g=ctx.createRadialGradient(x,H*0.42,0,x,H*0.42,900);g.addColorStop(0,`rgba(255,196,110,${a})`);g.addColorStop(.5,`rgba(232,150,60,${a*.45})`);g.addColorStop(1,'rgba(232,140,60,0)');ctx.globalCompositeOperation='screen';ctx.fillStyle=g;ctx.fillRect(0,0,W,H);ctx.globalCompositeOperation='source-over'}
-const TR=0.22; // transition length
+const TR=0.22;
 async function drawVideo(t){
   ctx.fillStyle=BG;ctx.fillRect(0,0,W,H);
-  if(t>=9.9){ await drawShot(BODY[BODY.length-1],Math.min(t,10.6)); return drawSplit(t);}
+  if(t>=T.split[0]-0.1){ await drawShot(BODY[BODY.length-1],Math.min(t,T.split[0]+0.6)); return drawSplit(t);}
   let i=SHOTS.findIndex(s=>t>=s.t0&&t<s.t1); if(i<0)i=SHOTS.length-1; const sh=SHOTS[i];
   const into=t-sh.t0;
-  if(sh.intro==='whip'&&into<TR&&i>0){const p=into/TR; const prev=SHOTS[i-1];
-    const e=eInOut(p); await drawShot(prev,Math.min(t,prev.t1-0.001),{dx:-e*W,whip:260*Math.sin(p*Math.PI)});
+  if(sh.intro==='whip'&&into<TR&&i>0){const p=into/TR; const prev=SHOTS[i-1]; const e=eInOut(p);
+    await drawShot(prev,Math.min(t,prev.t1-0.001),{dx:-e*W,whip:260*Math.sin(p*Math.PI)});
     await drawShot(sh,t,{dx:(1-e)*W,whip:260*Math.sin(p*Math.PI)});
   } else if(sh.intro==='zoom'&&into<0.2&&i>0){const p=into/0.2; await drawShot(sh,t,{zmul:1+0.25*(1-eOutCubic(p))}); leak(0.55*(1-p),W*0.5);
   } else if(sh.intro==='push'&&into<0.18&&i>0){const p=into/0.18; const prev=SHOTS[i-1];
     await drawShot(prev,prev.t1-0.001,{zmul:1+0.15*p}); await drawShot(sh,t,{alpha:eOutCubic(p),zmul:1.08-0.08*p});
   } else await drawShot(sh,t);
-  // zoom-out exit for shot preceding a zoom intro
   const nx=SHOTS[i+1]; if(nx&&nx.intro==='zoom'&&sh.t1-t<0.12){leak(0.6*(1-(sh.t1-t)/0.12),W*0.5)}
-  if(sh.t1-t<0.1&&nx&&nx.intro==='whip'){}
 }
-const NOLOGO=new URLSearchParams(location.search).get('nologo')==='1';
-const SPLIT=[NOLOGO?{clip:'team',src:t=>Math.min(1.08,0.3+(t-10)*0.34),z:1.2,c:[.42,.36]}:{clip:'foam',src:t=>Math.min(0.63,0.15+(t-10)*0.22),z:1.55,c:[.46,.53]},{clip:'pour',src:t=>Math.min(1.0,0.2+(t-10)*0.36),z:1.25,c:[.44,.47]},{clip:'flair',src:t=>0.42+(t-10)*0.45,z:1.25,c:[.5,.3]}];
+const S0=T.split[0];
+const SPLIT=[{clip:'foam',src:t=>Math.min(0.62,0.15+(t-S0)*0.16),z:1.55,c:[.46,.53]},{clip:'pour',src:t=>Math.min(1.0,0.2+(t-S0)*0.27),z:1.25,c:[.44,.47]},{clip:'flair',src:t=>0.42+(t-S0)*0.33,z:1.25,c:[.5,.3]}];
 async function drawSplit(t){
   const gap=10, cw=(W-gap*2)/3;
-  // background: previous flair blurred-ish dark
-  for(let k=0;k<3;k++){const s=SPLIT[k]; const p=prog(t,9.9+k*0.12,0.5,eOutExpo); const y=-H*(1-p);
+  for(let k=0;k<3;k++){const s=SPLIT[k]; const p=prog(t,S0-0.1+k*0.1,0.45,eOutExpo); const y=-H*(1-p);
     const im=await img(s.clip,s.src(t)*120+1); const x=k*(cw+gap); SPOT=spotFor(s.clip,s.src(t));
     ctx.save();ctx.beginPath();ctx.rect(x,y,cw,H);ctx.clip();
-    const zz=s.z*(1+0.05*clamp((t-10)/2)); coverDraw(im,x,y,cw,H,zz,s.c[0],s.c[1]);SPOT=null;ctx.restore();}
-  // dark band for text
-  const a=prog(t,10.35,0.4,eOutCubic); const g=ctx.createLinearGradient(0,880,0,1640); g.addColorStop(0,'rgba(20,16,20,0)');g.addColorStop(.25,`rgba(20,16,20,${.78*a})`);g.addColorStop(.85,`rgba(20,16,20,${.82*a})`);g.addColorStop(1,'rgba(20,16,20,0)');ctx.fillStyle=g;ctx.fillRect(0,880,W,760);
+    coverDraw(im,x,y,cw,H,s.z*(1+0.05*clamp((t-S0)/2.9)),s.c[0],s.c[1]);SPOT=null;ctx.restore();}
+  const a=prog(t,S0,0.3,eOutCubic); const g=ctx.createLinearGradient(0,840,0,1640); g.addColorStop(0,'rgba(20,16,20,0)');g.addColorStop(.25,`rgba(20,16,20,${.8*a})`);g.addColorStop(.85,`rgba(20,16,20,${.84*a})`);g.addColorStop(1,'rgba(20,16,20,0)');ctx.fillStyle=g;ctx.fillRect(0,840,W,800);
 }
+// ===== TEXT =====
 function setG(id,o,tf='',f=''){const el=$(id);el.style.opacity=o;el.style.transform=tf;el.style.filter=f}
-function maskIn(id,t,s,d=.55,y=110){const p=prog(t,s,d);$(id).style.transform=`translateY(${(1-p)*y}%)`}
-function blurIn(id,t,s,d=.5){const p=prog(t,s,d,eOutCubic);const el=$(id);el.style.opacity=p;el.style.filter=`blur(${(1-p)*18}px)`;el.style.transform=`scale(${1.08-0.08*p})`;el.style.transformOrigin='left bottom'}
-function brush(id,t,s,d=.4){const p=prog(t,s,d,eOutCubic);const path=$(id).querySelector('path');const L=path.getTotalLength();path.style.strokeDasharray=L;path.style.strokeDashoffset=L*(1-p)}
-function tarja(id,t,s,d=.45){const p=prog(t,s,d);const el=$(id).querySelector('.tarja')||$(id).querySelector('.pill');el.style.clipPath=`inset(0 ${(1-p)*100}% 0 0)`;}
-function out(t,t1,d=.16){return 1-clamp((t-(t1-d))/d)}
-function outBlur(t,t1,d=.16){const q=clamp((t-(t1-d))/d);return `blur(${q*14}px)`}
-const EVENTS=['Formatura','Casamento','Aniversário','Empresa'];
+function maskIn(id,t,s,d=.35,y=110){const p=prog(t,s,d);$(id).style.transform=`translateY(${(1-p)*y}%)`}
+function blurIn(id,t,s,d=.3){const p=prog(t,s,d,eOutCubic);const el=$(id);el.style.opacity=p;el.style.filter=`blur(${(1-p)*16}px)`;el.style.transform=`scale(${1.06-0.06*p})`;el.style.transformOrigin='left bottom'}
+function brush(id,t,s,d=.3){const p=prog(t,s,d,eOutCubic);const path=$(id).querySelector('path');const L=path.getTotalLength();path.style.strokeDasharray=L;path.style.strokeDashoffset=L*(1-p)}
+function tarja(id,t,s,d=.3){const p=prog(t,s,d);const el=$(id).querySelector('.tarja')||$(id).querySelector('.pill');el.style.clipPath=`inset(0 ${(1-p)*100}% 0 0)`;}
+const OUT=0.12;
+function out(t,t1,d=OUT){return 1-clamp((t-(t1-d))/d)}
+function outBlur(t,t1,d=OUT){return `blur(${clamp((t-(t1-d))/d)*12}px)`}
+function seal(t,s,end,x,y,spin=0){const sp=prog(t,s,.35,eOutBack); const el=$('seal'); el.style.left=x+'px'; el.style.top=y+'px';
+  setG('seal',Math.min(out(t,end),clamp((t-s)/0.1)),`rotate(${(1-sp)*-140+(t-s)*spin}deg) scale(${0.4+0.6*sp})`);}
 function drawUI(t){
   document.querySelectorAll('#ui > .g').forEach(e=>{e.style.opacity=0});
-  $('end').style.opacity=0;
-  // HOOKS
-  if(V==='A'&&t<3.0){const o=out(t,3.0); setG('hA',o,'',outBlur(t,3.0));
-    maskIn('hA1',t,-0.12,.5); blurIn('hA2',t,0.6,.5); brush('hAu',t,0.85,.45);
-    setG('hA3',o,'',outBlur(t,3.0)); tarja('hA3',t,1.75);}
-  if(V==='B'&&t<3.0){const o=out(t,3.0); setG('hB',o,'',outBlur(t,3.0));
-    const p=prog(t,0.03,0.28,eOutBack); const sh=t<0.35?Math.sin(t*90)*5*(1-t/0.35):0;
-    const b1=$('hB1'); b1.style.transform=`scale(${1.08-0.08*p}) translateX(${sh}px)`; b1.style.opacity=1;
-    blurIn('hB2',t,0.7,.45); setG('hB3',o,'',outBlur(t,3.0)); tarja('hB3',t,1.85);}
-  if(V==='C'&&t<3.0){const o=out(t,3.0); setG('hC',o,'',outBlur(t,3.0));
-    const p=prog(t,-0.38,0.9,eOutCubic); $('hC1').style.transform=`translateY(${(1-p)*-115}%)`;
-    blurIn('hC2',t,1.05,.5); brush('hCu',t,1.3,.45);
-    const sp=prog(t,1.55,.6,eOutBack); setG('seal',Math.min(o,clamp((t-1.55)/0.15)),`rotate(${(1-sp)*-160}deg) scale(${0.4+0.6*sp})`);
-    setG('hC3',o,'',outBlur(t,3.0)); tarja('hC3',t,1.65);}
-  // BODY
-  if(t>=3.05&&t<4.3){const o=out(t,4.3); setG('b1',o,'',outBlur(t,4.3));
-    const p=prog(t,3.12,.7,eOutExpo); const k=$('b1k'); k.style.letterSpacing=`${lerp(.42,.035,p)}em`; k.style.opacity=clamp((t-3.12)/0.2); k.style.filter=`blur(${(1-p)*8}px)`;
-    tarja('b1',t,3.4);}
-  if(t>=4.38&&t<5.5){const o=out(t,5.5); setG('b2',o,'',outBlur(t,5.5)); maskIn('b2a',t,4.4); maskIn('b2b',t,4.52); brush('b2u',t,4.75,.4); tarja('b2',t,4.85);}
-  if(t>=5.5&&t<6.7){const o=out(t,6.7,.12); setG('b3',o); const lt=t-5.5; const idx=Math.min(3,Math.floor(lt/0.3)); const ph=lt-idx*0.3;
-    const w=$('b3w'); w.textContent=EVENTS[idx]; w.className='pf it sh'+(idx%2?' amber':''); const pin=eOutCubic(clamp(ph/0.12));
-    w.style.opacity=pin; w.style.filter=`blur(${(1-pin)*10}px)`; w.style.transform=`translateY(${(1-pin)*30}px) scale(${1.04-0.04*pin})`;
-    document.querySelectorAll('#b3 .dots i').forEach((d,j)=>d.className=j<=idx?'on':'');}
-  if(t>=6.72&&t<7.5){const o=out(t,7.5,.12); setG('b4',o,'',outBlur(t,7.5,.12)); maskIn('b4a',t,6.74,.45); maskIn('b4b',t,6.84,.45);}
-  if(t>=7.62&&t<10.0){const o=out(t,9.95,.18); const sc=1+0.04*clamp((t-7.6)/2.4); setG('b5',o,`scale(${sc})`,outBlur(t,9.95,.18)); $('b5').style.transformOrigin='0% 40%';
-    ['b5a','b5b','b5c','b5d'].forEach((id,j)=>maskIn(id,t,7.66+j*0.07,.6,105)); tarja('b5',t,8.2);}
-  if(t>=10.3&&t<12.0){const o=out(t,12.0,.2); setG('b6',o,'',outBlur(t,12.0,.2)); maskIn('b6a',t,10.35); maskIn('b6b',t,10.47); tarja('b6',t,10.75);
-    setG('b6p',o); tarja('b6p',t,10.95,.4); const pp=clamp((t-11.35)/0.5); const pl=$('b6p').querySelector('.pill'); pl.style.transform=`scale(${1+0.05*Math.sin(pp*Math.PI)})`;
-    const sp=prog(t,10.6,.6,eOutBack); setG('seal',Math.min(o,clamp((t-10.6)/0.15)),`rotate(${(1-sp)*-160+ (t-10.6)*12}deg) scale(${0.4+0.6*sp})`); $('seal').style.left='790px';$('seal').style.top='300px';}
-  else if(V==='C'&&t<3.0){$('seal').style.left='770px';$('seal').style.top='640px'}
-  // END
-  if(t>=11.85){drawEnd(t)}
+  $('end').style.opacity=0; $('wm').style.opacity=0;
+  const H1=T.hook;
+  if(t<H1){
+    if(V==='A'){setG('hA',out(t,H1),'',outBlur(t,H1)); maskIn('hA1',t,-0.08,.35); blurIn('hA2',t,0.12,.3); brush('hAu',t,0.3,.3);
+      setG('hA3',out(t,H1),'',outBlur(t,H1)); tarja('hA3',t,1.1);}
+    if(V==='B'){setG('hB',out(t,H1),'',outBlur(t,H1)); const p=prog(t,-0.02,0.25,eOutBack); const sh=t<0.3?Math.sin(t*90)*5*(1-t/0.3):0;
+      $('hB1').style.transform=`scale(${1.08-0.08*p}) translateX(${sh}px)`; blurIn('hB2',t,0.12,.3);
+      setG('hB3',out(t,H1),'',outBlur(t,H1)); tarja('hB3',t,1.1);}
+    if(V==='C'){setG('hC',out(t,H1),'',outBlur(t,H1)); const p=prog(t,-0.12,0.42,eOutCubic); $('hC1').style.transform=`translateY(${(1-p)*-115}%)`;
+      blurIn('hC2',t,0.15,.3); brush('hCu',t,0.35,.3); seal(t,0.9,H1,770,640,8);
+      setG('hC3',out(t,H1),'',outBlur(t,H1)); tarja('hC3',t,1.1);}
+  }
+  // watermark: discreet monogram during the body (top-right, inside the safe zone)
+  if(t>=T.b1[0]&&t<T.b5[1]){const o=Math.min(prog(t,T.b1[0]+0.1,.4,eOutCubic),out(t,T.b5[1],.2)); $('wm').style.opacity=0.62*o;}
+  let [a,b]=T.b1; if(t>=a&&t<b){setG('b1',out(t,b),'',outBlur(t,b));
+    const p=prog(t,a+0.05,.35); const k=$('b1k'); k.style.letterSpacing=`${lerp(.36,.035,p)}em`; k.style.opacity=clamp((t-a-0.05)/0.15); k.style.filter=`blur(${(1-p)*8}px)`;
+    tarja('b1',t,a+0.12);}
+  [a,b]=T.b2; if(t>=a&&t<b){setG('b2',out(t,b),'',outBlur(t,b)); maskIn('b2a',t,a+0.02); maskIn('b2b',t,a+0.08); brush('b2u',t,a+0.2,.25); tarja('b2',t,a+0.14);}
+  [a,b]=T.b3; if(t>=a&&t<b){setG('b3',out(t,b),'',outBlur(t,b)); ['b3t','b3a','b3b','b3c','b3d'].forEach((id,j)=>maskIn(id,t,a+0.02+j*0.04,.3));}
+  [a,b]=T.b5; if(t>=a&&t<b){const sc=1+0.03*clamp((t-a)/(b-a)); setG('b5',out(t,b),`scale(${sc})`,outBlur(t,b)); $('b5').style.transformOrigin='0% 40%';
+    ['b5a','b5b','b5c','b5d'].forEach((id,j)=>maskIn(id,t,a+0.06+j*0.03,.3,105)); tarja('b5',t,a+0.14);}
+  [a,b]=T.split; if(t>=a&&t<b){const o=out(t,b,.15); setG('b6',o,'',outBlur(t,b,.15)); maskIn('b6a',t,a+0.08); maskIn('b6b',t,a+0.14); tarja('b6',t,a+0.22);
+    setG('b6p',o); tarja('b6p',t,a+0.32,.3); const pl=$('b6p').querySelector('.pill'); const ph=t>a+1.0?((t-a-1.0)%1.0):1; pl.style.transform=`scale(${1+0.04*Math.sin(clamp(ph/0.35)*Math.PI)})`;
+    seal(t,a+0.3,b,800,300,10);}
+  if(t>=T.end-0.15) drawEnd(t);
 }
-function drawEnd(t){const p=prog(t,11.85,.35,eOutCubic); const e=$('end'); e.style.opacity=p; e.style.transform=`scale(${1.035-0.035*eOutCubic(clamp((t-11.85)/3.15))})`;
+function drawEnd(t){const E=T.end; const p=prog(t,E-0.15,.3,eOutCubic); const e=$('end'); e.style.opacity=p;
   const g=$('endglow').getContext('2d'); g.clearRect(0,0,W,H); g.fillStyle=BG; g.fillRect(0,0,W,H);
-  const gg=g.createRadialGradient(W/2,560,0,W/2,560,760); gg.addColorStop(0,'rgba(232,176,75,.16)');gg.addColorStop(1,'rgba(232,176,75,0)'); g.fillStyle=gg; g.fillRect(0,0,W,H);
-  // light sweep across logo
-  const sx=lerp(-300,W+300,clamp((t-12.45)/0.7)); const sw=g.createLinearGradient(sx-160,0,sx+160,0); sw.addColorStop(0,'rgba(255,214,140,0)');sw.addColorStop(.5,'rgba(255,214,140,.18)');sw.addColorStop(1,'rgba(255,214,140,0)'); g.fillStyle=sw; g.fillRect(0,300,W,520);
-  if(LOGO_SRC){ $('wordmark').style.display='none'; const li=$('logoImg'); li.src=LOGO_SRC; li.style.display='inline-block'; const q=prog(t,12.0,.6); li.style.opacity=q; li.style.filter=`blur(${(1-q)*14}px)`; li.style.transform=`scale(${1.06-0.06*q})`; }
-  else { maskIn('wmW',t,12.0,.6,105); maskIn('wmH',t,12.1,.6,105);
-    const r=prog(t,12.35,.5,eOutCubic); $('wmL').style.transform=`scaleX(${r})`; $('wmL').style.transformOrigin='right'; $('wmR').style.transform=`scaleX(${r})`; $('wmR').style.transformOrigin='left';
-    const d=prog(t,12.4,.5,eOutCubic); $('wmD').style.opacity=d; $('wmD').style.letterSpacing=`${lerp(.9,.55,d)}em`; }
-  const seq=[['e1',12.45],['e2',12.7],['e3',12.95],['e4',13.2],['e5',12.3]];
-  for(const [id,s] of seq){const q=prog(t,s,.5,eOutCubic); const el=$(id); el.style.opacity=q; el.style.transform=`translateY(${(1-q)*26}px)`; el.style.filter=`blur(${(1-q)*8}px)`;}
-  const pl=$('pill'); const ph=t>=13.45?((t-13.45)%1.0):1; pl.style.transform=`scale(${1+0.045*Math.sin(clamp(ph/0.35)*Math.PI)})`;
-  pl.style.boxShadow=`0 10px 40px rgba(232,176,75,${.3+.3*Math.sin(clamp(ph/0.35)*Math.PI)}), 0 0 0 ${clamp(ph/0.6)*26}px rgba(232,176,75,${.35*(1-clamp(ph/0.6))})`;
+  const gg=g.createRadialGradient(W/2,600,0,W/2,600,780); gg.addColorStop(0,'rgba(232,176,75,.13)');gg.addColorStop(1,'rgba(232,176,75,0)'); g.fillStyle=gg; g.fillRect(0,0,W,H);
+  // logo: fade + light scale + blur->sharp, then a golden sheen sweeps across it (masked to the logo)
+  const q=prog(t,E-0.05,.5,eOutCubic); const lb=$('logoBox'); lb.style.opacity=q; lb.style.filter=`blur(${(1-q)*12}px)`; lb.style.transform=`scale(${1.06-0.06*q+0.015*clamp((t-E)/2.5)})`;
+  const sx=lerp(-60,160,clamp((t-(E+0.45))/0.9)); $('sheen').style.background=`linear-gradient(105deg, rgba(255,226,160,0) ${sx-30}%, rgba(255,236,190,.85) ${sx}%, rgba(255,226,160,0) ${sx+30}%)`;
+  const seq=[['e5',E-0.02],['e1',E+0.03],['e2',E+0.08],['e3',E+0.13],['e4',E+0.18]];
+  for(const [id,s] of seq){const r=prog(t,s,.3,eOutCubic); const el=$(id); el.style.opacity=r; el.style.transform=`translateY(${(1-r)*22}px)`; el.style.filter=`blur(${(1-r)*7}px)`;}
+  const pl=$('pill'); const ph=t>=E+0.8?((t-E-0.8)%1.0):1; pl.style.transform=`scale(${1+0.04*Math.sin(clamp(ph/0.35)*Math.PI)})`;
+  pl.style.boxShadow=`0 10px 40px rgba(232,176,75,${.3+.3*Math.sin(clamp(ph/0.35)*Math.PI)}), 0 0 0 ${clamp(ph/0.6)*24}px rgba(232,176,75,${.35*(1-clamp(ph/0.6))})`;
 }
-window.renderFrame=async function(f){const t=f/FPS; await drawVideo(t); if(t<10) {const top=(t<3||(t>=6.7&&t<7.5))?0.55:0.25; scrimTop(top); scrimBottom(t>=3&&t<10?0.62:0.35, 900);} vign(); drawUI(t); return true;};
-window.fontsOK=async function(){await document.fonts.ready; return ['700 80px "Playfair Display"','italic 700 80px "Playfair Display"','900 80px "Playfair Display"','italic 900 80px "Playfair Display"','500 40px "Inter Tight"','700 40px "Inter Tight"'].map(f=>f+': '+document.fonts.check(f));};
+window.renderFrame=async function(f){const t=f/FPS; await drawVideo(t);
+  if(t<T.split[0]){scrimTop(t<T.hook?0.55:0.25); scrimBottom(t>=T.hook?0.62:0.35,900);} vign(); drawUI(t); return true;};
 </script></body></html>

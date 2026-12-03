@@ -7,4 +7,4 @@ S="$(cd "$(dirname "$0")" && pwd)"; cd "$S"
 ./extract.sh lantern 6.9 1.25 2160 3840 0 0 none 1
 ./extract.sh serve 8.6 0.8 1080 1920 480 0 serve 0
 ./extract.sh flair 10.42 2.6 1400 2489 400 0 flair 0
-for v in A B C B-sem-logo C-sem-logo; do ./renderv.sh $v; ./encode.sh $v; done
+for v in A B C; do ./renderv.sh $v; ./encode.sh $v; done

@@ -1,62 +1,89 @@
 # Anúncio motion: pré-formatura (WH Drinks)
 
 **Projeto:** open-bar-drinks · **Responsável:** Editor de vídeo · **Feito em:** 03/12/2026
-**Base:** roteiro e textos do Copywriter (`roteiro-textos.md`), estrutura da referência New Cia (`referencia-newcia.md`), bruto `brutos/preformatura-medicina.mp4`.
-**Objetivo:** parar o dedo nos 3 primeiros segundos e levar a pessoa a tocar em "Enviar mensagem" (WhatsApp).
+**Versão atual: rodada 3.** Atende ao feedback do Henrique ("está muito rápido") e aos ajustes da Revisora da rodada 2 (`revisoes/2026-12-03-anuncio-motion.md`).
+**Base:** `roteiro-textos.md` (Copywriter), estrutura da referência New Cia (`referencia-newcia.md`), bruto `brutos/preformatura-medicina.mp4` e logo oficial `../../marca/logo-wh-original.png`.
+**Objetivo:** prender nos 3 primeiros segundos e levar ao clique em "Enviar mensagem" (WhatsApp).
 
 ## Versões (pasta `render/`)
 
-Todas: 1080x1920 (9:16), 30 fps, 15,0 s, H.264 + AAC, entre 9,5 e 10,0 MB.
+Todas: 1080x1920 (9:16), 30 fps, **20,0 s**, H.264 (+ AAC), entre 10,5 e 10,9 MB cada.
 
-**Revisão 2 (03/12, ajustes da Revisora, parecer em `revisoes/2026-12-03-anuncio-motion.md`):** novo render de todas as versões. Saiu o flash do balcão com a garrafa da Aperol no match cut do A, e as 5 versões foram varridas de novo atrás de rótulos. Entraram as versões B e C sem o logo da turma. O texto do gancho fica inteiro já no quadro 0 (B e C). A geladeira saiu de foco no gancho B, "Show" ficou em x ≤ 832 e a advertência subiu para 31 px.
+| Arquivo | Gancho (0–3,6 s) |
+|---|---|
+| `anuncio-A.mp4` (principal) | **O LOGO DA TURMA / no drink.** + "Feito só pra vocês." Close do logo na espuma em câmera lenta; aos 2,0 s, corte com flash âmbar para a coqueteleira |
+| `anuncio-B.mp4` | **BARTENDER / ou atração?** + "Show no balcão." Flair em câmera lenta com speed ramp, com a geladeira do fundo fora de foco; aos 2,0 s, whip para a coqueteleira |
+| `anuncio-C.mp4` | **PROVA ANTES / de fechar.** + selo "degustação · agende" + "Agende sua degustação." Drink sendo coado em câmera lenta |
+| `anuncio-X-sem-audio.mp4` | o mesmo vídeo, sem nenhum som (para subir com a música da Meta) |
+| `capa-A.png` (1,5 s), `capa-B.png` (1,67 s), `capa-C.png` (2,0 s) | quadro do gancho com todos os textos nítidos |
 
-| Arquivo | Gancho (0–3 s) | Cena do gancho |
-|---|---|---|
-| `anuncio-A.mp4` (principal) | **O LOGO DA TURMA / no drink.** + "Feito só pra vocês." | Close do logo na espuma em câmera lenta com zoom contínuo e um pulso; depois um match cut com flash âmbar para a coqueteleira servindo |
-| `anuncio-B.mp4` | **BARTENDER / ou atração?** + "Show no balcão, drink na mão." | Flair com a garrafa no ar, speed ramp (normal → lento → normal), texto que entra com impacto e tremor; depois um whip para a coqueteleira |
-| `anuncio-C.mp4` | **PROVA ANTES / de fechar.** + selo "cortesia" + "Degustação cortesia. Sem compromisso." | Drink sendo coado em câmera lenta (cerca de 36%); o texto desce junto com o fio do drink e "de fechar." entra quando a taça enche |
-| `anuncio-B-sem-logo.mp4`, `anuncio-C-sem-logo.mp4` | mesmos ganchos B e C, **sem o logo da turma** | Na cena PERSONALIZADO, o disco do logo recebe um desfoque forte com borda suave, que acompanha a taça. Na tela dividida, a 1ª coluna (espuma com o logo) foi trocada pelos bartenders. **Não dependem de autorização da comissão.** |
-| `anuncio-X-sem-audio.mp4` | o mesmo vídeo, sem nenhum som | para subir já com a música escolhida na Meta |
-| `capa-A.png` (0,0 s + 1,5 s), `capa-B.png` (1,2 s), `capa-C.png` (2,5 s) | quadro do gancho com as duas linhas nítidas | capa ou miniatura (B e C valem também para as versões sem logo, porque o gancho é igual) |
+O logo da turma (papel de arroz no drink) foi liberado pelo Henrique em 03/12 e aparece sem desfoque. Por isso as versões "sem logo" da rodada 2 foram apagadas.
 
-**Corpo, igual nas 3 versões (3–15 s):**
-- 3,0 s: whip para **PERSONALIZADO** (nas versões sem logo, o disco do logo fica desfocado) (o tracking fecha), com "Logo, cores e a história da tua turma ou do teu casamento."
-- 4,3 s: **EQUIPE no balcão**, com sublinhado âmbar desenhando e "Bartenders do começo ao fim da festa."
-- 5,5 s: **Formatura / Casamento / Aniversário / Empresa**, 0,3 s cada, sobre o salão desfocado.
-- 6,7 s: **E O DRINK na mão.**
-- 7,5 s: whip para o flair, com **Show** gigante e "O bar vira atração da festa."
-- 9,9 s: tela dividida em 3 colunas que entram em cascata (logo na espuma, coqueteleira, flair). Mostra **PROVA ANTES de fechar.**, "Degustação cortesia, sem compromisso, até 4 pessoas.", o selo "cortesia" girando e o botão "Chama no WhatsApp ↓" pulsando (reforço do CTA no meio do vídeo).
-- 12–15 s: tela final #1E1A1F com grão. O wordmark **WH / DRINKS** entra por máscara, com um brilho âmbar passando. Depois entram, nesta ordem: "Prova antes *de fechar*", "Degustação cortesia · sem compromisso · até 4 pessoas", o botão "Chama no WhatsApp" (pulsa a cada 1 s), "Open bar de drinks para eventos · PR · SC · RS" e "Beba com moderação. Venda proibida para menores de 18 anos.". A advertência fica fixa até o fim.
+## O que mudou na rodada 3
 
-**Acabamento:** câmera lenta com interpolação de movimento (120 qps, sem quadros repetidos), Ken Burns em todas as cenas, whips com borrão de movimento, cor quente com os altos amaciados (a cena estourada de laranja ficou de fora), vinheta e grão em todo o vídeo. As fontes são Playfair Display e Inter Tight, arquivos originais do Google Fonts; o carregamento foi conferido antes de cada render.
+- **Mais lento, menos texto:** o vídeo foi de 15 para 20 s e os planos ficaram mais longos. Cada texto entra em até 0,35 s, fica parado e legível por **no mínimo 2,0 s** e sai em 0,12 s.
+- **Textos cortados:**
+  - "Feito só pra vocês." foi mantido.
+  - "Show no balcão, drink na mão." virou "Show no balcão."
+  - "Logo, cores e a história da tua turma ou do teu casamento." virou "Logo, cores e a história de vocês."
+  - "Bartenders do começo ao fim da festa." virou "Do começo ao fim da festa."
+  - Os 4 tipos de evento, que trocavam a cada 0,3 s, agora entram juntos numa tela só.
+  - "E o drink na mão" saiu (o plano ficou só com a imagem).
+  - "O bar vira atração da festa." virou "O bar vira atração."
+- **Oferta:** saíram "cortesia", "sem compromisso" e "até 4 pessoas" de todo o vídeo. No lugar entrou "Agende sua degustação" (gancho C, tela dividida e tela final).
+- **Região:** "PR · SC · RS" virou "Santa Catarina". Nenhum outro estado é citado.
+- **Logo oficial da WH** na tela final: entra com fade, escala leve e desfoque que vira foco, e depois passa um brilho dourado só sobre o desenho do logo. O monograma WH entra como marca d'água discreta no canto superior direito de 3,7 a 14,6 s (opacidade 0,62, em x 936–1020 e y 272–338, dentro da safe zone). O wordmark provisório saiu.
+- Mantido da rodada 2:
+  - nenhum rótulo de bebida legível (a cena da espuma termina antes do corte do bruto; as garrafas estão recortadas ou desfocadas; a estampa do tapete de bar fica desfocada acompanhando o movimento);
+  - nenhum rosto de convidado bebendo;
+  - texto do gancho inteiro já no quadro 0;
+  - "Show" em x ≤ 832;
+  - advertência em 31 px;
+  - safe zones respeitadas (textos entre y 290 e y 1570, fora da faixa direita dos botões).
 
-**Safe zones:** os textos ficam entre y = 290 e y = 1570 (longe dos ~250 px de cima e dos ~350 px de baixo) e à esquerda, fora da faixa direita dos botões. A tela final fica toda entre y = 360 e y = 1500.
+## Tempos de cada texto (início da entrada → fica legível → começa a sair)
 
-## Conformidade (o que foi feito)
+| Tela | Texto | Entra | Legível a partir de | Sai | Tempo parado |
+|---|---|---|---|---|---|
+| Gancho A | O LOGO DA TURMA | 0,0 (já no quadro 0) | 0,27 s | 3,48 s | 3,2 s |
+| | no drink. (+ sublinhado) | 0,12 s | 0,42 s | 3,48 s | 3,1 s |
+| | Feito só pra vocês. | 1,10 s | 1,40 s | 3,48 s | 2,1 s |
+| Gancho B | BARTENDER | 0,0 (já no quadro 0) | 0,23 s | 3,48 s | 3,3 s |
+| | ou atração? | 0,12 s | 0,42 s | 3,48 s | 3,1 s |
+| | Show no balcão. | 1,10 s | 1,40 s | 3,48 s | 2,1 s |
+| Gancho C | PROVA ANTES (≥ 70% no quadro 0) | 0,0 | 0,30 s | 3,48 s | 3,2 s |
+| | de fechar. (+ sublinhado) | 0,15 s | 0,45 s | 3,48 s | 3,0 s |
+| | selo "degustação · agende" | 0,90 s | 1,25 s | 3,48 s | 2,2 s |
+| | Agende sua degustação. | 1,10 s | 1,40 s | 3,48 s | 2,1 s |
+| Corpo | PERSONALIZADO / Logo, cores e a história de vocês. | 3,65 s | 4,02 s | 6,08 s | 2,06 s |
+| | EQUIPE no balcão / Do começo ao fim da festa. | 6,22 s | 6,64 s | 8,68 s | 2,04 s |
+| | PARA Formatura · Casamento · Aniversário · Empresa | 8,82 s | 9,28 s | 11,28 s | 2,0 s |
+| | (plano do bartender servindo, sem texto) | 11,4–12,0 s | | | |
+| | Show / O bar vira atração. | 12,06 s | 12,45 s | 14,48 s | 2,03 s |
+| | Tela dividida: PROVA ANTES de fechar. / Agende sua degustação. / botão "Chama no WhatsApp ↓" | 14,68 s | 15,22 s | 17,35 s | 2,1 s |
+| Tela final | Logo WH oficial | 17,45 s | 17,95 s | até o fim (20,0 s) | 2,05 s |
+| | Prova antes de fechar / Agende sua degustação / botão "Chama no WhatsApp" / Open bar de drinks · Santa Catarina / advertência | 17,48 s | 17,98 s | até o fim (20,0 s) | 2,02 s |
 
-- **Rótulos de bebida:** nenhum rótulo de marca aparece legível. Na revisão 2, a cena da espuma passou a terminar antes do corte do bruto (7,8–8,0 s), e o flash do balcão com Aperol e Absolut que aparecia em 1,70–1,77 s do A saiu. Também conferi todos os quadros em volta de cada transição. Os planos com garrafas foram recortados acima delas. O terço de baixo dos planos da equipe, do serviço e do flair foi desfocado e escurecido. O salão foi desfocado inteiro. A estampa do tapete de bar no plano da coqueteleira recebeu um desfoque que acompanha o movimento.
-- **Sem rostos de formandos:** o brinde da turma **não entra**: os rostos ficam colados às taças, e o recorte só nas mãos não ficou seguro. Por isso a cena foi trocada, como o roteiro previa. Os convidados aparecem só desfocados, ao fundo da cena dos tipos de evento. Os rostos que aparecem são dos bartenders (equipe adulta).
-- **Sem sugestão de embriaguez,** sem preço e sem escassez. A advertência aparece na tela final.
-- **Geladeira "Bem gelada" / "craft beer":** no gancho B, o quadro foi fechado e o lado direito ficou fora de foco e escurecido, então a geladeira não chama atenção. No corpo (7,5–9,9 s) e na 3ª coluna da tela dividida, ela continua visível ao fundo, como a Revisora aceitou.
+O botão pulsa uma vez por segundo e o brilho dourado passa sobre o logo entre 17,95 e 18,85 s. Os dois movimentos são pequenos e não atrapalham a leitura.
 
-## [CONFIRMAR] antes de subir
+## Conformidade
 
-1. **Autorização por escrito da comissão de formatura para usar o logo da turma.** Ela vale para `anuncio-A`, `anuncio-B` e `anuncio-C`: o logo aparece no gancho A e no corpo das 3. Sem a autorização, suba só `anuncio-B-sem-logo` e `anuncio-C-sem-logo`; a A fica em espera, porque o gancho dela é o próprio logo.
-2. **Áudio ambiente:** a versão com áudio leva o som ambiente do bruto, baixo (cerca de −15 dB, com fade in e fade out). Se houver música tocando no salão e o Instagram reconhecer, use a versão `-sem-audio`.
+- **Rótulos de bebida:** conferi quadro a quadro os 3 s iniciais de cada versão (10 qps), o vídeo inteiro (3 qps) e todas as transições. Nenhum rótulo aparece legível.
+- **Pessoas:** o brinde da turma não entra. Os convidados aparecem só desfocados (tela dos tipos de evento). Os rostos em destaque são dos bartenders.
+- Nada sugere embriaguez, não há preço nem escassez. A advertência "Beba com moderação. Venda proibida para menores de 18 anos." fica na tela final de 17,5 a 20,0 s, em 31 px.
+- O fundo do flair no corpo (7,5–9,9 s da versão anterior, agora 12,0–14,6 s) ainda mostra o letreiro "Bem gelada". A Revisora aceitou esse ponto.
 
-## Música
+## Música e áudio
 
-Não há música com direitos no arquivo. **A música deve ser escolhida na biblioteca de sons liberados da Meta/Instagram no momento de subir o anúncio** (Gerenciador de Anúncios → mídia → "Adicionar música"/Biblioteca de sons). Sugestão: batida marcada, de 100 a 120 BPM. O vídeo tem viradas em 1,8 s, 3,0 s, 7,5 s, 9,9 s e 12,0 s. Se for usar música, suba de preferência a versão `-sem-audio`.
+A versão com áudio leva só o som ambiente do bruto, baixo (cerca de −15 dB, com fade in e fade out), e não tem música com direitos. **Escolha a música na biblioteca de sons liberados da Meta/Instagram na hora de subir o anúncio** e, nesse caso, use a versão `-sem-audio`. As viradas para sincronizar a música ficam em 2,0 s, 3,6 s, 6,2 s, 8,8 s, 12,0 s, 14,6 s e 17,5 s.
 
-## Como trocar o wordmark pelo logo oficial
+## Logo e edição
 
-1. Salve o logo em PNG transparente em `fonte-motion/assets/logo-wh.png`.
-2. Em `fonte-motion/comp.html`, troque `const LOGO_SRC = '';` por `const LOGO_SRC = 'assets/logo-wh.png';`. O wordmark some e o logo entra com blur, escala e o mesmo brilho âmbar.
-3. Rode `fonte-motion/fazer-tudo.sh`. Ele refaz a extração das cenas e o render das 5 versões (A, B, C, B-sem-logo e C-sem-logo). Precisa de ffmpeg, Node e Playwright (Chromium). Leva uns 10 min.
+- Logo da tela final e marca d'água: `fonte-motion/assets/logo-wh.png` (oficial) e `fonte-motion/assets/mono.png` (recorte do monograma). Para atualizar, troque os arquivos mantendo o nome.
+- Textos, tempos e cortes ficam em `fonte-motion/comp.html`: objeto `T` (linha do tempo), listas `HOOKS`, `BODY` e `SPLIT`, e a função `drawUI`.
+- Para refazer tudo, rode `fonte-motion/fazer-tudo.sh`. Precisa de ffmpeg, Node e Playwright (Chromium).
+- Os `.mp4` ficam fora do git (regra `**/render/*.mp4` no `.gitignore`). Para chegar ao Henrique, mande os arquivos direto.
 
-Textos, tempos e cortes ficam no mesmo `comp.html`: listas `HOOKS`, `BODY` e `SPLIT`, e a função `drawUI`.
+## Pendente
 
-## Arquivos
-
-- `render/`: os vídeos e as capas. **Os .mp4 ficam fora do git** (regra `**/render/*.mp4` no `.gitignore`). Para chegar ao Henrique, mande os arquivos direto.
-- `fonte-motion/`: o projeto do motion (HTML do compositor, scripts de extração, render e encode, máscaras e fontes).
+- Nada bloqueante do lado da edição. A autorização do logo da turma foi dada pelo Henrique em 03/12: [CONFIRMAR] se existe registro por escrito da comissão guardado na pasta do projeto.
