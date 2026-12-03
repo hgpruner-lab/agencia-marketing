@@ -7,3 +7,8 @@ __pycache__/
 
 # WhatsApp: links gerados com o número real ficam fora do repositório
 **/automacoes/whatsapp/links.csv
+
+# vídeos brutos e renders pesados ficam fora do git
+**/brutos/*.mp4
+**/brutos/*.mov
+**/render/*.mp4
