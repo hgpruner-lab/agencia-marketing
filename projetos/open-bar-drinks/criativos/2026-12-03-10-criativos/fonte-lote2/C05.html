@@ -31,7 +31,7 @@
     <div class="pf sh" style="font-weight:700;font-size:92px;line-height:1.04"><span class="mask"><span data-a="mask" data-d="0.4">Equipe montada</span></span><span class="mask"><span class="it amber" data-a="mask" data-d="0.46">para o teu evento.</span></span></div>
     <div data-a="tarja" data-d="0.52" style="margin-top:24px"><span class="tarja">Do começo ao fim, sem fila.</span></div>
   </div>
-  <div class="g" data-t0="9.4" data-t1="12.4" style="left:72px;top:330px;width:900px">
+  <div class="g" data-t0="9.4" data-t1="12.4" style="left:72px;top:1250px;width:900px">
     <div class="pf sh" style="font-weight:700;font-size:112px;line-height:1.02"><span class="mask"><span data-a="mask" data-d="0.3">A diferença</span></span></div>
     <div class="pf it amber sh" style="font-weight:700;font-size:100px;line-height:1.04"><span class="mask"><span data-a="mask" data-d="0.36">tu prova no copo.</span></span></div>
   </div>
@@ -48,11 +48,11 @@
 <script src="engine.js"></script>
 <script>
 const BOT=[
-  {t0:0,t1:3.4,type:'clip',clip:'flair',defocus:{u0:.64,u1:.74},keys:[[0,0.20],[0.3,0.32],[1.6,0.64],[3.4,0.90]],z:[1.0,1.04],c:[[.42,.38],[.44,.38]]},
-  {t0:3.4,t1:6.4,type:'clip',clip:'foam',keys:[[0,0.14],[3.0,0.62]],z:[1.0,1.08],c:[[.48,.60],[.48,.60]],intro:'dissolve'},
-  {t0:6.4,t1:9.4,type:'clip',clip:'team',keys:[[0,0.16],[3.0,0.96]],z:[1.0,1.06],c:[[.40,.36],[.50,.36]],intro:'dissolve',filt:'hue-rotate(-12deg) saturate(.82) brightness(1.04) contrast(1.05)'},
-  {t0:9.4,t1:12.4,type:'clip',clip:'pour',keys:[[0,0.10],[3.0,1.0]],z:[1.22,1.10],c:[[.42,.46],[.44,.50]],intro:'dissolve'},
-  {t0:12.4,t1:16,type:'clip',clip:'pour',keys:[[0,1.0]],z:[1.1,1.1],c:[[.44,.5],[.44,.5]],dark:.9}
+  {t0:0,t1:3.4,type:'clip',clip:'flairW',blurs:[[.66,.04,1,.53],[0,.53,1,1]],keys:[[0,0.18],[0.3,0.30],[1.6,0.62],[3.4,0.90]],z:[1.0,1.03],c:[[.45,.27],[.46,.27]]},
+  {t0:3.4,t1:6.4,type:'clip',clip:'foam',keys:[[0,0.14],[3.0,0.62]],z:[1.0,1.04],c:[[.48,.58],[.48,.58]],intro:'dissolve'},
+  {t0:6.4,t1:9.4,type:'clip',clip:'teamW',keys:[[0,0.05],[3.0,0.85]],z:[1.0,1.04],c:[[.48,.36],[.52,.36]],blurs:[[0,.47,.80,1.0]],intro:'dissolve',filt:'hue-rotate(-12deg) saturate(.82) brightness(1.04) contrast(1.05)'},
+  {t0:9.4,t1:12.4,type:'clip',clip:'brinde',keys:[[0,0.22],[3.0,1.40]],z:[1.0,1.04],c:[[.5,.5],[.5,.5]],intro:'dissolve'},
+  {t0:12.4,t1:16,type:'clip',clip:'foam',keys:[[0,0.6]],z:[1,1],c:[[.5,.5],[.5,.5]],dark:.9}
 ];
 // ---- "Open bar de sempre": ilustracao generica (luz fria, copos plasticos, mesa simples) ----
 let NZ=null;
@@ -92,7 +92,7 @@ const CONF={W:1080,H:1920,DUR:16.0,CAPA:45,
    await renderScenes(BOT,t,lc,1080,bh);ctx.drawImage(L,0,Math.round(d));
    const dv=$('div');dv.style.top=(d-2)+'px';dv.style.opacity=t<6.95?1:0;
  },
- post(t){ if(t<6.4){ scrim(ctx,960,1420,.82,0); scrim(ctx,1500,1920,0,.5); } else if(t<9.4){ const a=clamp((t-6.4)/0.5); scrim(ctx,900,1920,0,.8*a); scrim(ctx,960,1420,.82*(1-a),0);} else if(t<12.4){ scrim(ctx,0,900,.6,0); scrim(ctx,1300,1920,0,.4);} vign(ctx,.42); },
+ post(t){ if(t<6.4){ scrim(ctx,960,1420,.82,0); scrim(ctx,1500,1920,0,.5); } else if(t<9.4){ const a=clamp((t-6.4)/0.5); scrim(ctx,900,1920,0,.8*a); scrim(ctx,960,1420,.82*(1-a),0);} else if(t<12.4){ scrim(ctx,0,420,.45,0); scrim(ctx,1000,1920,0,.85);} vign(ctx,.42); },
  ui(t){ const a=clamp((t-9.4)/0.3); $('lblBot').style.opacity*=1; }
 };
 initComp();

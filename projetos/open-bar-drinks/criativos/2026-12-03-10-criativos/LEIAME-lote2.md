@@ -1,10 +1,30 @@
 # Lote 2 (C04–C08): 10 criativos a partir do anúncio do flair
 
-**Projeto:** open-bar-drinks (WH Drinks) · **Responsável:** Editor de vídeo B · **Feito em:** 03/12/2026 · **Versão:** 2, com os ajustes da Revisora (`../../revisoes/2026-12-03-10-criativos.md`)
+**Projeto:** open-bar-drinks (WH Drinks) · **Responsável:** Editor de vídeo B · **Feito em:** 03/12/2026 · **Versão:** 3, com o pedido do Henrique de 03/12 (mostrar o brinde dos convidados e mais o bar, com menos zoom). A versão 2 trouxe os ajustes da Revisora (`../../revisoes/2026-12-03-10-criativos.md`)
 **Base:** `conceitos.md` (Copywriter), pipeline aprovado da rodada 4 (`../2026-12-03-anuncio-motion/`), bruto `preformatura-medicina.mp4`, imagens de IA em `ia/prontas/` e logo oficial.
 **Objetivo de todos:** parar o dedo nos 3 primeiros segundos e levar ao clique em **Enviar mensagem (WhatsApp)**.
 
 > As imagens de IA novas (N1–N4) **não existem** (limite do plano grátis da ElevenLabs). Cada conceito foi adaptado com o que existe, mantendo gancho, estrutura e CTA. A seção "Quando N1–N4 existirem" diz o que trocar.
+
+## Versão 3: brinde dos convidados e bar em plano aberto (vale sobre as descrições abaixo)
+
+Pedido do Henrique: "Tinha que mostrar os convidados: tem a hora que eles brindam. Ali no bar foca muito na cara dos bartenders, mostra mais o bar. Está dando muito zoom em coisas desnecessárias."
+
+O que mudou em todas as peças:
+- **Menos zoom.** As cenas do bar usam o quadro inteiro do bruto, com toda a largura e sem recorte. O movimento é um Ken Burns leve, de no máximo 104–105%. Entram balcão, luminárias, taças, flores e a equipe trabalhando. O close de rosto de bartender saiu.
+- **Rótulos com desfoque localizado** (`blurs` no `engine.js`). Só as garrafas e o letreiro da geladeira ficam desfocados. O resto do quadro fica nítido e o rosto do bartender também.
+- **Brinde dos convidados** (bruto de 1,35 a 2,95 s). Formandos brindam com os drinks rosa diante do painel "Medicina 2025–2030". O plano é médio, com foco nas taças se encontrando, em câmera lenta leve (cerca de 37%). Ninguém aparece bebendo, nem em close.
+
+| Peça | Mudanças |
+|---|---|
+| C04 | Colunas do gancho e itens 2 e 3 em plano aberto (equipe com luminárias e taças; flair com o bar inteiro). A cena 13,4–16,6 s virou o **brinde**, com **A WH entrega os 3. / Premium Cocktailing.** Era a coqueteleira de IA; agora o C04 é 100% real, por isso saiu a nota de IA. |
+| C05 | Metade de baixo do gancho com o flair em plano aberto. A equipe aparece em plano aberto em tela cheia a partir de 6,4 s. A cena final 9,4–12,4 s virou o **brinde**, com **A diferença / tu prova no copo.** embaixo, sobre a festa. |
+| C07 | 0–3 s: bar real em plano aberto com as luminárias acendendo. 3–6 s: **brinde** com **Premium Cocktailing.** + "Open bar de drinks em Santa Catarina." (era o drink de IA). 6–9 s: bar inteiro com luminária, balcão, drinks e convidados, mais **Equipe montada para o teu evento.** O C07 agora é 100% real. |
+| C08 | Logo depois da virada "Ou o 4" entra o **brinde**, com **Formatura · Casamento / Aniversário · Empresa** (6,5–9,4 s). Depois vem a equipe em plano aberto (9,4–12,2 s), com **Equipe montada para o teu evento.** As opções 1 e 2 do gancho continuam de IA, com aviso. |
+
+CTAs, textos parados por 2 s ou mais, transições, advertência, logo e "Santa Catarina" continuam como estavam. Conferi tudo de novo nas folhas de quadros.
+
+**[CONFIRMAR] com o Henrique / Revisora:** o brinde mostra formandos jovens com taça na mão, em plano médio, sem ninguém bebendo. A regra que usamos antes (CONAR: quem aparece com bebida deve aparentar mais de 25 anos) pedia que essa cena ficasse de fora. Ela entrou agora a pedido do Henrique. A Revisora precisa dar o ok final antes de subir.
 
 ## Entregas (pasta `render/`)
 
@@ -90,6 +110,11 @@ Em todos os casos, a nota "Imagens ilustrativas" da tela final continua.
   - `teamW 4.82 1.13 2160 3840 0 0 none 0`
   - `lanternS 6.9 1.25 1300 2311 860 0 none 0`
   - `flair 10.42 2.6 1400 2489 400 0 flair 0`
+  - Versão 3, quadro inteiro, sem máscara (o desfoque dos rótulos é feito no `engine.js`):
+    - `brinde 1.35 1.6 2160 3840 0 0 none 0`
+    - `pourW 3.62 1.1 2160 3840 0 0 none 0`
+    - `barW 6.7 1.3 2160 3840 0 0 none 0`
+    - `flairW 10.42 1.2 2160 3840 0 0 none 0`
 - Os `.mp4` ficam fora do git (`**/render/*.mp4`). Para chegar ao Henrique, mande os arquivos direto.
 
 ## [CONFIRMAR] com o Henrique

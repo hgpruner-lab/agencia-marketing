@@ -17,7 +17,7 @@ function rnd(i){const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x
 const $=id=>document.getElementById(id);
 
 // ---------- imagens ----------
-const CLIPN={foam:108,pour:132,team:136,teamW:136,lanternS:150,flair:312};
+const CLIPN={foam:108,pour:132,team:136,teamW:136,lanternS:150,flair:312,brinde:192,pourW:132,barW:156,flairW:144};
 const icache=new Map(), fcache=new Map();
 function loadImg(src){if(icache.has(src))return icache.get(src);const im=new Image();const p=new Promise(r=>{im.onload=()=>r(im);im.onerror=()=>{console.log('ERRIMG '+src);r(null)}});im.src=src;icache.set(src,p);return p}
 function clipFrame(clip,i){i=clamp(Math.round(i),1,CLIPN[clip]);const k=clip+i;if(fcache.has(k))return fcache.get(k);
@@ -105,6 +105,12 @@ async function drawScene(sc,t,c,w,h){
         const ex=m.ox+S.u*m.dw,ey=m.oy+S.v*m.dh,rx=S.rw*m.dw*1.3,ry=S.rh*m.dh*1.3;oc.globalCompositeOperation='destination-in';oc.save();oc.translate(ex,ey);oc.scale(1,ry/rx);
         const g=oc.createRadialGradient(0,0,0,0,0,rx);g.addColorStop(0,'rgba(0,0,0,1)');g.addColorStop(.6,'rgba(0,0,0,1)');g.addColorStop(1,'rgba(0,0,0,0)');oc.fillStyle=g;oc.fillRect(-rx,-rx,2*rx,2*rx);oc.restore();oc.globalCompositeOperation='source-over';c.drawImage(o,0,0)}
     }
+    if(sc.blurs){ // desfoque localizado (rotulos): retangulos em coordenadas da imagem, borda suave
+      const o=tmp('BL',w,h),oc=o.getContext('2d'),mk=tmp('BLM',w,h),mc=mk.getContext('2d');
+      oc.globalCompositeOperation='source-over';oc.clearRect(0,0,w,h);oc.filter=`blur(${sc.blurPx||22}px)`;oc.drawImage(im,m.ox,m.oy,m.dw,m.dh);oc.filter='none';
+      mc.clearRect(0,0,w,h);mc.filter=`blur(${sc.blurFeather||26}px)`;mc.fillStyle='#000';
+      for(const r of sc.blurs){const src=pw(sc.keys,tau);const R=Array.isArray(r[0])?pw(r,src):r;const [x0,y0]=P(m,R[0],R[1]),[x1,y1]=P(m,R[2],R[3]);mc.fillRect(x0,y0,x1-x0,y1-y0)}
+      mc.filter='none';oc.globalCompositeOperation='destination-in';oc.drawImage(mk,0,0);oc.globalCompositeOperation='source-over';c.drawImage(o,0,0)}
     if(sc.defocus){const D=sc.defocus;const o=tmp('DEF',w,h),oc=o.getContext('2d');oc.globalCompositeOperation='source-over';oc.clearRect(0,0,w,h);
       oc.filter='blur(24px) brightness(.62) saturate(.6)';oc.drawImage(im,m.ox,m.oy,m.dw,m.dh);oc.filter='none';const [x0,y0]=P(m,D.u0??0,D.v0??0),[x1,y1]=P(m,D.u1??0,D.v1??0);
       oc.globalCompositeOperation='destination-in';const g=D.v0!==undefined?oc.createLinearGradient(0,y0,0,y1):oc.createLinearGradient(x0,0,x1,0);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(0,0,0,1)');oc.fillStyle=g;oc.fillRect(0,0,w,h);
