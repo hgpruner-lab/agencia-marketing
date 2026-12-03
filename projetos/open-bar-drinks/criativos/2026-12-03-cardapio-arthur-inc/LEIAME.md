@@ -1,0 +1,38 @@
+# Cardápio – Arthur Inc. (03/12/2026)
+
+Cardápio de bar do evento Arthur Inc., feito no Canva no mesmo modelo "BAR Menu" que o Henrique já usa (fundo creme, logo WH Drinks, ilustrações em aquarela, duas colunas).
+
+## Links no Canva
+- **Cardápio novo (cópia editada):** "Cardápio – Arthur Inc."
+  - Editar: https://www.canva.com/d/h6s_DHjNLQ2jWBy
+  - Visualizar: https://www.canva.com/d/8En1q00XG_Q_mT0
+- **Modelo usado (original, sem alteração):** "Menu bar de drinks casamentos moderno ilustrado preto bege cardápio", página 3 (versão "Workshop", que tinha 10 drinks)
+  - https://www.canva.com/d/xlqqO1hKzC5Dy6T
+  - O mesmo arquivo tem as versões "Arthur Inc" (pág. 1, rascunho antigo com 6 drinks), "Casamento Luana & Sandro" (pág. 2) e um banco de fotos (pág. 4).
+- **Rascunho para apagar:** "RASCUNHO (pode apagar) - copia Luana & Sandro" (https://www.canva.com/d/nDxfh7IwZeBY-HT). Foi uma primeira cópia da página 2, que só tinha 7 espaços de drink. Não tem uso.
+
+## O que mudou em relação ao modelo
+- Nome do evento: "Workshop" virou "Arthur Inc.", com o símbolo laranja (Bitcoin) embaixo, igual à página "Arthur Inc" que o Henrique já tinha começado.
+- Os 10 drinks viraram 8, em duas colunas de 4, com espaçamento igual. A tarja preta do topo da pág. 3 saiu, para ficar igual às págs. 1 e 2.
+- Títulos com 24 px e descrições com 17 px em todos os drinks (no modelo os tamanhos variavam um pouco).
+- Linha nova no rodapé: "Aprecie com moderação. Proibido para menores de 18 anos." Ela é pequena e cinza. Se o Henrique não quiser, é só apagar.
+
+## Drinks (ordem: coluna da esquerda de cima para baixo, depois a da direita)
+| # | Drink | Descrição | Foto |
+|---|---|---|---|
+| 1 | Espresso Martini | Vodka, licor de café, café expresso e xarope simples | reaproveitada do modelo |
+| 2 | Aperol Spritz | Aperol, espumante brut e finalizado com água com gás | reaproveitada do modelo |
+| 3 | Caipirinha de limão | Com vodka ou cachaça | reaproveitada (aquarela da caipirinha do cardápio Luana & Sandro) |
+| 4 | Caipirinha de maracujá | Com vodka ou cachaça | **gerada no Canva** (aquarela, fundo removido) |
+| 5 | Arthur Drink | Vodka, curaçao blue, maracujá e limão | **gerada no Canva** (aquarela, drink verde vivo, fundo removido) |
+| 6 | Penicillin | Whisky, limão, gengibre e mel | reaproveitada do modelo |
+| 7 | Moscow Mule | Vodka, limão, xarope de gengibre e finalizado com espuma de gengibre | reaproveitada do modelo |
+| 8 | Rosé Breeze | Gin, licor de laranja e tônica rosé | reaproveitada do modelo |
+
+As descrições são as que o Henrique já usava nos cardápios dele. Só corrigi a ortografia: "limao" virou "limão", "Whiskey" virou "Whisky" e "tônica rose" virou "tônica rosé".
+
+## Pendências / o que o Henrique confere
+1. **"*Opção com/sem álcool":** não coloquei em nenhum drink porque não foi pedido. Se o evento tiver versão sem álcool de algum drink, é só avisar.
+2. **Símbolo do Arthur Inc.:** usei o mesmo ícone laranja que ele já tinha posto na página "Arthur Inc". Se a empresa tiver logo próprio, vale trocar.
+3. **Arquivos de exportação:** o PNG e o PDF foram exportados no Canva, mas o download para esta pasta foi bloqueado (erro 403 no host de download do Canva). Para imprimir, baixe pelo Canva: Compartilhar > Baixar > PDF para impressão.
+4. Nada foi publicado nem compartilhado.
