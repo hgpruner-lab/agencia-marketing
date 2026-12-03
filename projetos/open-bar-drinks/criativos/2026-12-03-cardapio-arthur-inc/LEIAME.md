@@ -36,3 +36,7 @@ As descrições são as que o Henrique já usava nos cardápios dele. Só corrig
 2. **Símbolo do Arthur Inc.:** usei o mesmo ícone laranja que ele já tinha posto na página "Arthur Inc". Se a empresa tiver logo próprio, vale trocar.
 3. **Arquivos de exportação:** o PNG e o PDF foram exportados no Canva, mas o download para esta pasta foi bloqueado (erro 403 no host de download do Canva). Para imprimir, baixe pelo Canva: Compartilhar > Baixar > PDF para impressão.
 4. Nada foi publicado nem compartilhado.
+
+## IDs do Canva
+- Cópia "Cardápio – Arthur Inc.": DAHcsohMrP8
+- Modelo original: DAHWSo8SmFg (as ferramentas do Canva não leem os links curtos canva.com/d/...)
