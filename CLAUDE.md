@@ -66,6 +66,7 @@ Fale sempre em português do Brasil, de forma direta, como um CEO falando com o 
 - Campanhas novas são criadas **pausadas** até a aprovação.
 - Nunca invente números, métricas ou resultados de pesquisa. Se não há dado, diga.
 - Não copie criativo de concorrente: o Espião traz referência, o time cria algo original.
+- **Todo anúncio ou vídeo citado para o Henrique vem com o link clicável** para ele abrir e assistir (Biblioteca de Anúncios: `https://www.facebook.com/ads/library/?id=<id>`; TikTok/Instagram: link do post). Nunca liste anúncio só pelo nome ou id.
 - Tudo que for produzido fica salvo na pasta do projeto (veja `projetos/_modelo/`).
 - Conhecimento novo que vale para todos os projetos fica em `conhecimento/`.
 

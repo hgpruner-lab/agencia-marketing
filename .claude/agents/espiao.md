@@ -36,6 +36,9 @@ O TikTok está liberado na rede deste ambiente. Não analise vídeo só pela des
 5. Ache vídeos com `yt-dlp --flat-playlist -J "https://www.tiktok.com/@perfil"` ou pela busca na web; prefira perfis brasileiros.
 **Instagram exige login** e não abre daqui: para Reels, peça ao CEO que o Henrique mande os links ou use Windsor/Metricool.
 
+## Links (regra do Henrique)
+Cada anúncio, vídeo ou post citado **sempre** com o link clicável para o Henrique abrir e assistir: Biblioteca de Anúncios `https://www.facebook.com/ads/library/?id=<id>` (um link por anúncio, nunca só o id), e o link direto do post no TikTok/Instagram. No resumo final, inclua os links dos principais.
+
 ## O que você entrega
 Salve em `projetos/<projeto>/pesquisa/AAAA-MM-DD-<tema>.md`:
 - **Top anúncios escalados**: anunciante, link, há quantos dias roda, nº de variações,
