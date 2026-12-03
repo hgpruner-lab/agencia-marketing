@@ -34,3 +34,6 @@
 
 ## Identidade visual (provisória, escolhida pelo Henrique em 02/12)
 - Estilo "Revista à meia-luz" (carrossel 7 perguntas, direção A): fundo #1E1A1F com grão, destaque âmbar #E8B04B, Playfair Display (títulos) + Inter Tight (texto). Arquivos: projetos/open-bar-drinks/criativos/2026-12-02-v2/A/
+
+- Logo oficial (enviado pelo Henrique em 03/12): `projetos/open-bar-drinks/marca/logo-wh-original.png` — monograma WH dourado, "DRINKS" e assinatura **"PREMIUM COCKTAILING"**.
+- Logo da turma (papel de arroz no drink da pré-formatura de Medicina): **liberado pelo Henrique em 03/12 para aparecer nos anúncios**, sem desfoque.
