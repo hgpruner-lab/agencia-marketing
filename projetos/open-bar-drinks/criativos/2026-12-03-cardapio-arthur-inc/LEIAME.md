@@ -61,3 +61,9 @@ A fonte não é a mesma do modelo. A ferramenta do Canva não deixa escolher a f
   - Entrou o logo da Arthur Inc. em vetor (o mesmo do papel de arroz): redondo, sem achatar, com 100% de opacidade e agrupado.
   - Tamanho e posição são os do Bitcoin: 54x54 px, top 316, left 360.
 - O cardápio da Vanessa e o modelo original não foram alterados.
+
+## Ajuste 4 – Rosé Breeze só com flor comestível
+- A ilustração foi gerada de novo usando a anterior (`MAHcs74CjlU`) como referência. Continuam iguais a taça de gin (balão), o estilo aquarela e a cor rosé, que já estava aprovada.
+- Saíram a laranja e a hortelã. A única guarnição agora é uma flor comestível pequena (amor-perfeito lilás) por cima do drink.
+- O fundo foi removido. Asset: `MAHcs4EW3tc`.
+- Tamanho e posição continuam os mesmos: 135x180 px, top 862, left 645. O resto do cardápio não mudou.
