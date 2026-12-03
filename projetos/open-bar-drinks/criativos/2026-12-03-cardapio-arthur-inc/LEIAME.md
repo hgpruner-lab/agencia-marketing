@@ -48,3 +48,16 @@ A fonte não é a mesma do modelo. A ferramenta do Canva não deixa escolher a f
 ## IDs do Canva
 - Cópia "Cardápio – Arthur Inc.": DAHcsohMrP8
 - Modelo original: DAHWSo8SmFg (as ferramentas do Canva não leem os links curtos canva.com/d/...)
+
+## Ajuste 3 – Rosé Breeze na taça de gin + logo no topo (aprovado pelo Henrique)
+- **Rosé Breeze:**
+  - A ilustração antiga era uma foto em copo alto. Entrou no lugar uma aquarela nova, gerada no Canva tomando como referência a ilustração do Aperol deste cardápio: a mesma taça de gin (balão), no mesmo ângulo e traço.
+  - O drink é rosé claro, com gelo, raminho de hortelã (como na imagem anterior) e uma fatia de laranja (que combina com o licor de laranja). O fundo foi removido.
+  - Asset: `MAHcs7ZVi14`.
+  - Está na mesma área da antiga, ao lado do título, em 135x180 px (top 862, left 645), igual às outras ilustrações da coluna direita.
+  - Descrição sem mudança.
+- **Topo:**
+  - O símbolo laranja do Bitcoin saiu.
+  - Entrou o logo da Arthur Inc. em vetor (o mesmo do papel de arroz): redondo, sem achatar, com 100% de opacidade e agrupado.
+  - Tamanho e posição são os do Bitcoin: 54x54 px, top 316, left 360.
+- O cardápio da Vanessa e o modelo original não foram alterados.
