@@ -31,8 +31,11 @@ Cardápio de bar do evento Arthur Inc., feito no Canva no mesmo modelo "BAR Menu
 
 As descrições são as que o Henrique já usava nos cardápios dele. Só corrigi a ortografia: "limao" virou "limão", "Whiskey" virou "Whisky" e "tônica rose" virou "tônica rosé".
 
+## Ajuste após aprovação do Henrique (03/12)
+Coloquei **"*Opção com/sem álcool"** em negrito embaixo de Penicillin, Moscow Mule, Caipirinha de limão e Caipirinha de maracujá. Fica 8 px abaixo da descrição, alinhado à esquerda na coluna da esquerda e à direita na coluna da direita, em preto e com 18 px.
+A fonte não é a mesma do modelo. A ferramenta do Canva não deixa escolher a fonte de um texto novo, então ficou a fonte padrão do Canva (sem serifa, parecida). No modelo a marcação usava 19,6 px em peso leve. Em negrito e nesse tamanho ela ficou mais pesada que os nomes dos drinks, então usei 18 px. Se quiser a fonte idêntica, no Canva: selecione o texto e troque a fonte para a mesma das descrições (1 clique por linha).
+
 ## Pendências / o que o Henrique confere
-1. **"*Opção com/sem álcool":** não coloquei em nenhum drink porque não foi pedido. Se o evento tiver versão sem álcool de algum drink, é só avisar.
 2. **Símbolo do Arthur Inc.:** usei o mesmo ícone laranja que ele já tinha posto na página "Arthur Inc". Se a empresa tiver logo próprio, vale trocar.
 3. **Arquivos de exportação:** o PNG e o PDF foram exportados no Canva, mas o download para esta pasta foi bloqueado (erro 403 no host de download do Canva). Para imprimir, baixe pelo Canva: Compartilhar > Baixar > PDF para impressão.
 4. Nada foi publicado nem compartilhado.
