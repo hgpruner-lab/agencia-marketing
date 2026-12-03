@@ -37,3 +37,4 @@
 
 - Logo oficial (enviado pelo Henrique em 03/12): `projetos/open-bar-drinks/marca/logo-wh-original.png` — monograma WH dourado, "DRINKS" e assinatura **"PREMIUM COCKTAILING"**.
 - Logo da turma (papel de arroz no drink da pré-formatura de Medicina): **liberado pelo Henrique em 03/12 para aparecer nos anúncios**, sem desfoque.
+- **Anúncios e criativos (decisão do Henrique em 03/12):** por enquanto falar só em **Santa Catarina** (não citar PR/RS). Na chamada final dos vídeos, usar "Agende sua degustação" + "Chama no WhatsApp", sem detalhar "cortesia / sem compromisso / até 4 pessoas".
