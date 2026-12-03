@@ -1,6 +1,6 @@
 # Lote 2 (C04–C08): 10 criativos a partir do anúncio do flair
 
-**Projeto:** open-bar-drinks (WH Drinks) · **Responsável:** Editor de vídeo B · **Feito em:** 03/12/2026
+**Projeto:** open-bar-drinks (WH Drinks) · **Responsável:** Editor de vídeo B · **Feito em:** 03/12/2026 · **Versão:** 2, com os ajustes da Revisora (`../../revisoes/2026-12-03-10-criativos.md`)
 **Base:** `conceitos.md` (Copywriter), pipeline aprovado da rodada 4 (`../2026-12-03-anuncio-motion/`), bruto `preformatura-medicina.mp4`, imagens de IA em `ia/prontas/` e logo oficial.
 **Objetivo de todos:** parar o dedo nos 3 primeiros segundos e levar ao clique em **Enviar mensagem (WhatsApp)**.
 
@@ -15,15 +15,18 @@ Para cada peça: `Cxx.mp4` (com áudio), `Cxx-sem-audio.mp4` (para subir com mú
 | **C04 Top 3** | Feed 4:5 (1080x1350) | 20 s | **3 coisas** (quadro 0) + "que o open bar do teu evento precisa ter." sobre 3 colunas reais (papel de arroz, equipe, flair) com os números 1·2·3 acendendo | Solicite seu orçamento | "Oi! Vi o vídeo dos 3 itens e quero um orçamento." | 11,1 MB |
 | **C05 De sempre x WH** | Reels/Stories 9:16 | 16 s | Tela dividida: **Open bar de sempre** (frio, quadro 0) x **Premium Cocktailing** (flair real, quente) | Agende sua degustação | "Oi! Vi o vídeo do antes e depois e quero agendar a degustação." | 8,8 MB |
 | **C06 Ouviu?** | Reels/Stories 9:16 | 15 s | **Ouviu?** (quadro 0) + "É o teu drink começando." · impacto com zoom, tremor e respingos + som de gelo no cristal | Quer esse drink no teu evento? · Chama no WhatsApp | "Oi! Vi o vídeo do gelo e quero esse drink no meu evento." | 8,0 MB |
-| **C07 Um bar assim** | Quadrado 1:1 (1080x1080) | 12 s | **Teu evento merece** (quadro 0) + "um bar assim." com sublinhado · luminária real acendendo (2 piscadas e brilho) | Solicite seu orçamento | "Oi! Vi o vídeo do bar e quero um orçamento." | 6,6 MB |
+| **C07 Um bar assim** | Quadrado 1:1 (1080x1080) | 12 s | **Teu evento merece** (quadro 0) + "um bar assim." com sublinhado · plano aberto real do bar (3 bartenders, luminárias geométricas, taças) com as luminárias acendendo uma a uma | Solicite seu orçamento | "Oi! Vi o vídeo do bar e quero um orçamento." | 6,6 MB |
 | **C08 Escolhe um** | Feed 4:5 (1080x1350) | 15 s | **Escolhe um.** (quadro 0) + "1, 2 ou 3?" · 3 colunas: âmbar (IA), vermelho (IA), drink rosa (real) | Chama no WhatsApp e reserva tua data. | "Oi! Escolhi o 4 :) Quero ver a data do meu evento." | 8,3 MB |
 
 ## Roteiro de cada peça (como ficou)
 
 **C04 (4:5, 20 s)** · 0–3,2 gancho com 3 colunas reais em câmera lenta e números 1/2/3 (0,5 s, 1,0 s, 1,5 s) · 3,2 whip → **1. Drink com a cara de vocês.** + "Papel de arroz com a logo, as cores e a história de vocês." · 6,6 dissolve → **2. Equipe no balcão.** + "Montada para o teu evento. Do começo ao fim, sem fila." · 10,0 dissolve → **3. Flair no balcão.** + "O bar vira a atração da festa." · 13,4 dissolve → coqueteleira (IA, paralaxe, gotas e brilhos) **A WH entrega os 3. / Premium Cocktailing.** · 16,6 tela final. Contador 1→2→3 com "flip" no canto superior esquerdo e barra de progresso âmbar no topo.
+- Flair: só o trecho seguro do bruto, até cerca de 11,3 s (revisão de 03/12). Ele fica esticado em câmera lenta de 10,0 a 13,4 s, sem rosto borrado e sem garrafa parada.
+- O CTA "Solicite seu orçamento" (C04 e C07) **fica**: o Henrique pediu CTAs diferentes para testar.
 - Mudança em relação ao conceito: o item 3 era "Show no balcão"; virou **"Flair no balcão"** (regra do Henrique: "flair", não "show"). O gancho usa as 3 cenas reais no lugar da N3.
 
 **C05 (9:16, 16 s)** · 0–3,4 cima: ilustração "de sempre" (luz fluorescente fria, mesa simples, copos plásticos iguais, cores dessaturadas e grão) com **Open bar de sempre**; baixo: flair real com **Premium Cocktailing** · 3,4 zoom nos copos **Drink igual pra todo mundo.** x papel de arroz **Drink com a logo de vocês.** · 6,4 a linha divisória sobe (0,55 s, suave) e a equipe ocupa a tela: **Equipe montada para o teu evento.** + "Do começo ao fim, sem fila." · 9,4 dissolve → drink rosa coado **A diferença tu prova no copo.** · 12,4 tela final.
+- Flair: só o trecho seguro do bruto, até cerca de 11,3 s, em câmera lenta de 0 a 3,4 s. O rosto do bartender fica sempre nítido. O desfoque da geladeira começa à direita dele. "Open bar de sempre" foi clareado para #E6E8EA.
 - Mudança: a divisória sobe em 6,4 s (no conceito, em 9,4 s, com a metade de cima escura por 3 s). Com a metade escura, a tela ficava "morta"; assim a WH "toma" a tela antes.
 - O "de sempre" é desenho gerado em código: sem foto, empresa, pessoa, marca ou @. Rótulos "DE SEMPRE" / "WH DRINKS" junto da divisória.
 
@@ -31,10 +34,10 @@ Para cada peça: `Cxx.mp4` (com áudio), `Cxx-sem-audio.mp4` (para subir com mú
 - Áudio (versão com som): gelo batendo no cristal em 0,0 s, tilintar em 0,4 s, coqueteleira no ritmo a partir de 3,0 s e uma trilha suave (pad). **Tudo sintetizado do zero** (`fonte-lote2/sfx_c06.py`): sem banco de terceiros, sem direito a pagar. Normalizado em −16 LUFS.
 - O drink vermelho **não** é chamado de "sem álcool".
 
-**C07 (1:1, 12 s)** · 0–3 luminária geométrica **real** do bar (bruto 6,9 s): começa à meia-luz, acende com 2 piscadas e brilho dourado, reflexo correndo pelas facetas; o resto do quadro fica desfocado (convidados irreconhecíveis) · 3,0 dissolve → hero (IA) com paralaxe, fumaça e brilho na borda da taça: **Premium Cocktailing.** + "Open bar de drinks em Santa Catarina." · 6,0 dissolve → equipe real em plano aberto (3 bartenders, luminárias, taças; garrafas desfocadas): **Equipe montada para o teu evento.** + "Do começo ao fim, sem fila." · 9,0 tela final.
-- Mudança: a cena 6–9 usa a equipe real no lugar do `shaker.jpg`. Prova melhor o "equipe montada" e mostra o bar de verdade.
+**C07 (1:1, 12 s)** · 0–3 plano aberto **real** do bar (bruto 4,8 s): 3 bartenders, luminárias geométricas e taças; o quadro começa à meia-luz e as 3 luminárias acendem uma a uma (piscada e brilho dourado), garrafas desfocadas · 3,0 dissolve → hero (IA) com paralaxe, fumaça e brilho na borda da taça: **Premium Cocktailing.** + "Open bar de drinks em Santa Catarina." · 6,0 dissolve → equipe real mais de perto (bartenders e taças, enquadramento diferente do gancho): **Equipe montada para o teu evento.** + "Do começo ao fim, sem fila." · 9,0 tela final.
+- Mudança: o gancho abre no bar real com a equipe, e não na N2 (revisão de 03/12: o close da luminária não mostrava "um bar assim"). A cena 6–9 usa a equipe real no lugar do `shaker.jpg`.
 
-**C08 (4:5, 15 s)** · 0–3,2 três colunas: 1 = drink âmbar (IA, fumaça), 2 = drink vermelho (IA), 3 = drink rosa sendo coado (real); números e brilho em cada taça (0,5 / 0,9 / 1,3 s) · 3,2 whip → papel de arroz real: **Ou o 4:** + "com a logo de vocês na espuma." + selo "Imagem real · evento WH Drinks" · 6,5 dissolve → luminária real acendendo: **Papel de arroz com a logo, as cores e a história de vocês.** · 9,4 dissolve → vermelho → âmbar em dissolve lento, fundo desfocado: **Formatura · Casamento / Aniversário · Empresa** · 12,2 tela final.
+**C08 (4:5, 15 s)** · 0–3,2 três colunas: 1 = drink âmbar (IA, fumaça), 2 = drink vermelho (IA), 3 = drink rosa sendo coado (real); números e brilho em cada taça (0,5 / 0,9 / 1,3 s) · 3,2 whip → papel de arroz real: **Ou o 4:** + "com a logo de vocês na espuma." + selo "Imagem real · evento WH Drinks" · 6,5 dissolve → equipe real no bar (plano aberto): **Equipe montada para o teu evento.** + "Do começo ao fim, sem fila.". A revisão de 03/12 pediu essa troca, porque o texto do papel de arroz sobre a luminária não combinava e repetia o "4" · 9,4 dissolve → vermelho → âmbar em dissolve lento, fundo desfocado: **Formatura · Casamento / Aniversário · Empresa** · 12,2 tela final.
 
 ## Regras conferidas
 
@@ -47,7 +50,7 @@ Para cada peça: `Cxx.mp4` (com áudio), `Cxx-sem-audio.mp4` (para subir com mú
   - Brinde dos formandos e rostos de convidados não entram: convidados só aparecem desfocados atrás da luminária.
   - Logo da turma em papel de arroz liberado.
   - Só "Santa Catarina". Nada de preço, "cortesia", "sem compromisso", "até 4 pessoas", escassez ou "à vontade". "Flair", não "show".
-- **IA sinalizada:** "Imagem ilustrativa (IA)" discreto em toda cena com imagem de IA, e nota na tela final (C04: só a coqueteleira; C06: tudo; C07: só o drink âmbar; C08: tudo menos o drink com logo, o drink rosa e o bar).
+- **IA sinalizada:** "Imagem ilustrativa (IA)" discreto em toda cena com imagem de IA, e nota na tela final (C04: só a coqueteleira; C06: tudo; C07: só o drink âmbar; C08: tudo menos o drink com logo, o drink rosa e a equipe).
 - **Tela final:** logo oficial animado (fade, escala leve e brilho dourado), botão "Chama no WhatsApp" pulsando e advertência "Beba com moderação. Venda proibida para menores de 18 anos." em 31–32 px, parada até o último quadro.
 - **Safe zones:**
   - 9:16: textos entre y 290 e 1570, fora da faixa dos botões.
@@ -64,7 +67,7 @@ Os 2 ganchos alternativos de cada conceito estão em `conceitos.md`. Para render
 | Imagem | Onde trocar | O que fazer |
 |---|---|---|
 | **N1** (gelo caindo no copo) | `C06.html`, cena 0 (`img:'hero_9x16.png'`) | Trocar por `../N1.png` (copiar para `ia/prontas/N1_9x16.png`), ajustar `fg` e `splash` para a posição do copo. A hero volta para a cascata das colunas. |
-| **N2** (bar montado com luminárias) | `C07.html`, cena 0 (`clip:'lanternS'`), e `C08.html`, cena 6,5–9,4 s | Trocar por `type:'still', img:'N2_1x1.png'` / `'N2_4x5.png'` e simular as luminárias acendendo com o efeito `lamp` (hoje é aplicado no bruto; para a still, criar máscaras de luz por luminária). Mantém a luminária real como opção B. |
+| **N2** (bar montado com luminárias) | `C07.html`, cena 0 (`clip:'teamW'`) | Opcional: o bar real com a equipe já cumpre o gancho e é mais forte por ser real. Para testar a N2, use `type:'still', img:'N2_1x1.png'` com `lights:{on,pts:[[u,v,r],…]}` nas posições das luminárias da imagem, como variação. |
 | **N3** (três drinks) | `C08.html` cena 0 (colunas) e, se quiser, `C04.html` cena 0 | Trocar as colunas por `type:'still', img:'N3_4x5.png'` com os números sobre cada taça. No C04, o gancho com as 3 cenas reais pode ficar como variação. |
 | **N4** (mesa comum com copos plásticos) | `C05.html`, função `drawSempre()` | Desenhar `N4` (recorte 9:8, 1080x960) dessaturado, com luz fria e grão, no lugar da ilustração. O zoom dos copos (3,4–6,4 s) já está pronto. |
 
