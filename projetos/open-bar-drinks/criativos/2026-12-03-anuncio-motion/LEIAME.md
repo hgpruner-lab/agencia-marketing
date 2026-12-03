@@ -5,6 +5,29 @@
 **Base:** `roteiro-textos.md` (Copywriter), referência New Cia (`referencia-newcia.md`), bruto `brutos/preformatura-medicina.mp4` e logo oficial `../../marca/logo-wh-original.png`.
 **Objetivo:** prender nos 3 primeiros segundos e levar ao clique em "Enviar mensagem" (WhatsApp).
 
+## Rodada 5 (03/12): mais bar e o brinde da turma (só `anuncio-flair`)
+
+Pedido do Henrique: mostrar os convidados brindando, mostrar mais o bar e dar menos zoom em rosto e detalhe. Só a versão flair foi refeita. As versões A e C continuam da rodada 4.
+
+O que mudou:
+- **Gancho (0–2,0 s):** flair em plano aberto, com o quadro inteiro, o balcão, a luminária e a parede do bar. O zoom vai de 100% a 103%.
+  - "BARTENDER / ou atração?" e a tarja desceram para y ≈ 1000–1490, para não cobrir o bartender.
+- **Rótulos:** desfoque localizado só nas garrafas do balcão e no letreiro da geladeira, sem recortar o quadro.
+- **Coado (2,0–3,6 s) e papel de arroz (3,6–6,4 s):** zoom máximo de 105% (antes 118% e 110%).
+- **Equipe (6,4–9,2 s):** plano aberto com o bar montado (luminárias, fileira de taças, flores); as garrafas da frente ficam desfocadas.
+- **Tipos de evento (9,2–12,0 s):** agora sobre o **brinde da turma**, em plano aberto e câmera lenta (cerca de 40%), com as taças se encontrando e o painel "Medicina 2025–2030" ao fundo, sem ninguém bebendo.
+  - As 5 linhas desceram para y ≈ 1000–1550 (82 px), para deixar as taças à vista.
+- **Tela dividida (12–15,2 s):** as colunas do papel de arroz e do coado foram de 122–125% para 105%.
+- **Igual à rodada 4:** tempos, textos, transições, tela final, advertência (31 px) e logo.
+- **Tamanho:** 10,5 MB com áudio e 10,2 MB sem áudio. Nenhum quadro preto.
+- **Fonte:**
+  - A comp anterior ficou guardada fora do projeto.
+  - As cenas novas (`toast`, `teamw`, `flairw`) são extraídas do bruto em quadro inteiro (`extract.sh <nome> <início> <duração> 2160 3840 0 0 none 0`), como em `../2026-12-03-10-criativos/fonte-lote1/fazer-tudo.sh`.
+  - Os parâmetros estão no topo de `fonte-motion/comp.html` (CLIPS e ZONES).
+- **[CONFIRMAR] com o Henrique:**
+  - Os formandos do brinde aparentam ter menos de 25 anos. A cena está em plano aberto e sem ninguém bebendo, mas a regra do CONAR pede uma decisão consciente dele.
+  - O painel mostra parte do nome da universidade.
+
 ## Versões (pasta `render/`)
 
 Todas: 1080x1920 (9:16), 30 fps, **18,6 s**, H.264 (+ AAC), entre 10,2 e 10,8 MB cada. O corpo é igual nas 3; só o gancho (0–3,6 s) muda.

@@ -117,6 +117,41 @@ Fundo #1E1A1F com grão e a equipe a cerca de 15% de opacidade, desfocada. Uma j
      - Ganhou um push-in lento no gancho, para não parecer template parado.
      - O apoio ficou maior: de 58 para 68 px.
 
+## Rodada "mais bar e brinde" (03/12, pedido do Henrique)
+
+> "Tinha que mostrar os convidados [...] a hora que eles brindam [...] Ali no bar foca muito na cara dos bartenders, mostra mais o bar. Está dando muito zoom em coisas desnecessárias."
+
+**O que mudou nos 5 vídeos:**
+
+1. **Planos abertos.** Extraí 3 cenas novas do bruto, com o quadro inteiro e sem recorte:
+   - `teamw`: equipe trabalhando no bar montado, com luminárias e fileira de taças (bruto 4,78–5,93 s).
+   - `flairw`: flair em plano aberto, com o balcão, a luminária e a parede do bar (bruto 10,45–11,65 s, antes de a câmera virar para a geladeira).
+   - `toast`: o brinde (abaixo).
+   - O Ken Burns agora vai de 100% a 104–105% e parte do plano aberto. O papel de arroz e o coado continuam em close, porque são o produto, mas com zoom de no máximo 105% (antes chegava a 142%).
+2. **Rótulos com desfoque localizado** (`ZONES` em `comp.html`), sem recortar o quadro:
+   - nas garrafas do balcão (faixa de baixo);
+   - no tapete "DRAFT";
+   - no letreiro da geladeira "craft Beer / DRAFT BEER / Bem gelado".
+   - O desfoque é leve (16 px) e com borda suave: dá para ver as garrafas como desfoque de fundo, mas nenhuma letra fica legível. Conferi em resolução cheia.
+3. **Brinde da turma** (bruto 1,30–2,30 s, em câmera lenta de cerca de 40%):
+   - Plano aberto/médio, com as taças se encontrando no centro e o painel "Medicina 2025–2030" ao fundo.
+   - Ninguém bebendo, ninguém virando o copo e nenhum close de rosto. Parei o trecho antes do ponto em que um formando aproxima a taça da boca.
+   - Entra como fundo da tela de tipos de evento, com o texto embaixo para deixar as taças à vista:
+     - **C02:** 11,6–14,6 s.
+     - **C03:** 6,2–8,8 s.
+     - **C10:** 11,9–14,2 s, junto do "Papel de arroz, equipe… e flair.".
+   - Não entrou no C01 (bumper de 7 s, uma ideia só) nem no C09 (tipográfico).
+4. **Mudanças por vídeo:**
+   - **C01:** o gancho "ISSO É *flair.*" e a tarja desceram para y ≈ 1010–1520, sobre as garrafas desfocadas, para não cobrir o bartender no plano aberto.
+   - **Equipe:** usa o plano aberto `teamw` no C02, C03 e C10, e o fundo do gancho do C09 também.
+   - **Flair:** usa o plano aberto `flairw` no C01, C02 e C10.
+5. **Tempos dos textos:** não mudaram, todos continuam ≥ 2 s parados. As transições, a tela final, a advertência e o logo também ficaram iguais.
+
+**Atenção (Revisora/CEO):**
+- Os formandos do brinde aparentam ter menos de 25 anos. O brinde está em plano aberto, sem ninguém bebendo, e entrou a pedido do Henrique, mas a regra do CONAR (aparência acima de 25 anos) ainda pede uma decisão consciente dele.
+- O painel ao fundo mostra parte do nome da universidade ("…UNIVALI").
+- Um tênis com as três listras aparece no canto de baixo do brinde, sem nenhuma letra.
+
 ## Ajustes da revisão (03/12)
 
 Parecer: `../../revisoes/2026-12-03-10-criativos.md`. C01, C02 e C03 foram aprovados. Foram refeitos só o C01, o C09 e o C10-modelo:
