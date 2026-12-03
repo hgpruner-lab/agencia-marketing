@@ -5,7 +5,7 @@ const path=require('path'), fs=require('fs');
   fs.mkdirSync(out,{recursive:true});
   const b=await chromium.launch({args:['--allow-file-access-from-files']}); const pg=await b.newPage({viewport:{width:1080,height:1920}});
   pg.on('console',m=>console.log('console:',m.text())); pg.on('pageerror',e=>console.log('ERR',e.message));
-  await pg.goto('file://'+S+'/comp.html?v='+v);
+  await pg.goto('file://'+S+'/comp.html?v='+v.replace(/^(\w)-sem-logo$/,'$1&nologo=1'));
   await pg.evaluate(async()=>{const fams=['700 80px "Playfair Display"','italic 700 80px "Playfair Display"','900 80px "Playfair Display"','italic 900 80px "Playfair Display"','italic 400 80px "Playfair Display"','400 40px "Inter Tight"','500 40px "Inter Tight"','600 40px "Inter Tight"','700 40px "Inter Tight"'];for(const f of fams) await document.fonts.load(f,'ÁãçõWH');await document.fonts.ready;});
   const fl=await pg.evaluate(()=>[...document.fonts].filter(f=>f.status==='loaded').map(f=>f.family+' '+f.style+' '+f.weight));
   console.log('fonts loaded:',[...new Set(fl)].join(' | '));
