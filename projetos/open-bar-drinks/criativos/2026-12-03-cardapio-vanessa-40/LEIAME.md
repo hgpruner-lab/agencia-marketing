@@ -45,3 +45,16 @@ Advertência no rodapé: "Aprecie com moderação. Proibido para menores de 18 a
 - **Drink Surpresa:** para trocar, clique na taça, use "Substituir" e edite o título e a descrição.
 - **Download:** o proxy do ambiente bloqueia o download do PNG ou PDF. Baixe pelo Canva em Compartilhar > Baixar (PDF para impressão).
 - Nada foi publicado nem compartilhado.
+
+## Ajuste 1 (Henrique) – Rosé Breeze no lugar do Drink Surpresa e notas de sem álcool
+- O "Drink Surpresa" virou **Rosé Breeze**, com a descrição "Gin, licor de laranja e tônica rosé", igual à do cardápio da Arthur Inc.
+- A taça coupe saiu. Entrou a ilustração final do Rosé Breeze da Arthur Inc. (`MAHcs4EW3tc`): taça de gin, cor rosé e só o amor-perfeito lilás. Ficou no mesmo quadro de 135x180 px, sem cortar.
+- **Nota "\*Opção com/sem álcool"**, em negrito:
+  - Moscow Mule: a nota já existia e não mudou.
+  - Caipirinha: o texto trocou de "Limão e maracujá" para a nota padrão, porque agora o morango também tem opção sem álcool.
+  - Bramble e Mojito: nota nova, alinhada à direita como a coluna.
+- Aperol, Fitzgerald e Rosé Breeze ficaram sem nota.
+- Links atuais:
+  - Ver: https://www.canva.com/d/oIG22vdE09G7lEX
+  - Editar: https://www.canva.com/d/OJl-w9E6d9bBuTO
+- Nada mudou no cardápio da Arthur Inc.
