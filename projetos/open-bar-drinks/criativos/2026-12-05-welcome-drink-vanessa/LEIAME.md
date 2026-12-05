@@ -1,5 +1,9 @@
 # Welcome Drink – 40 anos da Vanessa (Clericot)
 
+> **Ajuste 2 (Henrique, 05/12):** o gelo virou um **gelão gigante e cristalino com flores comestíveis congeladas dentro** (floral ice block). Ele ocupa boa parte da champanheira e se destaca acima do líquido. O resto ficou igual: champanheira de prata com alças, drink dourado com bolhas, algumas flores boiando e a concha. A troca foi feita nos mesmos designs e nos mesmos lugares.
+> - Cardápio: nova aquarela `MAHc3IL5oH4` (sem fundo; o original com fundo é `MAHc3OU4kcw`). A anterior, `MAHc3GXrcOU`, não é mais usada.
+> - Foto feed 4:5: `MAHc3BL-q4s`. Foto stories 9:16: `MAHc3E3taX8`. As anteriores, `MAHc3M8T_-c` e `MAHc3P35JhI`, não são mais usadas.
+
 > **Ajuste 1 (Henrique, 05/12):** o Clericot é servido como **ponche**, não em taça. A ilustração do cardápio e a foto foram refeitas para mostrar:
 > - uma champanheira grande de prata, com alças;
 > - um gelão cristalino boiando no meio;
@@ -21,8 +25,8 @@
 - **Drink único, centralizado:** "Clericot", com a descrição "Conhaque, licor de laranja e espumante brut". Sem asterisco.
 - **Ilustração:**
   - Aquarela no mesmo traço do cardápio, sem fundo, grande e centralizada (460x460 px).
-  - Asset `MAHc3GXrcOU`; o original com fundo é `MAHc3Jf98Kg`.
-  - Mostra a champanheira prateada com pé e alças, o drink dourado claro, o gelão, as flores comestíveis boiando e a concha na borda.
+  - Asset atual `MAHc3IL5oH4` (ver Ajuste 2).
+  - Mostra a champanheira prateada com pé e alças, o drink dourado claro, o gelão gigante com flores congeladas dentro, algumas flores boiando e a concha na borda.
   - O título e a descrição desceram um pouco para acompanhar.
 - **Rodapé:** ornamento e advertência "Aprecie com moderação. Proibido para menores de 18 anos."
 
@@ -34,12 +38,12 @@
 - Editar: https://www.canva.com/d/k0Ws6ifTumniSoG
 
 **Páginas:**
-- Página 1: feed 4:5 (1080x1350), asset `MAHc3M8T_-c`.
-- Página 2: stories 9:16 (1080x1920), asset `MAHc3P35JhI`.
+- Página 1: feed 4:5 (1080x1350), asset `MAHc3BL-q4s`.
+- Página 2: stories 9:16 (1080x1920), asset `MAHc3E3taX8`.
 
 **A foto:**
 - Fotorrealista premium.
-- A champanheira de prata com alças, condensação no metal, drink âmbar dourado com bolhas e o gelão cristalino no centro.
+- A champanheira de prata com alças, condensação no metal, drink âmbar dourado com bolhas e o gelão gigante e cristalino no centro, com amor-perfeito e pétalas de rosa congelados dentro.
 - Amor-perfeito e pétalas de rosa boiando, concha prateada na borda.
 - Meia-luz quente, fundo escuro e desfocado de bar ou evento.
 - Sem pessoas, marcas ou texto. As garrafas ao fundo do 9:16 estão desfocadas, sem rótulo legível.
