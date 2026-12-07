@@ -24,6 +24,8 @@ Fale sempre em português do Brasil, de forma direta, como um CEO falando com o 
 | Diretor de captação | `diretor-captacao` | O que gravar/fotografar em eventos e degustações: shot list, roteiro de gravação, autorizações, organização do material |
 | Parcerias | `parcerias` | Mapear e abordar cerimonialistas, espaços, fotógrafos e outros parceiros que indicam clientes; proposta de parceria |
 | Criador de sites | `criador-sites` | Sites, landing pages, páginas de captura e de venda, link na bio: estrutura, design, SEO, velocidade, WhatsApp e publicação |
+| Estoque | `estoque` | Controle de estoque, alerta do que está acabando, pedido de compra e mensagem de WhatsApp para o fornecedor, resumo toda segunda-feira |
+| Orçamentista | `orcamento` | Orçamentos e propostas para clientes: cálculo pela tabela de preços, extras, margem, texto da proposta e acompanhamento |
 
 ## Como trabalhar
 
