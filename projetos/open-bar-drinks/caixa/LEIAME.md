@@ -32,7 +32,9 @@ O caixa começa logo após a **última distribuição de lucros**: o primeiro la
 - **Pix recebido da WH Drinks LTDA** é entrada de evento (empresa). Pix enviado para ela é perguntado ao Henrique.
 - **Distribuição de lucros** (retirada dos sócios, escopo próprio): não entra em despesas, lucro nem margem; aparece num card à parte e sai do saldo da conta. O Florisvaldo é sócio.
 - **Contas fora da empresa** (escopo "fora da empresa", ex.: fatura do cartão e boletos pessoais em aberto): fora do faturamento, das despesas e da margem, mas entram no saldo projetado da conta.
-- **Compra da empresa no cartão de crédito** entra como despesa da empresa na data da compra; a fatura do cartão não conta na empresa. Se a empresa pagar parte da fatura, avaliar para não contar em dobro.
+- **Cartão de crédito: compra no cartão é despesa; pagamento de fatura não é** — mas só quando as compras daquela fatura estão lançadas uma a uma. Aí o pagamento da fatura vira "Pagamento de fatura" (fora das despesas, sai do saldo). Se as compras não estão lançadas, a fatura conta como despesa ("Cartão de crédito") e fica marcada para confirmar o que tem dentro, para os gastos não sumirem do resultado.
+- **Adiantamento ao cartão** (dinheiro da empresa mandado para pagar fatura antes do vencimento) não é despesa: fica fora das despesas e sai do saldo.
+- A fatura do cartão PicPay é conta fora da empresa.
 - Lançamentos **A classificar** ficam fora dos números até o Henrique dizer o que são.
 - Faturamento = entradas da empresa já recebidas. Despesas = saídas da empresa já pagas. Lucro = faturamento − despesas. Margem = lucro ÷ faturamento.
 - A receber / a pagar = lançamentos previstos da empresa.
@@ -52,7 +54,7 @@ Lançamentos marcados "confirmar" (ex.: mercado, Pix recebido de pessoa física)
 
 - Entradas: Evento (sinal), Evento (saldo final), Degustação, Outras entradas.
 - Saídas: Bebidas e insumos, Mercado e frutas, Equipe/freelancers, Locação e materiais, Contabilidade, Transporte, Gráfica e impressão, Alimentação, Marketing, Impostos, Contas fixas, Cartão de crédito, Outras saídas.
-- Fora da despesa: Distribuição de lucros.
+- Fora da despesa (mas saem do saldo): Distribuição de lucros, Adiantamento ao cartão, Pagamento de fatura.
 - Outras: Transferência, A classificar.
 
 ## Como lançar
