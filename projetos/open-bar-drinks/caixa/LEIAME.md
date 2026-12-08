@@ -18,7 +18,7 @@ O caixa começa logo após a **última distribuição de lucros**: o primeiro la
 
 ## O que o painel mostra
 
-- **Cards:** saldo atual da conta, faturamento, despesas, lucro e margem do período, a receber (previsto), a pagar (previsto) e quantos lançamentos estão "A classificar".
+- **Cards:** saldo atual da conta, faturamento, despesas, lucro e margem do período, a receber (previsto), a pagar (previsto), distribuição de lucros, contas fora da empresa e quantos lançamentos estão "A classificar" ou para confirmar.
 - **Período:** desde o início do caixa (padrão), mês atual, mês anterior, 3 meses ou personalizado (vale para os cards e para as despesas por categoria).
 - **Gráficos:** saldo da conta real e projetado, começando no saldo inicial (com as contas previstas pelo vencimento), entradas x saídas por mês e despesas por categoria.
 - **A classificar:** bloco em destaque com o que o time não soube classificar, agrupado por quem recebeu ou pagou.
@@ -28,7 +28,11 @@ O caixa começa logo após a **última distribuição de lucros**: o primeiro la
 ## Regras dos números
 
 - Só entra nos indicadores o que tem escopo **empresa**.
-- **Transferência** entre contas do Henrique e da WH Drinks LTDA não é faturamento nem despesa.
+- **Transferência** (dinheiro do Henrique entrando na conta) não é faturamento nem despesa.
+- **Pix recebido da WH Drinks LTDA** é entrada de evento (empresa). Pix enviado para ela é perguntado ao Henrique.
+- **Distribuição de lucros** (retirada dos sócios, escopo próprio): não entra em despesas, lucro nem margem; aparece num card à parte e sai do saldo da conta. O Florisvaldo é sócio.
+- **Contas fora da empresa** (escopo "fora da empresa", ex.: fatura do cartão e boletos pessoais em aberto): fora do faturamento, das despesas e da margem, mas entram no saldo projetado da conta.
+- **Compra da empresa no cartão de crédito** entra como despesa da empresa na data da compra; a fatura do cartão não conta na empresa. Se a empresa pagar parte da fatura, avaliar para não contar em dobro.
 - Lançamentos **A classificar** ficam fora dos números até o Henrique dizer o que são.
 - Faturamento = entradas da empresa já recebidas. Despesas = saídas da empresa já pagas. Lucro = faturamento − despesas. Margem = lucro ÷ faturamento.
 - A receber / a pagar = lançamentos previstos da empresa.
@@ -47,7 +51,8 @@ Lançamentos marcados "confirmar" (ex.: mercado, Pix recebido de pessoa física)
 ### Categorias
 
 - Entradas: Evento (sinal), Evento (saldo final), Degustação, Outras entradas.
-- Saídas: Bebidas e insumos, Mercado e frutas, Equipe/freelancers, Locação e materiais, Marketing, Impostos, Contas fixas, Cartão de crédito, Retirada do sócio, Outras saídas.
+- Saídas: Bebidas e insumos, Mercado e frutas, Equipe/freelancers, Locação e materiais, Contabilidade, Transporte, Gráfica e impressão, Alimentação, Marketing, Impostos, Contas fixas, Cartão de crédito, Outras saídas.
+- Fora da despesa: Distribuição de lucros.
 - Outras: Transferência, A classificar.
 
 ## Como lançar
@@ -65,5 +70,5 @@ Lançamentos marcados "confirmar" (ex.: mercado, Pix recebido de pessoa física)
 ## Onde os dados ficam (dentro do painel)
 
 - `data/caixa/lancamentos` — os lançamentos (data, descrição, contraparte, valor, categoria, escopo, status, vencimento, evento, origem, id de origem).
-- `data/caixa/regras` — regras "nome → categoria/escopo".
+- `data/caixa/regras` — regras "nome → categoria/escopo", com sentido (entrada, saída ou ambos).
 - `data/caixa/meta` — saldo atual, data da última atualização, data de início e saldo inicial do caixa.
