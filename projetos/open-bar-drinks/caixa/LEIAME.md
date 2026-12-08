@@ -18,7 +18,7 @@ O caixa começa logo após a **última distribuição de lucros**: o primeiro la
 
 ## O que o painel mostra
 
-- **Cards:** saldo atual da conta, faturamento, despesas, lucro e margem do período, a receber (previsto), a pagar (previsto), distribuição de lucros, contas fora da empresa e quantos lançamentos estão "A classificar" ou para confirmar.
+- **Cards:** saldo atual da conta, faturamento, despesas, lucro e margem do período, a receber (previsto), a pagar (previsto), distribuição de lucros e quantos lançamentos estão "A classificar" ou para confirmar.
 - **Período:** desde o início do caixa (padrão), mês atual, mês anterior, 3 meses ou personalizado (vale para os cards e para as despesas por categoria).
 - **Gráficos:** saldo da conta real e projetado, começando no saldo inicial (com as contas previstas pelo vencimento), entradas x saídas por mês e despesas por categoria.
 - **A classificar:** bloco em destaque com o que o time não soube classificar, agrupado por quem recebeu ou pagou.
@@ -31,10 +31,12 @@ O caixa começa logo após a **última distribuição de lucros**: o primeiro la
 - **Transferência** (dinheiro do Henrique entrando na conta) não é faturamento nem despesa.
 - **Pix recebido da WH Drinks LTDA** é entrada de evento (empresa). Pix enviado para ela é perguntado ao Henrique.
 - **Distribuição de lucros** (retirada dos sócios, escopo próprio): não entra em despesas, lucro nem margem; aparece num card à parte e sai do saldo da conta. O Florisvaldo é sócio.
-- **Contas fora da empresa** (escopo "fora da empresa", ex.: fatura do cartão e boletos pessoais em aberto): fora do faturamento, das despesas e da margem, mas entram no saldo projetado da conta.
+- **Contas pessoais** (escopo "pessoal", ex.: fatura de cartão pessoal e boletos pessoais em aberto): ficam fora de todos os números, cards, gráficos e do saldo projetado; aparecem só na lista, com o filtro "Pessoal".
+- **Pagamento pessoal que sair da conta da empresa** entra como Distribuição de lucros, marcado para confirmar.
+- **Saldo projetado:** considera só as entradas e saídas previstas da empresa.
 - **Cartão de crédito: compra no cartão é despesa; pagamento de fatura não é** — mas só quando as compras daquela fatura estão lançadas uma a uma. Aí o pagamento da fatura vira "Pagamento de fatura" (fora das despesas, sai do saldo). Se as compras não estão lançadas, a fatura conta como despesa ("Cartão de crédito") e fica marcada para confirmar o que tem dentro, para os gastos não sumirem do resultado.
 - **Adiantamento ao cartão** (dinheiro da empresa mandado para pagar fatura antes do vencimento) não é despesa: fica fora das despesas e sai do saldo.
-- A fatura do cartão PicPay é conta fora da empresa.
+- Fatura de cartão pessoal é conta pessoal: fica fora do caixa da empresa.
 - Lançamentos **A classificar** ficam fora dos números até o Henrique dizer o que são.
 - Faturamento = entradas da empresa já recebidas. Despesas = saídas da empresa já pagas. Lucro = faturamento − despesas. Margem = lucro ÷ faturamento.
 - A receber / a pagar = lançamentos previstos da empresa.
