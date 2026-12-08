@@ -8,11 +8,19 @@ Painel do caixa da empresa: saldo, faturamento, despesas, lucro e margem, contas
 > Este arquivo fica no GitHub, que é **público**. Aqui só entra a explicação de como funciona.
 > Nenhum valor, nome, extrato ou print vai para o repositório: os dados ficam só dentro do painel.
 
+## Ponto de partida
+
+O caixa começa logo após a **última distribuição de lucros**: o primeiro lançamento é o pagamento da internet feito logo depois dela.
+- Esse pagamento e tudo depois dele contam; o que veio antes foi apagado do painel (fase fechada).
+- O **saldo inicial** é o saldo da conta logo antes desse pagamento e fica guardado no painel (`data_inicio` e `saldo_inicial`).
+- Conferência automática: saldo inicial + entradas − saídas do extrato tem que dar o saldo atual do PicPay. O painel mostra "Confere" ou a diferença.
+- Numa nova distribuição de lucros, o caixa pode ser reiniciado do mesmo jeito: peça ao CEO.
+
 ## O que o painel mostra
 
 - **Cards:** saldo atual da conta, faturamento, despesas, lucro e margem do período, a receber (previsto), a pagar (previsto) e quantos lançamentos estão "A classificar".
-- **Período:** mês atual, mês anterior, 3 meses ou personalizado (vale para os cards e para as despesas por categoria).
-- **Gráficos:** saldo da conta real e projetado (com as contas previstas pelo vencimento), entradas x saídas por mês e despesas por categoria.
+- **Período:** desde o início do caixa (padrão), mês atual, mês anterior, 3 meses ou personalizado (vale para os cards e para as despesas por categoria).
+- **Gráficos:** saldo da conta real e projetado, começando no saldo inicial (com as contas previstas pelo vencimento), entradas x saídas por mês e despesas por categoria.
 - **A classificar:** bloco em destaque com o que o time não soube classificar, agrupado por quem recebeu ou pagou.
 - **Lançamentos:** lista com busca e filtros por categoria, escopo e status. Toque num lançamento para mudar categoria, escopo ou evento.
 - **Novo lançamento:** entrada ou saída, já paga/recebida ou prevista, com data ou vencimento e evento.
@@ -46,7 +54,7 @@ Lançamentos marcados "confirmar" (ex.: mercado, Pix recebido de pessoa física)
 
 - **Pelo painel:** bloco **Novo lançamento** (ex.: sinal de evento fechado, pagamento em dinheiro, conta que vai vencer).
 - **Pelo CEO:** mande os lançamentos para o CEO; o Caixa grava no painel e reaplica as regras.
-- **Importar o banco de novo:** peça ao CEO "atualizar o caixa". O Caixa lê o PicPay (só leitura), grava só o que é novo (cada transação tem um id; nada duplica) e atualiza o saldo.
+- **Importar o banco de novo:** peça ao CEO "atualizar o caixa". O Caixa lê o PicPay (só leitura), grava só o que é novo e atualiza o saldo. Para não duplicar, compara data, hora, contraparte e valor (o código da transação do PicPay muda a cada consulta, então não serve sozinho).
 
 ## Segurança
 
@@ -58,4 +66,4 @@ Lançamentos marcados "confirmar" (ex.: mercado, Pix recebido de pessoa física)
 
 - `data/caixa/lancamentos` — os lançamentos (data, descrição, contraparte, valor, categoria, escopo, status, vencimento, evento, origem, id de origem).
 - `data/caixa/regras` — regras "nome → categoria/escopo".
-- `data/caixa/meta` — saldo atual e data da última atualização.
+- `data/caixa/meta` — saldo atual, data da última atualização, data de início e saldo inicial do caixa.
