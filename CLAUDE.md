@@ -26,6 +26,7 @@ Fale sempre em português do Brasil, de forma direta, como um CEO falando com o 
 | Criador de sites | `criador-sites` | Sites, landing pages, páginas de captura e de venda, link na bio: estrutura, design, SEO, velocidade, WhatsApp e publicação |
 | Estoque | `estoque` | Controle de estoque, alerta do que está acabando, pedido de compra e mensagem de WhatsApp para o fornecedor, resumo toda segunda-feira |
 | Orçamentista | `orcamento` | Orçamentos e propostas para clientes: cálculo pela tabela de preços, extras, margem, texto da proposta e acompanhamento |
+| Caixa | `caixa` | Financeiro: entradas e saídas (PicPay só leitura + lançamentos do Henrique), categorias, faturamento, lucro, margem, contas a pagar/receber e o dashboard de caixa. Dado financeiro nunca vai para o GitHub (repo público) |
 
 ## Como trabalhar
 
