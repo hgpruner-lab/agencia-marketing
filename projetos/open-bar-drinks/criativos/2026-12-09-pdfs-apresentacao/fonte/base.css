@@ -46,7 +46,7 @@ p.lead b,p.body b{font-weight:600;color:var(--ink)}
 .slot b{font:600 20px/1 var(--sans);letter-spacing:.26em;text-transform:uppercase;color:var(--amb);margin-bottom:12px}
 .slot span{font:400 25px/1.35 var(--sans);color:var(--mut)}
 /* nota de pendência (só na versão de trabalho) */
-.pend{position:absolute;z-index:30;max-width:560px;border-left:3px solid var(--amb);padding:10px 0 10px 18px;font:400 22px/1.35 var(--sans);color:var(--amb);background:rgba(30,26,31,.82)}
+.pend{position:absolute;z-index:30;max-width:560px;border-left:3px solid var(--amb);padding:8px 14px 8px 16px;font:400 20px/1.3 var(--sans);color:var(--amb);background:rgba(30,26,31,.82)}
 .pend b{font-weight:700;letter-spacing:.2em;font-size:17px;text-transform:uppercase;display:block;margin-bottom:5px}
 
 /* capa */
@@ -87,7 +87,7 @@ p.lead b,p.body b{font-weight:600;color:var(--ink)}
 .col .n{font:400 italic 40px/1 var(--serif);color:var(--amb);margin-bottom:22px;display:block}
 
 /* contato */
-.btn{display:inline-flex;align-items:center;gap:20px;background:var(--amb);color:#1E1A1F;font:700 38px/1 var(--sans);padding:32px 46px;letter-spacing:.01em}
+.btn{display:inline-flex;align-items:center;gap:20px;background:var(--amb);color:#1E1A1F;font:700 34px/1 var(--sans);padding:29px 38px;white-space:nowrap;letter-spacing:.01em}
 .btn svg{width:40px;height:40px}
 .btn.ghost{background:none;color:var(--amb);border:2px solid var(--amb)}
 .legal{font:400 21px/1.4 var(--sans);color:#8E857E;letter-spacing:.04em}

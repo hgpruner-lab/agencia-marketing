@@ -113,7 +113,7 @@ Vi a Marcante no calendário da Univali com Direito em 2027 e conheci a linha Pr
 - **Tamanho:** 353 caracteres
 
 ```
-Vi que a colação de Arquitetura da Univali de fevereiro, no Maria's, é com a VOA. Aqui é o Henrique, da WH Drinks, de Florianópolis, a uma hora dali. Fazemos bar de drinks para formaturas com flair e o logo da turma no copo, e temos espaço próprio para a comissão degustar antes. Quem cuida de fornecedores de bar nos eventos de vocês em Santa Catarina?
+Vi que a colação de Arquitetura da Univali de fevereiro, no Maria's, é com a VOA. Aqui é o Henrique, da WH Drinks, de Florianópolis. Fazemos bar de drinks para formaturas com flair e o logo da turma no copo, e temos espaço próprio para a comissão degustar antes. Quem cuida de fornecedores de bar nos eventos de vocês em Santa Catarina?
 ```
 - **Conferir antes de enviar:** Conferir o calendário (data e empresa).
 
