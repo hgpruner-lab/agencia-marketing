@@ -1,5 +1,13 @@
 {
  "id": "D02",
+ "notes": [
+  {
+   "s": 11.727,
+   "e": 15.327,
+   "text": "Na empresa anterior: *sem degustação*"
+  }
+ ],
+ "titleOut": 0,
  "fps": 30,
  "tEnd": 20.6667,
  "dur": 24.6667,

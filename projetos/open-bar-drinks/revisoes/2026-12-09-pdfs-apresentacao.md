@@ -96,3 +96,71 @@
 ---
 
 **Veredito em uma linha para o CEO:** AJUSTAR. Texto dentro das regras do Henrique e depoimento fiel, mas os PDFs não saem antes de o Designer tirar rostos de convidadas e marcas de terceiros das fotos, trocar "no copo" por "no drink" e aumentar o aviso legal, e de o Henrique decidir sobre a promessa de vídeo (Formaturas pág. 6), os modelos de parceria (pág. 7) e congressos e casamentos (Parceiros pág. 1 e 3).
+
+---
+
+# 2ª volta (09/12/2026)
+
+**Como revisei:** texto extraído página a página dos três PDFs, as 18 páginas em tamanho real (Formaturas 1 a 8, Parceiros 1 a 9 e a versão de 1 página), zoom nos pontos de risco (plaquinha e cardápios sobre o balcão, reflexos no espelho do bar, logo da turma), links dos botões e tamanho do aviso legal no PDF. Conferi com o briefing atualizado (comissão de 10%, casamento e convenção feitos, congresso nunca, "sem fila" sustentado, Sebrae só em texto e sem número) e com a transcrição do depoimento. Os PDFs não foram alterados.
+
+## Pontos da 1ª volta
+
+| # | Ponto | Situação |
+|---|---|---|
+| 1 | Rostos de convidadas | **Resolvido.** Nenhum convidado aparece. Os reflexos no espelho do bar mostram só pernas e roupa, sem rosto. |
+| 2 | Marcas de terceiros | **Resolvido.** Sem letreiro laranja, sem homem de jaqueta e sem tapete com marca legível. Rótulos e garrafas desfocados. Os cardápios e a plaquinha sobre o balcão ficaram ilegíveis. |
+| 3 | Pessoas da equipe nas fotos | **Depende do Henrique.** Falta a autorização de imagem do bartender da foto principal e do bartender do flair (veja a lista final). |
+| 4 | "No copo" x "no drink" | **Resolvido** nos três arquivos. |
+| 5 | Aviso legal pequeno | **Resolvido.** O texto está maior (cerca de 60% do texto de apoio) e dá para ler no celular deitado. |
+| 6 | Qualidade das fotos | **Melhorou, mas segue pendente.** A capa agora é nítida e o bartender está sorrindo. O quadro do flair (Formaturas pág. 3, Parceiros pág. 4) continua borrado, com o bartender de boca aberta. Só resolve com foto melhor, sem bloquear o envio. |
+| F1 | Capa de Formaturas | **Resolvido** (foto nova, sem letreiro). |
+| F2 | Rosto e "no copo" | **Resolvido.** |
+| F3 | Logo da turma no PDF comercial | **Depende do Henrique** (lista final). |
+| F4 | "+10 ANOS" | **Resolvido.** O título agora é "Bartenders com +10 anos". |
+| F4 | "Baile cheio, bar sem fila" | **Resolvido pelo briefing**, porque o Henrique sustenta o "sem fila". Fica a observação 2 abaixo sobre a foto. |
+| F5 | Tapete com marca | **Resolvido.** |
+| F6 | Promessa de vídeo e fotos para a empresa | **Resolvido.** A promessa saiu e a página virou "Quem já brindou com a WH", com o histórico confirmado no briefing. |
+| F7 | Três modelos de parceria | **Resolvido.** Agora são "Indicação: 10% do valor total do evento", igual ao briefing, e "Outro formato… a gente combina na conversa". |
+| F7 | PR · SC · RS | **Ok pelo briefing.** O atendimento no Sul foi confirmado em 02/12; a restrição a SC vale só para anúncios. Fica na lista para o Henrique só como confirmação. |
+| F8 | "Saem com a proposta" | **Resolvido** ("conversamos sobre a proposta"). |
+| F8 | "Chama" x "Chamem" | **Resolvido.** |
+| F8 | Botão abre o Instagram | **Depende do Henrique** (número do WhatsApp). O link do Instagram funciona e o texto alternativo ("respondam a mensagem…") está correto. |
+| P1/P3 | Congressos, convenções e casamentos | **Resolvido.** Casamento e convenção aparecem como feitos; congresso aparece só como "Preparados para congresso" / "Estamos preparados para congresso". |
+| P3 | Blocos desiguais | **Resolvido.** Os quatro blocos estão padronizados (01 a 04, sem foto). |
+| P3 | Rostos e foto de "Empresas" | **Resolvido** (a página ficou sem fotos). |
+| P4 | Letreiro | **Resolvido.** |
+| P5 | "Drink do seu evento" | **Resolvido** (saiu). |
+| P5 | Lista de drinks | **Depende do Henrique.** Aperol Spritz e Fitzgerald continuam fora do briefing. |
+| P6 | "Sem fila" duas vezes, "cerimonialista" | **Resolvido.** Aparece uma vez só e o texto agora diz "o espaço e a organização do evento". O passo a passo de 1 a 5 ainda **depende do Henrique**. |
+| P7 | Depoimento sem autorização | **Depende do Henrique.** O texto continua fiel à transcrição: o título "A nossa palavra base foi segurança" vem de IMG_2429 [00:13]. Sem nome e sem rosto. |
+| P8 | Retorno por indicação | **Resolvido.** Agora diz "Sua indicação: 10% do valor total do evento fechado", conforme o briefing. Continua valendo **não mandar esta página para conselhos e entidades** (CREA, OAB, Sebrae), como o LEIAME já orienta. |
+| 1 pág. | Vídeo para a empresa, "Responda", letreiro | **Resolvido.** O "sem fila" fica sustentado pelo briefing. |
+
+## O que surgiu de novo (nenhum ponto bloqueia o envio)
+
+1. **"Veem o flair de perto" na degustação** (Formaturas pág. 8, Parceiros pág. 9). Promete flair na degustação, e isso não está no briefing. O Henrique confirma; se não houver flair na degustação, o Designer troca por "conhecem a equipe".
+2. **A mesma foto aparece 6 vezes**: o bartender no balcão de espelho, ao ar livre, num jardim de casa. Está nas capas dos dois PDFs, em Formaturas pág. 4, em Parceiros pág. 2 e 6 e na versão de 1 página. Na pág. 4 ela fica sob o título "Baile cheio, bar sem fila" e mostra um bar só, sem público. É material real e não engana ninguém, mas enfraquece o "evento grande". Quando chegarem o vídeo do Sebrae e as fotos de casamento e convenção, o Designer troca pelo menos a pág. 4 de Formaturas e a pág. 6 de Parceiros.
+3. **"Outro formato: bar dentro do pacote da turma"** (Formaturas pág. 7). Abre uma negociação que o Henrique ainda não decidiu (LEIAME, item 9). O texto não promete nada além de conversar. Ele só precisa saber que a página convida a essa conversa.
+4. **Ajustes de texto opcionais (Designer):** em Formaturas pág. 6, "Com bartenders com mais de 10 anos…" repete o "com"; sugestão: "Sempre com bartenders de mais de 10 anos de experiência". Em Formaturas pág. 7, a palavra "Sul." ficou sozinha na última linha. Em Parceiros pág. 6, "Estrutura dimensionada para o (tamanho do) evento" aparece duas vezes na mesma página.
+5. **Plaquinha do welcome drink** (Formaturas pág. 2). Dá para ler "BAR M…" em letra cursiva, cortado na borda da foto. A linha com o nome está desfocada e não se identifica ninguém. Basta o Designer conferir que o nome da cliente não está nesse "BAR M…".
+
+Português: sem erros de ortografia ou de gramática. O tratamento está coerente: "vocês" em Formaturas e "você" em Parceiros.
+
+## Veredito da 2ª volta
+
+**APROVADO COM PENDÊNCIAS DO HENRIQUE.** Todos os apontamentos do Designer da 1ª volta foram resolvidos. O que falta é decisão ou autorização do Henrique. Enquanto ela não vier, vale a regra de cada item abaixo.
+
+## Lista final do que depende do Henrique
+
+1. **Autorização das clientes do depoimento.** Sem ela, Parceiros pág. 7 sai antes do envio.
+2. **Autorização de imagem dos dois bartenders**: o do balcão (capas, Formaturas pág. 4, Parceiros pág. 2 e 6, versão de 1 página) e o do flair (Formaturas pág. 3, Parceiros pág. 4). Sem ela, o Designer troca por fotos sem rosto.
+3. **Logo da turma de Medicina em PDF comercial** (Formaturas pág. 3, Parceiros pág. 4, versão de 1 página). Foi liberado só para anúncios. Sem a confirmação, o Designer desfoca o logo.
+4. **Lista de drinks:** confirmar Aperol Spritz e Fitzgerald (Parceiros pág. 5).
+5. **Flair na degustação:** confirmar (Formaturas pág. 8, Parceiros pág. 9).
+6. **Passo a passo da operação** (Parceiros pág. 6): confirmar os 5 passos.
+7. **Número do WhatsApp comercial** para o botão. Não bloqueia o envio, porque o Instagram funciona.
+8. **Ciência de duas coisas:** "bar dentro do pacote da turma" fica aberto para conversa (Formaturas pág. 7), e PR · SC · RS aparecem no material comercial (já confirmado no briefing).
+9. **Regra de envio:** Parceiros pág. 8 (10% por indicação) não vai para conselhos e entidades (CREA, OAB, Sebrae).
+10. **Material que melhora sem bloquear:** vídeo do evento do Sebrae e fotos de casamento e convenção, para substituir a foto repetida e o quadro borrado do flair.
+
+**Veredito em uma linha para o CEO:** APROVADO COM PENDÊNCIAS DO HENRIQUE. Os ajustes da 1ª volta foram todos resolvidos e não há convidados, marcas, nomes de clientes nem promessas fora do briefing. Antes de enviar, o Henrique precisa autorizar o depoimento (senão Parceiros pág. 7 sai), a imagem dos bartenders e o logo da turma em PDF comercial, e confirmar a lista de drinks e o flair na degustação.

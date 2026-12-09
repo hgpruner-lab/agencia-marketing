@@ -35,6 +35,7 @@ V['D02'] = dict(
     titles=[["Por que elas", "*trocaram* de bar?"], ["Mais barato", "*nem sempre* compensa"]],
     cta=("Solicite seu", "*orçamento*", "Pelo link na bio"),
     icons=[('2430', 59.80, 'heart'), ('2430', 45.82, 'spark')],
+    notes=[('2430', 41.70, 45.30, 'Na empresa anterior: *sem degustação*')],
     segs=[
         ('2430', 27.15, 29.75, WIDE, 'cold',
          "O@27.25 *barato@27.35 sai@27.95 *caro.@28.20|28.80", [(28.20, TWO)]),
@@ -74,6 +75,7 @@ V['D04'] = dict(
     titles=[["Ela fez o *próprio*", "*drink* na festa"], ["“Eu *nunca* tinha", "feito um drink”"]],
     cta=("Solicite seu", "*orçamento*", "Pelo link na bio"),
     icons=[('2431', 65.54, 'heart'), ('2431', 72.53, 'spark')],
+    title_out=2.2,  # depois disso a cliente chega perto da camera e a placa cobriria o rosto
     segs=[
         ('2431', 49.95, 54.85, WIDE, 'cold',
          "Eu@50.02 acabei@50.14 de@50.42 fazer@50.52 esse@50.92 *drink@51.15 aqui,@51.45 galera.@52.10|52.60 E@52.85 eu@52.95 *nunca@53.05 tinha@53.50 feito@53.75 um@54.05 *drink.@54.20|54.75",
@@ -84,7 +86,7 @@ V['D04'] = dict(
          "eles@63.36 têm@63.54 a@63.66 responsabilidade@63.70 de@64.48 trazer@64.62 pra@65.00 gente@65.16 um@65.46 *bem-estar@65.54 durante@66.16 o@66.48 *evento.@66.56|67.23",
          [(63.36, TWO)]),
         ('2431', 68.60, 73.62, OLIVE31, 'whip',
-         "Para@68.65 mim,@68.85 hoje@69.10 eu@69.33 sei@69.45 fazer@69.59 um@69.81 *Aperol.@69.89|70.41 Há@70.75 *três@71.39 *semanas@71.61 atrás@71.97 eu@72.33 não@72.39 *sabia.@72.53|73.58",
+         "Para@68.65 mim,@68.85 hoje@69.10 eu@69.33 sei@69.45 fazer@69.59 um@69.81 Aperol.@69.89|70.41 Há@70.75 *três@71.39 *semanas@71.61 atrás@71.97 eu@72.33 não@72.39 *sabia.@72.53|73.58",
          [(70.70, WIDE)]),
     ])
 

@@ -55,7 +55,8 @@ def timeline(vid):
                 return round(t0 + st - a, 3)
         raise SystemExit(f'icone fora dos trechos: {f} {st}')
     icons = [dict(t=tl(f, st), icon=ic) for (f, st, ic) in v['icons']]
-    d = dict(id=vid, fps=FPS, tEnd=t, dur=round(t + END, 4), segs=segs, shots=shots, words=words, whips=whips,
+    notes = [dict(s=tl(f, a), e=tl(f, b), text=tx) for (f, a, b, tx) in v.get('notes', [])]
+    d = dict(id=vid, notes=notes, titleOut=v.get('title_out', 0), fps=FPS, tEnd=t, dur=round(t + END, 4), segs=segs, shots=shots, words=words, whips=whips,
              icons=icons, titles=v['titles'], cta=v['cta'])
     return d, src
 

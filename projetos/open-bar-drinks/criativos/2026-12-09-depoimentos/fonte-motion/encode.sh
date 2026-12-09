@@ -8,5 +8,5 @@ AOPT="-c:a aac -b:a 160k -ar 48000 -ac 2"
 ffmpeg -v error -y -framerate 30 -i $SCR/out/$c/%04d.jpg -i $SCR/audio/$c.wav -vf format=yuv420p $VOPT $AOPT -t $D $R/$c.mp4
 T=$SCR/out/${c}_Bfull; rm -rf $T; mkdir -p $T; ln -s $SCR/out/$c/*.jpg $T/; for f in $SCR/out/${c}_B/*.jpg; do ln -sf $f $T/; done
 ffmpeg -v error -y -framerate 30 -i $T/%04d.jpg -i $SCR/audio/$c.wav -vf format=yuv420p $VOPT $AOPT -t $D $R/$c-ganchoB.mp4
-ffmpeg -v error -y -i $SCR/out/$c/0048.jpg $R/$c-capa.png
+ffmpeg -v error -y -i $SCR/out/${c}_capa/0048.jpg $R/$c-capa.png   # capa sem a camada de legenda
 ls -la $R/$c.mp4 $R/$c-ganchoB.mp4 $R/$c-capa.png | awk '{print $5, $9}'

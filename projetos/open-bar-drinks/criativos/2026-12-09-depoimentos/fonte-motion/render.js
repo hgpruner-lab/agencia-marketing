@@ -8,7 +8,7 @@ const path = require('path'), fs = require('fs');
   const b = await chromium.launch({ args: ['--allow-file-access-from-files'] });
   const pg = await b.newPage({ viewport: { width: 1080, height: 1920 } });
   pg.on('console', x => console.log('console:', x.text())); pg.on('pageerror', e => console.log('ERR', e.message));
-  await pg.goto('file://' + path.join(S, 'comp.html') + '?v=' + c + '&hv=' + (hv || 0) + '&clips=' + encodeURIComponent('file://' + clips));
+  await pg.goto('file://' + path.join(S, 'comp.html') + '?v=' + c + '&hv=' + (hv || 0) + (process.env.CAPA ? '&capa=1' : '') + '&clips=' + encodeURIComponent('file://' + clips));
   await pg.evaluate(async () => {
     const fams = ['700 80px "Playfair Display"', 'italic 700 80px "Playfair Display"', '900 80px "Playfair Display"', 'italic 900 80px "Playfair Display"',
       '500 40px "Inter Tight"', '600 40px "Inter Tight"', '700 40px "Inter Tight"'];

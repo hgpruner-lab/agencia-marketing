@@ -7,7 +7,7 @@ Material bruto: `brutos/IMG_2429.MOV`, `IMG_2430.MOV`, `IMG_2431.MOV` (iPhone, 4
 
 ## Os vídeos
 
-Todos: 9:16, 1080x1920, 30 fps, H.264 + AAC, voz em cerca de −14 LUFS, legenda palavra a palavra com destaque em âmbar, selo giratório "Depoimento real · cliente WH Drinks" + etiqueta "Confraternização de empresa", "Beba com moderação" o tempo todo, tela final animada de 4 s (logo + chamada + "link na bio" + "ou chama no WhatsApp").
+Todos: 9:16, 1080x1920, 30 fps, H.264 + AAC, voz em cerca de −14 LUFS, legenda palavra a palavra com destaque em âmbar, selo giratório "Depoimento real · cliente WH Drinks" + etiqueta "Confraternização de empresa", "Beba com moderação" fixa desde o primeiro quadro (plaquinha escura, 30 px), tela final animada de 4 s (logo + chamada + "link na bio" + "ou chama no WhatsApp"), com tudo acima de 1.450 px para não ficar sob a interface do Instagram.
 Cada vídeo tem **2 variações de gancho** (título dos 3 primeiros segundos): `Dxx.mp4` (A) e `Dxx-ganchoB.mp4` (B). A fala de abertura é a mesma.
 
 | Vídeo | Ângulo | Fala de abertura (corte frio) | Título A | Título B | Duração | Tela final |
@@ -18,7 +18,7 @@ Cada vídeo tem **2 variações de gancho** (título dos 3 primeiros segundos): 
 | `render/D04.mp4` | Experiência: ela fez o próprio drink | "Eu acabei de fazer esse drink aqui, galera. E eu nunca tinha feito um drink." | Ela fez o próprio drink na festa | "Eu nunca tinha feito um drink" | 22,9 s | Solicite seu orçamento |
 | `render/D05.mp4` | A festa foi boa / ano que vem de novo | "A gente até tá meio triste que tá acabando." | O único defeito da festa | Deu até tristeza quando acabou | 19,7 s | Agende sua degustação |
 
-Capas: `render/D01-capa.png` … `render/D05-capa.png` (quadro de 1,6 s, com o título A).
+Capas: `render/D01-capa.png` … `render/D05-capa.png` (quadro de 1,6 s, só com título A, selo e foto, sem a camada de legenda).
 
 ## Transcrição usada em cada vídeo (fiel à fala; só corrigido erro da transcrição automática)
 
@@ -59,7 +59,7 @@ Transcrições completas dos 3 brutos: `transcricoes/IMG_2429.md`, `IMG_2430.md`
 
 ## Como foi editado
 
-- Corte frio na fala mais forte + título em placa escura sobre o céu (entra com pop, sublinhado âmbar desenhando, fica mais de 2 s parado).
+- Corte frio na fala mais forte + título em placa escura sobre o céu, já com o texto no quadro 0 (pop curto, sublinhado âmbar desenhando, fica mais de 2 s parado). No D04 o título sai em 2,2 s, antes de a cliente chegar perto da câmera.
 - Cortes de respiro e de "né / então, assim", com punch-in (troca de enquadramento aberto, plano das duas, close em quem fala) e transição curta com movimento e brilho âmbar entre assuntos.
 - Legenda sincronizada pelos tempos de palavra da transcrição; palavras-chave em Playfair itálico âmbar com sublinhado desenhando; 1 ou 2 ícones próprios por vídeo (coração, brilho, check).
 - Imagem: conversão HDR para SDR (tone mapping, recupera as nuvens do céu), contraste e calor leves, vinheta e granulado discretos.
@@ -69,10 +69,10 @@ Transcrições completas dos 3 brutos: `transcricoes/IMG_2429.md`, `IMG_2430.md`
 ## Pontos de atenção
 
 1. **Conferência de áudio:** a sincronia e os pontos de corte foram conferidos pelos tempos de palavra e pela energia do áudio, não por escuta. Assistir os 5 com som antes de postar. O trecho de abertura do D04 tem falas sobrepostas e risos; a legenda desse trecho foi sincronizada por frase e pode estar alguns décimos fora.
-2. **Bebida alcoólica (CONAR):** as duas aparecem com drink na mão o tempo todo; "Beba com moderação" está em todos os quadros. Ao fundo aparece um **parquinho infantil colorido** em praticamente todos os planos (o CONAR pede para não associar bebida a universo infantil). Em orgânico o risco é baixo; para impulsionar ou virar anúncio, avaliar.
+2. **Bebida alcoólica (CONAR):** as duas aparecem com drink na mão o tempo todo; "Beba com moderação" está em todos os quadros, do primeiro ao último. Ao fundo aparece um **parquinho infantil colorido** em praticamente todos os planos (o CONAR pede para não associar bebida a universo infantil). Em orgânico o risco é baixo; para impulsionar ou virar anúncio, avaliar.
 3. **Idade aparente:** a cliente de verde-oliva aparenta bem mais de 25. A de vermelho aparenta ser adulta jovem, na faixa em que não dá para garantir "25 ou mais" só pela imagem: confirmar com o Henrique antes de usar em anúncio pago.
-4. **D02 compara com o fornecedor anterior** ("o barato sai caro", "a degustação que não houve"). A empresa não é citada, e a parte mais dura ficou de fora, mas é publicidade comparativa/depreciativa em potencial. Decisão do Henrique.
-5. **D04 cita a marca "Aperol"** na fala e na legenda (marca de terceiro), e mostra a cliente preparando o próprio drink: pode criar expectativa de que "fazer o seu drink" faz parte do serviço. Se não for oferecido sempre, vale ajustar o título ou cortar a última frase.
+4. **D02 compara com o fornecedor anterior** ("o barato sai caro", "a degustação que não houve"). A empresa não é citada, e a parte mais dura ficou de fora, mas é publicidade comparativa/depreciativa em potencial. No trecho "a degustação que não houve" entra a etiqueta "Na empresa anterior: sem degustação", para não parecer que foi a WH. Decisão do Henrique; não usar em anúncio.
+5. **D04 cita a marca "Aperol"** na fala e na legenda (marca de terceiro; na legenda fica em texto branco comum, sem destaque), e mostra a cliente preparando o próprio drink: pode criar expectativa de que "fazer o seu drink" faz parte do serviço. Se não for oferecido sempre, vale ajustar o título ou cortar a última frase.
 6. **Promessas na fala:** "vocês iriam estar aqui na hora certa" e "os drinks iriam ser muito bons" (D01) são opinião da cliente, mas funcionam como promessa de pontualidade e qualidade. A degustação é citada como motivo de segurança (D01, D02), sem falar em cortesia nem preço.
 7. Fora dos vídeos, de propósito: nome da empresa e das pessoas, a piada do desconto na hora extra, "não vou de carro porque os drinks são muito bons", e as falas sobre newsletter e picolés.
 
@@ -82,3 +82,16 @@ Transcrições completas dos 3 brutos: `transcricoes/IMG_2429.md`, `IMG_2430.md`
 - `fonte-motion/`: `specs.py` (roteiro de corte, legendas, enquadramentos), `build.py` (dados, áudio, quadros do bruto), `comp.html` (motion), `render.js`, `renderv.sh`, `encode.sh`, `fazer-tudo.sh`, `data/`, `fonts/`, `assets/`
 - `transcricoes/`: transcrições revisadas
 - `trabalho/`: temporários (ignorado pelo git)
+
+## Rodada 2 (ajustes da Revisora, 09/12)
+
+Parecer: `revisoes/2026-12-09-depoimentos.md`. Re-render dos 5 vídeos (A e B) e das capas com:
+1. Capas sem legenda (só título, selo e foto).
+2. "Beba com moderação" fixa desde o quadro 0, maior (30 px), branca 100% opaca sobre plaquinha escura.
+3. Tela final ~200 px mais alta: "@WHDRINKS · SANTA CATARINA" em ~1.320 px e "Beba com moderação" em ~1.400 px; "ou chama no WhatsApp" e o @ um pouco maiores.
+4. Título com texto desde o quadro 0 (sem placa vazia).
+5. D02: etiqueta "Na empresa anterior: sem degustação" por 3,6 s no trecho da degustação.
+6. D04: título sai em 2,2 s (A e B), sem cobrir o rosto; "Aperol" sem destaque âmbar.
+7. Tela final sem o cursor de mão (o botão só pulsa).
+
+Não feito, de propósito: versão sem parquinho (só se o Henrique quiser anúncio). Recomendações da Revisora que não são de edição: D03 usar o gancho A; D04 escolher gancho A ou B conforme o "fazer o próprio drink" ser ou não parte do serviço; D05 é o mais animado para postar primeiro.
