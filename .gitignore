@@ -17,3 +17,12 @@ __pycache__/
 **/brutos/*.wav
 **/brutos/*.jpg
 **/trabalho/
+
+# acervo bruto do Drive (fotos e vídeos de eventos) fica fora do git
+**/acervo-*/brutos/
+**/acervo-*/trabalho/
+**/brutos/*.HEIC
+**/brutos/*.heic
+**/brutos/*.JPG
+**/brutos/*.jpeg
+**/brutos/*.png

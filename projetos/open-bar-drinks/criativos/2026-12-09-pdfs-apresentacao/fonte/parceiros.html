@@ -8,12 +8,16 @@
 .split .foot{right:852px}
 .cover h1{font-size:104px}
 .cover .txt{width:1000px}
-.q2 h2{font-size:80px}
-.q2 h2+.rule{margin:40px 0 36px}
-.ticks{list-style:none;margin-top:40px}
-.ticks li{font:500 34px/1.3 var(--sans);color:var(--ink);padding:19px 0 19px 54px;border-top:1.5px solid var(--line);position:relative}
+.cover .bgimg{height:120%;top:-8%;right:-70px}
+.cover .veil{background:linear-gradient(90deg,var(--bg) 0%,var(--bg) 37%,rgba(30,26,31,.86) 47%,rgba(30,26,31,.1) 70%,rgba(30,26,31,0) 100%),linear-gradient(180deg,rgba(30,26,31,.5) 0%,rgba(30,26,31,0) 26%,rgba(30,26,31,0) 66%,rgba(30,26,31,.9) 100%)}
+.q2 h2{font-size:76px}
+.q2 .txt{top:104px}
+.q2 .kicker{margin-bottom:36px}
+.q2 h2+.rule{margin:34px 0 30px}
+.ticks{list-style:none;margin-top:32px}
+.ticks li{font:500 32px/1.3 var(--sans);color:var(--ink);padding:16px 0 16px 54px;border-top:1.5px solid var(--line);position:relative}
 .ticks li:last-child{border-bottom:1.5px solid var(--line)}
-.ticks li::before{content:"";position:absolute;left:4px;top:38px;width:28px;height:3px;background:var(--amb)}
+.ticks li::before{content:"";position:absolute;left:4px;top:35px;width:28px;height:3px;background:var(--amb)}
 .q3 .in{position:absolute;left:112px;top:112px}
 .q3 h2{margin-top:40px}
 .q3 .pan{position:absolute;top:352px;width:406px;height:618px;background:var(--bg2);overflow:hidden}
@@ -30,6 +34,8 @@
 .q4 .ph.b{left:1388px;top:0;width:532px;height:1080px}
 .q4 .foot{right:1192px}
 .q4 .nlist li{padding:22px 0}
+.q4 .nlist .tx{font-size:31px}
+.q4 .nlist .tx b{font-size:40px}
 .q5 h2{font-size:88px}
 .menu{display:grid;grid-template-columns:1fr 1fr;column-gap:60px;margin-top:6px}
 .menu div{font:700 48px/1 var(--serif);color:var(--ink);padding:21px 0;border-top:1.5px solid var(--line);white-space:nowrap}
@@ -60,7 +66,10 @@
 .q8 .in{position:absolute;left:112px;right:112px;top:112px}
 .q8 h2{margin:40px 0 56px}
 .q8 .g{display:grid;grid-template-columns:1fr 1fr;column-gap:80px}
-.q8 .g .nlist li{min-height:206px}
+.q8 .g .nlist li{min-height:262px;padding:36px 0}
+.q8 .g .nlist .tx{font-size:38px}
+.q8 .g .nlist .tx b{font-size:52px;margin-bottom:12px}
+.q8 .g .nlist .i{font-size:54px}
 .q8 .g .nlist li:last-child{border-bottom:1.5px solid var(--line)}
 .q9 .painel{position:absolute;right:0;top:0;width:740px;height:1080px;background:var(--bg2);display:flex;align-items:center;justify-content:center}
 .q9 .painel img{width:440px}
@@ -94,11 +103,11 @@
     <ul class="ticks">
       <li>Bartenders com mais de 10 anos de experiência</li>
       <li>Espaço físico próprio para degustação</li>
-      <li>2 módulos de bar próprios + módulos extras conforme o evento</li>
+      <li>2 módulos de bar próprios + extras conforme o evento</li>
     </ul>
   </div>
-  <div class="ph fadeL shade e"><img src="img/flair2.jpg" alt="" style="object-position:62% 50%"><div class="cap"><i>Flair</i> · pré-formatura de Medicina</div></div>
-  <div class="ph fadeL shade t" style="height:520px"><img src="img/flair2.jpg" alt="" style="object-position:62% 30%"></div>
+  <div class="ph fadeL shade e"><img src="img/flair2.jpg" alt="" style="object-position:35% 50%"><div class="cap"><i>Flair</i> · pré-formatura de Medicina</div></div>
+  <div class="ph fadeL shade t" style="height:520px"><img src="img/flair2.jpg" alt="" style="object-position:35% 20%"></div>
   <div class="slot t" style="right:0;top:536px;width:740px;height:544px"><b>Foto a inserir</b><span>Equipe uniformizada no bar ou o espaço de degustação da WH.</span></div>
   <div class="foot"><span>WH Drinks · Premium Cocktailing</span><span class="n"></span></div>
 </section>
@@ -137,11 +146,11 @@
     <h2>Bartender ou <em>atração?</em></h2>
     <ul class="nlist">
       <li><span class="i">1</span><span class="tx"><b>Flair no balcão</b>O bartender vira parte do evento.</span></li>
-      <li><span class="i">2</span><span class="tx"><b>A marca do evento no drink</b>Logo do evento, da turma ou do patrocinador em papel de arroz.</span></li>
-      <li><span class="i">3</span><span class="tx"><b>Cardápio com a marca do evento</b>Impresso, feito para cada evento.</span></li>
+      <li><span class="i">2</span><span class="tx"><b>O logo no drink</b>Do evento, da turma ou do patrocinador, em papel de arroz.</span></li>
+      <li><span class="i">3</span><span class="tx"><b>Cardápio do evento</b>Impresso, com a marca do evento.</span></li>
     </ul>
   </div>
-  <div class="ph a shade"><img src="img/flair.jpg" alt="" style="object-position:78% 50%"><div class="cap"><i>1</i> · Flair</div></div>
+  <div class="ph a shade"><img src="img/flair.jpg" alt="" style="object-position:60% 50%"><div class="cap"><i>1</i> · Flair</div></div>
   <div class="ph b shade"><img src="img/rice.jpg" alt=""><div class="cap"><i>2</i> · Logo no drink</div></div>
   <div class="foot"><span>WH Drinks · Premium Cocktailing</span><span class="n"></span></div>
 </section>
