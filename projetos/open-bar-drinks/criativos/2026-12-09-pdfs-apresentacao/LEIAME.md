@@ -21,7 +21,7 @@ Formato: 16:9 (1920x1080), texto grande, lê bem no celular deitado e no computa
 ## O que o Henrique faz
 
 1. Olha as pranchas em `paginas/prancha-formaturas.jpg` e `paginas/prancha-parceiros.jpg`.
-2. Passa o **número do WhatsApp comercial**. Hoje o botão da última página abre o Instagram (@whdrinks) e o texto diz "respondam a mensagem em que esta apresentação chegou". Com o número em `fonte/config.js`, o botão vira "Chamem no WhatsApp" com link `wa.me` e mensagem pronta.
+2. WhatsApp comercial já está nos PDFs (10/12): o botão da última página abre `wa.me/5548999602898` com mensagem pronta, o número aparece escrito e o Instagram fica como segunda opção.
 3. Aprovado, é só mandar o PDF pelo WhatsApp ou por e-mail.
 4. **Parceiros pág. 8 fala em 10% por indicação:** não mandar essa página para conselhos e entidades (CREA, OAB, Sebrae).
 
@@ -38,7 +38,7 @@ Formato: 16:9 (1920x1080), texto grande, lê bem no celular deitado e no computa
 
 | # | O que falta | Onde entra |
 |---|---|---|
-| 1 | Número do WhatsApp comercial | Última página dos dois PDFs e a versão de 1 página (`fonte/config.js`) |
+| 1 | ~~Número do WhatsApp comercial~~ (resolvido em 10/12) | Última página dos dois PDFs e a versão de 1 página (`fonte/config.js`) |
 | 2 | Quadro do vídeo do evento do Sebrae, e fotos de casamento e convenção | Formaturas pág. 4 e 6, Parceiros pág. 3 e 6 (espaços marcados na versão de trabalho) |
 | 3 | Autorização de imagem do bartender das fotos (capa dos dois PDFs, Formaturas pág. 4, Parceiros pág. 2 e 6) e do bartender do flair | Se não houver, troco por fotos sem rosto |
 | 4 | Logo da turma no papel de arroz: liberado para anúncios em 03/12; confirmar para PDF comercial | Formaturas pág. 3, Parceiros pág. 4 |
