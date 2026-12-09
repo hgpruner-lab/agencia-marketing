@@ -26,3 +26,10 @@ __pycache__/
 **/brutos/*.JPG
 **/brutos/*.jpeg
 **/brutos/*.png
+
+# prospecção (lista de alvos e apontamentos sobre terceiros) fica fora do repo público
+projetos/*/parcerias/*/mapa*
+projetos/*/parcerias/*/controle-prospeccao.csv
+projetos/*/parcerias/*/abordagens.md
+projetos/*/parcerias/*/cadencia.md
+projetos/*/revisoes/2026-12-09-prospeccao-eventos-grandes.md
