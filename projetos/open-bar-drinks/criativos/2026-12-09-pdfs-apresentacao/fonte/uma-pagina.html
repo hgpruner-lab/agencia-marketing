@@ -54,7 +54,7 @@ ul.l b{display:block;font:700 38px/1.12 var(--serif);color:var(--ink);margin-bot
 (function(){var q=new URLSearchParams(location.search),modo=q.get('modo')==='trabalho'?'trabalho':'enviar';document.body.classList.add(modo);
 var C=window.CFG||{},n=(q.get('whats')||C.whatsapp||'').replace(/\D/g,''),ig=C.instagram||'whdrinks';
 function fmt(d){var m=d.match(/^55(\d{2})(\d{4,5})(\d{4})$/);return m?'('+m[1]+') '+m[2]+'-'+m[3]:d;}
-var h; if(n) h='<a class="btn" href="https://wa.me/'+n+'">WhatsApp '+fmt(n)+'</a><a class="btn ghost" href="https://www.instagram.com/'+ig+'/">@'+ig+'</a>';
+var h; if(n) h='<a class="btn" href="https://wa.me/'+n+'?text='+encodeURIComponent('Olá! Vi a apresentação da WH Drinks para formaturas e quero conversar.')+'">Chamem no WhatsApp · '+fmt(n)+'</a><a class="btn ghost" href="https://www.instagram.com/'+ig+'/">@'+ig+'</a>';
 else if(modo==='trabalho') h='<span class="btn">WhatsApp [WHATSAPP]</span><a class="btn ghost" href="https://www.instagram.com/'+ig+'/">@'+ig+'</a>';
 else h='<a class="btn" href="https://www.instagram.com/'+ig+'/">Respondam aqui ou chamem no direct · @'+ig+'</a>';
 document.getElementById('cta').innerHTML=h;
