@@ -91,5 +91,5 @@ p.lead b,p.body b{font-weight:600;color:var(--ink)}
 .btn{display:inline-flex;align-items:center;gap:20px;background:var(--amb);color:#1E1A1F;font:700 34px/1 var(--sans);padding:29px 38px;white-space:nowrap;letter-spacing:.01em}
 .btn svg{width:40px;height:40px}
 .btn.ghost{background:none;color:var(--amb);border:2px solid var(--amb)}
-.legal{font:400 30px/1.4 var(--sans);color:#B9AFA5}
+.legal{font:400 28px/1.4 var(--sans);color:#B9AFA5;white-space:nowrap}
 svg.ic{fill:none;stroke:var(--amb);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
