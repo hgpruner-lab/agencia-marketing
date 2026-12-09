@@ -54,9 +54,10 @@ def timeline(vid):
             if ff == f and a <= st <= b:
                 return round(t0 + st - a, 3)
         raise SystemExit(f'icone fora dos trechos: {f} {st}')
-    icons = [dict(t=tl(f, st), icon=ic) for (f, st, ic) in v['icons']]
+    icons = [dict(t=tl(f, st), icon=ic) for (f, st, ic) in v.get('icons', [])]
+    end = 0.0 if v.get('story') else END
     notes = [dict(s=tl(f, a), e=tl(f, b), text=tx) for (f, a, b, tx) in v.get('notes', [])]
-    d = dict(id=vid, notes=notes, titleOut=v.get('title_out', 0), fps=FPS, tEnd=t, dur=round(t + END, 4), segs=segs, shots=shots, words=words, whips=whips,
+    d = dict(id=vid, notes=notes, titleOut=v.get('title_out', 0), fps=FPS, tEnd=t, dur=round(t + end, 4), story=bool(v.get('story')), wa=v.get('wa', ''), segs=segs, shots=shots, words=words, whips=whips,
              icons=icons, titles=v['titles'], cta=v['cta'])
     return d, src
 
@@ -162,9 +163,13 @@ def audio(vid):
         put(buf, wh, t - 0.17, -25)
     for ic in d['icons']:
         put(buf, pop(700, 1150, 0.06), ic['t'], -29)
-    put(buf, whoosh(0.5, 7), d['tEnd'] - 0.2, -22)
-    put(buf, bell(), d['tEnd'] + 0.22, -24)
-    put(buf, pop(600, 1000), d['tEnd'] + 1.2, -28)
+    if not d['story']:
+        put(buf, whoosh(0.5, 7), d['tEnd'] - 0.2, -22)
+        put(buf, bell(), d['tEnd'] + 0.22, -24)
+        put(buf, pop(600, 1000), d['tEnd'] + 1.2, -28)
+    else:
+        k = int(0.08 * SR)
+        buf[-k:] *= np.linspace(1, 0, k)
     buf = np.clip(buf, -0.89, 0.89)
     out = os.path.join(SCR, 'audio', vid + '.wav')
     ww = wave.open(out, 'w')

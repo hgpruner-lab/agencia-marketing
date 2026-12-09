@@ -118,7 +118,9 @@ const G=[];(function(){let g=null;const W=D.words;
     const brk=!g||g.ws.length>=3||(g.chars+w.w.length>17)||/[,.?!:”]$/.test(p.w)||(w.s-p.e>0.4)||(p&&D.shots.some(s=>s.trans!=='punch'&&s.t>p.s&&s.t<=w.s+0.01));
     if(brk){g={ws:[],chars:0};G.push(g)}g.ws.push(w);g.chars+=w.w.length+1}
   G.forEach((g,i)=>{g.s=g.ws[0].s-0.05;const last=g.ws[g.ws.length-1];const nx=G[i+1];g.e=Math.min(nx?nx.ws[0].s-0.05:1e9,last.e+0.55,D.tEnd)})})();
-const TITLE_OUT=D.titleOut||Math.max(3.3,Math.min(4.2,(D.shots[1]?D.shots[1].t:3.3)));
+const TITLE_OUT=D.story?0.1:D.titleOut||Math.max(3.3,Math.min(4.2,(D.shots[1]?D.shots[1].t:3.3)));
+if(D.story){$('title').style.display='none';$('seal').style.top='236px';$('pill').style.top='292px'}
+if(D.wa){document.querySelector('#wa span').textContent='ou chama no WhatsApp: '+D.wa}
 if(Q.get('capa')){for(const id of ['cap','capbg','icon','note'])$(id).style.display='none'}
 let curG=-1;
 function buildCap(i){curG=i;const c=$('cap');if(i<0){c.innerHTML='';return}

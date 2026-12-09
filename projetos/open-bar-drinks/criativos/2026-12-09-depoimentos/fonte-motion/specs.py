@@ -107,3 +107,93 @@ V['D05'] = dict(
         ('2429', 135.68, 138.45, TWO, 'whip',
          "Foi@135.72 *muito@135.96 *bom,@136.24 gente.@136.52|136.95 Ano@137.02 que@137.16 vem,@137.30 com@137.56 *certeza.@137.80|138.40", []),
     ])
+
+
+# ===================== Rodada 3: D06 a D09 + cortes de stories =====================
+WA = "(48) 99960-2898"   # WhatsApp comercial (aparece pequeno na tela final dos videos novos)
+
+
+def _t(seg, trans):
+    """mesmo trecho com outra transicao de entrada"""
+    return seg[:4] + (trans,) + seg[5:]
+
+
+V['D06'] = dict(
+    titles=[["Ano que vem:", "*10 horas* de bar"], ["De 6 para", "*10 horas* de festa"]],
+    cta=("Solicite seu", "*orçamento*", "Pelo link na bio"), wa=WA, title_out=2.3,
+    icons=[('2429', 150.73, 'spark')],
+    segs=[
+        ('2429', 145.72, 147.80, RED, 'cold',
+         "O@145.78 que@145.83 foi@145.97 *6@146.13 *horas@146.51 esse@146.81 ano@147.07 vai@147.35 ser@147.50|147.76", []),
+        ('2429', 148.98, 150.22, TWO, 'punch',
+         "*10@149.11 *horas@149.33 no@149.61 ano@149.65 que@149.79 vem.@150.05|150.19", []),
+        ('2429', 138.38, 139.46, WIDE, 'whip', "Ano@138.40 que@138.48 vem,@138.56 *10@138.68 *anos.@139.08|139.42", []),
+        ('2429', 150.20, 151.52, TWO, 'whip', "10@150.23 anos,@150.26 *10@150.43 *horas.@150.73|151.07 Boa!@151.19|151.45", []),
+    ])
+
+V['D07'] = dict(
+    titles=[["Elas avisaram a", "*empresa toda*"], ["Prometeram", "*antes* da festa"]],
+    cta=("Agende sua", "*degustação*", "Link na bio para solicitar orçamento"), wa=WA,
+    icons=[('2429', 95.29, 'spark'), ('2429', 111.66, 'check')],
+    segs=[
+        ('2429', 118.38, 121.62, WIDE, 'cold',
+         "E@118.41 falou:@118.43 “cara,@118.73 vai@119.05 ser@119.77 *isso@120.13 e@120.73 vocês@120.77 vão@121.09 *amar”.@121.17|121.56", [(120.70, OLIVE)]),
+        ('2429', 96.00, 98.52, RED, 'whip',
+         "Inclusive@96.01 na@96.49 *newsletter@96.65 que@97.29 a@97.35 gente@97.41 mandou@97.69 para@97.93 a@98.04 *empresa.@98.07|98.48", []),
+        ('2429', 115.34, 116.40, TWO, 'whip', "A@115.37 gente@115.43 postou@115.59 os@115.87 *drinks.@116.01|116.33", []),
+        ('2429', 110.88, 112.08, OLIVE, 'punch', "E@110.90 a@110.96 gente@110.98 não@111.16 estava@111.28 com@111.52 *medo.@111.66|112.04", []),
+        ('2429', 81.44, 84.70, RED, 'whip',
+         "Eu@81.48 acho@81.68 que@81.86 a@81.92 *degustação@81.98 foi@82.54 um@82.70 passo@82.78 muito@83.08 *importante@83.28|84.02 para@84.24 a@84.40 gente.@84.42|84.70", []),
+        ('2429', 86.58, 95.99, TWO, 'punch',
+         "Porque@86.62 a@86.82 gente@86.88 sentiu@87.10 a@87.56 *segurança@87.64|88.18 e@88.20 a@88.26 gente@88.32 sabia@88.56 que@89.02|89.30 "
+         "no@89.56 momento@89.66 que@90.06 vocês@90.16 chegassem@90.42 aqui,@90.92|91.30 que@91.32 a@91.42 festa@91.50 começasse,@91.78|92.80 "
+         "ia@93.29 ser@93.59 algo@94.21 assim…@94.45|95.04 *sucesso.@95.29|95.95",
+         [(89.50, RED), (93.25, WIDE)]),
+    ])
+
+V['D08'] = dict(
+    titles=[["O feedback de", "*segunda-feira*"], ["O que a empresa", "vai *comentar*"]],
+    cta=("Solicite seu", "*orçamento*", "Pelo link na bio"), wa=WA,
+    icons=[('2430', 100.32, 'check'), ('2430', 105.76, 'spark')],
+    segs=[
+        ('2430', 74.12, 79.18, WIDE, 'cold',
+         "E@74.15 a@74.21 gente@74.27 sabe@74.55 que@74.83 na@74.93 *segunda@75.07 a@75.64 gente@75.70 vai@75.90 estar@76.00 recebendo@76.16 tipo:@76.76 "
+         "“nossa,@77.06 o@77.64 drink@77.66 e@77.96 tal@78.06 era@78.30 *gostoso”.@78.50|79.14", [(77.00, OLIVE)]),
+        ('2430', 85.00, 86.30, TWO, 'whip', "Vai@85.04 ser@85.15 uma@85.21 experiência@85.29 *positiva.@85.69|86.28", []),
+        ('2430', 92.26, 97.64, OLIVE, 'whip',
+         "A@92.30 gente@92.36 vai@92.68 ter@92.82 a@92.93 *certeza@92.98 que@93.30 a@93.36 gente@93.38 não@93.52 vai@93.62 passar@93.80 um@94.10 ano@94.22 "
+         "sendo@94.45 *cobrado@94.69|95.56 porque@95.85 foi@96.23 uma@96.37 coisa@96.51 que@96.73 foi@96.87 *ruim.@97.05|97.59", [(95.80, TWO)]),
+        ('2430', 99.44, 100.82, OLIVE, 'punch', "Foi@99.46 uma@99.52 coisa@99.70 que@100.00 foi@100.12 *boa.@100.32|100.79", []),
+        ('2430', 102.38, 107.02, WIDE, 'whip',
+         "Como@102.42 eu@102.56 falei@102.64 no@102.92 início,@103.02 a@103.34 *segurança@103.46|104.40 é@104.68 o@104.78 nosso@104.84|105.45 *alicerce@105.76 aqui.@106.44|106.98",
+         [(104.65, OLIVE)]),
+    ])
+
+_d1, _d2, _d3, _d5, _d8 = V['D01']['segs'], V['D02']['segs'], V['D03']['segs'], V['D05']['segs'], V['D08']['segs']
+V['D09'] = dict(
+    titles=[["O que as *clientes*", "disseram"], ["Melhores *momentos*", "do depoimento"]],
+    cta=("Agende sua", "*degustação*", "Link na bio para solicitar orçamento"), wa=WA,
+    icons=[('2431', 43.65, 'check'), ('2429', 43.96, 'heart'), ('2429', 137.80, 'spark')],
+    segs=[_d1[0], _t(_d1[3], 'whip'), _d1[2], _d2[4], _t(_d3[0], 'whip'), _d3[3], _d5[1], _t(_d8[0], 'whip'),
+          _t(_d5[0], 'whip'), _d3[4], _d5[4]])
+
+# ---- cortes de stories (5 a 8 s): sem titulo e sem tela final; so selo, legenda e "Beba com moderacao"
+_d6, _d7 = V['D06']['segs'], V['D07']['segs']
+ST = {
+    'S1': [_t(_d6[2], 'cold'), _t(_d6[0], 'punch'), _d6[1], _t(_d6[3], 'punch')],
+    'S2': [_t(_d8[2], 'cold'), _d8[3]],
+    'S3': [_t(_d8[1], 'cold'), _t(_d8[4], 'punch')],
+    'S4': [_d8[0]],
+    'S5': [_t(_d7[2], 'cold'), _t(_d7[0], 'punch'), _d7[3]],
+    'S6': [('2429', 81.44, 88.18, WIDE, 'cold',
+            "Eu@81.48 acho@81.68 que@81.86 a@81.92 *degustação@81.98 foi@82.54 um@82.70 passo@82.78 muito@83.08 *importante@83.28|84.02 para@84.24 a@84.40 gente@84.42 "
+            "justamente@84.74 por@85.34 causa@85.52 disso.@85.86|86.52 Porque@86.62 a@86.82 gente@86.88 sentiu@87.10 a@87.56 *segurança.@87.64|88.15",
+            [(83.25, RED), (86.58, TWO)])],
+    'S7': [('2429', 18.17, 24.45, WIDE, 'cold',
+            "A@18.19 gente@18.27 sabia@18.55 que@19.11|19.57 na@19.81 *degustação@19.95 a@20.73 gente@20.81 teve@21.23 a@21.53 *segurança@21.61 de@22.17 que@22.31 "
+            "iríamos@22.49 ter@23.03 muita@23.21 *qualidade.@23.47|24.39", [(19.78, OLIVE), (22.15, TWO)])],
+    'S8': [('2430', 62.70, 66.60, RED, 'cold', "Realmente@62.75|63.67 é@63.93 um@64.11 *diferencial@64.31|65.26 muito@65.47 *grande.@65.81|66.57", []),
+           ('2430', 69.75, 72.40, TWO, 'punch', "Tu@69.77 percebe@69.89|70.38 quando@70.79 alguém@71.03 *ama@71.35 o@71.53 que@71.59 *faz.@71.75|72.36", [])],
+}
+for _k, _s in ST.items():
+    V[_k] = dict(story=True, titles=[[""], [""]], cta=("", "", ""), icons=[], segs=_s)
