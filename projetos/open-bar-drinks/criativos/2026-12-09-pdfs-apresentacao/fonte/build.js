@@ -1,4 +1,4 @@
-// Gera PDFs (para enviar + trabalho), PNG de cada página e pranchas.
+// Gera PDFs (para enviar + trabalho), JPG de cada página e pranchas.
 // Uso: node build.js [formaturas|parceiros|uma-pagina ...]   (sem argumento = tudo)
 // Precisa de: playwright (npm) e Chromium. WhatsApp: preencher em config.js.
 const { chromium } = require('playwright');
@@ -34,11 +34,11 @@ const DOCS = {
     const dirPng = path.join(OUT, 'paginas', modo === 'enviar' ? '' : 'trabalho'); fs.mkdirSync(dirPng, { recursive: true });
     const pages = await page.$$('.page'); let n = 0; const shots = [];
     for (const p of pages) { if (!(await p.isVisible())) continue; n++;
-      const f = path.join(dirPng, `${k}-${String(n).padStart(2, '0')}.png`); await p.screenshot({ path: f }); shots.push(f); }
+      const f = path.join(dirPng, `${k}-${String(n).padStart(2, '0')}.jpg`); await p.screenshot({ path: f, type: 'jpeg', quality: 90 }); shots.push(f);
+      if (d.png && modo === 'enviar') await p.screenshot({ path: path.join(OUT, d.pdf + '.png') }); }
     const pdf = modo === 'enviar' ? path.join(OUT, d.pdf + '.pdf') : path.join(OUT, 'trabalho', d.pdf + '-TRABALHO.pdf');
     fs.mkdirSync(path.dirname(pdf), { recursive: true });
     await page.pdf({ path: pdf, width: d.w + 'px', height: d.h + 'px', printBackground: true, margin: { top: 0, right: 0, bottom: 0, left: 0 }, preferCSSPageSize: true });
-    if (d.png && modo === 'enviar') fs.copyFileSync(shots[0], path.join(OUT, d.pdf + '.png'));
     // prancha
     if (!d.png) {
       const tw = 640, th = Math.round(tw * d.h / d.w);
