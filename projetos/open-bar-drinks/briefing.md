@@ -44,3 +44,4 @@
 - **Sebrae sem número (Henrique, 09/12):** em material comercial e conteúdo, citar só "evento corporativo do Sebrae", sem o "230 pessoas" (ele considera o número pequeno para o público de eventos grandes). O número só é dito se o cliente perguntar, e com a verdade.
 - **Parcerias e portfólio (Henrique, 09/12):** comissão para parceiros que indicam = **10% do valor total do evento** (sempre). Já fizeram **casamento** e **convenção**; **congresso nunca** (tratar como "preparados para", não como experiência). Ele **sustenta "sem fila"** em evento grande (tem vários bartenders). Número do WhatsApp comercial e tabela ainda vão chegar.
 - **Orgânico x anúncio (CEO, 10/12):** em posts orgânicos e material comercial pode citar PR, SC e RS (atendemos o Sul). A regra de "só Santa Catarina" vale para anúncios pagos.
+- **WhatsApp comercial (Henrique, 10/12):** (48) 99960-2898 · link: https://wa.me/5548999602898 — usar em PDFs, CTAs, link da bio e materiais comerciais.
