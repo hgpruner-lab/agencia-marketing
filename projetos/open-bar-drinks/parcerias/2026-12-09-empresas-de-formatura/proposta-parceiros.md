@@ -3,6 +3,7 @@
 **Projeto:** open-bar-drinks (WH Drinks, @whdrinks) · **Responsável:** Parcerias · **Data:** 09/12/2026
 **Para quem é:** organizadoras de congressos e eventos corporativos, centros de eventos e de convenções, casas e espaços de evento grandes, cerimonialistas e assessorias, além de buffets e outros fornecedores que indicam serviços para o cliente final.
 **Pedido do Henrique:** um PDF para parceiros "mostrando todo o nosso trabalho".
+**Revisão:** ajustes da Revisora e dados do Henrique de 09/12 aplicados (comissão de 10%, casamento e convenção já feitos, congresso nunca, "sem fila" mantido, promessa de vídeo retirada, regra para evento com menores).
 **Status:** conteúdo para o Henrique aprovar. Depois o Designer transforma a seção 4 em PDF. Nada foi enviado a ninguém.
 
 Como ler as marcações:
@@ -20,10 +21,11 @@ Como ler as marcações:
 
 ### Posicionamento (decisão do Henrique em 09/12)
 A WH Drinks se apresenta como **empresa de drinks para eventos grandes, de alto volume de pessoas**: bailes de formatura, congressos, convenções, festas de empresa, casamentos grandes. Eventos de 40 ou 50 pessoas deixam de ser o foco. O PDF precisa mostrar:
-- **Operação em escala:** vários pontos de bar, equipe dimensionada, sem fila.
+- **Operação em escala:** vários pontos de bar, equipe dimensionada, sem fila (o Henrique sustenta o "sem fila", decisão de 09/12).
+- **Experiência confirmada (Henrique, 09/12):** a WH já fez **casamento** e **convenção**, além de evento corporativo do Sebrae e pré-formatura de Medicina. **Congresso, nunca fez:** o material diz "preparados para congresso", não "fazemos congressos".
 - **Padronização e velocidade:** drink igual do primeiro ao último convidado.
 - **Momentos de um evento grande:** coquetel de abertura, welcome drink, festa de encerramento.
-- **A marca do evento no copo:** cardápio com a marca do evento ou do patrocinador, papel de arroz com logo, drink do patrocinador.
+- **A marca do evento no drink:** cardápio com a marca do evento ou do patrocinador, papel de arroz com logo, drink do patrocinador.
 - **Um fornecedor para o Sul inteiro:** PR, SC e RS.
 ### Dados de capacidade confirmados pelo Henrique (09/12)
 Estes podem ir para o PDF e para as mensagens, com estas palavras:
@@ -44,7 +46,7 @@ Estes podem ir para o PDF e para as mensagens, com estas palavras:
 
 | O que ele ganha | Como a WH entrega | Prova que já temos |
 |---|---|---|
-| **Um fornecedor que não gera problema no dia** | Equipe própria no balcão, do começo ao fim do evento | Depoimento de cliente corporativo: "a gente sabia que vocês iriam estar aqui na hora certa" (`criativos/2026-12-09-depoimentos/transcricoes/IMG_2429.md`) |
+| **Um fornecedor que não gera problema no dia** | Equipe da WH no balcão, do começo ao fim do evento. Se os bartenders são equipe fixa ou contratados por evento: [HENRIQUE CONFIRMA]; até lá, não escrever "equipe própria" no PDF | Depoimento de cliente corporativo: "a gente sabia que vocês iriam estar aqui na hora certa" (`criativos/2026-12-09-depoimentos/transcricoes/IMG_2429.md`) |
 | **Cliente satisfeito com a indicação** | O cliente prova na degustação exatamente o que vai ser servido | Mesmo depoimento: "Tudo que a gente está servindo a gente provou ali na degustação" |
 | **Um diferencial para o evento que ele assina** | Flair, papel de arroz com logo ou monograma, cardápio impresso com o nome do evento | Vídeo `criativos/2026-12-03-anuncio-motion/render/anuncio-flair.mp4`; cardápios em `criativos/2026-12-03-cardapio-arthur-inc/` e `criativos/2026-12-03-cardapio-vanessa-40/` |
 | **Bar que aguenta público grande** | Vários pontos de bar, equipe dimensionada, drinks padronizados | Frase do anúncio ("Do começo ao fim, sem fila"). Confirmado em 09/12: 2 módulos de bar próprios e mais módulos alugados conforme o evento; bartenders com mais de 10 anos de experiência; já atendeu evento corporativo do Sebrae (citar só em texto, sem número) |
@@ -52,11 +54,11 @@ Estes podem ir para o PDF e para as mensagens, com estas palavras:
 | **Bar para todo convidado** | Cinco drinks do cardápio com ou sem álcool | Briefing (03/12 e 05/12); `site/assets/img/sem-alcool.jpg` |
 | **Itens que enriquecem o projeto** | Welcome drink e águas saborizadas no cardápio do evento | `criativos/2026-12-05-welcome-drink-vanessa/` e `criativos/2026-12-05-aguas-saborizadas-vanessa/` |
 | **Conhecer antes de indicar** | Degustação cortesia no espaço da WH, em Florianópolis | Regra do briefing: cortesia, sem compromisso, até 4 pessoas |
-| **Retorno pela indicação** | Comissão ou condição especial para os clientes do parceiro | **[HENRIQUE DEFINE]** |
-| **Conteúdo do evento** | Vídeo e fotos do bar no espaço do parceiro, com marcação | [HENRIQUE CONFIRMA] |
+| **Retorno pela indicação** | Comissão de **10% do valor total do evento** fechado por indicação | Definido pelo Henrique em 09/12. Quando é paga: [HENRIQUE DEFINE] |
+| **Conteúdo do evento** | Vídeo e fotos do bar no espaço do parceiro: **ainda não confirmado pelo Henrique. Não prometer** | Sem prova |
 | **Atendimento em todo o Sul** | PR, SC e RS | Briefing (02/12). Deslocamento: [HENRIQUE DEFINE] |
 
-Um detalhe do depoimento que serve de prova para este público: no vídeo `IMG_2431`, a cliente conta que **a dona do sítio onde foi o evento pediu o contato da WH**. É um espaço de evento querendo indicar depois de ver a operação. Usar com cuidado: só com autorização das clientes e da dona do sítio. **[HENRIQUE CONFIRMA]**.
+**Retirado:** a versão anterior dizia que "a dona do sítio pediu o contato da WH". A transcrição do `IMG_2431` tem fala sobreposta e é ambígua (a cliente diz "eu já pedi o contato, eu peguei o contato dela"): não dá para afirmar quem pediu o contato de quem. Não usar como prova, salvo se o Henrique confirmar o que aconteceu.
 
 O que **não** entra enquanto não for confirmado: número de eventos, anos de experiência, nomes de espaços ou cerimonialistas que já trabalham com a WH, tamanho da equipe.
 
@@ -65,8 +67,8 @@ O que **não** entra enquanto não for confirmado: número de eventos, anos de e
 ## 3. Como funciona a parceria
 
 ### Para organizadoras de congressos, convenções e eventos corporativos
-- **O que a WH faz no evento:** coquetel de abertura, welcome drink no credenciamento ou na recepção, bar da festa de encerramento, bar em estande ou lounge de patrocinador. [HENRIQUE CONFIRMA quais ele quer vender]
-- **Modelo comercial:** a organizadora inclui a WH no orçamento que apresenta ao cliente (associação, empresa). Tabela para organizadoras: **[HENRIQUE DEFINE]**. Comissão ou BV, se a contratação for direta com o cliente: **[HENRIQUE DEFINE]**.
+- **O que a WH faz no evento:** coquetel de abertura, welcome drink no credenciamento ou na recepção, bar da festa de encerramento, bar em estande ou lounge de patrocinador. A WH já fez convenção e evento corporativo; **congresso, ainda não**: dizer "preparados para congresso". [HENRIQUE CONFIRMA se quer vender "drink do patrocinador"]
+- **Modelo comercial:** a organizadora privada inclui a WH no orçamento que apresenta ao cliente, ou indica e recebe **10% do valor total do evento**. Tabela de preços: ainda vai chegar do Henrique. **Entidades que contratam por cotação ou licitação (CREA-SC, OAB/SC, Sebrae): não se fala em comissão nem BV.**
 - **Documentação que esse público pede:** CNPJ, nota fiscal, contrato, seguro, equipe identificada, cumprimento do horário de carga e descarga do pavilhão. [HENRIQUE CONFIRMA o que a WH tem]
 - **Cota de patrocínio:** a WH monta o "drink do patrocinador" com o logo no papel de arroz. A organizadora vende a cota; a WH executa. Condição: **[HENRIQUE DEFINE]**.
 - **Regra de bebida em evento técnico:** opção sem álcool sempre no cardápio; serviço só para maiores de 18 anos.
@@ -78,25 +80,26 @@ O que **não** entra enquanto não for confirmado: número de eventos, anos de e
 
 ### Para espaços e casas de evento
 - **Lista de fornecedores indicados:** a WH entra na lista que o espaço entrega ao cliente. Condição para os clientes do espaço: **[HENRIQUE DEFINE]**.
-- **Comissão por contrato fechado:** **[HENRIQUE DEFINE]** (percentual ou valor fixo, e quando é paga).
+- **Comissão por contrato fechado:** **10% do valor total do evento** (Henrique, 09/12). Quando é paga: **[HENRIQUE DEFINE]**.
 - **Operação no espaço:** a WH faz visita técnica antes do primeiro evento, para ver ponto de água, energia, acesso de carga e lugar do bar. [HENRIQUE CONFIRMA]
 - **O que a WH leva e o que precisa do espaço:** [HENRIQUE CONFIRMA] (balcão, gelo, copos, taças, insumos; ponto de energia, água, horário de montagem).
 - **Dia de portas abertas:** a WH monta o bar em um open house ou evento de degustação do espaço. Condição: **[HENRIQUE DEFINE]**.
 
 ### Para cerimonialistas e assessorias
 - **Degustação junto com o cliente:** a cerimonialista traz os noivos ou o cliente ao espaço da WH (até 4 pessoas, cortesia).
-- **Comissão ou condição para o cliente dela:** **[HENRIQUE DEFINE]**. Muitas assessorias preferem repassar o benefício ao cliente em vez de receber comissão; vale oferecer as duas opções.
+- **Comissão:** **10% do valor total do evento** (Henrique, 09/12). Condição especial para o cliente dela, como alternativa: **[HENRIQUE DEFINE]**. Muitas assessorias preferem repassar o benefício ao cliente em vez de receber comissão; vale oferecer as duas opções.
 - **Um contato só na WH** para cronograma, mapa do bar e horário de montagem. [HENRIQUE CONFIRMA quem é]
 - **Cardápio alinhado ao projeto:** o cardápio impresso segue a identidade do evento (os cardápios atuais são feitos no Canva, um por evento).
 
 ### Para outros fornecedores (buffet, decoração, foto e vídeo, DJ)
-- **Indicação cruzada:** um indica o outro quando o cliente pede. Sem comissão, ou com: **[HENRIQUE DEFINE]**.
+- **Indicação cruzada:** um indica o outro quando o cliente pede. A comissão de 10% vale para parceiros que indicam; se com estes fornecedores é comissão ou só troca de indicação: **[HENRIQUE CONFIRMA]**.
 - **Troca de conteúdo:** fotógrafo e videomaker recebem crédito nas publicações da WH; a WH recebe o material do bar. [HENRIQUE CONFIRMA]
 
 ### Regras que valem para todos
 - A WH não fala mal de outro fornecedor e não aborda o cliente do parceiro por fora.
 - Preço para o cliente final é o mesmo com ou sem indicação, salvo condição combinada com o parceiro. [HENRIQUE CONFIRMA]
-- Serviço só para maiores de 18 anos, com opção sem álcool.
+- Bebida alcoólica só para maiores de 18 anos, com opção sem álcool.
+- **Evento com menores** (formatura de ensino médio, festa de 15 anos em casa de eventos): regra proposta, **[HENRIQUE CONFIRMA]**: ou fica fora do escopo da WH, ou o bar serve só o cardápio sem álcool, com controle de idade no balcão.
 - Exclusividade: a WH não pede e não promete. Se o parceiro pedir: **[HENRIQUE DEFINE]**.
 
 ### Como é a operação em um evento (o passo a passo que o parceiro quer ver)
@@ -106,7 +109,7 @@ Cada item abaixo é [HENRIQUE CONFIRMA]: escrevi a sequência lógica, mas os pr
 3. **No dia:** a equipe chega [___ horas] antes, monta o bar e deixa tudo pronto antes da abertura.
 4. **Durante:** bartenders no balcão do começo ao fim, com flair e drinks personalizados.
 5. **Depois:** desmontagem e limpeza da área do bar, sem deixar nada para o espaço resolver.
-6. **Na semana seguinte:** envio de vídeo e fotos do bar para o parceiro.
+6. **Depois do evento:** contato com o parceiro para saber como foi. (Envio de vídeo e fotos: não confirmado, não prometer.)
 
 ---
 
@@ -118,7 +121,7 @@ Cada item abaixo é [HENRIQUE CONFIRMA]: escrevi a sequência lógica, mas os pr
 
 ### Página 1: capa
 - **Título:** O bar que você indica sem medo, do coquetel ao baile.
-- **Texto:** WH Drinks · Premium Cocktailing. Drinks para eventos grandes: formaturas, congressos, convenções, festas de empresa e casamentos.
+- **Texto:** WH Drinks · Premium Cocktailing. Drinks para eventos grandes: formaturas, convenções, festas de empresa e casamentos. Preparados para congresso.
 - **Imagem:** bar montado em plano aberto, com luminárias, fileira de taças e flores (quadro "equipe" do bruto `criativos/2026-12-03-anuncio-motion/brutos/preformatura-medicina.mp4`, trecho usado de 6,4 a 9,2 s no anúncio). Opção: `site/assets/img/hero.jpg`.
 - **Rodapé:** logo `marca/logo-wh-original.png`.
 
@@ -131,14 +134,14 @@ Cada item abaixo é [HENRIQUE CONFIRMA]: escrevi a sequência lógica, mas os pr
 - **Título:** Onde a WH entra.
 - **Texto (4 blocos curtos):**
   - Formaturas e bailes
-  - Congressos e convenções: coquetel de abertura, welcome drink, festa de encerramento
+  - Convenções e congressos: coquetel de abertura, welcome drink, festa de encerramento. Texto de apoio: "Já fizemos convenção. Estamos preparados para congresso."
   - Empresas: confraternização, lançamento, convenção de vendas
   - Casamentos e festas grandes
 - **Imagens (uma por bloco):**
   - Formaturas: `criativos/2026-12-03-anuncio-motion/render/capa-flair.png` (pré-formatura de Medicina)
-  - Congressos e convenções: [FOTO REAL A PEDIR AO HENRIQUE]. Se a WH ainda não fez congresso, o bloco fica só com texto e ícone, sem foto de banco de imagens. [HENRIQUE CONFIRMA se já fez]
+  - Convenções e congressos: [FOTO REAL A PEDIR AO HENRIQUE] da convenção já feita. Não usar foto de banco de imagens e não escrever que a WH já fez congresso (confirmado em 09/12: nunca fez).
   - Empresas: texto "Já atendemos evento corporativo do Sebrae" + quadro do vídeo desse evento (o Henrique vai mandar; sem logo do cliente). Também: quadro do evento dos depoimentos, `criativos/2026-12-09-depoimentos/render/D01-capa.png` (com autorização das clientes, [HENRIQUE CONFIRMA]); cardápio com a marca do cliente em `criativos/2026-12-03-cardapio-arthur-inc/`
-  - Casamentos: [FOTO REAL A PEDIR AO HENRIQUE]. Existe um cardápio "Casamento Luana & Sandro" no Canva (citado em `criativos/2026-12-03-cardapio-arthur-inc/LEIAME.md`); usar só com autorização do casal.
+  - Casamentos: a WH já fez (confirmado em 09/12). [FOTO REAL A PEDIR AO HENRIQUE]. Existe um cardápio "Casamento Luana & Sandro" no Canva (citado em `criativos/2026-12-03-cardapio-arthur-inc/LEIAME.md`); usar só com autorização do casal.
 - **Não usar como exemplo de tipo de evento:** o aniversário de 40 anos (evento pequeno, fora do novo foco). O cardápio dele ainda serve como exemplo de cardápio personalizado na página 4.
 
 ### Página 4: o que o convidado vê
@@ -161,9 +164,9 @@ Cada item abaixo é [HENRIQUE CONFIRMA]: escrevi a sequência lógica, mas os pr
 
 ### Página 7: o que dizem os clientes
 - **Título:** "Nossa palavra base foi segurança."
-- **Texto:** Duas falas curtas, literais, de clientes de um evento corporativo:
+- **Texto:** Duas falas curtas de clientes de um evento corporativo (a segunda junta dois trechos da mesma fala, por isso leva reticências):
   - "A gente sabia que vocês iriam estar aqui na hora certa, que os drinks iriam ser muito bons. Tudo que a gente está servindo a gente provou ali na degustação."
-  - "Ter fornecedores bons para nós é um alicerce. A gente recomenda, e recomenda muito."
+  - "Ter fornecedores bons para nós (...) é um alicerce. (...) A gente recomenda, e recomenda muito."
 - **Fonte:** `criativos/2026-12-09-depoimentos/transcricoes/IMG_2429.md` e `IMG_2431.md`. Conferir as frases com o vídeo antes de imprimir (a transcrição é automática, revisada à mão).
 - **Imagem:** quadro do depoimento (`criativos/2026-12-09-depoimentos/render/D01-capa.png` ou `D02-capa.png`).
 - **Condição:** só entra com autorização de imagem e de fala das clientes para material comercial. **[HENRIQUE CONFIRMA]**. O nome da empresa delas está omitido nas transcrições e deve continuar assim, salvo autorização.
@@ -171,11 +174,11 @@ Cada item abaixo é [HENRIQUE CONFIRMA]: escrevi a sequência lógica, mas os pr
 ### Página 8: a parceria
 - **Título:** Você indica. A gente cuida do resto.
 - **Texto (4 linhas):**
-  - Organizadoras e centros de eventos: tabela e condição próprias. [HENRIQUE DEFINE]
+  - Organizadoras e centros de eventos: proposta por evento. [Tabela: HENRIQUE DEFINE]
   - Conheça antes: degustação cortesia no nosso espaço, em Florianópolis.
   - Seus clientes: [HENRIQUE DEFINE a condição especial].
-  - Sua indicação: [HENRIQUE DEFINE a comissão ou o benefício].
-- **Linha de baixo:** Drink do patrocinador e cardápio com a marca do evento. Conteúdo do evento com marcação do seu espaço ou da sua empresa. [HENRIQUE CONFIRMA]
+  - Sua indicação: 10% do valor total do evento fechado.
+- **Linha de baixo:** Cardápio com a marca do evento e o logo no drink, em papel de arroz. ("Drink do patrocinador": [HENRIQUE CONFIRMA]. Conteúdo do evento para o parceiro: não prometer.)
 - **Imagem:** sem foto. Três ícones simples.
 
 ### Página 9: contato
@@ -191,7 +194,7 @@ Cada item abaixo é [HENRIQUE CONFIRMA]: escrevi a sequência lógica, mas os pr
 
 | # | O que falta | Onde aparece |
 |---|---|---|
-| 1 | Comissão ou benefício por indicação (espaço, cerimonialista, outros) | Página 8 |
+| 1 | Comissão por indicação: **definida, 10% do valor total do evento**. Falta quando é paga e se vale também para buffet, foto e DJ | Página 8 |
 | 2 | Condição especial para os clientes do parceiro | Página 8 |
 | 3 | Passo a passo real da operação: horas de antecedência, o que a WH leva, o que precisa do espaço | Página 6 |
 | 4 | Fotos reais: equipe ou espaço de degustação, casamento, evento social, drinks servidos, montagem do bar | Páginas 2, 3, 5 e 6 |
@@ -200,8 +203,11 @@ Cada item abaixo é [HENRIQUE CONFIRMA]: escrevi a sequência lógica, mas os pr
 | 7 | Número do WhatsApp comercial, e-mail e endereço do espaço | Página 9 |
 | 8 | Tempo de mercado e número de eventos, se quiser citar | Página 2 |
 | 8b | Capacidade: respondido em 09/12 (ver seção 1). Liberado citar "evento corporativo do Sebrae" (sem número, sem logo). Falta o vídeo desse evento, que o Henrique vai mandar | Páginas 2 e 6 |
-| 8c | Foto ou vídeo de evento grande (salão cheio, mais de um bar), e se a WH já fez congresso ou convenção | Páginas 1, 3 e 6 |
+| 8c | Foto ou vídeo de evento grande (salão cheio, mais de um bar), do casamento e da convenção já feitos. Congresso: nunca fez (confirmado) | Páginas 1, 3 e 6 |
 | 8d | Tabela para organizadoras, comissão/BV e quem paga taxa de fornecedor externo em centro de eventos | Página 8 e reunião |
-| 9 | Envio de vídeo e fotos ao parceiro: quem grava e em quanto tempo | Página 8 |
+| 9 | Envio de vídeo e fotos ao parceiro: **não confirmado; saiu do PDF** | Página 8 |
+| 10 | Regra para evento com menores | Seção 3 |
+| 11 | Equipe: bartenders fixos ou contratados por evento | Seção 2 |
+| 12 | Tabela de preços e número do WhatsApp comercial (o Henrique avisou que vão chegar) | Páginas 8 e 9 |
 
 **Observação sobre região:** em 03/12 o Henrique decidiu falar só em Santa Catarina nos **anúncios**. Este PDF cita PR, SC e RS porque é material comercial direto. Se ele quiser uma versão só SC para parceiros de Florianópolis e região, muda o texto das páginas 1 e 2.
