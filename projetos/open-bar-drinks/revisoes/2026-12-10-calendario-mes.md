@@ -261,3 +261,92 @@ Depois dos ajustes, volta à Revisora só o que mudou: o calendário (A, C, D e 
 - acertar P26, P28, P04, P27, P33, P21 e P42.
 
 Além disso, a G2 precisa de mais tempo e de mais bartenders.
+
+---
+
+## 2ª volta (rodada 2 do Social media, conferida em 09/12/2026)
+
+Como conferi:
+- Li de novo os 6 arquivos e cruzei cada item do parecer acima.
+- Validei o `calendario.csv` por script.
+- Conferi no `catalogo.md` as fotos novas usadas em P46 a P51.
+- Olhei a pasta de render: `C02.mp4` e `C05.mp4` ainda são os de 03/12 (com o brinde), e a `D04-ganchoB-capa.png` ainda não existe. Os três estão como PRODUZIR, então está coerente.
+
+Duas decisões do CEO não contam como erro: PR, SC e RS no orgânico (só SC vale para anúncio) e o feed agendado com `createScheduledPost` depois do "aprovado".
+
+### Validação do CSV
+| Conferência | Resultado |
+|---|---|
+| Dia da semana das 81 linhas | ok, nenhum erro |
+| Feed | 51 posts: 40 Reels e 11 carrosséis; 9 PRONTO, 18 PRODUZIR e 24 GRAVAR; funil com 19 A, 18 C e 14 O. Bate com o resumo, com a `estrategia.md` e com o `gravar.md` (22 vídeos + P24 + P29 = 24) |
+| Reels por dia | os 30 dias têm pelo menos 1 Reels; 21 dias têm 2 posts e nenhum tem 3; nenhum id repetido ou faltando (P01 a P51) |
+| Stories | 30 sequências, 1 por dia, 201 stories (105 agendáveis e 96 na hora); cada linha soma certo, todas com 5 a 9 |
+| Semana 1 | 13 posts: 4 PRONTO, 4 PRODUZIR e 5 GRAVAR, igual ao `calendario.md` e à `producao-semana-1.md` |
+| Material com o brinde | Nenhum está PRONTO nem é plano B. C02 (P23) e C05 (P44) estão em PRODUZIR, com a re-edição indicada. P09 e P36 são da rodada 4, sem o brinde. Os planos B do P29 (flair da G2), do P30 (fotos) e do P27 (flair da G2) não usam o brinde |
+
+### Pontos do parecer anterior
+| Item | Situação |
+|---|---|
+| A1 P23 / C02 | **Resolvido.** Está em PRODUZIR, e o C02 re-renderizado volta à Revisora. |
+| A2 planos B do P29 e do P30 | **Resolvido.** |
+| A3 "plano B com vídeos prontos" | **Resolvido.** O texto agora diz que não há vídeo de reserva, e a conta da semana 1 está certa. |
+| A4 dias sem vídeo | **Resolvido.** P46 a P51 cobrem os 6 dias. |
+| A5 "feed 100% automático" | **Resolvido.** O texto segue a decisão do CEO: quem agenda, o que depende de gravação e as horas do Henrique (cerca de 6h15). |
+| A6 stories | **Resolvido no texto:** 15 a 20 minutos, horários por dia e uma pessoa dedicada nos dias AO VIVO. **O nome do responsável e do substituto fica com o Henrique.** |
+| 7 capa do D04 com o gancho B | **Resolvido no calendário** (P19 em PRODUZIR). Falta o Editor gerar a capa. |
+| 8, 9, 10 | **Resolvidos.** P16 com a nota corrigida, C06 condicionado com plano B, ST05, ST14, ST21 e ST26 em PRODUZIR, e a pendência do PDF anotada. |
+| 11 PR e RS | **Fora da revisão** (decisão do CEO). A frase virou "uma pergunta que sempre chega". Sugestão: registrar a decisão no `briefing.md`, que hoje só fala de anúncios. |
+| 12, 13, 14 | **Resolvidos** (P28, P04 / G1-02, P14 / P38 com plano B). |
+| 15 CTA "orçamento" | **Pendente do Henrique** (está na lista de decisões). |
+| 16 a 25 | **Resolvidos** (P27, P03, P33 e a regra do número de convidados, P21, P42, P18, P20 com 2 a 3 bartenders, P34, "módulos + extras", P10). |
+| 26 a 30 gravações | **Resolvidos.** G2 com cerca de 3h ou dividida em G2a e G2b, lista de compras, G2-04 só foto, data alternativa para a G4, ok do contratante no AO VIVO. |
+| 31 a 35 riscos | **Resolvidos.** Lista única de autorizações, regra de não impulsionar e regra de rótulos. |
+| 36 repetição | **Parcial.** A linha "Repetição" não cita P23 (C02) nem P44 (C05), que vêm do mesmo bruto da pré-formatura: são 7 posts desse material, não 5. Basta corrigir a nota. |
+
+### Os 6 Reels novos (P46 a P51)
+Todos respeitam as regras: sem preço, "flair", CTA de link ou WhatsApp, nada fingindo evento grande, só drinks do briefing. Os pontos abaixo **não bloqueiam**. O Social media corrige antes de fechar o lote de cada semana, e confiro na revisão do lote.
+
+1. **O gelo com orquídea aparece 5 vezes, e 2 delas no mesmo dia.**
+   - **Onde:** em 15/12, o P03 (carrossel, 18h) e o P46 (Reels, 21h) usam as mesmas 7788, 7781 e 7850. No plano B sem autorização, o P03 fica só com 7788, 7781, 7850 e 7833, ou seja, quase o mesmo post duas vezes no mesmo dia. As mesmas fotos voltam no P18 (outro Reels de fotos, 25/12), no P21 e no plano B do P30.
+   - **Problema:** isso contradiz a `estrategia.md` ("as fotos do acervo não se repetem no mesmo formato").
+   - **Como corrigir:** o gelo fica só no P46. O P03 abre com outra foto (7833, ou 7889/7825/7830 se vierem as autorizações). Se não houver autorização até 13/12, o P03 troca de lugar com um carrossel de texto (por exemplo, o P31 ou o P34) e volta quando houver fotos. No P18, usar fotos da G2.
+   - **Quem:** Social media.
+2. **P46: dois cuidados com o material.**
+   - A 7789 também tem a embalagem de mercado, como a 7788.
+   - O clipe IMG_7870 tem uma convidada ao fundo (evento da aniversariante). Recortar ou desfocar, ou usar só o trecho sem ela.
+   - **Quem:** Editor.
+3. **P48 e P49 (flair e os 5 drinks):** escrever na linha de cada um "Beba com moderação na tela", como já está no P20. A regra geral cobre, mas são os dois Reels com mais bebida em cena. **Quem:** Social media.
+4. **O flair da G2b vira 3 posts se os planos B entrarem.**
+   - **Onde:** P48 (22/12), o plano B do P27 (31/12) e o plano B do P29 (02/01), além do P05 (C01, flair) e do P40.
+   - **Como corrigir:** trocar o plano B do P29 por um Reels de fotos da G2-04 (degustação) ou da G2-09 (drinks).
+   - **Quem:** Social media.
+5. **G2b "até 19/12" fica depois do lote da semana 2 (quinta 17/12),** e esse lote inclui o P48 (22/12) e o P20 (27/12). Está coberto pela regra "entra quando o material chega". Mesmo assim, se der, gravar a G2b até 16/12 para que esses dois entrem no lote. **Quem:** CEO, com o Henrique.
+6. **O tema "sem álcool" sai 3 vezes no feed:** P11 (20/12), P49 (29/12) e P42 (10/01), além de 2 sequências S11. Não é erro, porque o tema é pilar. Se o Analista vir queda de alcance, o P42 é o primeiro a trocar.
+
+### O que o Henrique precisa decidir para a semana 1 (14 a 20/12)
+1. **Aprovar o plano até quinta 10/12.** Sem isso, a G1 de sexta 11/12 não acontece e P01, P04, P08 e P10 caem para fotos.
+2. **Agenda das gravações:** G1 sexta 11/12 (1h). G2 segunda 14/12 com 2 ou 3 bartenders (cerca de 3h, ou G2a em 14/12 e G2b até 19/12), com os ingredientes e o papel de arroz comprados antes. Confirmar que os bartenders aparentam 25 anos ou mais.
+3. **Número do WhatsApp comercial e destino do link da bio.** Todos os CTAs da semana dependem disso a partir de 14/12.
+4. **Quem posta os stories no app** (e o substituto), a partir de segunda 14/12.
+5. **Assistir com som o D05 (P02, 14/12) e o D03 (P07, 18/12).** Confirmar a autorização por escrito das clientes e a idade aparente da cliente de vermelho.
+6. **CTA "Solicite seu orçamento" vale?** Ele está em 10 dos 13 posts da semana.
+7. **Autorizações que mexem na semana:**
+   - aniversariante (fotos extras do P03);
+   - rosto dos bartenders (7825 e 7830 no P03);
+   - prints de clientes (ST05, 18/12);
+   - "ok" por escrito da comissão de Medicina (P09, 19/12). É recomendado; o logo já foi liberado por ele em 03/12.
+8. **Tem evento no sábado 19/12?** Se tiver, o contratante precisa liberar a filmagem (ST06). Se não, entra o plano B.
+9. **Aprovar o lote da semana 1 no domingo 13/12, 12h.**
+
+As decisões sobre D02, o gancho do D04 e o repertório do C06 podem ficar para o lote da semana 2 (quinta 17/12).
+
+### Veredito da 2ª volta: ✅ APROVADO COM PENDÊNCIAS DO HENRIQUE
+O calendário está correto e honesto:
+- o CSV bate em tudo;
+- todo dia tem Reels;
+- nenhum material com o brinde está pronto ou é plano B;
+- os 36 pontos do parecer anterior foram resolvidos ou dependem de uma decisão do Henrique.
+
+Os 6 pontos de P46 a P51 são acabamento: o Social media corrige ao fechar cada lote, sem nova volta. O principal é não repetir as fotos do gelo no P03 e no P46 em 15/12.
+
+**Veredito para o CEO:** ✅ APROVADO COM PENDÊNCIAS DO HENRIQUE. Pode ir ao Henrique hoje, com as 9 decisões da semana 1. O Social media ajusta o P03/P46 (fotos repetidas em 15/12) antes do lote de domingo.
