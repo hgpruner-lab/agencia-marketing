@@ -10,9 +10,10 @@
     var msg=encodeURIComponent(el.dataset.msg||'Oi! Recebi a apresentação da WH Drinks e quero marcar uma degustação.');
     var igBtn=function(cls,txt){return '<a class="btn '+cls+'" href="https://www.instagram.com/'+ig+'/">'+IG+txt+'</a>';};
     var h='';
-    if(n){ h='<a class="btn" href="https://wa.me/'+n+'?text='+msg+'">'+WA+'Chama no WhatsApp</a>'+igBtn('ghost','@'+ig)+'<p class="sub">WhatsApp '+fmt(n)+' · Instagram @'+ig+'</p>'; }
+    var pl=el.dataset.pl==='1';
+    if(n){ h='<a class="btn" href="https://wa.me/'+n+'?text='+msg+'">'+WA+(pl?'Chamem':'Chame')+' no WhatsApp</a>'+igBtn('ghost','@'+ig)+'<p class="sub">WhatsApp '+fmt(n)+' · Instagram @'+ig+'</p>'; }
     else if(modo==='trabalho'){ h='<span class="btn">'+WA+'WhatsApp [WHATSAPP]</span>'+igBtn('ghost','@'+ig)+'<p class="sub">Falta o número do WhatsApp comercial (preencher em fonte/config.js).</p>'; }
-    else { h=igBtn('','Chama no direct · @'+ig)+'<p class="sub">Ou responda a mensagem em que esta apresentação chegou.</p>'; }
+    else { h=igBtn('',(pl?'Chamem':'Chame')+' no direct · @'+ig)+'<p class="sub">Ou '+(pl?'respondam':'responda')+' a mensagem em que esta apresentação chegou.</p>'; }
     el.innerHTML=h;
   });
   var pgs=[].slice.call(document.querySelectorAll('.page')).filter(function(p){return getComputedStyle(p).display!=='none';});
