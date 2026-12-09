@@ -42,3 +42,7 @@ projetos/*/revisoes/2026-12-09-prospeccao-eventos-grandes.md
 
 # transcrições de clientes (nomes e falas) fora do repo público
 **/transcricoes/
+
+# orçamento real (dados de cliente) e tabela de preços: fora do repo público
+projetos/*/referencias/orcamento-modelo/
+projetos/*/orcamentos/tabela*.md
