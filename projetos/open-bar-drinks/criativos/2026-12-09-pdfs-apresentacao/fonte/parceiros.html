@@ -4,251 +4,263 @@
 <meta charset="utf-8">
 <title>WH Drinks · Para parceiros</title>
 <link rel="stylesheet" href="base.css">
-<style>
-.split .foot{right:852px}
-.cover h1{font-size:96px}
-.cover p.lead{font-size:40px;margin-top:32px}
-.cover .txt{width:900px}
-.cover .bgimg{height:116%;top:-10%}
-.q2 h2{font-size:76px}
-.q2 .txt{top:104px}
-.q2 .kicker{margin-bottom:36px}
-.q2 h2+.rule{margin:34px 0 30px}
-.ticks{list-style:none;margin-top:32px}
-.ticks li{font:500 32px/1.3 var(--sans);color:var(--ink);padding:16px 0 16px 54px;border-top:1.5px solid var(--line);position:relative}
-.ticks li:last-child{border-bottom:1.5px solid var(--line)}
-.ticks li::before{content:"";position:absolute;left:4px;top:35px;width:28px;height:3px;background:var(--amb)}
-.q3 .in{position:absolute;left:112px;top:112px}
-.q3 h2{margin-top:40px}
-.q3 .pan{position:absolute;top:352px;width:406px;height:590px;background:var(--bg2);border-top:3px solid var(--amb)}
-.q3 .pan .num{position:absolute;left:36px;top:40px;font:400 italic 124px/1 var(--serif);color:var(--amb)}
-.q3 .pan .tag{position:absolute;left:36px;top:206px;font:600 19px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--mut)}
-.q3 .pan .tx{position:absolute;left:36px;right:28px;top:214px}
-.q3 .pan p b{color:var(--ink);font-weight:600}
-.q3 .pan h3{font:700 45px/1.1 var(--serif);color:var(--ink);margin-bottom:18px}
-.q3 .pan p{font:400 29px/1.36 var(--sans);color:#D9D0C5}
-.q4 .txt{position:absolute;left:112px;top:118px;width:650px;z-index:5}
-.q4 h2{margin:44px 0 50px}
-.q4 .ph.a{left:840px;top:0;width:532px;height:1080px}
-.q4 .ph.b{left:1388px;top:0;width:532px;height:1080px}
-.q4 .foot{right:1192px}
-.q4 .nlist li{padding:22px 0}
-.q4 .nlist .tx{font-size:31px}
-.q4 .nlist .tx b{font-size:40px}
-.q5 h2{font-size:88px}
-.menu{display:grid;grid-template-columns:1fr 1fr;column-gap:60px;margin-top:6px}
-.menu div{font:700 48px/1 var(--serif);color:var(--ink);padding:21px 0;border-top:1.5px solid var(--line);white-space:nowrap}
-.menu div i{font:400 italic 40px/1 var(--serif);color:var(--amb);margin-left:6px}
-.q5 .obs{font:400 30px/1.4 var(--sans);color:#D9D0C5;margin-top:30px;border-top:1.5px solid var(--line);padding-top:26px}
-.q5 .obs i{font:400 italic 36px/1 var(--serif);color:var(--amb)}
-.q6 .in{position:absolute;left:112px;top:112px;width:1040px}
-.q6 h2{font-size:84px;margin:40px 0 34px}
-.q6 .faixa{font:600 20px/1.7 var(--sans);letter-spacing:.11em;text-transform:uppercase;color:var(--amb)}
-.q6 .tl{list-style:none;margin-top:34px}
-.q6 .tl li{display:flex;align-items:baseline;gap:30px;padding:17px 0;border-top:1.5px solid var(--line);font:400 35px/1.25 var(--sans);color:var(--ink)}
-.q6 .tl li:last-child{border-bottom:1.5px solid var(--line)}
-.q6 .tl li span{font:400 italic 40px/1 var(--serif);color:var(--amb);width:52px;flex:none}
-.q6 .side{position:absolute;right:0;top:0;width:660px;height:1080px;background:var(--bg2)}
-.q6 .side .ph{left:0;top:0;width:660px;height:470px}
-.q6 .side .slot{left:16px;top:16px;width:628px;height:438px}
-.q6 .side .fx{position:absolute;left:56px;right:56px;top:520px}
-.q6 .side .fx div{padding:26px 0;border-top:1.5px solid var(--line);font:400 31px/1.35 var(--sans);color:#D9D0C5}
-.q6 .side .fx div b{display:block;font:700 42px/1.15 var(--serif);color:var(--ink);margin-bottom:8px}
-.q6 .side .fx div b em{font-style:italic;font-weight:400;color:var(--amb)}
-.q6 .foot{right:772px}
-.q7 .in{position:absolute;left:112px;right:112px;top:104px}
-.q7 .aspas{font:700 260px/0.7 var(--serif);color:var(--amb);height:120px;margin-top:40px}
-.q7 h2{font-size:108px;font-style:italic;font-weight:400;margin-bottom:60px;max-width:1500px}
-.q7 .qs{display:flex;gap:80px}
-.q7 .qs blockquote{flex:1;border-top:3px solid var(--amb);padding-top:30px;font:400 37px/1.42 var(--sans);color:var(--ink)}
-.q7 .quem{position:absolute;left:112px;bottom:104px;font:500 24px/1.4 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--mut)}
-.q8 .in{position:absolute;left:112px;right:112px;top:112px}
-.q8 h2{margin:40px 0 56px}
-.q8 .g{display:grid;grid-template-columns:1fr 1fr;column-gap:80px}
-.q8 .g .nlist li{min-height:262px;padding:36px 0}
-.q8 .g .nlist .tx b em{font-style:italic;font-weight:400;color:var(--amb)}
-.q8 .g .nlist .tx{font-size:38px}
-.q8 .g .nlist .tx b{font-size:52px;margin-bottom:12px}
-.q8 .g .nlist .i{font-size:54px}
-.q8 .g .nlist li:last-child{border-bottom:1.5px solid var(--line)}
-.q9 .painel{position:absolute;right:0;top:0;width:740px;height:1080px;background:var(--bg2);display:flex;align-items:center;justify-content:center}
-.q9 .painel img{width:440px}
-.q9 .contato{margin-top:44px;display:flex;flex-wrap:wrap;gap:22px;align-items:center}
-.q9 .contato .sub{flex-basis:100%;font:400 30px/1.35 var(--sans);color:var(--mut);margin-top:10px}
-.q9 .legal{position:absolute;left:112px;bottom:52px;width:980px}
-</style>
 </head>
 <body>
-
-<!-- 1 · CAPA -->
-<section class="page cover">
-  <img class="bgimg" src="img/bar-modulos.jpg" alt="">
-  <div class="veil"></div>
-  <img class="logo" src="img/logo-wh.png" alt="WH Drinks · Premium Cocktailing">
-  <div class="txt">
-    <div class="kicker">Para quem organiza e indica</div>
-    <h1>O bar que você indica <em>sem medo,</em> do coquetel ao baile.</h1>
-    <p class="lead">Drinks para eventos grandes: formaturas, convenções, festas de empresa e casamentos. Preparados para congresso.</p>
-  </div>
-  <div class="foot"><span>WH Drinks · Premium Cocktailing</span><span class="adv">Beba com moderação.</span></div>
+<section class="pg dark capa">
+<img class="logo" src="img/logo-wh.png" alt="WH Drinks · Premium Cocktailing">
+<div class="kick">Apresentação para</div>
+<h1>Parceiros</h1>
+<div class="ln"></div>
+<div class="sub">O bar que você indica sem medo, do coquetel ao baile</div>
+<div class="sp"></div>
+<div class="adv">Beba com moderação.</div>
 </section>
-
-<!-- 2 · QUEM SOMOS -->
-<section class="page split q2">
-  <div class="txt">
-    <div class="kicker">Quem somos</div>
-    <h2>Não entregamos só um open bar. Entregamos uma <em>experiência.</em></h2>
-    <div class="rule"></div>
-    <p class="body">Somos de Florianópolis e atendemos todo o Sul: PR, SC e RS. Nosso foco são eventos grandes, de alto volume de pessoas.</p>
-    <ul class="ticks">
-      <li>Bartenders com mais de 10 anos de experiência</li>
-      <li>Espaço físico próprio para degustação</li>
-      <li>2 módulos de bar próprios + extras conforme o evento</li>
-    </ul>
-  </div>
-  <div class="ph fadeL shade e"><img src="img/bar-bartender-v.jpg" alt="" style="object-position:45% 50%"><div class="cap"><i>Bar WH</i> · montado para o evento</div></div>
-  <div class="ph fadeL shade t" style="height:520px"><img src="img/bar-bartender-v.jpg" alt="" style="object-position:45% 25%"></div>
-  <div class="slot t" style="right:0;top:536px;width:740px;height:544px"><b>Foto a inserir</b><span>Equipe uniformizada no bar ou o espaço de degustação da WH.</span></div>
-  <div class="foot"><span>WH Drinks · Premium Cocktailing</span><span class="n"></span></div>
+<section class="pg">
+<h2 class="t">Quem somos</h2>
+<div class="g28"></div>
+<div class="stats"><div class="stat"><b>+500</b><span>Eventos realizados</span></div><div class="stat"><b>5,0 ★</b><span>No Google · 41 avaliações</span></div></div>
+<div class="g36"></div>
+<p class="lead">O bar que é a atração principal do evento.</p>
+<div class="g14"></div>
+<p class="tx">A WH Drinks é um serviço de open bar e coquetelaria premium para eventos grandes: formaturas, convenções, festas de empresa e casamentos. Preparados para congresso. Somos de Florianópolis e atendemos PR, SC e RS.</p>
+<div class="g14"></div>
+<p class="tx">Cuidamos de tudo: montagem do bar, cardápio, destilados, frutas, gelo, insumos e equipe. Você indica, a gente entrega o bar pronto e funcionando do primeiro ao último drink.</p>
+<div class="g28"></div>
+<p class="serifline">Mais que drinks,<br>criamos experiências inesquecíveis.</p>
+<div class="g28"></div>
+<div class="ph" style="height:0px;flex:1 1 0;min-height:0"><img src="img/equipe.jpg" alt="" style="object-position:50% 0%"></div>
+<div class="g28"></div>
+<div class="foot">WH Drinks · Open bar &amp; coquetelaria</div>
 </section>
-
-<!-- 3 · TIPOS DE EVENTO -->
-<section class="page q3">
-  <div class="in">
-    <div class="kicker">Tipos de evento</div>
-    <h2>Onde a WH <em>entra.</em></h2>
-  </div>
-  <div class="pan" style="left:112px">
-    <div class="num">01</div>
-    <div class="tx"><h3>Formaturas e bailes</h3><p>Pré-formatura, baile e festa da turma.</p></div>
-  </div>
-  <div class="pan" style="left:542px">
-    <div class="num">02</div>
-    <div class="tx"><h3>Convenções e congressos</h3><p>Coquetel de abertura, welcome drink, festa de encerramento. <b>Já fizemos convenção. Estamos preparados para congresso.</b></p></div>
-  </div>
-  <div class="pan" style="left:972px">
-    <div class="num">03</div>
-    <div class="tx"><h3>Empresas</h3><p>Confraternização, lançamento, convenção de vendas. <b>Já servimos um evento corporativo do Sebrae.</b></p></div>
-  </div>
-  <div class="pan" style="left:1402px">
-    <div class="num">04</div>
-    <div class="tx"><h3>Casamentos e festas grandes</h3><p>Do welcome drink ao último brinde.</p></div>
-  </div>
-  <div class="pend t" style="left:112px;top:16px;max-width:1200px"><b>Fotos a inserir</b>Um quadro por tipo de evento (Sebrae, casamento, convenção) quando o Henrique mandar: entram no alto de cada bloco.</div>
-  <div class="foot"><span>WH Drinks · Premium Cocktailing</span><span class="n"></span></div>
+<section class="pg">
+<h2 class="t">Onde a<br>WH entra</h2>
+<div class="g28"></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+<div style="background:#fff;border:1px solid #dccfb9;padding:22px 22px 24px"><div style="font:700 40px/1 var(--serif);color:var(--bz)">01</div><div style="font:700 27px/1.1 var(--serif);margin:12px 0 9px">Formaturas e bailes</div><p class="tx" style="font-size:17px;line-height:1.42">Pré-formatura, baile e festa da turma.</p></div>
+<div style="background:#fff;border:1px solid #dccfb9;padding:22px 22px 24px"><div style="font:700 40px/1 var(--serif);color:var(--bz)">02</div><div style="font:700 27px/1.1 var(--serif);margin:12px 0 9px">Convenções e congressos</div><p class="tx" style="font-size:17px;line-height:1.42">Coquetel de abertura, welcome drink, festa de encerramento. <b>Já fizemos convenção. Estamos preparados para congresso.</b></p></div>
+<div style="background:#fff;border:1px solid #dccfb9;padding:22px 22px 24px"><div style="font:700 40px/1 var(--serif);color:var(--bz)">03</div><div style="font:700 27px/1.1 var(--serif);margin:12px 0 9px">Empresas</div><p class="tx" style="font-size:17px;line-height:1.42">Confraternização, lançamento, convenção de vendas. <b>Já servimos um evento corporativo do Sebrae.</b></p></div>
+<div style="background:#fff;border:1px solid #dccfb9;padding:22px 22px 24px"><div style="font:700 40px/1 var(--serif);color:var(--bz)">04</div><div style="font:700 27px/1.1 var(--serif);margin:12px 0 9px">Casamentos e festas grandes</div><p class="tx" style="font-size:17px;line-height:1.42">Do welcome drink ao último brinde.</p></div>
+</div>
+<div class="g28"></div>
+<div class="blk">
+<div class="kick">Eventos realizados</div>
+<div class="g14"></div>
+<ul class="dia">
+<li>Evento corporativo Sebrae</li>
+<li>Campeonato de padel na Just Play</li>
+<li>Evento Lez a Lez</li>
+<li>Aniversário no Costão Golf</li>
+</ul>
+</div>
+<div class="g28"></div>
+<div class="ph" style="height:0px;flex:1 1 0;min-height:0"><img src="img/bar-bartender.jpg" alt="" style="object-position:42% 42%"></div>
+<div class="g28"></div>
+<div class="goldline">Mais de 500 eventos realizados<br>em Santa Catarina.</div>
 </section>
-
-<!-- 4 · O QUE O CONVIDADO VÊ -->
-<section class="page q4">
-  <div class="txt">
-    <div class="kicker">O que o convidado vê</div>
-    <h2>Bartender ou <em>atração?</em></h2>
-    <ul class="nlist">
-      <li><span class="i">1</span><span class="tx"><b>Flair no balcão</b>O bartender vira parte do evento.</span></li>
-      <li><span class="i">2</span><span class="tx"><b>O logo no drink</b>Do evento ou da turma, em papel de arroz.</span></li>
-      <li><span class="i">3</span><span class="tx"><b>Cardápio do evento</b>Impresso, com a marca do evento.</span></li>
-    </ul>
-  </div>
-  <div class="ph a shade"><img src="img/flair2.jpg" alt="" style="object-position:40% 50%"><div class="cap"><i>1</i> · Flair</div></div>
-  <div class="ph b shade"><img src="img/rice.jpg" alt="" style="object-position:50% 70%"><div class="cap"><i>2</i> · Logo no drink</div></div>
-  <div class="foot"><span>WH Drinks · Premium Cocktailing</span><span class="n"></span></div>
+<section class="pg">
+<h2 class="t m">O que o<br>convidado vê<i>bartender ou atração?</i></h2>
+<div class="g28"></div>
+<div class="row">
+<div><div class="ph" style="height:380px;"><img src="img/flair.jpg" alt="" style="object-position:40% 30%"></div><div class="lbl">Flair no balcão</div></div>
+<div><div class="ph" style="height:380px;"><img src="img/papel-arroz.jpg" alt="" style="object-position:45% 40%"></div><div class="lbl">Logo no drink</div></div>
+<div><div class="ph" style="height:380px;"><img src="img/cardapio.jpg" alt="" style="object-position:62% 30%"></div><div class="lbl">Cardápio do evento</div></div>
+</div>
+<div class="g36"></div>
+<p class="lead">O evento estampado em cada drink.</p>
+<div class="g14"></div>
+<p class="tx">Papel de arroz comestível sobre o drink com o logo do evento, da empresa ou da turma. Fica lindo na foto e surpreende os convidados.</p>
+<div class="g20"></div>
+<ul class="dia">
+<li><b>Flair:</b> o bartender vira parte do evento.</li>
+<li><b>Cardápio impresso</b> com a marca do evento.</li>
+<li><b>Opções sem álcool</b> na carta.</li>
+</ul>
+<div class="g28"></div>
+<div class="ph" style="height:0px;flex:1 1 0;min-height:0"><img src="img/drink-duo.jpg" alt="" style="object-position:50% 55%"></div>
+<div class="strip">Papel de arroz personalizado · incluso em todos os pacotes</div>
 </section>
-
-<!-- 5 · CARDÁPIO -->
-<section class="page split q5">
-  <div class="txt">
-    <div class="kicker">O cardápio</div>
-    <h2>Clássicos bem feitos, <em>com e sem álcool.</em></h2>
-    <div class="rule"></div>
-    <div class="menu">
-      <div>Moscow Mule<i>*</i></div><div>Bramble<i>*</i></div>
-      <div>Caipirinha<i>*</i></div><div>Mojito<i>*</i></div>
-      <div>Penicillin<i>*</i></div><div>Aperol Spritz</div>
-      <div>Fitzgerald</div><div>Welcome drink</div>
-    </div>
-    <p class="obs"><i>*</i> também na versão sem álcool. Águas saborizadas para a recepção.</p>
-  </div>
-  <div class="ph fadeL shade"><img src="img/welcome.jpg" alt="" style="object-position:50% 40%"><div class="cap"><i>Welcome drink</i> · gelo com orquídea</div></div>
-  <div class="pend t" style="left:1210px;top:60px;max-width:420px"><b>Henrique confirma</b>Lista final de drinks do cardápio padrão (Aperol Spritz e Fitzgerald não estão no briefing).</div>
-  <div class="foot"><span>WH Drinks · Premium Cocktailing</span><span class="n"></span></div>
+<section class="pg">
+<h2 class="t">Nosso bar</h2>
+<div class="g28"></div>
+<div class="ph" style="height:400px;"><img src="img/bar-espelhado.jpg" alt="" style="object-position:50% 50%"></div>
+<div class="cap"><b>Bar móvel espelhado</b><span>Incluso em todos os pacotes</span></div>
+<div class="g28"></div>
+<div class="ph" style="height:0px;flex:1 1 0;min-height:0"><img src="img/garrafas.jpg" alt="" style="object-position:50% 40%"></div>
+<div class="cap"><b>Garrafas iluminadas</b><span>Toque premium no balcão</span></div>
+<div class="g36"></div>
+<p class="lead">Um bar que já chega chamando atenção.</p>
+<div class="g14"></div>
+<p class="tx">O revestimento espelhado reflete as luzes da festa, e as garrafas iluminadas sobre o balcão criam um jogo de luz que deixa o bar ainda mais elegante. Vira cenário para as fotos dos convidados.</p>
+<div class="g20"></div>
+<ul class="dia">
+<li>2 módulos de bar próprios, mais módulos extras conforme o evento</li>
+<li>Montagem e desmontagem feitas pela nossa equipe</li>
+<li>Já incluso em todos os pacotes</li>
+</ul>
+<div class="g28"></div>
+<div class="foot">WH Drinks · Open bar &amp; coquetelaria</div>
 </section>
-
-<!-- 6 · OPERAÇÃO -->
-<section class="page q6">
-  <div class="in">
-    <div class="kicker">A operação no seu evento</div>
-    <h2>Evento grande, operação <em>sem susto.</em></h2>
-    <div class="faixa">Estrutura dimensionada para o evento · Vários bares ao mesmo tempo<br>Bartenders com mais de 10 anos de experiência · Sem fila</div>
-    <ol class="tl">
-      <li><span>1</span>Degustação e escolha do cardápio</li>
-      <li><span>2</span>Alinhamento com o espaço e a organização do evento</li>
-      <li><span>3</span>Montagem antes da abertura</li>
-      <li><span>4</span>Bar do começo ao fim do evento</li>
-      <li><span>5</span>Desmontagem e área limpa</li>
-    </ol>
-  </div>
-  <div class="side">
-    <div class="ph shade e"><img src="img/bar-modulos.jpg" alt="" style="object-position:40% 42%"></div>
-    <div class="slot t"><b>Foto a inserir</b><span>Quadro do vídeo do evento do Sebrae que o Henrique vai mandar (bar montado, salão, mais de um ponto de bar).</span></div>
-    <div class="fx">
-      <div><b>Já servimos um evento corporativo do <em>Sebrae.</em></b></div>
-      <div><b>2 módulos de bar próprios</b>e módulos extras conforme o evento. Estrutura dimensionada para o tamanho do seu evento.</div>
-    </div>
-  </div>
-  <div class="pend t" style="left:112px;top:16px;max-width:1000px"><b>Henrique confirma</b>Cada passo e os horários (quantas horas antes a equipe chega, o que a WH leva, o que precisa do espaço).</div>
-  <div class="foot"><span>WH Drinks · Premium Cocktailing</span><span class="n"></span></div>
+<section class="pg dark">
+<div class="kick">A operação no seu evento</div>
+<div class="g14"></div>
+<h2 style="font:700 70px/.98 var(--serif);text-transform:uppercase">Evento grande,<br>operação<br>sem susto</h2>
+<div class="g28"></div>
+<p class="tx">Estrutura dimensionada para o tamanho do evento, vários bares ao mesmo tempo, bartenders com mais de 10 anos de experiência e barbacks dedicados, para que ninguém pegue fila.</p>
+<div class="g28"></div>
+<div class="num">
+<div class="it"><div class="n">1</div><div><p>Degustação e escolha do cardápio</p></div></div>
+<div class="it"><div class="n">2</div><div><p>Alinhamento com o espaço e a organização do evento</p></div></div>
+<div class="it"><div class="n">3</div><div><p>Montagem antes da abertura</p></div></div>
+<div class="it"><div class="n">4</div><div><p>Bar do começo ao fim do evento</p></div></div>
+<div class="it"><div class="n">5</div><div><p>Desmontagem e área limpa</p></div></div>
+</div>
+<div class="g28"></div>
+<div class="ph" style="height:0px;flex:1 1 0;min-height:0"><img src="img/bar-modulos.jpg" alt="" style="object-position:45% 45%"></div>
+<div class="g28"></div>
+<div class="sem"><div class="tag">Sem surpresas</div><p>Tudo incluso e zero dor de cabeça: bebidas, gelo, insumos, equipe e estrutura. Montagem e desmontagem completas.</p></div>
 </section>
-
-<!-- 7 · DEPOIMENTO -->
-<section class="page q7">
-  <div class="in">
-    <div class="kicker">O que dizem os clientes</div>
-    <div class="aspas">“</div>
-    <h2>A nossa palavra base foi <span style="color:var(--amb)">segurança.</span></h2>
-    <div class="qs">
-      <blockquote>“A gente sabia que vocês iriam estar aqui na hora certa, que os drinks iriam ser muito bons. Tudo que a gente está servindo a gente provou ali na degustação.”</blockquote>
-      <blockquote>“Ter fornecedores bons para nós (…) é um alicerce. (…) A gente recomenda, e recomenda muito.”</blockquote>
-    </div>
-  </div>
-  <div class="quem">Organizadoras da confraternização de uma empresa · gravado no dia do evento</div>
-  <div class="pend t" style="right:112px;top:104px;max-width:520px"><b>Henrique confirma</b>Autorização das clientes (fala e imagem) para material comercial. Com autorização de imagem, entra aqui um quadro do depoimento.</div>
-  <div class="foot" style="justify-content:flex-end"><span class="n"></span></div>
+<section class="pg">
+<div style="display:flex;gap:22px">
+<div style="flex:1;min-width:0">
+<div style="text-align:center"><div style="font:700 58px/1 var(--serif);letter-spacing:.06em">MENU</div><div class="kick" style="margin-top:8px">Clássicos · com e sem álcool</div></div>
+<div class="g14"></div>
+<div style="border-top:1px solid rgba(26,23,18,.2)">
+<div style="padding:15px 0 16px;border-bottom:1px solid rgba(26,23,18,.2);text-align:center"><div style="font:700 25px/1 var(--serif);letter-spacing:.14em;text-transform:uppercase">Caipiras *</div><div style="font:400 16.5px/1.4 var(--sans);color:var(--ink2);margin-top:7px">Limão, morango e maracujá.</div></div>
+<div style="padding:15px 0 16px;border-bottom:1px solid rgba(26,23,18,.2);text-align:center"><div style="font:700 25px/1 var(--serif);letter-spacing:.14em;text-transform:uppercase">Mojito *</div><div style="font:400 16.5px/1.4 var(--sans);color:var(--ink2);margin-top:7px">Rum, hortelã, limão e soda.</div></div>
+<div style="padding:15px 0 16px;border-bottom:1px solid rgba(26,23,18,.2);text-align:center"><div style="font:700 25px/1 var(--serif);letter-spacing:.14em;text-transform:uppercase">Moscow Mule *</div><div style="font:400 16.5px/1.4 var(--sans);color:var(--ink2);margin-top:7px">Vodka, limão e espuma de gengibre.</div></div>
+<div style="padding:15px 0 16px;border-bottom:1px solid rgba(26,23,18,.2);text-align:center"><div style="font:700 25px/1 var(--serif);letter-spacing:.14em;text-transform:uppercase">Gin Tônica</div><div style="font:400 16.5px/1.4 var(--sans);color:var(--ink2);margin-top:7px">Gin, água tônica, limão e especiarias.</div></div>
+<div style="padding:15px 0 16px;border-bottom:1px solid rgba(26,23,18,.2);text-align:center"><div style="font:700 25px/1 var(--serif);letter-spacing:.14em;text-transform:uppercase">Penicillin</div><div style="font:400 16.5px/1.4 var(--sans);color:var(--ink2);margin-top:7px">Whisky, limão siciliano, mel e gengibre.</div></div>
+<div style="padding:15px 0 16px;border-bottom:1px solid rgba(26,23,18,.2);text-align:center"><div style="font:700 25px/1 var(--serif);letter-spacing:.14em;text-transform:uppercase">Espresso Martini</div><div style="font:400 16.5px/1.4 var(--sans);color:var(--ink2);margin-top:7px">Vodka, café espresso e licor de café.</div></div>
+</div>
+</div>
+<div style="width:262px;display:flex;flex-direction:column;gap:14px"><div class="ph" style="height:0px;flex:1"><img src="img/drink-alecrim.jpg" alt="" style="object-position:50% 50%"></div><div class="ph" style="height:0px;flex:1"><img src="img/trio.jpg" alt="" style="object-position:35% 45%"></div><div class="ph" style="height:0px;flex:1"><img src="img/drink-duo.jpg" alt="" style="object-position:50% 50%"></div></div>
+</div>
+<div class="g20"></div>
+<div class="out" style="font-size:17px"><b>* Opção sem álcool.</b> Os drinks acima são sugestões e podem ser alterados conforme o gosto e a necessidade do cliente.</div>
+<div class="g28"></div>
+<div class="h2">Adicionais</div>
+<div class="g20"></div>
+<div style="display:flex;gap:22px;align-items:stretch;flex:1 1 0;min-height:0">
+<div style="flex:1"><div class="num big" style="border-top:0">
+<div class="it" style="padding-top:0"><div class="n">01</div><div><div class="k">Welcome drink</div><p>Brinde de boas-vindas servido em um bloco de gelo personalizado com o tema do evento.</p></div></div>
+<div class="it" style="border-bottom:0;padding-bottom:0"><div class="n">02</div><div><div class="k">Água saborizada</div><p>Dispensers de vidro com frutas e ervas frescas, à vontade durante todo o evento.</p></div></div>
+</div></div>
+<div class="ph" style="height:0px;width:262px;flex:none;height:auto"><img src="img/gelo.jpg" alt="" style="object-position:50% 50%"></div>
+</div>
+<div class="g28"></div>
+<div class="foot">WH Drinks · Open bar &amp; coquetelaria</div>
 </section>
-
-<!-- 8 · PARCERIA -->
-<section class="page q8">
-  <div class="in">
-    <div class="kicker">A parceria</div>
-    <h2>Você indica. <em>A gente cuida do resto.</em></h2>
-    <div class="g">
-      <ul class="nlist">
-        <li><span class="i">1</span><span class="tx"><b>Conheça antes de indicar</b>Degustação no nosso espaço próprio, em Florianópolis.</span></li>
-        <li><span class="i">2</span><span class="tx"><b>Sua indicação: <em>10%</em></b>Do valor total do evento fechado.</span></li>
-      </ul>
-      <ul class="nlist">
-        <li><span class="i">3</span><span class="tx"><b>A marca do evento no drink</b>Logo em papel de arroz e cardápio com a marca do evento.</span></li>
-        <li><span class="i">4</span><span class="tx"><b>Organizadoras e centros de eventos</b>Proposta por evento.</span></li>
-      </ul>
-    </div>
-  </div>
-  <div class="pend t" style="left:112px;top:16px;max-width:1500px"><b>Atenção</b>Para conselhos e entidades (CREA, OAB, Sebrae) não se oferece comissão por indicação: não mandar esta página a eles. Henrique define: quando a comissão é paga e tabela para organizadoras.</div>
-  <div class="foot"><span>WH Drinks · Premium Cocktailing</span><span class="n"></span></div>
+<section class="pg dark">
+<div class="kick" style="text-align:center">Menu</div>
+<div class="g8"></div>
+<h2 style="font:700 66px/1 var(--serif);text-transform:uppercase;text-align:center">Cardápio<br>personalizado</h2>
+<div style="width:58px;height:2px;background:var(--g);margin:24px auto 30px"></div>
+<div style="display:flex;gap:36px;align-items:center">
+  <div style="font:700 158px/1 var(--serif);color:var(--g);white-space:nowrap">6 + 1</div>
+  <div><p class="lead" style="font-size:22px">O cliente escolhe 6 drinks da nossa carta de clássicos e autorais WH e ainda ganha um 7º: o drink surpresa.</p></div>
+</div>
+<div class="g20"></div>
+<p class="tx">Um drink autoral, criado exclusivamente para o evento e revelado no dia da festa. <b style="color:var(--g)">A carta também tem opções sem álcool.</b></p>
+<div class="g28"></div>
+<div class="row">
+  <div style="border:1px solid rgba(244,238,227,.25);padding:20px 18px"><div style="font:700 40px/1 var(--serif);color:var(--g);margin-bottom:12px">1</div><p class="tx" style="font-size:17px">A carta completa de drinks chega pelo WhatsApp.</p></div>
+  <div style="border:1px solid rgba(244,238,227,.25);padding:20px 18px"><div style="font:700 40px/1 var(--serif);color:var(--g);margin-bottom:12px">2</div><p class="tx" style="font-size:17px">A escolha de 6 drinks entre os clássicos e autorais.</p></div>
+  <div style="border:1px solid rgba(244,238,227,.25);padding:20px 18px"><div style="font:700 40px/1 var(--serif);color:var(--g);margin-bottom:12px">3</div><p class="tx" style="font-size:17px">Nós criamos o 7º drink, uma surpresa feita sob medida.</p></div>
+</div>
+<div class="g48"></div>
+<div class="kick">Três linhas de destilados</div>
+<div class="g28"></div>
+<div class="pks" style="height:250px">
+  <div class="pk p1"><div class="selo">Mais escolhido</div><h4>Premium</h4><p>Vodka Docca<br>Gin Docca<br>Rum Bacardi<br>Whisky Verve Single Malt</p></div>
+  <div class="pk p2"><h4>Ultra Premium</h4><p>Vodka Absolut<br>Gin Tanqueray<br>Rum Bacardi<br>Whisky Jack Daniel's</p></div>
+  <div class="pk p3"><h4>Legendary</h4><p>Vodka Grey Goose<br>Gin Bombay ou Beefeater<br>Rum Havana Club<br>Whisky Woodford Reserve</p></div>
+</div>
+<div class="g28"></div>
+<div class="ph" style="height:0px;flex:1 1 0;min-height:0"><img src="img/bar-espelhado.jpg" alt="" style="object-position:50% 55%"></div>
+<div class="g28"></div>
+<div class="out">A linha de destilados escolhida vale para todos os drinks, inclusive o drink surpresa.<br><b>Linha completa e valores: no orçamento.</b></div>
 </section>
-
-<!-- 9 · CONTATO -->
-<section class="page split q9">
-  <div class="txt">
-    <div class="kicker">Próximo passo</div>
-    <h2>Vamos marcar a sua <em>degustação?</em></h2>
-    <div class="rule"></div>
-    <p class="lead">Você prova o cardápio, vê o flair de perto e conversamos sobre a parceria.</p>
-    <div class="contato" data-msg="Olá! Vi a apresentação de parceria da WH Drinks e quero conversar."></div>
-  </div>
-  <div class="painel"><img src="img/logo-wh.png" alt="WH Drinks · Premium Cocktailing"></div>
-  <p class="legal">Beba com moderação. Venda e consumo proibidos para menores de 18 anos.</p>
+<section class="pg dark">
+<div class="kick">Parceria oficial · Pacote Premium</div>
+<div class="g14"></div>
+<h2 style="font:700 88px/.98 var(--serif);text-transform:uppercase">Docca<br>Destilaria</h2>
+<div class="g14"></div>
+<div style="font:italic 500 33px/1.2 var(--serif);color:var(--g)">nossa parceira premium</div>
+<div class="g48"></div>
+<p class="tx">No pacote Premium, a vodka e o gin servidos pela WH Drinks são da <b>Docca Destilaria</b>, uma micro destilaria de Camboriú (SC) dedicada a destilados premium, feitos de forma artesanal e em pequenos lotes.</p>
+<div class="g14"></div>
+<p class="tx">Em 2025, foi eleita a <b>destilaria mais premiada do Brasil Spirits Cup</b>.</p>
+<div class="g36"></div>
+<div class="out" style="padding:28px 26px"><div style="font:700 31px/1.15 var(--serif);color:var(--g)">Destilaria mais premiada do Brasil Spirits Cup 2025</div><div style="margin-top:10px;font:500 14px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--on)">Catarinense, como a WH Drinks</div></div>
+<div class="g48"></div>
+<div class="kick">Também no nosso bar</div>
+<div class="g20"></div>
+<ul class="dia">
+<li><b>Gelo premium Hoshizaki</b> em abundância. Por ser um gelo mais denso, ele derrete devagar e mantém o drink na medida certa até o último gole, sem aguar.</li>
+<li><b>Drinks servidos em taças e copos de vidro.</b></li>
+<li><b>Bebidas, frutas, insumos e materiais de consumo</b> inclusos.</li>
+</ul>
+<div class="g36"></div>
+<div class="ph" style="height:0px;flex:1 1 0;min-height:0"><img src="img/drink-alecrim.jpg" alt="" style="object-position:50% 45%"></div>
+<div class="g28"></div>
+<div class="adv">Beba com moderação.</div>
 </section>
-
-<script src="config.js"></script>
-<script src="comum.js"></script>
+<section class="pg">
+<div style="display:flex;gap:20px;align-items:flex-start"><h2 class="t s" style="flex:1">O que dizem nossos clientes</h2><div style="background:var(--k);color:var(--on);text-align:center;padding:16px 18px 18px;flex:none"><div style="font:700 44px/1 var(--serif);color:var(--g)">5,0</div><div style="color:var(--g);letter-spacing:.18em;font-size:15px;margin:6px 0 8px">★★★★★</div><div style="font:700 11.5px/1.4 var(--sans);letter-spacing:.2em;text-transform:uppercase">Nota máxima<br>no Google</div></div></div>
+<div class="g28"></div>
+<div class="sebrae"><div class="kick">Sebrae · Comentário oficial no Instagram</div><p>“Foi especial demais ter vocês com a gente, pessoal! Sem vocês nosso evento não seria o mesmo!”</p></div>
+<div class="g20"></div>
+<div class="blk" style="padding:28px 30px">
+<div class="kick">Confraternização de empresa · gravado no dia do evento</div>
+<div class="g14"></div>
+<div style="font:italic 500 40px/1.14 var(--serif);color:var(--on)">“A nossa palavra base foi <span style="color:var(--g)">segurança.</span>”</div>
+<div class="g20"></div>
+<p class="tx" style="font-size:17.5px">“A gente sabia que vocês iriam estar aqui na hora certa, que os drinks iriam ser muito bons. Tudo que a gente está servindo a gente provou ali na degustação.”</p>
+<div class="g14"></div>
+<p class="tx" style="font-size:17.5px">“Ter fornecedores bons para nós (…) é um alicerce. (…) A gente recomenda, e recomenda muito.”</p>
+</div>
+<div class="g20"></div>
+<div class="card"><div class="st">★★★★★</div><p>“Contratamos o WH Drinks para um evento corporativo e eles superaram todas as expectativas! Profissionais pontuais, atendimento simpático e extremamente personalizado (…) Todos os convidados elogiaram a qualidade das bebidas e a apresentação do serviço.”</p><div class="who">Avaliação no Google · evento corporativo</div></div>
+<div class="g14"></div>
+<div class="card"><div class="st">★★★★★</div><p>“Excelente serviço, organização, cordialidade, apresentação dos drinks, equipe muito bem preparada, os melhores.”</p><div class="who">Avaliação no Google</div></div>
+<div class="g20"></div>
+<div class="ph" style="height:0px;flex:1 1 0;min-height:0"><img src="img/drink-duo.jpg" alt="" style="object-position:50% 50%"></div>
+<div class="g28"></div>
+<div class="foot">WH Drinks · Open bar &amp; coquetelaria</div>
+</section>
+<section class="pg">
+<h2 class="t m">A parceria<i>você indica, a gente cuida do resto</i></h2>
+<div class="g36"></div>
+<div class="num big">
+<div class="it"><div class="n">01</div><div><div class="k">Conheça antes de indicar</div><p>Degustação no nosso espaço próprio, em Florianópolis, conduzida pelo chefe de bar.</p></div></div>
+<div class="it"><div class="n">02</div><div><div class="k">Sua indicação: 10%</div><p>Comissão de 10% do valor total do evento fechado.</p></div></div>
+<div class="it"><div class="n">03</div><div><div class="k">A marca do evento no drink</div><p>Logo em papel de arroz e cardápio com a marca do evento.</p></div></div>
+<div class="it"><div class="n">04</div><div><div class="k">Organizadoras e centros de eventos</div><p>Proposta por evento.</p></div></div>
+</div>
+<div class="g36"></div>
+<div class="blk"><div class="kick">Um fornecedor para o Sul</div><div class="g14"></div><div class="serifline" style="color:var(--g)">PR · SC · RS</div><div class="g14"></div><p class="tx">Saímos de Florianópolis e atendemos eventos no Paraná, em Santa Catarina e no Rio Grande do Sul.</p></div>
+<div class="g36"></div>
+<div class="ph" style="height:0px;flex:1 1 0;min-height:0"><img src="img/garrafas.jpg" alt="" style="object-position:50% 40%"></div>
+<div class="g28"></div>
+<div class="foot">WH Drinks · Open bar &amp; coquetelaria</div>
+</section>
+<section class="pg dark">
+<h2 class="t">Agende sua degustação</h2>
+<div class="g36"></div>
+<div class="cta"><h3>Vamos marcar a sua degustação?</h3><p>Você prova o cardápio, vê o flair de perto e conversamos sobre a parceria.</p><a class="btn" href="https://wa.me/5548999602898?text=Ol%C3%A1%21%20Vi%20a%20apresenta%C3%A7%C3%A3o%20de%20parceria%20da%20WH%20Drinks%20e%20quero%20conversar.">Chame no WhatsApp →</a></div>
+<div class="g36"></div>
+<div class="ct">
+<span>WhatsApp</span><a href="https://wa.me/5548999602898?text=Ol%C3%A1%21%20Vi%20a%20apresenta%C3%A7%C3%A3o%20de%20parceria%20da%20WH%20Drinks%20e%20quero%20conversar.">(48) 99960-2898</a>
+<span>Instagram</span><a href="https://www.instagram.com/whdrinks/">@whdrinks</a>
+<span>E-mail</span><a href="mailto:whdrinks@gmail.com">whdrinks@gmail.com</a>
+</div>
+<div class="g36"></div>
+<div class="ph" style="height:560px;"><img src="img/equipe.jpg" alt="" style="object-position:50% 0%"></div>
+<div class="sp"></div>
+<div class="sig"><b>WH DRINKS</b><span>Open bar · Coquetelaria para eventos</span></div>
+<div class="g20"></div>
+<div class="adv">Beba com moderação. Venda e consumo proibidos para menores de 18 anos.</div>
+</section>
+<script>window.FONT_CHECKS=["700 40px 'Noto Serif Display'","italic 500 40px 'Noto Serif Display'","400 40px 'Inter'","600 40px 'Inter'","700 40px 'Inter'"];</script>
 </body>
 </html>

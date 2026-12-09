@@ -6,59 +6,45 @@
 <link rel="stylesheet" href="base.css">
 <style>
 @page{size:1080px 1350px;margin:0}
-.page{width:1080px;height:1350px}
-.topo{position:absolute;left:0;top:0;width:1080px;height:520px;overflow:hidden}
-.topo img.f{position:absolute;right:-90px;top:-70px;height:640px}
-.topo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0%,var(--bg) 47%,rgba(30,26,31,.72) 56%,rgba(30,26,31,.05) 74%,rgba(30,26,31,0) 100%),linear-gradient(180deg,rgba(30,26,31,.25) 0%,rgba(30,26,31,0) 40%,rgba(30,26,31,.55) 78%,var(--bg) 100%)}
-.logo{position:absolute;left:72px;top:60px;height:118px;z-index:3}
-.tt{position:absolute;left:72px;top:226px;width:640px;z-index:3}
-.tt .kicker{font-size:21px;margin-bottom:22px}
-.tt h1{font-size:70px;line-height:1.04}
-ul.l{position:absolute;left:72px;right:72px;top:548px;list-style:none}
-ul.l li{display:flex;align-items:center;gap:30px;padding:15px 0;border-top:1.5px solid var(--line)}
-ul.l li:last-child{border-bottom:1.5px solid var(--line)}
-ul.l svg{width:62px;height:62px;flex:none}
-ul.l span{font:400 29px/1.25 var(--sans);color:#D9D0C5}
-ul.l b{display:block;font:700 38px/1.12 var(--serif);color:var(--ink);margin-bottom:3px}
-.base{position:absolute;left:72px;right:72px;top:1050px}
-.base p{font:400 31px/1.36 var(--sans);color:var(--ink)}
-.base p b{color:var(--amb);font-weight:600}
-.cta{margin-top:26px;display:flex;align-items:center;gap:22px;flex-wrap:wrap}
-.cta .btn{font-size:30px;padding:22px 30px}
-.cta .btn svg{width:32px;height:32px}
-.adv1{position:absolute;left:72px;right:72px;bottom:36px;font:400 24px/1.3 var(--sans);color:#B9AFA5}
+.pg{width:1080px;height:1350px;padding:0}
+.topo{display:flex;height:440px}
+.topo .esq{width:520px;background:var(--k);color:var(--on);padding:44px 44px 0 56px}
+.topo .esq img{height:112px;display:block}
+.topo .esq .kick{color:var(--g);margin-top:34px;font-size:14px}
+.topo .esq h1{font:700 43px/1.05 var(--serif);text-transform:uppercase;margin-top:12px}
+.corpo{padding:34px 56px 0;display:flex;flex-direction:column;flex:1}
+.corpo .stats .stat{padding:16px 10px 18px}
+.corpo .stats .stat b{font-size:44px}
+.corpo ul.dia{margin-top:30px}
+.corpo ul.dia li{font-size:26px;line-height:1.3;margin-bottom:17px;padding-left:36px}
+.corpo ul.dia li::before{top:11px;width:12px;height:12px}
+.corpo ul.dia li span{color:var(--ink2)}
+.base{background:var(--k);color:var(--on);padding:30px 56px 26px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.base .btn{background:var(--g);color:var(--k);font-size:19px;padding:24px 26px;white-space:nowrap}
+.base div{font:400 20px/1.5 var(--sans)}
+.base div b{color:var(--g);font-weight:700}
 </style>
 </head>
 <body>
-<section class="page">
-  <div class="topo"><img class="f" src="img/bar-bartender.jpg" alt=""></div>
-  <img class="logo" src="img/logo-wh.png" alt="WH Drinks">
-  <div class="tt">
-    <div class="kicker">Para empresas de formatura</div>
-    <h1>O bar que ajuda a <em>vender</em> a formatura.</h1>
-  </div>
-  <ul class="l">
-    <li><svg class="ic" viewBox="0 0 62 62"><path d="M14 50l8-22h12l8 22z"/><path d="M22 28l2-8h8l2 8"/><path d="M42 16c4-6 10-6 12 0M46 8l-4 8 9 1"/></svg><span><b>Flair</b>O bartender vira atração.</span></li>
-    <li><svg class="ic" viewBox="0 0 62 62"><path d="M10 18h42c0 13-9 21-21 21S10 31 10 18z"/><path d="M31 39v13M20 53h22"/><circle cx="31" cy="24" r="6.5"/></svg><span><b>O logo da turma no drink</b>Em papel de arroz, sobre a espuma.</span></li>
-    <li><svg class="ic" viewBox="0 0 62 62"><path d="M6 30h14v20H6zM24 22h14v28H24zM42 30h14v20H42z"/><path d="M4 50h54M13 24v-6M31 16v-6M49 24v-6"/></svg><span><b>Vários pontos de bar, sem fila</b>Drinks padronizados, com ou sem álcool.</span></li>
-    <li><svg class="ic" viewBox="0 0 62 62"><path d="M14 12h34l-13 17v17l-8 5V29z"/><path d="M20 20h22"/></svg><span><b>A comissão prova antes</b>Degustação no nosso espaço, em Florianópolis.</span></li>
+<section class="pg">
+<div class="topo">
+  <div class="esq"><img src="img/logo-wh.png" alt="WH Drinks"><div class="kick">Para empresas de formatura</div><h1>O bar que ajuda a vender a formatura</h1></div>
+  <div class="ph" style="height:440px;flex:1"><img src="img/bar-bartender.jpg" alt="" style="object-position:42% 40%"></div>
+</div>
+<div class="corpo">
+  <div class="stats"><div class="stat"><b>+500</b><span>Eventos realizados</span></div><div class="stat"><b>5,0 ★</b><span>No Google · 41 avaliações</span></div><div class="stat"><b>+10 anos</b><span>De experiência dos bartenders</span></div></div>
+  <ul class="dia">
+  <li><b>Flair:</b> <span>o bartender vira atração.</span></li>
+  <li><b>O logo da turma no drink,</b> <span>em papel de arroz.</span></li>
+  <li><b>Vários pontos de bar, sem fila.</b> <span>Drinks padronizados, com ou sem álcool.</span></li>
+  <li><b>Cardápio personalizado 6 + 1:</b> <span>seis drinks e um drink surpresa da turma.</span></li>
+  <li><b>A comissão prova antes:</b> <span>degustação no nosso espaço, em Florianópolis.</span></li>
   </ul>
-  <div class="base">
-    <p>Bartenders com mais de 10 anos de experiência.<br><b>Atendemos PR, SC e RS.</b></p>
-    <div class="cta" id="cta"></div>
-  </div>
-  <div class="adv1">Beba com moderação. Venda e consumo proibidos para menores de 18 anos.</div>
+  <div class="row" style="flex:1 1 0;min-height:0;margin:14px 0 18px"><div class="ph" style="height:0px;flex:1;height:auto"><img src="img/papel-arroz.jpg" alt="" style="object-position:45% 40%"></div><div class="ph" style="height:0px;flex:1.5;height:auto"><img src="img/garrafas.jpg" alt="" style="object-position:50% 40%"></div><div class="ph" style="height:0px;flex:1;height:auto"><img src="img/cardapio.jpg" alt="" style="object-position:62% 30%"></div></div>
+  <div class="adv" style="margin-bottom:16px;font-size:17px">Beba com moderação. Venda e consumo proibidos para menores de 18 anos.</div>
+</div>
+<div class="base"><div><b>Atendemos PR, SC e RS.</b><br>WhatsApp (48) 99960-2898 · @whdrinks</div><a class="btn" href="https://wa.me/5548999602898?text=Ol%C3%A1%21%20Vi%20a%20apresenta%C3%A7%C3%A3o%20da%20WH%20Drinks%20para%20formaturas%20e%20quero%20conversar.">Chamem no WhatsApp →</a></div>
 </section>
-<script src="config.js"></script>
-<script>
-(function(){var q=new URLSearchParams(location.search),modo=q.get('modo')==='trabalho'?'trabalho':'enviar';document.body.classList.add(modo);
-var C=window.CFG||{},n=(q.get('whats')||C.whatsapp||'').replace(/\D/g,''),ig=C.instagram||'whdrinks';
-function fmt(d){var m=d.match(/^55(\d{2})(\d{4,5})(\d{4})$/);return m?'('+m[1]+') '+m[2]+'-'+m[3]:d;}
-var h; if(n) h='<a class="btn" href="https://wa.me/'+n+'?text='+encodeURIComponent('Olá! Vi a apresentação da WH Drinks para formaturas e quero conversar.')+'">Chamem no WhatsApp · '+fmt(n)+'</a><a class="btn ghost" href="https://www.instagram.com/'+ig+'/">@'+ig+'</a>';
-else if(modo==='trabalho') h='<span class="btn">WhatsApp [WHATSAPP]</span><a class="btn ghost" href="https://www.instagram.com/'+ig+'/">@'+ig+'</a>';
-else h='<a class="btn" href="https://www.instagram.com/'+ig+'/">Respondam aqui ou chamem no direct · @'+ig+'</a>';
-document.getElementById('cta').innerHTML=h;
-window.FONT_CHECKS=["700 40px 'Playfair Display'","italic 400 40px 'Playfair Display'","400 40px 'Inter Tight'","600 40px 'Inter Tight'","700 40px 'Inter Tight'"];})();
-</script>
+<script>window.FONT_CHECKS=["700 40px 'Noto Serif Display'","400 40px 'Inter'","700 40px 'Inter'"];</script>
 </body>
 </html>

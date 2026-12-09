@@ -1,79 +1,78 @@
 # PDFs de apresentação: formaturas e parceiros (WH Drinks)
 
-**Projeto:** open-bar-drinks · **Responsável:** Designer · **Feito em:** 09/12/2026
-**Texto:** roteiros do Parcerias (`../../parcerias/2026-12-09-empresas-de-formatura/proposta.md` e `proposta-parceiros.md`, seção 4), enxugados. Nada foi enviado a ninguém.
+**Projeto:** open-bar-drinks · **Responsável:** Designer · **Versão 3, de 10/12/2026**
+Refeitos do zero no padrão do orçamento oficial e do site da WH, depois de o Henrique reprovar a versão escura ("a cor rosa achei bem ruim"). Nada foi enviado a ninguém.
 
 ## O que é cada arquivo
 
 | Arquivo | O que é | Páginas | Tamanho |
 |---|---|---|---|
-| `WH-Drinks-Formaturas.pdf` | Para empresas de formatura. **Versão para enviar.** | 8 | 3,7 MB |
-| `WH-Drinks-Parceiros.pdf` | Para organizadoras, centros e casas de evento, cerimonialistas. **Versão para enviar.** | 9 | 2,5 MB |
-| `WH-Drinks-Formaturas-1-pagina.png` (e `.pdf`) | Resumo das formaturas em 1 imagem (1080x1350), para colar no direct ou no WhatsApp | 1 | 1,5 MB |
-| `trabalho/…-TRABALHO.pdf` | Os mesmos dois PDFs com os espaços de "foto a inserir" e as notas do que o Henrique ainda define. **Não enviar.** | 9 e 9 | |
-| `paginas/` | Cada página em JPG e as 4 pranchas (`prancha-*.jpg`) | | |
-| `fonte/` | HTML/CSS, fotos tratadas, fontes e `build.js` | | |
+| `WH-Drinks-Formaturas.pdf` | Para empresas de formatura | 11 | 3,6 MB |
+| `WH-Drinks-Parceiros.pdf` | Para organizadoras, centros e casas de evento, cerimonialistas | 12 | 4,1 MB |
+| `WH-Drinks-Formaturas-1-pagina.png` (e `.pdf`) | Resumo das formaturas em 1 imagem (1080x1350), para colar no direct ou no WhatsApp | 1 | 1,1 MB (png) |
+| `paginas/` | Cada página em JPG e as pranchas `prancha-formaturas.jpg` e `prancha-parceiros.jpg` | | |
+| `fonte/` | `gerar.py` (texto e montagem das páginas), `base.css`, `build.js`, fotos tratadas e fontes | | |
 
-Formato: 16:9 (1920x1080), texto grande, lê bem no celular deitado e no computador. Identidade "Revista à meia-luz" (fundo #1E1A1F, âmbar #E8B04B, Playfair Display + Inter Tight), logo oficial.
+## Padrão visual (igual ao orçamento e ao site)
 
-**Rodada 2 (09/12, depois do parecer da Revisora em `../../revisoes/2026-12-09-pdfs-apresentacao.md`):** fotos trocadas pelo acervo novo (sem convidados e com marcas desfocadas), promessas não confirmadas retiradas, dados novos do Henrique e textos novos do Parcerias aplicados.
+- Formato vertical de celular, 844 x 1500 por página.
+- Páginas creme (#f4eee3) alternando com páginas pretas (#12100d); dourado #c9a25e, dourado escuro #8a6730 e bronze #7a5a2b.
+- Títulos em Noto Serif Display, caixa alta, com a barra dourada à esquerda; texto em Inter.
+- Blocos do orçamento repetidos: números em caixa preta (+500, 5,0 no Google), lista com losango dourado, bloco "Sem surpresas", faixa preta "6 + 1", cartões Premium / Ultra Premium / Legendary com o selo "Mais escolhido", depoimentos em cartão branco com estrelas, cartão do comentário do Sebrae, página final "Agende sua degustação".
+- Nada de rosa ou lilás no layout. As fotos do salão lilás saíram; a do gelo com orquídea teve o balanço de branco corrigido.
 
 ## O que o Henrique faz
 
-1. Olha as pranchas em `paginas/prancha-formaturas.jpg` e `paginas/prancha-parceiros.jpg`.
-2. WhatsApp comercial já está nos PDFs (10/12): o botão da última página abre `wa.me/5548999602898` com mensagem pronta, o número aparece escrito e o Instagram fica como segunda opção.
-3. Aprovado, é só mandar o PDF pelo WhatsApp ou por e-mail.
-4. **Parceiros pág. 8 fala em 10% por indicação:** não mandar essa página para conselhos e entidades (CREA, OAB, Sebrae).
+1. Olha as pranchas em `paginas/`.
+2. Aprovado, manda o PDF pelo WhatsApp ou por e-mail. O botão da última página abre o WhatsApp (48) 99960-2898 com mensagem pronta; Instagram e e-mail também são links.
+3. **Parceiros pág. 11 fala em 10% por indicação:** não mandar essa página para conselhos e entidades (CREA, OAB, Sebrae).
 
-## Como ficaram os pontos sensíveis na versão para enviar
+## Conteúdo
 
-- **Comissão:** "10% do valor total do evento" na indicação (Formaturas pág. 7, Parceiros pág. 8). Tabela e outros modelos não aparecem: "a gente combina na conversa" / "proposta por evento".
-- **Histórico:** pré-formatura de Medicina, casamento, convenção e "evento corporativo do Sebrae" (só texto, sem logo, sem número de pessoas). Congresso: "preparados para", nunca "já fizemos".
-- **Capacidade:** 2 módulos de bar próprios + extras, bartenders com mais de 10 anos de experiência, espaço próprio de degustação. Sem capacidade máxima em número.
-- **Entrega de vídeo e fotos para a empresa de formatura:** saiu (não confirmada).
-- **Degustação:** sem "cortesia", "sem compromisso", "até 4 pessoas" nem duração.
-- **"Drink do patrocinador", "equipe própria", drink autoral:** fora, por estarem a confirmar.
+- Texto aprovado pela Revisora na versão anterior, mais as provas novas do briefing: +500 eventos realizados, 5,0 no Google (41 avaliações), comentário oficial do Sebrae no Instagram (texto exato, sem logo), parceria oficial com a Docca Destilaria, gelo premium Hoshizaki, bar móvel espelhado e garrafas iluminadas, barbacks, pacotes Premium / Ultra Premium / Legendary e cardápio "6 + 1 drink surpresa".
+- Sem preço. Os cartões de pacote trazem só quatro destilados de cada linha, em texto, como no orçamento.
+- Comissão de 10% do valor total do evento: Parceiros pág. 11 e, como indicação, Formaturas pág. 10.
+- Casamento e convenção como já feitos; congresso como "preparados para". Sem capacidade em número e sem "230".
+- Degustação sem "cortesia", "gratuita" ou "até 4 pessoas".
+- "Beba com moderação" na capa e na última página (com o aviso de menores de 18) e na página da Docca.
 
-## O que ainda depende do Henrique
+## Pontos para o Henrique e a Revisora olharem
 
-| # | O que falta | Onde entra |
+| # | Ponto | Onde |
 |---|---|---|
-| 1 | ~~Número do WhatsApp comercial~~ (resolvido em 10/12) | Última página dos dois PDFs e a versão de 1 página (`fonte/config.js`) |
-| 2 | Quadro do vídeo do evento do Sebrae, e fotos de casamento e convenção | Formaturas pág. 4 e 6, Parceiros pág. 3 e 6 (espaços marcados na versão de trabalho) |
-| 3 | Autorização de imagem do bartender das fotos (capa dos dois PDFs, Formaturas pág. 4, Parceiros pág. 2 e 6) e do bartender do flair | Se não houver, troco por fotos sem rosto |
-| 4 | Logo da turma no papel de arroz: liberado para anúncios em 03/12; confirmar para PDF comercial | Formaturas pág. 3, Parceiros pág. 4 |
-| 5 | Autorização das clientes do depoimento (fala) | Parceiros pág. 7. Sem autorização, a página sai |
-| 6 | Passo a passo real da operação e horários | Parceiros pág. 6 |
-| 7 | Lista final de drinks (Aperol Spritz e Fitzgerald não estão no briefing) | Parceiros pág. 5 |
-| 8 | Formato da degustação para comissão de formatura | Formaturas pág. 5 |
-| 9 | Se oferece tabela para empresa de formatura (bar dentro do pacote) | Formaturas pág. 7 |
-| 10 | Citar PR, SC e RS no material comercial (hoje cita) | Capa de Formaturas, Formaturas pág. 7, Parceiros pág. 2, versão de 1 página |
-| 11 | Números e clientes de formatura que podem ser citados | Página opcional (só na versão de trabalho) |
+| 1 | **Duas avaliações do Google entraram sem o nome de quem escreveu** ("Avaliação no Google"). O orçamento mostra os nomes; tirei por cautela. Se ele quiser os nomes, entram | Formaturas pág. 9, Parceiros pág. 10 |
+| 2 | **Marcas de destilados em texto nos cartões de pacote** (Docca, Bacardi, Absolut, Tanqueray, Jack Daniel's, Grey Goose etc.), copiadas do orçamento. Sem logo. Se preferir só a Docca, troco por descrição | Formaturas pág. 6, Parceiros pág. 8 |
+| 3 | Eventos citados pelo nome: Sebrae, Just Play, Lez a Lez, Costão Golf (estão no briefing e no site) | Parceiros pág. 3 |
+| 4 | Depoimento da confraternização de empresa: falta a autorização das clientes | Parceiros pág. 10 |
+| 5 | Autorização de imagem dos bartenders que aparecem (equipe no bar espelhado, bartender de branco, flair) | Várias páginas |
+| 6 | Drink com o logo de um cliente no papel de arroz e cardápio do mesmo evento: o nome do cliente foi desfocado, mas o símbolo aparece | Formaturas pág. 3, Parceiros pág. 4, versão de 1 página |
+| 7 | Passo a passo da operação continua genérico, sem horários | Parceiros pág. 6 |
+| 8 | Lista de drinks do menu veio do orçamento (caipiras, mojito, moscow mule, gin tônica, penicillin, espresso martini) | Parceiros pág. 7 |
+| 9 | "A carta completa de drinks chega pelo WhatsApp": o orçamento usa link e QR code; não tenho o link, então escrevi assim | Página do 6 + 1 |
+| 10 | Formato da degustação para comissão de formatura e se oferece tabela para empresa de formatura | Formaturas pág. 8 e 10 |
 
-## Imagens usadas (só material real do projeto)
+## Imagens (só material real, sem convidado e sem nome de cliente)
 
-- Do acervo do Henrique (`../../captacao/acervo-2026-12-09/brutos/`, só leitura): `bar-bartender.jpg` e `bar-bartender-v.jpg` (IMG_7830), `bar-modulos.jpg` (IMG_7829), `gelo.jpg` (IMG_7788), `welcome.jpg` (IMG_7850), `tacas.jpg` (IMG_7848), `trio.jpg` (IMG_7767).
-- Do vídeo da pré-formatura de Medicina: `flair2.jpg` (flair) e `rice.jpg` (papel de arroz com o logo da turma).
-- Tratamento: tapete de bar com marca, rótulos de garrafa, plaquinha com QR code e letreiros foram desfocados ou ficaram fora do recorte. Na plaquinha do welcome drink, a linha com o nome da cliente foi desfocada. Nenhum convidado aparece. Os nomes "Arthur Inc." e "40 anos da Vanessa" não aparecem.
-- Saíram: quadros com convidadas, letreiro laranja, tapete azul, garrafas com rótulo, homem de jaqueta com marca, recorte do drink do depoimento, quadro do brinde.
-- Não usei imagem de IA nem banco de imagens. Não usei IMG_7825 (o bartender aparece com o copo na boca).
-- Cardápio personalizado continua só em texto: a foto que existe (IMG_7696) mostra o nome e o logo de um cliente sem autorização.
+- Do orçamento oficial (`../../referencias/orcamento-modelo/imagens/`, pasta privada, só leitura): `equipe.jpg` (equipe uniformizada no bar espelhado), `bar-espelhado.jpg`, `garrafas.jpg` (garrafas iluminadas), `drink-alecrim.jpg`, `drink-duo.jpg`. Só os recortes tratados estão nesta pasta; nenhum dado da cliente do orçamento foi usado.
+- Do acervo (`../../captacao/acervo-2026-12-09/brutos/`, só leitura): `bar-bartender.jpg` (IMG_7830), `bar-modulos.jpg` (IMG_7829), `gelo.jpg` (IMG_7788), `trio.jpg` (IMG_7767), `papel-arroz.jpg` (IMG_7694), `cardapio.jpg` (IMG_7696).
+- Do vídeo da pré-formatura: `flair.jpg` (é quadro de vídeo, a foto mais fraca do conjunto).
+- Tratamento: marca de carro cortada da foto da equipe; tapete de bar, rótulos de garrafa e QR code desfocados; convidada cortada da foto das garrafas iluminadas; nome do cliente desfocado no cardápio.
+- Não usei: fotos com convidados, fotos do menu do orçamento que parecem geradas (drinks em fundo de estúdio), dispensers de água (parecem banco de imagem), foto pessoal do Henrique, drink rosa, salão lilás.
 
 ## Fotos que mais fazem falta
 
-1. Salão cheio com mais de um bar (o vídeo do Sebrae resolve).
-2. Espaço de degustação com a mesa posta.
-3. Casamento e convenção já feitos.
-4. Cardápio impresso personalizado sem nome de cliente, ou com autorização.
-5. Flair em foto nítida (hoje é quadro de vídeo).
+1. Flair em foto nítida.
+2. Salão cheio com mais de um bar (o vídeo do Sebrae resolve).
+3. Espaço de degustação com a mesa posta.
+4. Papel de arroz com logo de turma ou de evento com autorização.
+5. Bar espelhado à noite, com as garrafas iluminadas, sem marca em destaque.
 
 ## Para gerar de novo
 
 ```
 cd fonte
-# 1) edite config.js (WhatsApp) ou os HTML
-# 2) troque/adicione fotos em fonte/img/
-NODE_PATH=/opt/node22/lib/node_modules node build.js            # tudo
-NODE_PATH=/opt/node22/lib/node_modules node build.js parceiros  # só um
+python3 gerar.py                                                  # monta os HTML (texto e fotos ficam aqui)
+NODE_PATH=/opt/node22/lib/node_modules node build.js             # tudo
+NODE_PATH=/opt/node22/lib/node_modules node build.js parceiros   # só um
 ```
-O build confere fontes e imagens, salva os PDFs (enviar e trabalho), os JPG de cada página e as pranchas. Elementos com classe `t` só aparecem na versão de trabalho; com classe `e`, só na versão para enviar.
+O WhatsApp, o Instagram e o e-mail ficam no topo do `gerar.py`. O build confere fontes e imagens e avisa se algum texto vazar da página.
