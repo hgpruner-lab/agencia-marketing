@@ -7,6 +7,7 @@ WIDE = (1.0, .5, .5)
 TWO = (1.2, .52, .47)
 OLIVE = (1.5, .72, .42)
 RED = (1.5, .32, .49)
+OLIVE31 = (1.7, .76, .42)  # no IMG_2431 a cliente de vermelho fica mais perto: fecha mais
 END = 4.0  # duracao da tela final
 
 V = {}
@@ -55,14 +56,14 @@ V['D03'] = dict(
     segs=[
         ('2431', 28.97, 34.00, WIDE, 'cold',
          "Olha,@29.06 eu@29.30 sou@29.42 uma@29.54 pessoa@29.62 muito@30.06|30.80 *exigente@31.46 e@32.52 eu@32.62 *odeio@32.72 ser@33.22 *cobrada.@33.38|33.96",
-         [(31.40, OLIVE)]),
+         [(31.40, OLIVE31)]),
         ('2431', 34.24, 35.97, TWO, 'punch',
          "Para@34.26 mim,@34.48 ter@34.66 *fornecedores@34.82 *bons@35.60 para@35.78 nós@35.88|35.97", []),
-        ('2431', 38.46, 39.72, OLIVE, 'punch', "é@38.50 um@38.63 *alicerce.@38.77|39.63", []),
+        ('2431', 38.46, 39.72, OLIVE31, 'punch', "é@38.50 um@38.63 *alicerce.@38.77|39.63", []),
         ('2431', 43.20, 49.50, TWO, 'whip',
          "A@43.30 gente@43.35 *recomenda,@43.65|44.50 e@44.90 *recomenda@45.33 *muito.@45.85|46.24 A@46.24 experiência@46.29 que@46.98 eles@47.09 trazem@47.29 "
          "para@47.63 a@47.77 gente@47.83|48.40 são@48.61 muito@48.79 *boas.@49.03|49.42",
-         [(46.24, OLIVE)]),
+         [(46.24, OLIVE31)]),
         ('2431', 23.46, 29.00, RED, 'whip',
          "Realmente@23.52 a@24.12 gente@24.18 vai@24.54 estar@24.72 *passando@24.94 *adiante,@25.38|26.26 não@26.28 tenho@26.46 a@26.86 *menor@26.96 *dúvida@27.40 "
          "de@27.86 que@27.98 isso@28.06 vai@28.22 acontecer.@28.32|28.98",
@@ -78,11 +79,11 @@ V['D04'] = dict(
          "Eu@50.02 acabei@50.14 de@50.42 fazer@50.52 esse@50.92 *drink@51.15 aqui,@51.45 galera.@52.10|52.60 E@52.85 eu@52.95 *nunca@53.05 tinha@53.50 feito@53.75 um@54.05 *drink.@54.20|54.75",
          [(52.80, (1.15, .5, .45))]),
         ('2431', 57.50, 58.70, TWO, 'whip', "Além@57.56 de@58.36|58.68", []),
-        ('2431', 59.50, 67.30, OLIVE, 'punch',
+        ('2431', 59.50, 67.30, OLIVE31, 'punch',
          "toda@59.56 a@59.78 *responsabilidade@59.80 que@60.62 eles@60.70 têm@60.92 ali@61.16 com@61.40|61.86 os@62.06 *insumos@62.20 e@62.84 tudo@62.90 mais,@63.12 "
          "eles@63.36 têm@63.54 a@63.66 responsabilidade@63.70 de@64.48 trazer@64.62 pra@65.00 gente@65.16 um@65.46 *bem-estar@65.54 durante@66.16 o@66.48 *evento.@66.56|67.23",
          [(63.36, TWO)]),
-        ('2431', 68.60, 73.62, OLIVE, 'whip',
+        ('2431', 68.60, 73.62, OLIVE31, 'whip',
          "Para@68.65 mim,@68.85 hoje@69.10 eu@69.33 sei@69.45 fazer@69.59 um@69.81 *Aperol.@69.89|70.41 Há@70.75 *três@71.39 *semanas@71.61 atrás@71.97 eu@72.33 não@72.39 *sabia.@72.53|73.58",
          [(70.70, WIDE)]),
     ])

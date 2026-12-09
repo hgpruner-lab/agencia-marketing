@@ -1,0 +1,84 @@
+# Depoimentos de clientes (09/12/2026) — 5 Reels com motion
+
+Projeto: open-bar-drinks (WH Drinks). Pedido do Henrique: editar os depoimentos das clientes "com motion, bem editado" para publicar durante a semana (orgânico).
+**Nada foi publicado nem agendado.** Os .mp4 e os brutos ficam fora do git.
+
+Material bruto: `brutos/IMG_2429.MOV`, `IMG_2430.MOV`, `IMG_2431.MOV` (iPhone, 4K 60 fps, HDR). São 3 perguntas da mesma entrevista, gravada no dia do evento: uma **confraternização de empresa**. Duas clientes (organizadoras), sem nome na tela, imagem autorizada (informado pelo Henrique).
+
+## Os vídeos
+
+Todos: 9:16, 1080x1920, 30 fps, H.264 + AAC, voz em cerca de −14 LUFS, legenda palavra a palavra com destaque em âmbar, selo giratório "Depoimento real · cliente WH Drinks" + etiqueta "Confraternização de empresa", "Beba com moderação" o tempo todo, tela final animada de 4 s (logo + chamada + "link na bio" + "ou chama no WhatsApp").
+Cada vídeo tem **2 variações de gancho** (título dos 3 primeiros segundos): `Dxx.mp4` (A) e `Dxx-ganchoB.mp4` (B). A fala de abertura é a mesma.
+
+| Vídeo | Ângulo | Fala de abertura (corte frio) | Título A | Título B | Duração | Tela final |
+|---|---|---|---|---|---|---|
+| `render/D01.mp4` | Segurança de quem contrata pela 1ª vez | "A gente não teve essa preocupação de pensar: será que vai dar certo, será que não vai?" | "Será que vai dar certo?" | Primeira vez contratando bar | 23,2 s | Agende sua degustação |
+| `render/D02.mp4` | Por que trocaram de empresa de bar | "O barato sai caro." | Por que elas trocaram de bar? | Mais barato nem sempre compensa | 24,7 s | Solicite seu orçamento |
+| `render/D03.mp4` | Recomendação | "Olha, eu sou uma pessoa muito exigente e eu odeio ser cobrada." | Cliente exigente recomenda? | Ela odeia ser cobrada | 23,9 s | Agende sua degustação |
+| `render/D04.mp4` | Experiência: ela fez o próprio drink | "Eu acabei de fazer esse drink aqui, galera. E eu nunca tinha feito um drink." | Ela fez o próprio drink na festa | "Eu nunca tinha feito um drink" | 22,9 s | Solicite seu orçamento |
+| `render/D05.mp4` | A festa foi boa / ano que vem de novo | "A gente até tá meio triste que tá acabando." | O único defeito da festa | Deu até tristeza quando acabou | 19,7 s | Agende sua degustação |
+
+Capas: `render/D01-capa.png` … `render/D05-capa.png` (quadro de 1,6 s, com o título A).
+
+## Transcrição usada em cada vídeo (fiel à fala; só corrigido erro da transcrição automática)
+
+Nenhum trecho se repete entre os vídeos. C1 = cliente de blusa verde-oliva, C2 = cliente de vestido vermelho. Entre colchetes: arquivo e tempo no bruto.
+
+**D01** (toda de C1, IMG_2429)
+- [74,5–81,3] "A gente não teve essa preocupação de pensar: 'será que vai dar certo, será que não vai?' E olha que foi a primeira vez que a gente está contratando."
+- [14,9–18,2] "Desde o princípio a nossa palavra base foi segurança."
+- [30,4–35,4] "A gente sabia que vocês iriam estar aqui na hora certa, que os drinks iriam ser muito bons."
+- [35,6–39,7] "Tudo que a gente está servindo a gente provou ali na degustação."
+
+**D02** (toda de C2, IMG_2430)
+- [27,2–29,8] "O barato sai caro." (a outra cliente reage: "exatamente", risos)
+- [19,7–24,2] "Realmente os valores da empresa anterior foram muito mais acessíveis."
+- [35,6–37,2 + 38,6–47,0] "O atendimento, toda a infraestrutura, os drinks, a degustação que não houve para a gente ter essa segurança. Fez toda a diferença."
+- [57,5–61,2] "É muito claro quando alguém ama o que faz."
+- Ficou de fora de propósito: "parecia que ele se sentia meio obrigado de estar ali, como se estivesse fazendo um favor" / "cara fechada" (crítica direta ao fornecedor anterior).
+
+**D03** (IMG_2431)
+- C1 [29,0–34,0] "Olha, eu sou uma pessoa muito exigente e eu odeio ser cobrada."
+- C1 [34,2–36,0 + 38,5–39,7] "Para mim, ter fornecedores bons para nós é um alicerce."
+- C1 [43,2–49,5] "A gente recomenda, e recomenda muito. A experiência que eles trazem para a gente são muito boas." (a concordância é da fala original)
+- C2 [23,5–29,0] "Realmente a gente vai estar passando adiante, não tenho a menor dúvida de que isso vai acontecer."
+
+**D04** (toda de C1, IMG_2431)
+- [50,0–54,9] "Eu acabei de fazer esse drink aqui, galera. E eu nunca tinha feito um drink."
+- [57,5–58,7 + 59,5–67,3] "Além de toda a responsabilidade que eles têm ali com os insumos e tudo mais, eles têm a responsabilidade de trazer pra gente um bem-estar durante o evento."
+- [68,6–73,6] "Para mim, hoje eu sei fazer um Aperol. Há três semanas atrás eu não sabia."
+
+**D05**
+- C2 [IMG_2429 124,4–126,5] "A gente até tá meio triste que tá acabando."
+- C1 [IMG_2429 40,8–45,7] "A equipe também, né? Teve uma aceitação maravilhosa, eles amaram todos." ("a equipe" = os colegas da empresa delas)
+- C2 [IMG_2429 107,1–110,9] "A gente falou, né, que ia ser sucesso e realmente está sendo."
+- C1 [IMG_2430 123,2–125,3] "Ano que vem a gente está com vocês."
+- C2 [IMG_2429 135,7–138,5] "Foi muito bom, gente. Ano que vem, com certeza."
+
+Transcrições completas dos 3 brutos: `transcricoes/IMG_2429.md`, `IMG_2430.md`, `IMG_2431.md`.
+
+## Como foi editado
+
+- Corte frio na fala mais forte + título em placa escura sobre o céu (entra com pop, sublinhado âmbar desenhando, fica mais de 2 s parado).
+- Cortes de respiro e de "né / então, assim", com punch-in (troca de enquadramento aberto, plano das duas, close em quem fala) e transição curta com movimento e brilho âmbar entre assuntos.
+- Legenda sincronizada pelos tempos de palavra da transcrição; palavras-chave em Playfair itálico âmbar com sublinhado desenhando; 1 ou 2 ícones próprios por vídeo (coração, brilho, check).
+- Imagem: conversão HDR para SDR (tone mapping, recupera as nuvens do céu), contraste e calor leves, vinheta e granulado discretos.
+- Áudio: só a voz original, com filtro de graves, redução de ruído leve, compressão e nivelamento em −14 LUFS; efeitos sonoros curtos **sintetizados em código** (sem música e sem áudio de terceiros). Dá para pôr música pelo app na hora de postar.
+- Sem B-roll: só imagens do próprio depoimento.
+
+## Pontos de atenção
+
+1. **Conferência de áudio:** a sincronia e os pontos de corte foram conferidos pelos tempos de palavra e pela energia do áudio, não por escuta. Assistir os 5 com som antes de postar. O trecho de abertura do D04 tem falas sobrepostas e risos; a legenda desse trecho foi sincronizada por frase e pode estar alguns décimos fora.
+2. **Bebida alcoólica (CONAR):** as duas aparecem com drink na mão o tempo todo; "Beba com moderação" está em todos os quadros. Ao fundo aparece um **parquinho infantil colorido** em praticamente todos os planos (o CONAR pede para não associar bebida a universo infantil). Em orgânico o risco é baixo; para impulsionar ou virar anúncio, avaliar.
+3. **Idade aparente:** a cliente de verde-oliva aparenta bem mais de 25. A de vermelho aparenta ser adulta jovem, na faixa em que não dá para garantir "25 ou mais" só pela imagem: confirmar com o Henrique antes de usar em anúncio pago.
+4. **D02 compara com o fornecedor anterior** ("o barato sai caro", "a degustação que não houve"). A empresa não é citada, e a parte mais dura ficou de fora, mas é publicidade comparativa/depreciativa em potencial. Decisão do Henrique.
+5. **D04 cita a marca "Aperol"** na fala e na legenda (marca de terceiro), e mostra a cliente preparando o próprio drink: pode criar expectativa de que "fazer o seu drink" faz parte do serviço. Se não for oferecido sempre, vale ajustar o título ou cortar a última frase.
+6. **Promessas na fala:** "vocês iriam estar aqui na hora certa" e "os drinks iriam ser muito bons" (D01) são opinião da cliente, mas funcionam como promessa de pontualidade e qualidade. A degustação é citada como motivo de segurança (D01, D02), sem falar em cortesia nem preço.
+7. Fora dos vídeos, de propósito: nome da empresa e das pessoas, a piada do desconto na hora extra, "não vou de carro porque os drinks são muito bons", e as falas sobre newsletter e picolés.
+
+## Arquivos
+
+- `render/D01.mp4` … `D05.mp4`, `render/D0x-ganchoB.mp4`, `render/D0x-capa.png` (mp4 fora do git)
+- `fonte-motion/`: `specs.py` (roteiro de corte, legendas, enquadramentos), `build.py` (dados, áudio, quadros do bruto), `comp.html` (motion), `render.js`, `renderv.sh`, `encode.sh`, `fazer-tudo.sh`, `data/`, `fonts/`, `assets/`
+- `transcricoes/`: transcrições revisadas
+- `trabalho/`: temporários (ignorado pelo git)
