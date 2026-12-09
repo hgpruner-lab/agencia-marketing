@@ -46,7 +46,7 @@ Roteiro: "Trava a data do bar cedo, porque os bons fornecedores lotam. Coloca o 
 ---
 
 ## G2 · segunda 14/12 · cerca de 3 horas · Henrique + 2 a 3 bartenders no espaço de degustação
-Cobre bastidor, receitas de fim de ano, trend da equipe, flair, antes e depois e as fotos da degustação e dos drinks. **Se não der para fazer tudo no mesmo dia, dividir:** G2a na segunda 14/12 (1h30: G2-01, G2-02, G2-04, G2-07) e G2b até sábado 19/12 (1h30: G2-03, G2-05, G2-06, G2-08, G2-09). O P48 (flair) sai em 22/12, então a G2b não pode passar de 19/12.
+Cobre bastidor, receitas de fim de ano, trend da equipe, flair, antes e depois e as fotos da degustação e dos drinks. **Se não der para fazer tudo no mesmo dia, dividir:** G2a na segunda 14/12 (1h30: G2-01, G2-02, G2-04, G2-07) e G2b de preferência até quarta 16/12, no máximo até sábado 19/12 (1h30: G2-03, G2-05, G2-06, G2-08, G2-09). O P48 (flair) sai em 22/12, então a G2b não pode passar de 19/12.
 Bartenders: todos aparentando 25 anos ou mais (o rapaz das IMG_7839 a 7842 precisa ter a idade confirmada antes). Nenhum gesto de beber em cena.
 
 **Comprar e preparar antes:** ingredientes das 2 receitas sem álcool (Moscow Mule e Bramble) e dos 5 drinks do briefing (Penicillin, Moscow Mule, Caipirinha, Mojito, Bramble); gelo, guarnições, copos de cada drink; folha de papel de arroz impressa com um logo (da WH ou de um cliente que já autorizou); bar ou módulo montável no espaço para o antes e depois; tripé.
@@ -76,11 +76,11 @@ O que filmar: a folha de papel de arroz, o recorte, a aplicação na espuma (clo
 **G2-07 (P47, posta 17/12) · Antes e depois do bar montado** (só fotos e 2 clipes) · G2a
 Do mesmo ponto, com o celular no tripé: o canto vazio do espaço, depois o bar montado e aceso; repetir com a bancada. A legenda diz que é o nosso espaço, não um evento.
 
-**G2-08 (P48, posta 22/12; plano B do P29 e do P27) · Flair em câmera lenta** · G2b
-3 tomadas de 10 s a 60 qps, de frente e de lado, garrafa já no ar no começo; terminar entregando o drink. Rótulos virados.
+**G2-08 (P48, posta 22/12; plano B do P27) · Flair em câmera lenta** · G2b
+3 tomadas de 10 s a 60 qps, de frente e de lado, garrafa já no ar no começo; terminar entregando o drink. Rótulos virados. O Editor põe "Beba com moderação" na tela.
 
 **G2-09 (P49, posta 29/12, e fotos do P39 e do P42) · Os 5 drinks com ou sem álcool** · G2b
-Vídeo (15 s): o bartender monta lado a lado Penicillin, Moscow Mule, Caipirinha, Mojito e Bramble. Depois, 1 foto limpa de cada drink (fundo escuro, sem rótulo, sem guarnição com nome de cliente).
+Vídeo (15 s): o bartender monta lado a lado Penicillin, Moscow Mule, Caipirinha, Mojito e Bramble. O Editor põe "Beba com moderação" na tela. Depois, 1 foto limpa de cada drink (fundo escuro, sem rótulo, sem guarnição com nome de cliente).
 
 **Extra:** 5 s da equipe inteira alinhada atrás do bar antes de abrir.
 
@@ -154,7 +154,7 @@ Regras: nenhum menor, ninguém aparentando menos de 25 anos com bebida, ninguém
 | Sessão | Data | Duração | Vídeos de feed | Stories | Condição |
 |---|---|---|---|---|---|
 | G1 | sex 11/12 | 1h | 5 | 1 | plano aprovado até 10/12 |
-| G2 (ou G2a + G2b) | seg 14/12 (G2b até sáb 19/12) | ~3h (2 a 3 bartenders) | 8 + fotos da degustação e dos drinks | clipes do S5 | ingredientes e papel de arroz comprados antes |
+| G2 (ou G2a + G2b) | seg 14/12 (G2b de preferência até qua 16/12) | ~3h (2 a 3 bartenders) | 8 + fotos da degustação e dos drinks | clipes do S5 | ingredientes e papel de arroz comprados antes |
 | G3 | sex 18/12 | 1h | 3 | 9 | confirmar agenda |
 | G4 | qua 30/12 (ou 28 ou 29/12) | 1h15 (1 bartender) | 6 | 5 | confirmar agenda |
 | **Total** | | **cerca de 6h15** | **22 vídeos + fotos** | **15** | |
