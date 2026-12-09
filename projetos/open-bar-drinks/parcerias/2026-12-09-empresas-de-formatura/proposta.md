@@ -24,7 +24,16 @@ A WH Drinks se apresenta como **empresa de drinks para eventos grandes, de alto 
 - **Operação em escala:** vários pontos de bar no salão, equipe dimensionada pelo número de convidados, sem fila.
 - **Padronização e velocidade:** o mesmo drink, igual, do primeiro ao último convidado.
 - **Um fornecedor para o Sul inteiro:** PR, SC e RS.
-- **Capacidade:** número máximo de convidados, número de bartenders e de bares simultâneos são **[HENRIQUE CONFIRMA]**. Nada disso está escrito no projeto hoje, então o PDF não cita número até ele passar.
+### Dados de capacidade confirmados pelo Henrique (09/12)
+Estes podem ir para o PDF e para as mensagens, com estas palavras:
+- **Maior evento até agora:** "evento corporativo para 230 pessoas". **Não citar o nome do cliente** até o CEO confirmar a autorização.
+- **Capacidade:** "estrutura dimensionada para o tamanho do evento". **Não escrever número máximo de convidados** (ele não passou).
+- **Equipe:** bartenders com mais de 10 anos de experiência.
+- **Estrutura:** 2 módulos de bar próprios, e mais módulos alugados conforme o evento (vários bares ao mesmo tempo).
+- **Espaço físico próprio** para degustação.
+- **Sem mínimo de convidados.** O interesse é pelo maior porte possível.
+
+**Ponto de atenção para a reunião (não esconder):** o maior evento feito foi de 230 pessoas, e baile de formatura ou festa de congresso costuma passar disso. A pergunta "vocês já fizeram evento de 800 pessoas?" vai aparecer. A resposta honesta está na seção de perguntas: o maior foi de 230, a estrutura cresce por módulos de bar e equipe, e o caminho é um evento piloto. Não dizer que já fez o que não fez.
 
 ---
 
@@ -37,14 +46,14 @@ A WH Drinks se apresenta como **empresa de drinks para eventos grandes, de alto 
 | **Cardápio com a cara da turma** | Cardápio impresso personalizado por evento, com nome e identidade | Cardápios já feitos para outros eventos: `criativos/2026-12-03-cardapio-arthur-inc/` e `criativos/2026-12-03-cardapio-vanessa-40/` |
 | **Drink autoral da turma** | Um drink criado para a turma, com nome escolhido pela comissão | [HENRIQUE CONFIRMA] se a WH oferece isso como item de pacote. Hoje o cardápio já tem "Drink Surpresa, revelado na festa" |
 | **Ninguém fica de fora** | Penicillin, Moscow Mule, Caipirinha, Mojito e Bramble com ou sem álcool | Regra do briefing (03/12 e 05/12); foto `site/assets/img/sem-alcool.jpg` |
-| **Bar sem fila em baile grande** | Vários pontos de bar no salão e equipe dimensionada para o número de convidados, do começo ao fim. Drinks padronizados, para sair rápido e igual | Frase já usada no anúncio ("Do começo ao fim, sem fila"). Relação bartender por convidado, número de bares e maior público já atendido: [HENRIQUE CONFIRMA] |
+| **Bar sem fila em baile grande** | Vários pontos de bar no salão e equipe dimensionada para o número de convidados, do começo ao fim. Drinks padronizados, para sair rápido e igual | Frase já usada no anúncio ("Do começo ao fim, sem fila"). Confirmado em 09/12: 2 módulos de bar próprios e mais módulos alugados conforme o evento; bartenders com mais de 10 anos de experiência; maior evento até agora, corporativo para 230 pessoas. Relação bartender por convidado: [HENRIQUE CONFIRMA] |
 | **Comissão decide provando** | Degustação para a comissão no espaço próprio da WH, em Florianópolis | Regra do briefing: cortesia, até 4 pessoas. Para comissão maior: [HENRIQUE DEFINE] |
 | **Material para vender a próxima turma** | Depois do evento, a WH entrega vídeo curto e fotos do bar para a empresa usar | [HENRIQUE CONFIRMA] quem grava, prazo de entrega e autorização de imagem dos formandos |
 | **Recepção e encerramento resolvidos** | Welcome drink na chegada dos convidados e coquetel na colação ou no jantar | Welcome drink já feito para outro evento: `criativos/2026-12-05-welcome-drink-vanessa/` |
 | **Espaço para patrocinador da turma** | Papel de arroz com o logo do patrocinador ou "drink do patrocinador" no cardápio | Mesma técnica do logo da turma. [HENRIQUE CONFIRMA] se quer oferecer |
 | **Um fornecedor só no Sul** | A WH atende PR, SC e RS: o mesmo padrão em eventos de cidades diferentes | Briefing (confirmado em 02/12). Deslocamento: [HENRIQUE DEFINE] |
 
-O que **não** entra na apresentação enquanto não for confirmado: número de eventos feitos, anos de experiência, nomes de turmas ou faculdades atendidas, quantidade de bartenders na equipe. Tudo isso é [HENRIQUE CONFIRMA].
+O que **não** entra na apresentação enquanto não for confirmado: número de eventos feitos, tempo de mercado da empresa, nomes de turmas ou faculdades atendidas, quantidade de bartenders na equipe, número máximo de convidados. Atenção: "mais de 10 anos de experiência" é dos **bartenders**, não da empresa.
 
 ---
 
@@ -55,7 +64,7 @@ Três modelos. O Henrique escolhe um ou combina. Nenhum valor abaixo existe aind
 ### Modelo A: fornecedor homologado
 A WH entra na lista de fornecedores de bar da empresa. Cada evento é orçado a partir de uma tabela combinada, e a empresa inclui o bar no pacote da turma.
 - Tabela de preço para a empresa: **[HENRIQUE DEFINE]**
-- Mínimo de convidados ou de horas por evento: **[HENRIQUE DEFINE]**
+- Mínimo de convidados: não há (confirmado em 09/12). Mínimo de horas por evento: **[HENRIQUE DEFINE]**
 - Prazo de reserva de data e forma de pagamento: **[HENRIQUE DEFINE]**
 - Serve para: empresas grandes, com muitas turmas por ano e contrato único com a comissão.
 
@@ -80,7 +89,7 @@ A empresa indica a WH para a comissão, e a comissão contrata direto com a WH.
 
 ### Perguntas que a empresa vai fazer (o Henrique precisa ter a resposta antes da primeira reunião)
 1. Quanto custa por formando ou por convidado? **[HENRIQUE DEFINE]**
-2. Vocês atendem baile de quantas pessoas? Qual o maior evento que já fizeram? **[HENRIQUE CONFIRMA]**
+2. Vocês atendem baile de quantas pessoas? Qual o maior evento que já fizeram? **Resposta confirmada:** "O maior até agora foi um evento corporativo para 230 pessoas. A estrutura é dimensionada para o tamanho do evento: temos 2 módulos de bar próprios e somamos módulos e equipe conforme o público. Para um baile maior, sugerimos começar por um evento piloto, que pode ser a pré-formatura." Não citar número máximo.
 3. Quantos eventos conseguem fazer no mesmo fim de semana? **[HENRIQUE CONFIRMA]**
 4. A bebida é de vocês ou da comissão? O que está incluso (insumos, gelo, copos, estrutura do bar)? **[HENRIQUE CONFIRMA]**
 5. Têm CNPJ, contrato, nota fiscal e seguro? **[HENRIQUE CONFIRMA]**
@@ -114,8 +123,9 @@ A empresa indica a WH para a comissão, e a comissão contrata direto com a WH.
 
 ### Página 4: feito para baile grande
 - **Título:** Baile cheio, bar sem fila.
-- **Texto:** Vários pontos de bar no salão. Equipe dimensionada pelo número de convidados. Drinks padronizados, com ou sem álcool. [HENRIQUE CONFIRMA: até ___ convidados, ___ bares simultâneos, 1 bartender para cada ___ convidados.]
-- **Se os números não vierem:** a página sai sem número, só com as três frases. Não preencher por estimativa.
+- **Texto:** Estrutura dimensionada para o tamanho do evento: vários bares ao mesmo tempo no salão. Bartenders com mais de 10 anos de experiência. Drinks padronizados, com ou sem álcool.
+- **Linha pequena (opcional, o Henrique decide):** "Maior evento até agora: corporativo, 230 pessoas." Para empresa de formatura esse número pode parecer pequeno diante de um baile; sugiro deixar fora deste PDF e usar na conversa, quando perguntarem.
+- **Não escrever:** número máximo de convidados nem relação bartender por convidado (não informados).
 - **Imagens:** `site/assets/img/sem-alcool.jpg` e o quadro da equipe no balcão (bruto, 6,4 a 9,2 s do anúncio).
 
 ### Página 5: a comissão prova antes de fechar
@@ -146,7 +156,7 @@ A empresa indica a WH para a comissão, e a comissão contrata direto com a WH.
 
 ### Página opcional (só entra se o Henrique tiver os dados): números e clientes
 - **Título:** Quem já brindou com a WH.
-- **Texto:** [HENRIQUE CONFIRMA] número de eventos, tempo de mercado, turmas e faculdades atendidas, com autorização de uso do nome.
+- **Texto:** "Evento corporativo para 230 pessoas" (sem o nome do cliente, até autorização). Mais: [HENRIQUE CONFIRMA] número de eventos, tempo de mercado da empresa, turmas e faculdades atendidas, com autorização de uso do nome.
 - **Imagem:** [FOTO REAL A PEDIR AO HENRIQUE] de dois ou três eventos de formatura diferentes.
 - **Por que é opcional:** hoje a pasta do projeto só tem material de **uma** pré-formatura de Medicina. Sem mais casos, é melhor não ter esta página do que inflar.
 
@@ -174,7 +184,7 @@ Para quando a empresa responder "manda um resumo". Uma imagem vertical (1080 x 1
 | 3 | Comissão por indicação (percentual ou valor fixo) e quando paga | Página 7 |
 | 4 | Degustação para comissão: quantas pessoas, custo, e alternativa para quem é de Curitiba ou Porto Alegre | Páginas 5 e 8 |
 | 5 | Deslocamento para PR, RS e interior de SC | Reunião |
-| 6 | Capacidade: maior evento atendido, número de bares simultâneos, eventos no mesmo fim de semana, bartenders por convidado. **É o dado mais importante do novo posicionamento** | Página 4 e reunião |
+| 6 | Capacidade: respondido em 09/12 (ver seção 1). Ainda falta: eventos no mesmo fim de semana, bartenders por convidado e se pode citar o nome do cliente do evento de 230 pessoas | Página 4 e reunião |
 | 6b | Fotos ou vídeo de um evento grande (salão cheio, mais de um bar). Hoje o projeto só tem a pré-formatura de Medicina | Páginas 1, 2 e 4 |
 | 7 | Entrega de vídeo e fotos para a empresa: quem grava, prazo, autorização de imagem | Página 6 |
 | 8 | Se o "drink autoral da turma" é item de pacote | Página 3 |
