@@ -27,14 +27,14 @@ A WH Drinks se apresenta como **empresa de drinks para eventos grandes, de alto 
 - **Um fornecedor para o Sul inteiro:** PR, SC e RS.
 ### Dados de capacidade confirmados pelo Henrique (09/12)
 Estes podem ir para o PDF e para as mensagens, com estas palavras:
-- **Maior evento até agora:** "evento corporativo para 230 pessoas". **Não citar o nome do cliente** até o CEO confirmar a autorização.
+- **Prova de cliente (decisão do Henrique, 09/12):** escrever "evento corporativo do Sebrae", por exemplo "atendemos um evento corporativo do Sebrae". Só em texto: **sem logo do Sebrae** e sem palavra que sugira parceria ou endosso (nunca "parceiro do Sebrae"). **O número de pessoas (230) não entra em nenhum material** (PDFs, propostas, mensagens). Também não trocar por adjetivo de tamanho ("mega evento", "centenas de pessoas"). O Henrique tem vídeo desse evento e vai mandar.
 - **Capacidade:** "estrutura dimensionada para o tamanho do evento". **Não escrever número máximo de convidados** (ele não passou).
 - **Equipe:** bartenders com mais de 10 anos de experiência.
 - **Estrutura:** 2 módulos de bar próprios, e mais módulos alugados conforme o evento (vários bares ao mesmo tempo).
 - **Espaço físico próprio** para degustação.
 - **Sem mínimo de convidados.** O interesse é pelo maior porte possível.
 
-**Ponto de atenção para a reunião (não esconder):** o maior evento feito foi de 230 pessoas, e festa de congresso, convenção ou baile costuma passar disso. A pergunta "vocês já fizeram evento de 800 pessoas?" vai aparecer. A resposta honesta: o maior foi de 230, a estrutura cresce por módulos de bar e equipe, e o caminho é um evento piloto. Não dizer que já fez o que não fez.
+**Resposta honesta para a conversa (só quando perguntarem o maior evento):** "O maior até agora foi um evento corporativo do Sebrae, para 230 pessoas. A estrutura é dimensionada para o tamanho do evento: temos 2 módulos de bar próprios e somamos módulos e equipe conforme o público. Para um evento maior, sugerimos começar por um piloto." O número aparece aqui, falado, e em nenhum material escrito. Baile de formatura, festa de congresso e convenção costumam passar disso, então a pergunta "vocês já fizeram evento de 800 pessoas?" vai aparecer. Não dizer que já fez o que não fez.
 
 **Ponto de atenção honesto:** o material real do projeto hoje vem de uma pré-formatura de Medicina e de uma confraternização de empresa. Não há foto de salão com centenas de pessoas nem de vários bares. Para sustentar o posicionamento, o PDF precisa de pelo menos uma [FOTO REAL A PEDIR AO HENRIQUE] de evento grande.
 
@@ -47,7 +47,7 @@ Estes podem ir para o PDF e para as mensagens, com estas palavras:
 | **Um fornecedor que não gera problema no dia** | Equipe própria no balcão, do começo ao fim do evento | Depoimento de cliente corporativo: "a gente sabia que vocês iriam estar aqui na hora certa" (`criativos/2026-12-09-depoimentos/transcricoes/IMG_2429.md`) |
 | **Cliente satisfeito com a indicação** | O cliente prova na degustação exatamente o que vai ser servido | Mesmo depoimento: "Tudo que a gente está servindo a gente provou ali na degustação" |
 | **Um diferencial para o evento que ele assina** | Flair, papel de arroz com logo ou monograma, cardápio impresso com o nome do evento | Vídeo `criativos/2026-12-03-anuncio-motion/render/anuncio-flair.mp4`; cardápios em `criativos/2026-12-03-cardapio-arthur-inc/` e `criativos/2026-12-03-cardapio-vanessa-40/` |
-| **Bar que aguenta público grande** | Vários pontos de bar, equipe dimensionada, drinks padronizados | Frase do anúncio ("Do começo ao fim, sem fila"). Confirmado em 09/12: 2 módulos de bar próprios e mais módulos alugados conforme o evento; bartenders com mais de 10 anos de experiência; maior evento até agora, corporativo para 230 pessoas |
+| **Bar que aguenta público grande** | Vários pontos de bar, equipe dimensionada, drinks padronizados | Frase do anúncio ("Do começo ao fim, sem fila"). Confirmado em 09/12: 2 módulos de bar próprios e mais módulos alugados conforme o evento; bartenders com mais de 10 anos de experiência; já atendeu evento corporativo do Sebrae (citar só em texto, sem número) |
 | **Receita de patrocínio para o evento** | Papel de arroz com o logo do patrocinador, drink do patrocinador, cardápio com a marca do evento | Técnica já usada com o logo da turma (vídeo da pré-formatura) e com a marca do cliente no cardápio (`criativos/2026-12-03-cardapio-arthur-inc/`) |
 | **Bar para todo convidado** | Cinco drinks do cardápio com ou sem álcool | Briefing (03/12 e 05/12); `site/assets/img/sem-alcool.jpg` |
 | **Itens que enriquecem o projeto** | Welcome drink e águas saborizadas no cardápio do evento | `criativos/2026-12-05-welcome-drink-vanessa/` e `criativos/2026-12-05-aguas-saborizadas-vanessa/` |
@@ -137,7 +137,7 @@ Cada item abaixo é [HENRIQUE CONFIRMA]: escrevi a sequência lógica, mas os pr
 - **Imagens (uma por bloco):**
   - Formaturas: `criativos/2026-12-03-anuncio-motion/render/capa-flair.png` (pré-formatura de Medicina)
   - Congressos e convenções: [FOTO REAL A PEDIR AO HENRIQUE]. Se a WH ainda não fez congresso, o bloco fica só com texto e ícone, sem foto de banco de imagens. [HENRIQUE CONFIRMA se já fez]
-  - Empresas: quadro do evento dos depoimentos, `criativos/2026-12-09-depoimentos/render/D01-capa.png` (com autorização das clientes, [HENRIQUE CONFIRMA]); cardápio com a marca do cliente em `criativos/2026-12-03-cardapio-arthur-inc/`
+  - Empresas: texto "Já atendemos evento corporativo do Sebrae" + quadro do vídeo desse evento (o Henrique vai mandar; sem logo do cliente). Também: quadro do evento dos depoimentos, `criativos/2026-12-09-depoimentos/render/D01-capa.png` (com autorização das clientes, [HENRIQUE CONFIRMA]); cardápio com a marca do cliente em `criativos/2026-12-03-cardapio-arthur-inc/`
   - Casamentos: [FOTO REAL A PEDIR AO HENRIQUE]. Existe um cardápio "Casamento Luana & Sandro" no Canva (citado em `criativos/2026-12-03-cardapio-arthur-inc/LEIAME.md`); usar só com autorização do casal.
 - **Não usar como exemplo de tipo de evento:** o aniversário de 40 anos (evento pequeno, fora do novo foco). O cardápio dele ainda serve como exemplo de cardápio personalizado na página 4.
 
@@ -154,7 +154,8 @@ Cada item abaixo é [HENRIQUE CONFIRMA]: escrevi a sequência lógica, mas os pr
 ### Página 6: como é a operação no seu evento
 - **Título:** Evento grande, operação sem susto.
 - **Faixa de destaque:** Estrutura dimensionada para o tamanho do evento · vários bares ao mesmo tempo · bartenders com mais de 10 anos de experiência · sem fila.
-- **Prova em uma linha:** "Já servimos um evento corporativo para 230 pessoas." Sem o nome do cliente, até a autorização. Não escrever número máximo de convidados.
+- **Prova em uma linha:** "Já atendemos um evento corporativo do Sebrae." Só texto: sem logo, sem número de pessoas, sem "parceiro". Não escrever número máximo de convidados.
+- **Imagem de prova:** quadro do vídeo do evento do Sebrae, que o Henrique vai mandar. [FOTO REAL A PEDIR AO HENRIQUE] Conferir se o vídeo mostra marca do cliente; se mostrar, não usar o quadro com o logo.
 - **Texto (linha do tempo em 5 pontos):** Degustação e cardápio → Alinhamento com o espaço e a cerimonialista → Montagem antes da abertura → Bar do começo ao fim, sem fila → Desmontagem e área limpa. [HENRIQUE CONFIRMA cada ponto e os horários.]
 - **Imagem:** [FOTO REAL A PEDIR AO HENRIQUE] do bar sendo montado ou da estrutura completa antes de o evento abrir. Reserva: quadro da equipe no balcão (bruto da pré-formatura).
 
@@ -198,7 +199,7 @@ Cada item abaixo é [HENRIQUE CONFIRMA]: escrevi a sequência lógica, mas os pr
 | 6 | Lista final de drinks do cardápio padrão | Página 5 |
 | 7 | Número do WhatsApp comercial, e-mail e endereço do espaço | Página 9 |
 | 8 | Tempo de mercado e número de eventos, se quiser citar | Página 2 |
-| 8b | Capacidade: respondido em 09/12 (ver seção 1). Ainda falta saber se pode citar o nome do cliente do evento de 230 pessoas | Páginas 2 e 6 |
+| 8b | Capacidade: respondido em 09/12 (ver seção 1). Liberado citar "evento corporativo do Sebrae" (sem número, sem logo). Falta o vídeo desse evento, que o Henrique vai mandar | Páginas 2 e 6 |
 | 8c | Foto ou vídeo de evento grande (salão cheio, mais de um bar), e se a WH já fez congresso ou convenção | Páginas 1, 3 e 6 |
 | 8d | Tabela para organizadoras, comissão/BV e quem paga taxa de fornecedor externo em centro de eventos | Página 8 e reunião |
 | 9 | Envio de vídeo e fotos ao parceiro: quem grava e em quanto tempo | Página 8 |
