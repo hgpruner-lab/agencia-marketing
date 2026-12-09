@@ -1,6 +1,6 @@
 # Stories do mês: 14/12/2026 a 12/01/2027 (@whdrinks)
 
-**Projeto:** open-bar-drinks · **Responsável:** Social media · **Feito em:** 09/12/2026 · **Nada agendado ou publicado.**
+**Projeto:** open-bar-drinks · **Responsável:** Social media · **Feito em:** 09/12/2026 · **Rodada 2:** 10/12/2026 · **Nada agendado ou publicado.**
 **Base:** as 8 sequências da pesquisa do Espião (S1 a S8, seção 4 de `pesquisa/2026-12-09-social-que-converte.md`), que ele mesmo marca como **modelo a testar** (ele não conseguiu ver stories de terceiros). Criei mais 7 variações (S9 a S15) para as datas do mês.
 **Total:** 30 sequências, 201 stories: **105 agendáveis** no Metricool e **96 para postar na hora** pelo app.
 
@@ -13,17 +13,18 @@
 
 ## AGENDÁVEL x NA HORA: por quê
 - **[AG] Agendável:** imagem ou vídeo sem adesivo. Vai para o Metricool junto com o feed, depois do "aprovado".
-- **[APP] Na hora:** tem adesivo (link, enquete, caixinha, quiz, contagem), é repost de post do feed, ou é ao vivo. A API do Instagram usada pelo Metricool publica story só como imagem ou vídeo, sem adesivo. O time deixa a arte pronta numa pasta do dia, com o texto do adesivo escrito; quem posta leva uns 5 minutos.
-- **AO VIVO:** só existe se alguém da equipe filmar no evento. Cada dia AO VIVO tem um plano B (indicado abaixo) para o caso de não haver evento.
+- **[APP] Na hora:** tem adesivo (link, enquete, caixinha, quiz, contagem), é repost de post do feed, ou é ao vivo. A API do Instagram usada pelo Metricool publica story só como imagem ou vídeo, sem adesivo. O time deixa a arte pronta numa pasta do dia, com o texto do adesivo escrito. **Esforço real: 2 a 4 entradas por dia no app, cerca de 15 a 20 minutos no total**, nos horários da coluna "Entradas no app" abaixo (repost 15 min depois de cada post do feed; enquete ou caixinha às 10h; adesivo de link ou resultado às 20h30).
+- **Responsável pela postagem no app: [HENRIQUE DEFINE]** (e um substituto).
+- **AO VIVO:** só existe se alguém da equipe filmar no evento, **com o ok prévio do contratante para filmar e postar** (pedido antes do evento) e uma pessoa dedicada das 15h às 23h. Cada dia AO VIVO tem um plano B (indicado abaixo) para o caso de não haver evento.
 
 ---
 
 ## As sequências (modelos)
 
 ### S1. Dia de evento, bastidor em tempo real (8 a 10) · AO VIVO
-Do Espião. Todos [APP], com o celular da equipe.
+Do Espião. Todos [APP], com o celular da equipe. **Só com o ok prévio do contratante.**
 1. Carro carregado: "Hoje: evento de ___ em ___." (só o tipo de evento; nome do cliente só com autorização) 2. Local vazio, do mesmo ponto onde o bar vai ficar (**serve de "antes" para o S4 e o P29**) 3. Montagem em timelapse 4. Gelo, frutas e guarnições em close 5. Enquete: "Qual sai mais hoje? Moscow Mule / Caipirinha" 6. Equipe pronta, em posição 7. Primeiro drink servido 8. Bar cheio (plano aberto, sem convidado bebendo em close) 9. Resultado da enquete 10. "Seu evento é em 2027? Chama no WhatsApp." + adesivo de link.
-Captar junto (para o feed): local vazio e bar pronto do mesmo ponto; plano aberto do bar cheio com a contagem real de convidados; 10 s de flair.
+Captar junto (para o feed): local vazio e bar pronto do mesmo ponto; plano aberto do bar cheio (a contagem de convidados só entra no conteúdo com o ok do Henrique); 10 s de flair.
 
 ### S2a. Caixinha aberta (6 a 7) · 4 [AG] + 3 [APP]
 Do Espião (S2, primeira metade).
@@ -31,10 +32,10 @@ Do Espião (S2, primeira metade).
 
 ### S2b. Respostas da caixinha (6 a 8) · 6 [AG] + 2 [APP]
 Do Espião (S2, segunda metade). Respostas gravadas em lote (G3 e G4).
-1. [AG] "Respondi as perguntas de vocês." 2 a 6. [AG] Uma pergunta por story (print da caixinha, sem @), Henrique responde em até 15 s com legenda. 7. [APP] "Não achou a sua? Manda no WhatsApp." + adesivo de link. 8. [APP] Guardar no destaque "Dúvidas".
+1. [AG] "Respondi as perguntas de vocês." 2 a 6. [AG] Uma pergunta por story (print da caixinha, sem @; se a caixinha vier vazia, plano B: perguntas reais do WhatsApp, sem nome), Henrique responde em até 15 s com legenda. 7. [APP] "Não achou a sua? Manda no WhatsApp." + adesivo de link. 8. [APP] Guardar no destaque "Dúvidas".
 
 ### S3. Prova social (5 a 6) · 4 [AG] + 2 [APP]
-Do Espião. Usa os depoimentos D01 a D05 (só os aprovados pelo Henrique).
+Do Espião. Usa os depoimentos D01 a D05 (só os aprovados pelo Henrique). **Status: PRODUZIR** (o Editor corta os trechos de 10 s em 9:16; os prints dependem do Comercial e do ok de cada cliente).
 1. [AG] "O que disseram depois da festa." 2. [AG] Print de mensagem de cliente (sem sobrenome e sem foto; o Comercial separa e pede o ok) 3. [AG] Trecho de 10 s do depoimento 4. [AG] Foto do evento (sem convidados identificáveis sem autorização) 5. [APP] Repost do depoimento do feed 6. [APP] "Agende sua degustação. Chama no WhatsApp." + adesivo de link.
 
 ### S4. Antes e depois em 5 stories · 4 [AG] + 1 [APP]
@@ -60,7 +61,7 @@ Do Espião. Entra nos dias de post importante, sempre logo depois de o post sair
 1. Repost com "post novo" 2. Trecho com o ponto principal 3. Enquete ou pergunta sobre o tema 4. (dia seguinte) as melhores respostas 5. Link.
 
 ### S9. Bar cheio em fotos (plano B do S1) · 4 [AG] + 1 [APP]
-Rajada 7892 a 7906, endireitada: 1. "Sábado à noite no bar." 2 a 4. Três fotos do bar cheio 5. [APP] "Seu evento é o próximo?" + link. Depende do "pode" da cliente.
+Rajada 7892 a 7906, endireitada (depende da autorização da aniversariante; legenda com o tipo real do evento, festa de aniversário): 1. "Sábado à noite no bar." 2 a 4. Três fotos do bar cheio 5. [APP] "Seu evento é o próximo?" + link. Depende do "pode" da cliente.
 
 ### S10. Como funciona + destaque (6) · 4 [AG] + 2 [APP]
 1 a 4. [AG] As telas do P06 em formato 9:16 (ou as de `criativos/2026-12-02-v2/stories-A/postar/`, se ainda não tiverem ido ao ar) 5. [APP] Repost do P06 6. [APP] Adesivo de link + guardar no destaque "Como funciona".
@@ -85,38 +86,38 @@ No Natal (25/12) a sequência vai toda agendada, sem adesivo: é dia de presenç
 
 ## Distribuição no mês
 
-| Dia | Data | Sequência | Stories | [AG] | [APP] | Status | Plano B |
+| Dia | Data | Sequência | Stories | [AG] | [APP] | Status | Entradas no app (horários) |
 |---|---|---|---|---|---|---|---|
-| Seg | 14/12 | S2a + S8 (P01, P02) | 7 | 4 | 3 | GRAVAR (vídeo de abertura na G1) | — |
-| Ter | 15/12 | S5 | 7 | 4 | 3 | GRAVAR (G2, 14/12) | S6 |
-| Qua | 16/12 | S6 + S8 (P04) | 8 | 3 | 5 | PRODUZIR | — |
-| Qui | 17/12 | S10 (P06) | 6 | 4 | 2 | PRODUZIR | — |
-| Sex | 18/12 | S3 (D03, D05) | 6 | 4 | 2 | PRONTO | — |
-| Sáb | 19/12 | S1 | 9 | 0 | 9 | AO VIVO | S4 com acervo (detalhes) |
-| Dom | 20/12 | S11 (P11) | 6 | 4 | 2 | PRODUZIR | — |
-| Seg | 21/12 | S2b | 8 | 6 | 2 | GRAVAR (G3) | — |
-| Ter | 22/12 | S7 | 5 | 3 | 2 | PRODUZIR | Sem datas confirmadas: tirar o story 2 |
-| Qua | 23/12 | S6c (convenção) | 7 | 2 | 5 | PRODUZIR | — |
-| Qui | 24/12 | S12 | 6 | 5 | 1 | GRAVAR (G2 e G3) | — |
-| Sex | 25/12 | S13 (Natal) | 5 | 5 | 0 | PRODUZIR | — |
-| Sáb | 26/12 | S1 | 9 | 0 | 9 | AO VIVO | S4 com acervo |
-| Dom | 27/12 | S3 (D01, D04) | 6 | 4 | 2 | PRONTO | — |
-| Seg | 28/12 | S2a (formatura 2027) | 7 | 4 | 3 | GRAVAR (G3) | — |
-| Ter | 29/12 | S5 (P24) | 7 | 4 | 3 | GRAVAR (G2) | — |
-| Qua | 30/12 | S11 (virada, P25) | 6 | 4 | 2 | GRAVAR (G2) | — |
-| Qui | 31/12 | S1 (réveillon) | 8 | 3 | 5 | AO VIVO | S13 "último drink de 2026" |
-| Sex | 01/01 | S13 + S7 (P28) | 6 | 4 | 2 | GRAVAR (G3) | — |
-| Sáb | 02/01 | S4 | 5 | 4 | 1 | GRAVAR (fotos do evento) | S6 com acervo |
-| Dom | 03/01 | S3 (D02 ou D05) | 6 | 4 | 2 | PRONTO | — |
-| Seg | 04/01 | S2b | 8 | 6 | 2 | GRAVAR (G4) | — |
-| Ter | 05/01 | S6k (congresso) | 7 | 2 | 5 | PRODUZIR | — |
-| Qua | 06/01 | S5 + S7 | 7 | 4 | 3 | PRODUZIR | — |
-| Qui | 07/01 | S14 (P37) | 6 | 4 | 2 | GRAVAR (G2) | — |
-| Sex | 08/01 | S3 + PDF de formaturas | 6 | 4 | 2 | PRONTO | — |
-| Sáb | 09/01 | S1 | 9 | 0 | 9 | AO VIVO | S9 bar cheio em fotos |
-| Dom | 10/01 | S15 (quiz) | 7 | 3 | 4 | PRODUZIR | — |
-| Seg | 11/01 | S8 + S7 | 5 | 3 | 2 | PRODUZIR | — |
-| Ter | 12/01 | S3 + S8 (P45) | 6 | 4 | 2 | PRODUZIR | — |
+| Seg | 14/12 | ST01 · S2a + S8: Caixinha aberta: vai contratar bar para evento grande? | 7 | 4 | 3 | GRAVAR | 10h (enquete/caixinha), 12h15 (repost do post das 12h), 19h15 (repost do post das 19h), 20h30 (adesivo de link / resultado) |
+| Ter | 15/12 | ST02 · S5: Degustação por dentro | 7 | 4 | 3 | GRAVAR | 10h (enquete/caixinha), 18h15 (repost do post das 18h), 21h15 (repost do post das 21h), 21h30 (adesivo de link / resultado) |
+| Qua | 16/12 | ST03 · S6 + S8: Monte o bar da sua formatura (enquetes) | 8 | 3 | 5 | PRODUZIR | 10h (enquete/caixinha), 12h15 (repost do post das 12h), 19h15 (repost do post das 19h), 20h30 (adesivo de link / resultado) |
+| Qui | 17/12 | ST04 · S8 + S10: Como funciona (repost do carrossel) + destaque | 6 | 4 | 2 | PRODUZIR | 11h15 (repost do post das 11h), 18h15 (repost do post das 18h), 20h30 (adesivo de link / resultado) |
+| Sex | 18/12 | ST05 · S3: Prova social: o que disseram depois da festa | 6 | 4 | 2 | PRODUZIR | 11h15 (repost do post das 11h), 18h15 (repost do post das 18h), 20h30 (adesivo de link / resultado) |
+| Sáb | 19/12 | ST06 · S1 (ou S4): Dia de evento ao vivo (plano B: detalhes do bar) | 9 | 0 | 9 | AO VIVO | dia de evento: 1 pessoa no evento das 15h às 23h (plano B: 2 entradas, 12h e 19h) |
+| Dom | 20/12 | ST07 · S11: Bar sem álcool: qual você pediria? | 6 | 4 | 2 | PRODUZIR | 10h (enquete/caixinha), 11h15 (repost do post das 11h), 18h15 (repost do post das 18h), 20h30 (adesivo de link / resultado) |
+| Seg | 21/12 | ST08 · S2b: Respostas da caixinha (Henrique, 15 s cada) | 8 | 6 | 2 | GRAVAR | 12h15 (repost do post das 12h), 19h15 (repost do post das 19h), 20h30 (adesivo de link / resultado) |
+| Ter | 22/12 | ST09 · S7: Agenda 2027 | 5 | 3 | 2 | PRODUZIR | 18h15 (repost do post das 18h), 21h15 (repost do post das 21h), 21h30 (adesivo de link / resultado) |
+| Qua | 23/12 | ST10 · S6c: Monte o bar da convenção da sua empresa (enquetes) | 7 | 2 | 5 | PRODUZIR | 10h (enquete/caixinha), 12h15 (repost do post das 12h), 19h15 (repost do post das 19h), 20h30 (adesivo de link / resultado) |
+| Qui | 24/12 | ST11 · S12: Véspera de Natal: receita sem álcool + bastidor | 6 | 5 | 1 | GRAVAR | 11h15 (repost do post das 11h) |
+| Sex | 25/12 | ST12 · S13: Feliz Natal da WH | 5 | 5 | 0 | PRODUZIR | nenhuma (sequência toda agendada) |
+| Sáb | 26/12 | ST13 · S1 (ou S4): Dia de evento ao vivo (plano B: detalhes) | 9 | 0 | 9 | AO VIVO | dia de evento: 1 pessoa no evento das 15h às 23h (plano B: 2 entradas, 12h e 19h) |
+| Dom | 27/12 | ST14 · S3: Prova social com D01 e D04 | 6 | 4 | 2 | PRODUZIR | 11h15 (repost do post das 11h), 18h15 (repost do post das 18h), 20h30 (adesivo de link / resultado) |
+| Seg | 28/12 | ST15 · S2a: Caixinha #2: formatura 2027 | 7 | 4 | 3 | GRAVAR | 10h (enquete/caixinha), 12h15 (repost do post das 12h), 19h15 (repost do post das 19h), 20h30 (adesivo de link / resultado) |
+| Ter | 29/12 | ST16 · S5: Degustação por dentro (repost do P24) | 7 | 4 | 3 | GRAVAR | 10h (enquete/caixinha), 18h15 (repost do post das 18h), 21h15 (repost do post das 21h), 21h30 (adesivo de link / resultado) |
+| Qua | 30/12 | ST17 · S11: Brinde da virada com e sem álcool | 6 | 4 | 2 | GRAVAR | 10h (enquete/caixinha), 12h15 (repost do post das 12h), 19h15 (repost do post das 19h), 20h30 (adesivo de link / resultado) |
+| Qui | 31/12 | ST18 · S1 (ou S13): Réveillon: evento ao vivo (plano B: último drink de 2026) | 8 | 3 | 5 | AO VIVO | dia de evento: 1 pessoa no evento das 15h às 23h (plano B: 2 entradas, 12h e 19h) |
+| Sex | 01/01 | ST19 · S13 + S7: 2027: eventos grandes + agenda | 6 | 4 | 2 | GRAVAR | 18h15 (repost do post das 18h), 20h30 (adesivo de link / resultado) |
+| Sáb | 02/01 | ST20 · S4: Antes e depois em 5 stories | 5 | 4 | 1 | GRAVAR | 14h15 (repost do post das 14h) |
+| Dom | 03/01 | ST21 · S3: Prova social com D02 (ou D05) e prints | 6 | 4 | 2 | PRODUZIR | 11h15 (repost do post das 11h), 18h15 (repost do post das 18h), 20h30 (adesivo de link / resultado) |
+| Seg | 04/01 | ST22 · S2b: Respostas da caixinha #2 | 8 | 6 | 2 | GRAVAR | 12h15 (repost do post das 12h), 19h15 (repost do post das 19h), 20h30 (adesivo de link / resultado) |
+| Ter | 05/01 | ST23 · S6k: Monte o bar do seu congresso (enquetes) | 7 | 2 | 5 | PRODUZIR | 10h (enquete/caixinha), 18h15 (repost do post das 18h), 21h15 (repost do post das 21h), 21h30 (adesivo de link / resultado) |
+| Qua | 06/01 | ST24 · S5 + S7: Degustação + agenda | 7 | 4 | 3 | PRODUZIR | 10h (enquete/caixinha), 12h15 (repost do post das 12h), 19h15 (repost do post das 19h), 20h30 (adesivo de link / resultado) |
+| Qui | 07/01 | ST25 · S14: Bastidor do papel de arroz + enquete: logo no drink? | 6 | 4 | 2 | GRAVAR | 10h (enquete/caixinha), 11h15 (repost do post das 11h), 20h30 (adesivo de link / resultado) |
+| Sex | 08/01 | ST26 · S3 + PDF: Prova social + apresentação de formaturas | 6 | 4 | 2 | PRODUZIR | 11h15 (repost do post das 11h), 18h15 (repost do post das 18h), 20h30 (adesivo de link / resultado) |
+| Sáb | 09/01 | ST27 · S1 (ou S9): Dia de evento ao vivo (plano B: bar cheio em fotos) | 9 | 0 | 9 | AO VIVO | dia de evento: 1 pessoa no evento das 15h às 23h (plano B: 2 entradas, 12h e 19h) |
+| Dom | 10/01 | ST28 · S15: Quiz: verdade ou mito do open bar | 7 | 3 | 4 | PRODUZIR | 10h (enquete/caixinha), 11h15 (repost do post das 11h), 18h15 (repost do post das 18h), 20h30 (adesivo de link / resultado) |
+| Seg | 11/01 | ST29 · S8 + S7: Repost dos posts do dia + agenda 2027 | 5 | 3 | 2 | PRODUZIR | 12h15 (repost do post das 12h), 19h15 (repost do post das 19h), 20h30 (adesivo de link / resultado) |
+| Ter | 12/01 | ST30 · S3 + S8: Resumo do mês: depoimentos + guia | 6 | 4 | 2 | PRODUZIR | 18h15 (repost do post das 18h), 21h15 (repost do post das 21h), 21h30 (adesivo de link / resultado) |
 | | **Total** | **30** | **201** | **105** | **96** | | |
 
 Nos dias de evento que caírem fora do sábado, o S1 substitui a sequência do dia (a sequência sai para o próximo dia livre).
