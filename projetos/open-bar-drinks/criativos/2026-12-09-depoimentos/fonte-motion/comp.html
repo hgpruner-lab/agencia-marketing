@@ -121,6 +121,9 @@ const G=[];(function(){let g=null;const W=D.words;
 const TITLE_OUT=D.story?0.1:D.titleOut||Math.max(3.3,Math.min(4.2,(D.shots[1]?D.shots[1].t:3.3)));
 if(D.story){$('title').style.display='none';$('seal').style.top='236px';$('pill').style.top='292px'}
 if(D.wa){document.querySelector('#wa span').textContent='ou chama no WhatsApp: '+D.wa}
+if(Q.get('prop')){/* versao para proposta: sem o botao do link na bio; WhatsApp em destaque */
+  $('btn').style.display='none';const w=$('wa');w.style.top='1082px';w.style.fontSize='58px';w.style.fontWeight='700';w.style.color='#E8B04B';w.querySelector('span').textContent='WhatsApp '+(D.wa||'');
+  $('at').style.top='1196px';$('at').style.color='rgba(244,237,228,.95)';$('at').textContent='@WHDRINKS · SANTA CATARINA'}
 if(Q.get('capa')){for(const id of ['cap','capbg','icon','note'])$(id).style.display='none'}
 let curG=-1;
 function buildCap(i){curG=i;const c=$('cap');if(i<0){c.innerHTML='';return}

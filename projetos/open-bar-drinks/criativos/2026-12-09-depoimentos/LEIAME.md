@@ -137,3 +137,10 @@ Sem "o barato sai caro" e sem a frase do Aperol, para poder ir junto com propost
 Os stories S1 a S6 reaproveitam falas dos D06 a D08; nenhum repete D01 a D05. Para marcar o link/WhatsApp, usar o adesivo de link do próprio Instagram.
 
 Atenção nesta rodada: continua sem conferência por escuta (o D06 e o S1 têm risadas por cima da fala); o parquinho ao fundo e a idade aparente seguem valendo para qualquer uso pago; os D01 a D05 não têm o número do WhatsApp na tela final (se quiser padronizar, é só re-render).
+
+## D09 para proposta (10/12)
+
+`render/D09-proposta.mp4`: mesmo D09 (título A, 55,4 s, 1080x1920), para mandar junto com orçamento/proposta por WhatsApp e e-mail. **13,2 MB** (H.264 em duas passadas, ~1,85 Mbps de vídeo + AAC 128 kbps). Tela final sem "Link na bio para solicitar orçamento": só logo, "Agende sua degustação", "WhatsApp (48) 99960-2898" em destaque, "@WHDRINKS · SANTA CATARINA" e "Beba com moderação".
+Para refazer: `PROP=1 node fonte-motion/render.js D09 <de> <ate> <pasta>` nos quadros da tela final (parâmetro `prop=1` do `comp.html`).
+
+O D06 fica só como story (S1), por decisão da revisão; o `render/D06.mp4` não é para postar como Reel.
