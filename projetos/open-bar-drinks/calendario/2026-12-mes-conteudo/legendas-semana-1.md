@@ -2,11 +2,12 @@
 
 **Projeto:** open-bar-drinks (WH Drinks) · **Responsável:** Copywriter · **Escrito em:** 10/12/2026
 **Base:** `briefing.md` (decisões de 09 e 10/12), `calendario.csv` / `calendario.md` (aprovados pelo Henrique em 10/12), `producao-semana-1.md`, `stories.md`, `gravar.md` (roteiros G1), `criativos/2026-12-09-depoimentos/LEIAME.md` (transcrições do D03 e do D05), `pesquisa/2026-12-10-banco-ganchos-ctas.md` (seção 5).
-**Status:** pronto para a Revisora. **Nada foi agendado nem publicado.** Versão para o agendamento: `legendas-semana-1.json` (mesmo texto).
+**Status:** rodada 2 (ajustes do parecer `revisoes/2026-12-10-lote-semana-1.md`). **Nada foi agendado nem publicado.** Versão para o agendamento: `legendas-semana-1.json` (mesmo texto).
 
 ## Regras aplicadas em todas
 - 1ª linha = gancho (o que aparece antes do "mais"), igual ou muito próxima do texto de tela do vídeo/capa.
-- CTA do Henrique (10/12): post sobre degustação (P02, P07, P47) → "Agende sua degustação"; os demais → "Solicite seu orçamento". Sempre com "WhatsApp (48) 99960-2898 / link na bio".
+- CTA do Henrique (10/12): post sobre degustação (P47) → "Agende sua degustação"; os demais (inclusive os depoimentos P02 e P07, como no calendário aprovado) → "Solicite seu orçamento". Sempre com "WhatsApp (48) 99960-2898 / link na bio".
+- **P01, P04, P08 e P10 seguem o roteiro oficial `roteiros-gravacao.json` (G1-01 a G1-04): mesmo gancho e mesmos itens. Podem precisar de ajuste fino depois do take gravado (comparar com a transcrição do Editor).**
 - "Beba com moderação." em todos os posts (todos mostram drink ou bar com bebida). P04 e P10: se o vídeo final não mostrar nenhum drink, a linha pode sair.
 - Tom: "você" para empresa/RH e para o público geral de evento grande; "tu" no P08 (comissão de formatura) e no ST03 (enquete de formatura). P09 fala com formatura e empresa ao mesmo tempo, então ficou neutro.
 - Sem preço, sem "cortesia / sem compromisso / até 4 pessoas", "flair" (nunca "show"), sem número de capacidade, sem citar congresso como experiência (não citei congresso nesta semana), sem número do Sebrae (o Sebrae não aparece nesta semana).
@@ -23,13 +24,14 @@
 ```
 Open bar de evento grande dá errado sempre no mesmo lugar: na fila.
 
-E a fila quase nunca é culpa do drink. Ela tem 3 causas:
-1. Pouca gente atrás do balcão para o tamanho do público.
+A fila tem 3 causas:
+1. Pouca gente no balcão para o tamanho do público.
 2. Cardápio comprido demais na hora do pico.
-3. Bar montado longe de onde as pessoas estão.
+3. Bartender que para de servir para buscar gelo.
 
-Na WH a equipe é dimensionada pelo evento: bartenders com mais de 10 anos de experiência, 2 módulos de bar próprios e os extras que o evento pedir.
-Formatura, convenção, evento de empresa ou de associação: o bar é planejado para não ter fila.
+Na WH, a equipe é dimensionada pelo evento, tem barback repondo gelo e copo, e os bartenders têm mais de 10 anos de balcão.
+Mais de 500 eventos realizados em SC.
+Vai fazer evento grande? Formatura, convenção, evento de empresa ou de associação: o bar é planejado para não ter fila.
 
 Solicite seu orçamento: WhatsApp (48) 99960-2898 / link na bio.
 
@@ -50,7 +52,7 @@ E já deixaram o recado para o próximo ano:
 
 Quer essa reação na confraternização da sua empresa? Prove os drinks antes de fechar.
 
-Agende sua degustação: WhatsApp (48) 99960-2898 / link na bio.
+Solicite seu orçamento: WhatsApp (48) 99960-2898 / link na bio.
 
 Beba com moderação.
 
@@ -62,7 +64,7 @@ Beba com moderação.
 Do welcome drink ao último drink da noite. Arrasta e veja o bar na ordem de quem chega.
 
 Uma festa de aniversário com o open bar da WH, do começo ao fim:
-a mesa de welcome drink esperando os convidados, o bar montado, as guarnições preparadas na hora, as águas saborizadas, o drink personalizado e o bar aceso à noite.
+a mesa de welcome drink esperando os convidados, o clericot nas taças, o bar montado, os drinks preparados na hora, as águas saborizadas e a taça iluminada com o nome da festa no papel de arroz.
 Cada detalhe pensado para o evento ter a cara de quem recebe.
 O mesmo cuidado vai para formaturas, convenções e eventos de empresa, em PR, SC e RS.
 
@@ -91,14 +93,14 @@ Beba com moderação.
 ## P04 · Qua 16/12 · 12:00 · Reels (G1-02, gravar)
 **Ângulo / consciência:** Orçamento (fundo de funil): responde a dúvida técnica de quem já está cotando. Mostra método sem dar número de capacidade.
 ```
-Quantos bartenders o seu evento grande precisa? Depende de 3 coisas, e nenhuma é o preço.
+Quantos bartenders o seu evento grande precisa? Eu olho 3 coisas antes de responder.
 
-1. Quantas horas de bar.
-2. Quais drinks estão no cardápio: drink batido leva mais tempo que drink montado.
-3. Os picos: a chegada dos convidados e a hora da pista.
+1. Quantas horas de bar e quando é o pico: a chegada e a pista.
+2. O cardápio: drink batido leva mais tempo que drink montado.
+3. O apoio: com barback repondo gelo e copo, o bartender só serve.
 
-Com essas 3 respostas a gente fecha o número certo de bartenders na proposta. Sem chute e sem fila.
-Manda essas 3 informações junto com a data e o local do evento.
+Com isso eu fecho a equipe certa na proposta.
+Me manda a data, a cidade e quantos convidados, que eu te devolvo como eu montaria o seu bar.
 
 Solicite seu orçamento: WhatsApp (48) 99960-2898 / link na bio.
 
@@ -109,11 +111,11 @@ Beba com moderação.
 ## P05 · Qua 16/12 · 19:00 · Reels (C01, pronto)
 **Ângulo / consciência:** Alcance e desejo: bumper de 7 s. Flair como atração do evento, convite para orçamento.
 ```
-Isso é flair. E pode estar no balcão do seu evento.
+Isso é flair. Repara na garrafa.
 
-Garrafa no ar, coqueteleira girando e o drink saindo certo no copo.
-Flair é técnica de bartender que vira atração: o convidado para, filma e volta para o próximo drink.
-Quer flair no bar da formatura ou do evento da empresa? Fala para a gente no orçamento.
+Garrafa no ar e coqueteleira girando.
+Flair é técnica de bartender que vira atração: o convidado para, filma e manda para o grupo.
+Quando o evento pede, a WH leva esse momento para o balcão. Conta no orçamento como você imagina o bar da formatura ou do evento da empresa.
 
 Solicite seu orçamento: WhatsApp (48) 99960-2898 / link na bio.
 
@@ -162,10 +164,10 @@ Beba com moderação.
 
 Quem organiza evento de empresa sabe: se algo dá errado, quem é cobrado é quem contratou.
 Para ela, "ter fornecedores bons para nós é um alicerce."
-Depois da confraternização, o veredito: "A gente recomenda, e recomenda muito."
+Na própria confraternização, o veredito: "A gente recomenda, e recomenda muito."
 Na WH, você prova os drinks antes de fechar. Sem surpresa no dia.
 
-Agende sua degustação: WhatsApp (48) 99960-2898 / link na bio.
+Solicite seu orçamento: WhatsApp (48) 99960-2898 / link na bio.
 
 Beba com moderação.
 
@@ -174,12 +176,11 @@ Beba com moderação.
 ## P08 · Sex 18/12 · 18:00 · Reels (G1-03, gravar)
 **Ângulo / consciência:** Comissão de formatura (quem ficou com o bar), consciente do problema. Lista salvável + pedido de compartilhar com a comissão (quem decide é um grupo). Tom "tu".
 ```
-Comissão de formatura: ficou com o bar? Anota essas 4 coisas antes de fechar.
+Comissão de formatura: o bar ficou contigo? Anota essas 3 coisas.
 
-1. Pergunta quantos bartenders vão estar no balcão para o tamanho da turma.
-2. Prova os drinks antes de fechar.
-3. Confere se tem drink sem álcool de verdade. Aqui, Penicillin, Moscow Mule, Caipirinha, Mojito e Bramble saem com ou sem álcool.
-4. Pede o logo da turma no drink: é o que todo mundo fotografa.
+1. Pergunta quantos bartenders e barbacks vão estar no balcão às 23h, não só na chegada.
+2. Prova os drinks antes de fechar. A gente faz a degustação no nosso espaço.
+3. Confere se tem drink sem álcool de verdade e pede o logo da turma no drink. Vira a foto da festa.
 
 Manda esse post para quem está na comissão contigo.
 
@@ -210,12 +211,12 @@ Beba com moderação.
 ```
 Antes de aceitar um evento grande, eu sempre pergunto 3 coisas.
 
-1. Que horas o bar abre e até que horas vai.
-2. A estrutura do local: água, energia e por onde a equipe entra para montar.
-3. Quem é o público: formatura pede um cardápio diferente de convenção.
+1. Que horas o bar abre, até que horas vai e quando é o pico.
+2. A estrutura do local: água, energia e por onde a gente entra para montar.
+3. Quem é o público: formatura pede um cardápio, convenção pede outro.
 
-Sem essas respostas, não dá para prometer bar sem fila. Com elas, a proposta já chega com a equipe, a estrutura e o cardápio certos para o seu evento.
-Me conta o seu evento.
+Sem isso, ninguém pode te prometer bar sem fila.
+Me responde essas 3 no WhatsApp e eu monto a sua proposta.
 
 Solicite seu orçamento: WhatsApp (48) 99960-2898 / link na bio.
 
@@ -230,7 +231,7 @@ Beba com moderação.
 
 Estes drinks saem com ou sem álcool, com o mesmo cuidado no preparo:
 Penicillin · Moscow Mule · Caipirinha (limão, maracujá e morango) · Mojito · Bramble
-E tem águas saborizadas para a noite toda.
+E dá para incluir águas saborizadas para a noite toda.
 Quem não bebe, quem vai dirigir, quem só quer algo leve: ninguém fica de fora.
 No fim, todo mundo no mesmo brinde.
 
@@ -244,45 +245,56 @@ Contém imagem ilustrativa (IA).
 ```
 ---
 
-# STORIES AGENDÁVEIS DA SEMANA 1 (23 stories, texto na arte)
+# STORIES AGENDÁVEIS DA SEMANA 1 (28 stories: 3 teasers da G1 + 7 telas prontas do P06 + 18 artes/cortes)
 
 Story agendado pelo Metricool não tem legenda: o texto abaixo vai **na arte** (Designer/Editor), grande e fora das faixas de cima e de baixo. Os horários respeitam as entradas no app de `stories.md` (enquete às 10h, repost 15 min depois de cada post, adesivo de link às 20h30), para a sequência sair na ordem certa. ST06 (sábado 19/12) é todo AO VIVO/no app: não tem agendável.
 Onde está "Beba com moderação": vai na arte, em letra legível, porque a imagem tem bebida.
 
 | id | Quando | Sequência | Mídia | Texto na arte |
 |---|---|---|---|---|
-| ST01-1 | 14/12 09:00 | ST01 · S2a caixinha aberta | Vídeo de 15 s do Henrique (G1-S1) | Vai contratar bar para evento grande?<br>Me pergunta qualquer coisa hoje. |
-| ST01-3 | 14/12 11:00 | ST01 · S2a | Foto do bar montado (IMG_7825) | Formatura, convenção, empresa, associação.<br>A gente monta o bar.<br>*Beba com moderação.* |
-| ST01-4 | 14/12 15:00 | ST01 · S2a | Foto de drink personalizado (acervo) | Tudo pode ter a cara do seu evento:<br>logo, cores e nome no drink.<br>*Beba com moderação.* |
-| ST01-6 | 14/12 20:00 | ST01 · S2a | Arte estilo A | Na segunda que vem eu respondo as melhores perguntas, em vídeo. |
+| ST01-1 | 14/12 09:00 | ST01 · S2a caixinha aberta | Vídeo do Henrique (G1-S1, gravação de 11/12) | Me pergunta sobre o bar.<br>(fala: Vai contratar bar para um evento grande em 2027? Me pergunta qualquer coisa hoje.) |
+| G1-S2 | 14/12 11:00 | ST01 · teaser do P01 | Vídeo do Henrique (G1-S2, gravação de 11/12) | Meio-dia: onde o open bar erra.<br>(fala: Ao meio-dia eu te mostro onde todo open bar de evento grande dá errado.) |
+| ST01-3 | 14/12 11:01 | ST01 · S2a | Foto do bar montado (IMG_7825) | Formatura, convenção, empresa, associação.<br>A gente monta o bar.<br>*Beba com moderação.* |
+| ST01-4 | 14/12 15:00 | ST01 · S2a | Drink com papel de arroz da turma de Medicina (liberado) ou IMG_7909 com o nome desfocado | Tudo pode ter a cara do seu evento:<br>logo, cores e nome no drink.<br>*Beba com moderação.* |
+| ST01-6 | 14/12 20:00 | ST01 · S2a | Arte | Na segunda que vem eu respondo as melhores perguntas, em vídeo. |
 | ST02-1 | 15/12 10:00 | ST02 · S5 degustação por dentro | Arte ou foto do espaço (G2a) | Como é a degustação da WH.<br>Você prova o cardápio antes de fechar. |
 | ST02-2 | 15/12 10:01 | ST02 · S5 | Vídeo ou foto do espaço (G2a) | O nosso espaço.<br>É aqui que a gente recebe quem está planejando o evento. |
 | ST02-3 | 15/12 10:02 | ST02 · S5 | Drinks na bancada (G2a) | Os drinks na bancada, prontos para provar.<br>*Beba com moderação.* |
 | ST02-5 | 15/12 15:00 | ST02 · S5 | Close do preparo (G2a) | Cada drink preparado na sua frente.<br>*Beba com moderação.* |
-| ST03-1 | 16/12 10:00 | ST03 · S6 monte o bar da formatura | Arte estilo A | Monta o bar da tua formatura com a gente.<br>Vota nos próximos stories. |
+| ST03-1 | 16/12 10:00 | ST03 · S6 monte o bar da formatura | Arte | Monta o bar da tua formatura com a gente.<br>Vota nos próximos stories. |
 | ST03-6 | 16/12 16:00 | ST03 · S6 | Foto do bar montado (acervo) | Assim fica o bar montado.<br>*Beba com moderação.* |
-| ST03-7 | 16/12 20:00 | ST03 · S6 | Arte estilo A | Manda o resultado no WhatsApp que a gente monta a proposta.<br>(48) 99960-2898 |
-| ST04-1 | 17/12 19:00 | ST04 · S10 como funciona | Tela do P06 em 9:16 | Como contratar o open bar do seu evento grande: 5 passos.<br>1. Chama no WhatsApp (48) 99960-2898 ou no link da bio. |
-| ST04-2 | 17/12 19:01 | ST04 · S10 | Tela do P06 em 9:16 | 2. A gente conversa: data, local, público e perfil do evento.<br>3. Degustação no nosso espaço. |
-| ST04-3 | 17/12 19:02 | ST04 · S10 | Tela do P06 em 9:16 | 4. Proposta com cardápio personalizado:<br>logo, cores e nome do evento. |
-| ST04-4 | 17/12 19:03 | ST04 · S10 | Tela do P06 em 9:16 | 5. No dia, a equipe chega antes, monta o bar e serve. |
-| ST05-1 | 18/12 10:00 | ST05 · S3 prova social | Arte estilo A | O que disseram depois da festa. |
-| ST05-2 | 18/12 10:01 | ST05 · S3 | Print de mensagem de cliente (só com o ok dela; sem sobrenome e sem foto) | Mensagem real de cliente. |
-| ST05-3 | 18/12 13:00 | ST05 · S3 | Trecho de 10 s do D05 em 9:16 (Editor) | Depoimento real · confraternização de empresa<br>"Teve uma aceitação maravilhosa, eles amaram todos."<br>*Beba com moderação.* |
+| ST03-7 | 16/12 20:00 | ST03 · S6 | Arte | Manda o resultado no WhatsApp que a gente monta a proposta.<br>(48) 99960-2898 |
+| ST04-1 | 17/12 19:00 | ST04 · S10 como funciona | criativos/2026-12-semana-1/render/P06-st-01.png (pronta) | (texto já na arte) Capa: Como funciona · 5 passos / Do primeiro WhatsApp ao último drink |
+| ST04-2 | 17/12 19:01 | ST04 · S10 como funciona | criativos/2026-12-semana-1/render/P06-st-02.png (pronta) | (texto já na arte) 01 Chama no WhatsApp: manda uma mensagem ou toca no link da bio, com a data e a cidade do evento. |
+| ST04-3 | 17/12 19:02 | ST04 · S10 como funciona | criativos/2026-12-semana-1/render/P06-st-03.png (pronta) | (texto já na arte) 02 A gente conversa: data e horário, local, número de convidados e perfil do evento. |
+| ST04-4 | 17/12 19:03 | ST04 · S10 como funciona | criativos/2026-12-semana-1/render/P06-st-04.png (pronta) | (texto já na arte) 03 Degustação: você prova os drinks no nosso espaço antes de fechar. |
+| ST04-5 | 17/12 19:04 | ST04 · S10 como funciona | criativos/2026-12-semana-1/render/P06-st-05.png (pronta) | (texto já na arte) 04 Proposta personalizada: cardápio 6 + 1, com o logo, as cores ou o nome do evento no papel de arroz. |
+| ST04-6 | 17/12 19:05 | ST04 · S10 como funciona | criativos/2026-12-semana-1/render/P06-st-06.png (pronta) | (texto já na arte) 05 No dia do evento: a equipe chega antes, monta o bar e serve do primeiro ao último convidado. |
+| ST04-7 | 17/12 19:06 | ST04 · S10 como funciona | criativos/2026-12-semana-1/render/P06-st-07.png (pronta) | (texto já na arte) Tela final: Solicite seu orçamento (ou postar às 20h30 pelo app, com o adesivo de link por cima). |
+| ST05-1 | 18/12 10:00 | ST05 · S3 prova social | Arte | O que disseram depois da festa. |
+| ST05-3 | 18/12 13:00 | ST05 · S3 | Corte de 10 s do D05 em 9:16 (Editor fazendo; só depois do Henrique aprovar o D05 com som) | Depoimento real · confraternização de empresa<br>"Teve uma aceitação maravilhosa, eles amaram todos."<br>*Beba com moderação.* |
+| G1-S4 | 18/12 15:00 | ST05 · teaser do P08 | Vídeo do Henrique (G1-S4, gravação de 11/12) | Comissão: 18h tem vídeo pra ti.<br>(fala: Comissão de formatura: às 18h tem vídeo pra ti. Chama quem tá contigo na comissão.) |
 | ST05-4 | 18/12 16:00 | ST05 · S3 | Foto de bar montado, sem convidados (acervo) | A próxima pode ser a do seu evento.<br>*Beba com moderação.* |
-| ST07-1 | 20/12 10:00 | ST07 · S11 bar sem álcool | Arte a partir do P11 | "E quem não bebe?" |
-| ST07-2 | 20/12 10:01 | ST07 · S11 | Foto das águas saborizadas (IMG_7821) | Águas saborizadas para a noite toda. |
-| ST07-3 | 20/12 10:02 | ST07 · S11 | Arte a partir do P11 | Saem com ou sem álcool:<br>Penicillin · Moscow Mule · Caipirinha (limão, maracujá e morango) · Mojito · Bramble<br>*Beba com moderação.* |
-| ST07-5 | 20/12 15:00 | ST07 · S11 | Plano B: slide final do P11 (o corte da receita do P17 só sai em 24/12) | No fim, todo mundo no mesmo brinde. |
+| G1-S5 | 20/12 10:00 | ST07 · teaser do P10 | Vídeo do Henrique (G1-S5, gravação de 11/12) | 11h: as 3 perguntas.<br>(fala: Antes de aceitar um evento grande, eu faço 3 perguntas. Às 11h eu conto quais.) |
+| ST07-1 | 20/12 10:01 | ST07 · S11 bar sem álcool | Arte a partir do P11 | "E quem não bebe?" |
+| ST07-2 | 20/12 10:02 | ST07 · S11 | Foto das águas saborizadas (IMG_7821) | Também dá para incluir águas saborizadas. |
+| ST07-3 | 20/12 10:03 | ST07 · S11 | Arte a partir do P11 | Saem com ou sem álcool:<br>Penicillin · Moscow Mule · Caipirinha (limão, maracujá e morango) · Mojito · Bramble<br>*Beba com moderação.* |
+| ST07-5 | 20/12 15:00 | ST07 · S11 | Plano B: slide final do P11 em versão 9:16 (o corte da receita do P17 só sai em 24/12) | No fim, todo mundo no mesmo brinde. |
 
 ---
 
-## Pontos para o CEO / Revisora
-1. **ST01-6 mudou o texto do modelo:** o S2a diz "Amanhã eu respondo as melhores", mas as respostas (ST08, S2b) só saem na segunda 21/12. Escrevi "Na segunda que vem eu respondo as melhores perguntas, em vídeo", para não prometer o que não acontece no dia seguinte.
-2. **P08: CTA x roteiro.** O calendário pede "Solicite seu orçamento", mas o roteiro G1-03 termina com "Agenda a degustação no link da bio". A legenda segue o calendário (o post é checklist da comissão, não sobre degustação). Se o vídeo sair com a fala de degustação, trocar a CTA da legenda por "Agende sua degustação" (ou o Editor usa a tela final de orçamento).
-3. **P11:** a linha "Contém imagem ilustrativa (IA)." só fica se a ilustração `ia/prontas/sem-alcool_4x5.png` entrar no carrossel (o selo na imagem continua obrigatório).
-4. **P03:** a legenda diz "festa de aniversário" (tipo real do evento, regra do calendário) e lista os momentos de forma genérica, então serve tanto para a versão com as fotos que dependem de autorização quanto para a versão só com 7845, 7848, 7833 e 7821.
-5. **P46:** não citei o tipo de evento das fotos do gelo com orquídea (não está confirmado no acervo).
-6. **ST05-2 (print de cliente):** só sai com o ok da cliente (Comercial). Sem print, pular esse story. **ST07-5:** o corte de receita do P17 ainda não existe em 20/12; usei o plano B (slide final do P11).
-7. **P04 e P10** dependem da G1; se a G1 não acontecer, o plano B é carrossel/Reels de fotos, e as legendas continuam servindo (são do tema, não da gravação), tirando a 1ª pessoa do P10 ("eu sempre pergunto" → "a gente sempre pergunta").
-8. **P05:** "Quer flair no bar da formatura ou do evento da empresa? Fala para a gente no orçamento" assume que o flair pode ser pedido no pacote. Se não for oferecido sempre, trocar por "O flair é um dos momentos que a WH leva para o balcão".
+## Rodada 2: o que mudou (parecer da Revisora de 10/12)
+1. P02 e P07: CTA final "Solicite seu orçamento" (o argumento "prove antes de fechar" ficou no texto). P07: "Na própria confraternização, o veredito".
+2. P01, P04, P08 e P10 realinhados ao `roteiros-gravacao.json`. P01: 3ª causa = bartender buscando gelo / barback; sem "2 módulos"; entrou "+500 eventos realizados em SC" (prova do roteiro). P04: "Eu olho 3 coisas", item 3 = barback no apoio, CTA da data/cidade/convidados. P08: 3 coisas, item 1 = equipe às 23h. P10: item 1 com o pico. Ajuste fino depois do take.
+3. P03: lista só o que as telas mostram (welcome drink, clericot, bar montado, drinks preparados na hora, águas saborizadas, taça iluminada com o nome no papel de arroz). Se o Editor tirar a tela 07 (suqueira), tirar "as águas saborizadas" da legenda.
+4. P11 e ST07-2: água saborizada como extra ("dá para incluir").
+5. P05: sem "drink saindo certo no copo"; o flair não é prometido para todo evento ("Quando o evento pede, a WH leva esse momento para o balcão"). O Henrique confirma no domingo; se ele disser que dá em qualquer evento, a linha pode ficar mais direta.
+6. ST04: agora são as 7 telas prontas P06-st-01 a 07, de 19:00 a 19:06 (a 07 pode ir às 20h30 pelo app, com o adesivo de link).
+7. ST05-2 saiu do lote (sem print). ST05-3 usa o corte de 10 s do D05 em 9:16 do Editor.
+8. Também do parecer: entraram os teasers G1-S2 (14/12 11:00), G1-S4 (18/12 15:00) e G1-S5 (20/12 10:00); horários desempatados (ST01-3 às 11:01; ST07-1 a 3 às 10:01-10:03). ST01-1 alinhado à fala do G1-S1. Feed do JSON ganhou `midia` e `capa`.
+
+## Pendências
+- P04, P08, P10, P01: conferir com o take escolhido da G1.
+- ST01-4: usar o papel de arroz da turma (liberado) ou a 7909 com o nome desfocado; nunca nome de cliente legível.
+- P11: a linha "Contém imagem ilustrativa (IA)." fica (selo na tela confirmado pela Revisora).
+- Observação para o Editor: a tela P06-02 lista "congresso" como perfil de evento. Como é só tipo de evento, não afirma experiência, então está ok.
