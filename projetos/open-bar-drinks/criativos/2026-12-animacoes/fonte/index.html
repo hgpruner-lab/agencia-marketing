@@ -1,0 +1,28 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="fonts/local.css">
+<style>html,body{margin:0;padding:0;background:#000}#st{position:relative;width:1080px;height:1920px;overflow:hidden}
+#sv,#hm,#gr{position:absolute;left:0;top:0;width:1080px;height:1920px}#gr{pointer-events:none;mix-blend-mode:multiply;opacity:.10}</style></head>
+<body><div id="st"><svg id="sv" xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920"></svg><div id="hm"></div><canvas id="gr" width="540" height="960"></canvas></div>
+<script src="kit.js"></script>
+<script>
+const Q = new URLSearchParams(location.search);
+window.VAR = { v: Q.get('v') || '1', g: Q.get('g') || 'A', ad: Q.get('ad') === '1' };
+document.write('<script src="a' + VAR.v + '.js"><\/script>');
+</script>
+<script>
+// grão
+(function(){const c=document.getElementById('gr'),x=c.getContext('2d'),d=x.createImageData(540,960);let s=7;for(let i=0;i<d.data.length;i+=4){s=(s*16807)%2147483647;const v=150+(s%105);d.data[i]=d.data[i+1]=d.data[i+2]=v;d.data[i+3]=255;}x.putImageData(d,0,0);c.style.width='1100px';c.style.height='1960px';})();
+window.renderFrame = function (f) {
+  const t = f / FPS;
+  const r = ANIM.frame(t);
+  document.getElementById('sv').innerHTML = r.svg;
+  document.getElementById('hm').innerHTML = r.html || '';
+  const g = document.getElementById('gr'); g.style.transform = `translate(${-(f*7)%20}px,${-(f*13)%20}px)`; g.style.opacity = r.grain ?? .10;
+};
+window.ready = async function () {
+  const im = new Image(); im.src = 'logo.png'; await im.decode();
+  const c = document.createElement('canvas'); c.width = im.width; c.height = im.height; c.getContext('2d').drawImage(im, 0, 0); LOGO = c.toDataURL('image/png');
+  for (const f of ['700 80px "Noto Serif Display"', '600 80px "Noto Serif Display"', '500 40px Inter', '600 40px Inter', '700 40px Inter', '800 40px Inter', '900 40px Inter']) await document.fonts.load(f, 'ÁãçõWH★·');
+  await document.fonts.ready; return { dur: ANIM.dur, cues: ANIM.cues ? ANIM.cues() : [], music: ANIM.music || [] };
+};
+</script></body></html>

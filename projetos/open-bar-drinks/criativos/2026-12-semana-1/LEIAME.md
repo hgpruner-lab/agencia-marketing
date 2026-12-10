@@ -132,3 +132,64 @@ O texto de cada arte é o `texto_na_arte` do `legendas-semana-1.json` na versão
   python3 prep-stories.py   # só se trocar foto
   node render-stories.js    # todas + prancha; ou: node render-stories.js ST07-2
   ```
+
+## G1 (vídeos do Henrique, gravados em 11/12): P01 com fundo de bar e motion (Editor de vídeo, 10/12)
+
+**O que cada bruto virou.** Os 7 brutos (`brutos-g1/`, fora do git) são todos takes do mesmo roteiro, o **G1-01 = P01** ("onde o open bar de evento grande dá errado"). Nenhum deles é teaser de story (G1-S1 a S6) nem G1-02 a G1-05: esses ainda não foram gravados.
+
+| Bruto | Fala (transcrição Scriptivox) | Entra no P01 em |
+|---|---|---|
+| IMG_8032 | "Open bar de evento grande sempre peca no mesmo ponto: a fila." | 0,0 a 4,9 s (gancho) |
+| IMG_8034 | "A fila tem três causas." | 4,9 a 6,7 s |
+| IMG_8036 | "Um. Pouca gente no balcão para o tamanho do público." | 6,7 a 10,4 s |
+| IMG_8038 | "Dois. Cardápio comprido demais na hora do pico. 10 drinks, 12 drinks, as pessoas demoram muito tempo para poder escolher o drink e assim congestiona o bar." | 10,4 a 22,2 s (a pausa de 0,4 s depois de "pico" saiu) |
+| IMG_8039 | "Três. Bartender que para de fazer drink para buscar gelo." | 22,2 a 26,6 s |
+| IMG_8040 | "Na WH Drinks você não tem esse problema, a equipe é dimensionada pelo tamanho do evento, então temos barback para repor o gelo, repor copos, e os bartenders que possuem mais de 10 anos de experiência para fazer os drinks." | 26,6 a 41,8 s |
+| IMG_8041 | "Vai fazer evento grande e não quer ter problemas e dor de cabeça? Solicite seu orçamento no link da bio." | 41,8 a 48,2 s |
+
+**Transcrição usada.** Scriptivox, 10/12. Os 7 áudios foram juntos num arquivo só, com 3 s de silêncio entre eles, porque o plano grátis faz só 3 transcrições por dia. A exportação saiu em SRT com 1 palavra por legenda, para ter o tempo de cada palavra. Arquivos: `brutos-g1/transcricoes/` (`g1-todos.srt`, `g1-todos.txt`, `palavras-por-video.json`) e `brutos-g1/audio/offsets.json`. Os tempos de "Dois", "Três" e "10" foram acertados pela energia do áudio. Nas legendas corrigi a escrita: "Open bar", "bartender" e "barback".
+
+### Arquivos em `render/` (fora do git)
+| Arquivo | O que é |
+|---|---|
+| `P01.mp4` | Reels 1080x1920, 30 fps, H.264 + AAC, 52,2 s (48,2 s de fala + 4 s de tela final). Gancho A no quadro 0: "Open bar de evento grande dá errado *na fila*" |
+| `P01-ganchoB.mp4` | Gancho B: "Onde o open bar de evento grande *dá errado*" |
+| `P01-ganchoC.mp4` | Gancho C: "*Fila* no bar do seu evento grande?" |
+| `P01-capa.png` | Capa (1,6 s, gancho A sem a legenda; o título fica dentro do recorte da grade) |
+
+O CTA é "Solicite seu orçamento". O WhatsApp (48) 99960-2898 aparece no selo do meio do vídeo (16,2 a 19,2 s) e na tela final, com @whdrinks. "Beba com moderação" fica na tela do quadro 0 até o fim. O vídeo não mostra preço, nem "cortesia", nem capacidade em número.
+
+### Como foi feito
+- **Recorte:** usei o Robust Video Matting (rede recorrente, ONNX, na CPU), o que deixa a borda estável de um quadro para o outro. No cabelo, a cor da borda vem da estimativa de frente do modelo, para não sobrar o branco da parede. Antes disso, o vídeo passa de HDR para SDR (tone mapping).
+- **Fundo:** é uma foto real do bar da WH à noite, com as garrafas iluminadas (`referencias/orcamento-modelo/imagens/img-029.jpg`, lida e não alterada). Usei só a parte direita da foto, que não tem pessoas, e desfoquei os rótulos (whiskey, quadro do cardápio, tapete com marca) antes do desfoque geral de lente. A luz está esquentada. O fundo tem zoom lento (de 1,03 para 1,11) e deriva lateral, e um "light wrap" leva a luz do bar para a borda do Henrique. Nele, a cor foi ajustada (um pouco mais escuro e quente) para casar com a cena.
+- **Logo da camisa:** o crocodilo é rastreado quadro a quadro e desfocado. Quando a mão passa na frente, a posição é interpolada. Conferi em todos os takes, inclusive com a mão na frente.
+- **Motion frase a frase:** o mapa está em `fonte/g1-casca/mapa-animacao-P01.md`. O vídeo alterna três modos:
+  - Henrique de frente, com ilustração acima da cabeça;
+  - PIP: ele num cartão dourado e a ilustração na tela;
+  - corte para foto real (equipe, bartender com a coqueteleira, drink de alecrim).
+
+  As ilustrações são SVG próprias (fila se formando, "FILA", balança balcão × público, cardápio desenrolando, relógio "PICO", contador 10 → 12, dúvida + ampulheta, semáforo, bartender saindo com o balde de gelo, virada com logo WH, escala público × equipe, gelo e copos repostos, "+10 anos" com coqueteleira, "dor de cabeça" riscada, seta para a bio). A lista "A fila tem 3 causas" se preenche e depois vira "Na WH Drinks" com check. As legendas aparecem palavra a palavra, com destaque dourado, no peito (não cobrem o rosto).
+- **Áudio:** é a voz dele, limpa (passa-alta, redução de ruído, EQ e compressor) e nivelada em −14 LUFS (medido: −14,1 LUFS, pico −1,4 dBFS). Os efeitos (pop, whoosh e sino) são sintetizados em código. Não tem música de terceiros.
+
+### Como refazer
+```
+cd fonte/g1-recorte && ./run-matte.sh                 # recorte dos 7 brutos (~25 min na CPU)
+for b in IMG_8032 IMG_8034 IMG_8036 IMG_8038 IMG_8039 IMG_8040 IMG_8041; do python3 logo.py $b; done
+python3 fundo.py                                      # fundo de bar
+cd ../g1-casca && ./fazer-tudo.sh P01                 # composição + motion + áudio + mp4 (A, B, C) + capa
+```
+Os modelos do RVM ficam em `trabalho/modelos/` e os temporários em `trabalho/` (fora do git). Os tempos, as cenas e os textos estão em `fonte/g1-casca/specs.py` (chave `P01`). As ilustrações estão em `fonte/g1-casca/scenes.js`.
+
+### Pontos para a Revisora e o Henrique
+1. **A fala não bate 100% com o roteiro:**
+   - ele disse "sempre **peca** no mesmo ponto" (o roteiro dizia "dá errado"). A legenda mantém "peca", e o título do gancho usa "dá errado";
+   - ele **não falou o WhatsApp** no meio. O número entra só na tela;
+   - o CTA falado é "**link da bio**", e a tela final mostra o botão e o WhatsApp;
+   - ele disse "WH Drinks você não tem esse problema": é a promessa de "sem fila" que ele sustenta (briefing 09/12).
+2. "**+500 eventos realizados em SC**" (selo aos 39 s) vem do orçamento oficial, como pedia o roteiro.
+3. **Fotos reais usadas:**
+   - fundo: `img-029` do orçamento, só o canto sem pessoas;
+   - cortes: `equipe.jpg`, `bar-bartender.jpg` e `drink-alecrim.jpg`, já tratados nos PDFs de apresentação, com rótulos e QR desfocados. Os bartenders são autorizados.
+4. **Recorte:** nas mãos em movimento rápido (quando ele conta nos dedos) a borda fica com desfoque de movimento, que já vem do próprio vídeo, sem buraco nem tremido. O fundo atrás dele é desfocado de propósito, como se fosse lente aberta.
+5. O vídeo tem 52 s. Se quiser mais curto, dá para tirar o trecho "10 drinks, 12 drinks… escolher o drink" (cerca de 5 s), mas perde a cena do contador.
+6. **Teasers G1-S1 a S6 e G1-02 a G1-05 (P04, P08, P10, P15):** não estavam nesses brutos. Precisam ser gravados.
