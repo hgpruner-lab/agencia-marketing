@@ -7,7 +7,7 @@
 ## Como usar (Henrique)
 1. Abra a página da sessão do dia. Leia o **fio da semana** (1 minuto) para saber a história que os vídeos contam juntos.
 2. Para cada vídeo, use só a **cola de bolso**: gancho em letra grande, 3 tópicos e a CTA. Fale com as suas palavras.
-3. Grave o **gancho 3 vezes** (jeitos diferentes, e teste as alternativas), o resto 2 vezes, e no fim 5 s sorrindo em silêncio (capa).
+3. **Regra de gravação (igual ao painel):** gancho gravado 3 vezes (teste as alternativas); resto do vídeo em 2 takes; 3 s de silêncio parado olhando a câmera antes de começar e depois da CTA.
 4. Os **teasers de story** (6 s) são gravados logo depois do Reels que eles anunciam, sem mexer em luz ou posição.
 
 **Regras de todos:** primeira palavra já é o gancho (sem "oi, gente") · objeto na mão no 1º segundo · lista = contar nos dedos · WhatsApp no meio e no fim · sem preço · "flair", nunca "show" · sem "cortesia / sem compromisso / até 4 pessoas" · Sebrae sem número · congresso só "preparados para" · sem capacidade em número · ninguém bebendo em cena e "Beba com moderação" na tela em vídeo com drink · pergunta de cliente só real ([usar print real do WhatsApp]) · comissão e noivos: "tu"; RH e empresas: "você".
@@ -35,12 +35,13 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 
 # Sessão G1 · sexta 11/12 · 75 min
 **Onde:** Espaço de degustação da WH, atrás do bar (logo WH / bar aceso ao fundo) · **Quem:** Henrique
+**Tempo real estimado:** 75 min (5 Reels + 6 stories)
 
 ## Fio da semana
 - **Semana 1 · 14 a 20/12: Por que a WH é diferente: evento grande sem fila, e você prova antes de fechar.** Abre com o medo de todo organizador (a fila, P01) e responde com método: como a WH calcula a equipe (P04), o bar montado no nosso espaço (P47), a comissão provando antes de fechar (P08) e as 3 perguntas que a WH faz antes de aceitar um evento (P10). Nos stories, a caixinha abre na segunda (ST01) e vira vídeo de resposta na semana 2; a terça mostra a degustação por dentro (ST02). Todo Reels falado tem teaser de manhã, repost com enquete e, às 20h30, o CTA do próprio vídeo com o adesivo do WhatsApp.
 - **Semana 2 · 21 a 27/12: Bastidor e escala: o que faz um evento grande funcionar.** Depois de prometer 'sem fila', a semana mostra o como: a parte que o convidado não vê (P13), o flair em câmera lenta (P48), a convenção de 2027 do RH com a prova do evento corporativo do Sebrae (P15), o drink sem álcool da ceia (P17) e o POV do primeiro da fila (P20). Nos stories, as respostas da caixinha #1 (ST08) ligam com a semana 1; as enquetes de convenção (ST10) saem no mesmo dia do vídeo do RH; Natal é presença, sem venda.
 
-**Levar:** Tripé (ou apoio na altura dos olhos) · Luz de frente (luminária ou janela na frente do rosto) · Microfone de lapela, se tiver · Celular carregado e com espaço · Esta cola impressa ou no tablet ao lado da câmera · Mesma roupa escura em todos os vídeos da sessão · Drink pronto com o logo da turma em papel de arroz (G1-03) · Drink com o logo WH em papel de arroz (G1-05) · Print do comentário do Sebrae no celular (G1-05) · [usar print real do WhatsApp] para o G1-02, se o Comercial tiver
+**Levar:** Tripé (ou apoio na altura dos olhos) · Luz de frente (luminária ou janela na frente do rosto) · Microfone de lapela, se tiver · Celular carregado e com espaço · Esta cola impressa ou no tablet ao lado da câmera · Mesma roupa escura em todos os vídeos da sessão · Virar ou tirar os rótulos das garrafas ao fundo antes do 1º take (Docca só se o Henrique liberar) · Drink pronto com o logo da turma em papel de arroz (G1-03) · Drink com o logo WH em papel de arroz (G1-05) · Print do comentário do Sebrae no celular (G1-05) · [usar print real do WhatsApp] para o G1-02, se o Comercial tiver
 
 ## Ordem de gravação
 | # | Peça | Formato | Sai em | Gancho | Duração |
@@ -64,21 +65,21 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 > ### Open bar de evento grande dá errado sempre no mesmo lugar: na fila.
 >
 > - Pouca gente no balcão
-> - Cardápio longo no pico
+> - Cardápio longo no pico + WhatsApp
 > - Bartender buscando gelo → barback
 >
-> **CTA:** Vai fazer evento grande? Solicite seu orçamento no WhatsApp. O link está na bio.
+> **CTA:** Vai fazer evento grande? Solicite seu orçamento no WhatsApp. O link está na bio. (Take extra do fim: "Agende sua degustação. Chama no WhatsApp.")
 
 - **Estrutura:** Opinião forte + lista ('dá errado sempre no mesmo lugar' + 3 causas nos dedos)
 - **Tela (3 s):** Onde o open bar grande dá errado · **1º segundo:** Henrique já atrás do bar, levantando 3 dedos no 1º segundo; garrafas iluminadas ao fundo.
 - **Ganchos para testar:** "Open bar com fila não é azar. É conta errada." / "Se o seu open bar teve fila, o problema começou antes da festa."
-- **Fala completa:** A fila tem 3 causas. Um: pouca gente no balcão para o tamanho do público. Dois: cardápio comprido demais na hora do pico. Três: bartender que para de servir para buscar gelo. Na WH, a equipe é dimensionada pelo evento, tem barback repondo gelo e copo, e os bartenders têm mais de 10 anos de balcão.
-- **Prova:** Corte de 2 s do bar montado com a equipe em posição + texto '+500 eventos' (título de cada causa entra escrito: 1, 2, 3).
+- **Fala completa:** A fila tem 3 causas. Um: pouca gente no balcão para o tamanho do público. Dois: cardápio comprido demais na hora do pico. (Me chama no WhatsApp, o número está aqui.) Três: bartender que para de servir para buscar gelo. Na WH, a equipe é dimensionada pelo evento, tem barback repondo gelo e copo, e os bartenders têm mais de 10 anos de balcão.
+- **Prova:** IMG_7833 (plano aberto do bar; NÃO usar 7877 a 7879, que têm fila atrás, nem 7894) + texto '+500 eventos'; título de cada causa escrito (1, 2, 3); (48) 99960-2898 na tela por 2 s no meio.
 - **CTA na tela:** Solicite seu orçamento · (48) 99960-2898
 - **Conversa com:** Abre o mês e a semana 1. ST01 (14/12): 9h vídeo da caixinha (G1-S1) e 11h teaser (G1-S2) → 12h este Reels → 12h15 repost com enquete 'No seu último evento teve fila? Teve / Não teve' → 20h30 corte do CTA deste vídeo + adesivo do WhatsApp. A promessa 'sem fila' é explicada em P04 (16/12) e mostrada em P13 e P20 (semana 2).
 - **Câmera:** Vertical 9:16, câmera traseira 1x no tripé na altura dos olhos, a 1 m. Plano médio do peito para cima, Henrique atrás do bar (bar espelhado / garrafas iluminadas ou logo WH ao fundo, sempre o mesmo lugar). Espaço livre acima da cabeça para o título; nada importante nos 20% de baixo. · **Takes:** 2 · **Duração:** 30 s
 - **Referência:** [@weddingduo · "3 coisas que pergunto ao celebrante" (lista, 3,1% salv.)](https://www.tiktok.com/@weddingduo/video/7694869895154044190)
-- **Cuidados:** Sem preço; 'flair', nunca 'show'; sem 'cortesia / sem compromisso / até 4 pessoas'. Primeira palavra já é o gancho (sem 'oi, gente'). Parar 2 s olhando a câmera no fim. Não citar número de pessoas nem de módulos. Se virar anúncio pago: só Santa Catarina e CTA 'Agende sua degustação' + 'Chama no WhatsApp'.
+- **Cuidados:** Sem preço; 'flair', nunca 'show'; sem 'cortesia / sem compromisso / até 4 pessoas'. Primeira palavra já é o gancho (sem 'oi, gente'). Gancho gravado 3 vezes; resto do vídeo em 2 takes; 3 s de silêncio parado olhando a câmera antes de começar e depois da CTA. Beba com moderação na tela (bar e garrafas ao fundo); rótulos virados. Não citar número de pessoas nem de módulos. Se virar anúncio pago: só Santa Catarina e CTA 'Agende sua degustação' + 'Chama no WhatsApp'.
 
 ## G1-02 · P04 · Reels · sai 16/12 12:00 · objetivo: orcamento
 
@@ -86,8 +87,8 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 >
 > ### Quantos bartenders o seu evento grande precisa? Eu olho 3 coisas antes de responder.
 >
-> - Horas de bar e picos
-> - Cardápio: batido x montado
+> - Horas de bar e o pico
+> - Cardápio: batido x montado + WhatsApp
 > - Barback no apoio
 >
 > **CTA:** Me manda a data, a cidade e quantos convidados no WhatsApp. Eu te devolvo como eu montaria o seu bar.
@@ -95,13 +96,13 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 - **Estrutura:** Pergunta que o público faz + número ('depende de 3 coisas')
 - **Tela (3 s):** Quantos bartenders o seu evento precisa? · **1º segundo:** Henrique de frente, 3 dedos levantados; se o Comercial tiver, celular na mão com [usar print real do WhatsApp] (sem nome).
 - **Ganchos para testar:** "Ninguém deveria te passar o número de bartenders sem perguntar isso aqui." / "Bartender demais é dinheiro jogado fora. De menos, é fila. Como acertar."
-- **Fala completa:** Primeiro: quantas horas de bar, e onde estão os picos, a chegada e a pista. Segundo: o cardápio. Drink batido leva mais tempo que drink montado. Terceiro: o apoio. Com barback repondo gelo e copo, o bartender só serve. Com isso eu fecho a equipe certa na proposta.
-- **Prova:** Título de cada item escrito na tela + 2 s de bartender servindo enquanto o barback repõe gelo (acervo ou G2).
+- **Fala completa:** Primeiro: quantas horas de bar e quando é o pico: a chegada e a pista. Segundo: o cardápio. Drink batido leva mais tempo que drink montado. (Me chama no WhatsApp, o número está aqui.) Terceiro: o apoio. Com barback repondo gelo e copo, o bartender só serve. Com isso eu fecho a equipe certa na proposta.
+- **Prova:** Título de cada item escrito na tela + 2 s de bartender servindo enquanto o barback repõe gelo (material da G2a: o vídeo entra no lote quando chegar; plano B IMG_7833); (48) 99960-2898 na tela por 2 s no meio.
 - **CTA na tela:** Data + cidade + convidados · (48) 99960-2898
 - **Conversa com:** Explica a promessa do P01 (14/12). ST03 (16/12): 10h teaser com enquete (G1-S3) → 12h este Reels → 12h15 repost com a pergunta 'Você já sabia que o cardápio muda a equipe? Sabia / Não' → 20h30 corte do CTA + adesivo do WhatsApp. As enquetes de formatura do ST03 ('monte o bar da sua formatura') usam a mesma lógica e preparam o P08 de sexta.
 - **Câmera:** Vertical 9:16, câmera traseira 1x no tripé na altura dos olhos, a 1 m. Plano médio do peito para cima, Henrique atrás do bar (bar espelhado / garrafas iluminadas ou logo WH ao fundo, sempre o mesmo lugar). Espaço livre acima da cabeça para o título; nada importante nos 20% de baixo. · **Takes:** 2 · **Duração:** 30 s
 - **Referência:** [@caiocarneiro · pergunta e resposta (3,7% salv.)](https://www.tiktok.com/@caiocarneiro/video/7610453996993645825)
-- **Cuidados:** Sem preço; 'flair', nunca 'show'; sem 'cortesia / sem compromisso / até 4 pessoas'. Primeira palavra já é o gancho (sem 'oi, gente'). Parar 2 s olhando a câmera no fim. Sem número de pessoas nem de bartenders por convidado. Sem print real, não dizer 'me perguntaram'.
+- **Cuidados:** Sem preço; 'flair', nunca 'show'; sem 'cortesia / sem compromisso / até 4 pessoas'. Primeira palavra já é o gancho (sem 'oi, gente'). Gancho gravado 3 vezes; resto do vídeo em 2 takes; 3 s de silêncio parado olhando a câmera antes de começar e depois da CTA. Beba com moderação na tela (bar e garrafas ao fundo); rótulos virados. Sem número de pessoas nem de bartenders por convidado. Sem print real, não dizer 'me perguntaram'.
 
 ## G1-03 · P08 · Reels · sai 18/12 18:00 · objetivo: orcamento
 
@@ -110,44 +111,44 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 > ### Comissão de formatura: o bar ficou contigo? Anota essas 3 coisas.
 >
 > - Equipe às 23h, não só na chegada
-> - Provar antes de fechar
-> - Sem álcool de verdade + logo da turma
+> - Provar antes + manda pra comissão
+> - Sem álcool + logo: vira a foto da festa
 >
 > **CTA:** Agenda a degustação da tua comissão no WhatsApp. O link está na bio.
 
 - **Estrutura:** Se você é ___ (E1) + lista de 3, com o drink da turma na mão
 - **Tela (3 s):** Comissão: o bar ficou contigo? · **1º segundo:** Henrique estende para a câmera o drink com o logo da turma em papel de arroz (V1). Ninguém bebe.
 - **Ganchos para testar:** "Esse é o drink que a tua turma vai postar." / "Manda esse vídeo pra quem tá contigo na comissão."
-- **Fala completa:** Um: pergunta quantos bartenders e barbacks vão estar no balcão às 23h, não só na chegada. Dois: prova os drinks antes de fechar. A gente faz a degustação no nosso espaço. Três: confere se tem drink sem álcool de verdade e pede o logo da turma no drink. É o que todo mundo posta.
-- **Prova:** Close do papel de arroz com o logo da turma (liberado em 03/12) + 2 s da bancada de degustação.
+- **Fala completa:** Um: pergunta quantos bartenders e barbacks vão estar no balcão às 23h, não só na chegada. Dois: prova os drinks antes de fechar. A gente faz a degustação no nosso espaço. (Manda pra comissão.) Três: confere se tem drink sem álcool de verdade e pede o logo da turma no drink. Vira a foto da festa.
+- **Prova:** Close do papel de arroz com o logo da turma (liberado em 03/12; sem papel impresso, o close vem do anuncio-A.mp4) + 2 s da bancada de degustação (G2a); (48) 99960-2898 na tela por 2 s no meio.
 - **CTA na tela:** Agende sua degustação · (48) 99960-2898
 - **Conversa com:** Fecha o argumento 'prova antes de fechar' da semana 1 (ST02 mostrou a degustação por dentro). ST05 (18/12): 15h teaser (G1-S4) → 18h este Reels → 18h15 repost com 'Manda pra comissão' → 20h30 a prova social do ST05 termina no CTA deste vídeo + adesivo do WhatsApp. Volta no P22 (28/12) e no P43 (11/01).
 - **Câmera:** Vertical 9:16, câmera traseira 1x no tripé na altura dos olhos, a 1 m. Plano médio do peito para cima, Henrique atrás do bar (bar espelhado / garrafas iluminadas ou logo WH ao fundo, sempre o mesmo lugar). Espaço livre acima da cabeça para o título; nada importante nos 20% de baixo. · **Takes:** 2 · **Duração:** 32 s
 - **Referência:** [@weddingduo · "Se você está procurando..." (E1, 3,0% salv.)](https://www.tiktok.com/@weddingduo/video/7704760353313361182)
-- **Cuidados:** Sem preço; 'flair', nunca 'show'; sem 'cortesia / sem compromisso / até 4 pessoas'. Primeira palavra já é o gancho (sem 'oi, gente'). Parar 2 s olhando a câmera no fim. Beba com moderação na tela; ninguém bebendo em cena (drink só na mão ou no balcão); rótulos de marca virados; só adultos que aparentam 25+ com bebida.
+- **Cuidados:** Sem preço; 'flair', nunca 'show'; sem 'cortesia / sem compromisso / até 4 pessoas'. Primeira palavra já é o gancho (sem 'oi, gente'). Gancho gravado 3 vezes; resto do vídeo em 2 takes; 3 s de silêncio parado olhando a câmera antes de começar e depois da CTA. Beba com moderação na tela; ninguém bebendo em cena (drink só na mão ou no balcão); rótulos de marca virados; só adultos que aparentam 25+ com bebida.
 
 ## G1-04 · P10 · Reels · sai 20/12 11:00 · objetivo: confianca
 
 > **COLA DE BOLSO**
 >
-> ### Tem evento que eu só aceito depois de fazer 3 perguntas.
+> ### Antes de aceitar um evento grande, eu sempre pergunto 3 coisas.
 >
 > - Horário e pico
-> - Água, energia, acesso
+> - Água, energia, acesso + WhatsApp
 > - Quem é o público
 >
-> **CTA:** Me responde essas 3 no WhatsApp e eu monto a sua proposta.
+> **CTA:** Me responde essas 3 no WhatsApp e eu monto a sua proposta. (Take extra do fim: "Agende sua degustação. Chama no WhatsApp.")
 
 - **Estrutura:** Número e lista ('3 coisas que eu pergunto') com autoridade
 - **Tela (3 s):** 3 perguntas antes de aceitar · **1º segundo:** Henrique contando nos dedos (V3), já no 1 dedo levantado quando termina a frase.
-- **Ganchos para testar:** "Antes de aceitar um evento grande, eu sempre pergunto 3 coisas." / "Se o seu bar não te fez essas 3 perguntas, cuidado."
-- **Fala completa:** Um: que horas o bar abre, até que horas vai e quando é o pico. Dois: a estrutura do local. Água, energia e por onde a gente entra para montar. Três: quem é o público. Formatura pede um cardápio, convenção pede outro. Sem isso, ninguém pode te prometer bar sem fila.
-- **Prova:** Título de cada pergunta escrito na tela + 2 s do bar sendo montado (G2-01).
+- **Ganchos para testar:** "3 perguntas que eu faço antes de montar o bar de um evento grande." / "Se o seu bar não te fez essas 3 perguntas, cuidado."
+- **Fala completa:** Um: que horas o bar abre, até que horas vai e quando é o pico. Dois: a estrutura do local. Água, energia e por onde a gente entra para montar. (Me chama no WhatsApp, o número está aqui.) Três: quem é o público. Formatura pede um cardápio, convenção pede outro. Sem isso, ninguém pode te prometer bar sem fila.
+- **Prova:** Título de cada pergunta escrito na tela + 2 s do bar sendo montado (G2-01, entra no lote quando chegar; plano B IMG_7833); (48) 99960-2898 na tela por 2 s no meio.
 - **CTA na tela:** Solicite seu orçamento · (48) 99960-2898
 - **Conversa com:** Encerra a semana 1 mostrando método. ST07 (20/12, bar sem álcool): 10h teaser (G1-S5) → 11h este Reels → 11h15 repost com a caixinha 'Qual dessas o seu bar nunca te perguntou?' → 18h carrossel P11 (quem não bebe) → 20h30 CTA deste vídeo + adesivo do WhatsApp.
 - **Câmera:** Vertical 9:16, câmera traseira 1x no tripé na altura dos olhos, a 1 m. Plano médio do peito para cima, Henrique atrás do bar (bar espelhado / garrafas iluminadas ou logo WH ao fundo, sempre o mesmo lugar). Espaço livre acima da cabeça para o título; nada importante nos 20% de baixo. · **Takes:** 2 · **Duração:** 30 s
 - **Referência:** [@weddingduo · "3 coisas que pergunto ao celebrante" (lista, 3,1% salv.)](https://www.tiktok.com/@weddingduo/video/7694869895154044190)
-- **Cuidados:** Sem preço; 'flair', nunca 'show'; sem 'cortesia / sem compromisso / até 4 pessoas'. Primeira palavra já é o gancho (sem 'oi, gente'). Parar 2 s olhando a câmera no fim.
+- **Cuidados:** Sem preço; 'flair', nunca 'show'; sem 'cortesia / sem compromisso / até 4 pessoas'. Primeira palavra já é o gancho (sem 'oi, gente'). Gancho gravado 3 vezes; resto do vídeo em 2 takes; 3 s de silêncio parado olhando a câmera antes de começar e depois da CTA. Beba com moderação na tela (bar e garrafas ao fundo); rótulos virados.
 
 ## G1-05 · P15 · Reels · sai 23/12 12:00 · objetivo: orcamento
 
@@ -156,21 +157,21 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 > ### Se você é do RH e a convenção de 2027 caiu no seu colo, trava essas 3 coisas agora.
 >
 > - Travar a data do bar
-> - Logo da empresa no drink
-> - Bar que não para (Sebrae)
+> - Logo da empresa no drink (WhatsApp na tela)
+> - Bar que não para + o que o Sebrae escreveu
 >
-> **CTA:** Solicite o orçamento da sua convenção no WhatsApp. O link está na bio.
+> **CTA:** Solicite o orçamento da sua convenção no WhatsApp. O link está na bio. (Take extra do fim: "Agende sua degustação. Chama no WhatsApp.")
 
 - **Estrutura:** Se você é ___ (E1) + promessa concreta de 3 itens
 - **Tela (3 s):** RH: a convenção de 2027 é sua? · **1º segundo:** Henrique segurando o drink com o logo WH em papel de arroz (no lugar do logo da empresa), 3 dedos na outra mão.
 - **Ganchos para testar:** "Coquetel de empresa com refrigerante e cerveja quente não é economia. É recado." / "Uma ideia para a convenção: o drink com o nome do projeto do ano."
-- **Fala completa:** Primeiro: a data do bar. Os bons fornecedores fecham a agenda cedo. Segundo: o logo da empresa no drink, em papel de arroz. Vira foto e vira assunto no corredor. Terceiro: bar que não para. Equipe dimensionada e barback no apoio. Foi assim no evento corporativo do Sebrae.
-- **Prova:** Print do comentário oficial do Sebrae no Instagram ('Foi especial demais ter vocês com a gente, pessoal! Sem vocês nosso evento não seria o mesmo!'), sem logo do Sebrae.
+- **Fala completa:** Primeiro: a data do bar. Os bons fornecedores fecham a agenda cedo. Segundo: o logo da empresa no drink, em papel de arroz. Vira foto e vira assunto no corredor. (O WhatsApp está aqui na tela.) Terceiro: bar que não para. Equipe dimensionada e barback no apoio. A gente já fez convenção e o evento corporativo do Sebrae. Olha o que eles escreveram.
+- **Prova:** Print do comentário oficial do Sebrae no Instagram ('Foi especial demais ter vocês com a gente, pessoal! Sem vocês nosso evento não seria o mesmo!'), com a foto de perfil (avatar/logo) recortada ou desfocada: só o texto e o nome 'Sebrae' escrito. (48) 99960-2898 na tela por 2 s no meio.
 - **CTA na tela:** Solicite seu orçamento · (48) 99960-2898
 - **Conversa com:** Vídeo corporativo da semana 2 (escala). ST10 (23/12) é 'monte o bar da convenção' com enquetes: 10h teaser (G1-S6) → 12h este Reels → 12h15 repost com a enquete 'Logo da empresa no drink? Sim / Com certeza' → 20h30 resultado + CTA deste vídeo + adesivo do WhatsApp. Volta no P37 (07/01, o logo no copo).
 - **Câmera:** Vertical 9:16, câmera traseira 1x no tripé na altura dos olhos, a 1 m. Plano médio do peito para cima, Henrique atrás do bar (bar espelhado / garrafas iluminadas ou logo WH ao fundo, sempre o mesmo lugar). Espaço livre acima da cabeça para o título; nada importante nos 20% de baixo. · **Takes:** 2 · **Duração:** 32 s
 - **Referência:** [@weddingduo · "If you're looking for..." (E1, 2,3% salv.)](https://www.tiktok.com/@weddingduo/video/7702142462944349471)
-- **Cuidados:** Sem preço; 'flair', nunca 'show'; sem 'cortesia / sem compromisso / até 4 pessoas'. Primeira palavra já é o gancho (sem 'oi, gente'). Parar 2 s olhando a câmera no fim. Sebrae sem número de pessoas e sem logo. Beba com moderação na tela; ninguém bebendo em cena (drink só na mão ou no balcão); rótulos de marca virados; só adultos que aparentam 25+ com bebida.
+- **Cuidados:** Sem preço; 'flair', nunca 'show'; sem 'cortesia / sem compromisso / até 4 pessoas'. Primeira palavra já é o gancho (sem 'oi, gente'). Gancho gravado 3 vezes; resto do vídeo em 2 takes; 3 s de silêncio parado olhando a câmera antes de começar e depois da CTA. Sebrae sem número de pessoas e sem logo. Beba com moderação na tela; ninguém bebendo em cena (drink só na mão ou no balcão); rótulos de marca virados; só adultos que aparentam 25+ com bebida.
 
 ## G1-S1 · ST01 · Story · sai 14/12 09:00 · objetivo: confianca
 
@@ -192,7 +193,7 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 - **Conversa com:** Abre a caixinha #1 no mesmo dia do P01. As perguntas viram as respostas gravadas na G3 (ST08, 21/12) e o Reels P38 (08/01).
 - **Câmera:** Vertical 9:16, mesmo cenário dos Reels, plano médio. Olhar direto na lente. Texto fora das faixas de cima e de baixo (adesivo entra no app). · **Takes:** 2 · **Duração:** 12 s
 - **Referência:** [@weddingduo · resposta a comentário na tela (4,0% salv.)](https://www.tiktok.com/@weddingduo/video/7715276586475457823)
-- **Cuidados:** Story com caixinha = postar pelo app. Sem preço; 'flair', nunca 'show'; sem 'cortesia / sem compromisso / até 4 pessoas'. Primeira palavra já é o gancho (sem 'oi, gente'). Parar 2 s olhando a câmera no fim.
+- **Cuidados:** Story com caixinha = postar pelo app. Sem preço; 'flair', nunca 'show'; sem 'cortesia / sem compromisso / até 4 pessoas'. Primeira palavra já é o gancho (sem 'oi, gente'). Gancho gravado 3 vezes; resto do vídeo em 2 takes; 3 s de silêncio parado olhando a câmera antes de começar e depois da CTA.
 
 ## G1-S2 · ST01 · Story · sai 14/12 11:00 · objetivo: alcance
 
@@ -202,7 +203,7 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 >
 > - Puxa o P01
 > - Diz a hora
-> - Sorri e para 1 s
+> - Parar 3 s antes e depois
 >
 > **CTA:** (sem CTA falado; o adesivo/horário faz o papel)
 
@@ -224,7 +225,7 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 >
 > - Puxa o P04
 > - Diz a hora
-> - Sorri e para 1 s
+> - Parar 3 s antes e depois
 >
 > **CTA:** (sem CTA falado; o adesivo/horário faz o papel)
 
@@ -246,7 +247,7 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 >
 > - Puxa o P08
 > - Diz a hora
-> - Sorri e para 1 s
+> - Parar 3 s antes e depois
 >
 > **CTA:** (sem CTA falado; o adesivo/horário faz o papel)
 
@@ -264,11 +265,11 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 
 > **COLA DE BOLSO**
 >
-> ### Tem evento que eu só aceito depois de 3 perguntas. Às 11h eu conto quais.
+> ### Antes de aceitar um evento grande, eu faço 3 perguntas. Às 11h eu conto quais.
 >
 > - Puxa o P10
 > - Diz a hora
-> - Sorri e para 1 s
+> - Parar 3 s antes e depois
 >
 > **CTA:** (sem CTA falado; o adesivo/horário faz o papel)
 
@@ -290,7 +291,7 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 >
 > - Puxa o P15
 > - Diz a hora
-> - Sorri e para 1 s
+> - Parar 3 s antes e depois
 >
 > **CTA:** (sem CTA falado; o adesivo/horário faz o papel)
 
@@ -308,6 +309,7 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 
 # Sessão G2a · segunda 14/12 · 90 min
 **Onde:** Espaço de degustação da WH · **Quem:** Henrique, 2 a 3 bartenders (25+ aparentes)
+**Tempo real estimado:** 90 min (4 peças + fotos da degustação; ST02 editado na mesma noite)
 
 ## Fio da semana
 - **Semana 1 · 14 a 20/12: Por que a WH é diferente: evento grande sem fila, e você prova antes de fechar.** Abre com o medo de todo organizador (a fila, P01) e responde com método: como a WH calcula a equipe (P04), o bar montado no nosso espaço (P47), a comissão provando antes de fechar (P08) e as 3 perguntas que a WH faz antes de aceitar um evento (P10). Nos stories, a caixinha abre na segunda (ST01) e vira vídeo de resposta na semana 2; a terça mostra a degustação por dentro (ST02). Todo Reels falado tem teaser de manhã, repost com enquete e, às 20h30, o CTA do próprio vídeo com o adesivo do WhatsApp.
@@ -418,6 +420,7 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 
 # Sessão G2b · quarta 16/12 · 90 min
 **Onde:** Espaço de degustação da WH · **Quem:** Henrique, 2 a 3 bartenders (25+ aparentes)
+**Tempo real estimado:** 90 min (5 Reels + fotos limpas dos 5 drinks)
 
 ## Fio da semana
 - **Semana 2 · 21 a 27/12: Bastidor e escala: o que faz um evento grande funcionar.** Depois de prometer 'sem fila', a semana mostra o como: a parte que o convidado não vê (P13), o flair em câmera lenta (P48), a convenção de 2027 do RH com a prova do evento corporativo do Sebrae (P15), o drink sem álcool da ceia (P17) e o POV do primeiro da fila (P20). Nos stories, as respostas da caixinha #1 (ST08) ligam com a semana 1; as enquetes de convenção (ST10) saem no mesmo dia do vídeo do RH; Natal é presença, sem venda.
@@ -479,7 +482,7 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 - **Conversa com:** Semana 3 (virada). ST17 (30/12, brinde com e sem álcool): 10h enquete 'No seu evento, quantos não bebem?' → 12h este Reels → 12h15 repost → 17h teaser do P26 (G3-S6) → 19h P26. Puxa o P49 da véspera (os 5 drinks).
 - **Câmera:** Vertical 9:16, celular fixo de frente para a bancada, na altura do copo. · **Takes:** 2 · **Duração:** 20 s
 - **Referência:** [@bartender.on · "exagerou na bebida ontem?" (resultado, processo)](https://www.tiktok.com/@bartender.on/video/7268394699441097990)
-- **Cuidados:** Bartender dita a receita. Beba com moderação na tela. Ninguém bebendo.
+- **Cuidados:** Bartender dita a receita. Beba com moderação na tela. Ninguém bebendo. A referência vale só pela estrutura: não usar o ângulo de ressaca/excesso (CONAR).
 
 ## G2-06 · P37 · Reels · sai 07/01 11:00 · objetivo: orcamento
 
@@ -489,14 +492,14 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 >
 > - Papel de arroz com a sua arte
 > - Na espuma, na hora
-> - Vira a foto do evento
+> - Vira a foto da festa
 >
 > **CTA:** Solicite o orçamento com o logo da sua empresa no WhatsApp. Link na bio.
 
 - **Estrutura:** Resultado primeiro + promessa para o RH
 - **Tela (3 s):** O logo da sua empresa no drink · **1º segundo:** Henrique estende o drink pronto com o logo em papel de arroz para a câmera (V1).
 - **Ganchos para testar:** "O drink que todo mundo fotografa na convenção." / "Já pensou o nome do projeto do ano em cada drink?"
-- **Fala completa:** É papel de arroz, impresso com a arte que você manda. Vai em cima da espuma, na hora de servir. (close da aplicação em câmera lenta) E vira a foto que todo mundo posta do evento.
+- **Fala completa:** É papel de arroz, impresso com a arte que você manda. Vai em cima da espuma, na hora de servir. (close da aplicação em câmera lenta) E vira a foto da festa.
 - **Prova:** Close a 60 qps da folha, do recorte e da aplicação na espuma; drink pronto no balcão.
 - **CTA na tela:** Solicite seu orçamento · (48) 99960-2898
 - **Conversa com:** Semana 4. ST25 (07/01, S14 papel de arroz): 10h enquete 'Logo da empresa no drink: sim / com certeza' → 11h este Reels → 11h15 repost → cortes do bastidor → 20h30 adesivo do WhatsApp. Cumpre o que o P15 (RH, 23/12) prometeu.
@@ -537,7 +540,7 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 > - Mojito · Bramble
 > - Com ou sem, você escolhe
 >
-> **CTA:** Agende sua degustação e prova as duas versões. Link na bio.
+> **CTA:** Agende sua degustação. Link na bio.
 
 - **Estrutura:** Resultado primeiro (5 drinks prontos lado a lado)
 - **Tela (3 s):** 5 drinks. Todos podem sair sem álcool. · **1º segundo:** Os 5 drinks prontos em fila no balcão no quadro 1; Henrique atrás, mão apontando.
@@ -554,6 +557,7 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 
 # Sessão G3 · sexta 18/12 · 75 min
 **Onde:** Espaço de degustação da WH, atrás do bar · **Quem:** Henrique
+**Tempo real estimado:** 75 min (3 Reels + 7 stories)
 
 ## Fio da semana
 - **Semana 2 · 21 a 27/12: Bastidor e escala: o que faz um evento grande funcionar.** Depois de prometer 'sem fila', a semana mostra o como: a parte que o convidado não vê (P13), o flair em câmera lenta (P48), a convenção de 2027 do RH com a prova do evento corporativo do Sebrae (P15), o drink sem álcool da ceia (P17) e o POV do primeiro da fila (P20). Nos stories, as respostas da caixinha #1 (ST08) ligam com a semana 1; as enquetes de convenção (ST10) saem no mesmo dia do vídeo do RH; Natal é presença, sem venda.
@@ -571,7 +575,7 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 | G3-S2 | ST11 | Story | 24/12 10:00 | Boa ceia, da equipe WH | 12 s |
 | G3-S3 | ST12 | Story | 25/12 10:00 | Feliz Natal | 8 s |
 | G3-S4 | ST15 | Story | 28/12 09:00 | Formatura 2027? Me pergunta. | 12 s |
-| G3-S5 | ST18 | Story | 31/12 19:00 | Último drink de 2026 | 10 s |
+| G3-S5 | ST18 | Story | 31/12 19:00 | O último brinde de 2026 | 10 s |
 | G3-S6 | ST17 | Story | 30/12 17:00 | 19h: fora de Floripa? | 6 s |
 | G3-S7 | ST19 | Story | 01/01 15:00 | 18h: o ano dos grandes | 6 s |
 
@@ -579,7 +583,7 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 
 > **COLA DE BOLSO**
 >
-> ### Deixar o bar para o fim é o jeito mais caro de fazer formatura.
+> ### Deixar o bar para o fim é o jeito mais arriscado de fazer formatura.
 >
 > - Sobra quem está livre
 > - Sem degustação, sem logo
@@ -589,14 +593,14 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 
 - **Estrutura:** Opinião forte / polêmica leve
 - **Tela (3 s):** O erro da comissão com o bar · **1º segundo:** Henrique de frente, sério, apontando para a lente no fim da frase.
-- **Ganchos para testar:** "O erro que quase toda comissão comete com o bar: deixar para o fim." / "Formatura em 2027? Se o bar ainda não está resolvido, assiste isso."
+- **Ganchos para testar:** "O erro que muita comissão comete com o bar: deixar para o fim." / "Formatura em 2027? Se o bar ainda não está resolvido, assiste isso."
 - **Fala completa:** No fim sobra quem está livre, não quem é bom. Sem tempo, não tem degustação com calma e não dá para produzir o logo da turma no drink. Formatura em 2027? Resolve o bar agora, junto com o local.
 - **Prova:** 2 s do drink com o logo da turma (papel de arroz) e da bancada de degustação.
 - **CTA na tela:** Agende sua degustação · (48) 99960-2898
 - **Conversa com:** Abre a semana 3. ST15 (28/12): 9h abre a caixinha #2 de formatura com teaser deste vídeo (G3-S4) → 12h este Reels → 12h15 repost com 'Qual dessas a tua comissão já resolveu?' → 19h P23 (POV da comissão) → 20h30 CTA + adesivo. Puxa o P08 (18/12) e prepara o P43 (11/01).
 - **Câmera:** Vertical 9:16, câmera traseira 1x no tripé na altura dos olhos, a 1 m. Plano médio do peito para cima, Henrique atrás do bar (bar espelhado / garrafas iluminadas ou logo WH ao fundo, sempre o mesmo lugar). Espaço livre acima da cabeça para o título; nada importante nos 20% de baixo. · **Takes:** 2 · **Duração:** 25 s
 - **Referência:** [@tallisgomes · opinião forte (352 mil views)](https://www.tiktok.com/@tallisgomes/video/7648387833538907413)
-- **Cuidados:** Sem preço; 'flair', nunca 'show'; sem 'cortesia / sem compromisso / até 4 pessoas'. Primeira palavra já é o gancho (sem 'oi, gente'). Parar 2 s olhando a câmera no fim. Não dizer quanto custa nem comparar preço.
+- **Cuidados:** Sem preço; 'flair', nunca 'show'; sem 'cortesia / sem compromisso / até 4 pessoas'. Primeira palavra já é o gancho (sem 'oi, gente'). Gancho gravado 3 vezes; resto do vídeo em 2 takes; 3 s de silêncio parado olhando a câmera antes de começar e depois da CTA. Não dizer quanto custa nem comparar preço.
 
 ## G3-02 · P26 · Reels · sai 30/12 19:00 · objetivo: orcamento
 
@@ -605,7 +609,7 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 > ### Evento grande fora de Floripa? A WH vai até lá.
 >
 > - PR, SC e RS
-> - Equipe e bar viajam juntos
+> - Equipe e bar vão até você
 > - Cidade + data
 >
 > **CTA:** Me manda a cidade e a data no WhatsApp: (48) 99960-2898.
@@ -613,13 +617,13 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 - **Estrutura:** Pergunta respondida (sem inventar cliente)
 - **Tela (3 s):** Fora de Floripa? A gente vai. · **1º segundo:** Henrique segurando o celular com o mapa do Sul (PR, SC, RS) virado para a câmera. Se o Comercial tiver: [usar print real do WhatsApp] com a pergunta, sem nome.
 - **Ganchos para testar:** "Curitiba, Joinville, Porto Alegre: o bar vai junto." / [usar print real do WhatsApp] + 'Vai. E o bar vai inteiro.'
-- **Fala completa:** A WH é de Florianópolis e atende todo o Sul: Paraná, Santa Catarina e Rio Grande do Sul. A equipe e o bar viajam com a gente: o mesmo bar espelhado, o mesmo gelo, os mesmos bartenders. Você só me diz a cidade e a data.
+- **Fala completa:** A WH é de Florianópolis e atende todo o Sul: Paraná, Santa Catarina e Rio Grande do Sul. A equipe e o bar vão até o seu evento. Você só me diz a cidade e a data.
 - **Prova:** Mapa do Sul com os 3 estados marcados + 2 s do bar montado.
 - **CTA na tela:** Cidade + data · (48) 99960-2898
 - **Conversa com:** Semana 3. ST17 (30/12): 12h P25 (Bramble sem álcool) → 17h teaser (G3-S6) → 19h este Reels → 19h15 repost com enquete 'Seu evento é em qual estado? PR / SC / RS' → 20h30 adesivo do WhatsApp.
 - **Câmera:** Vertical 9:16, câmera traseira 1x no tripé na altura dos olhos, a 1 m. Plano médio do peito para cima, Henrique atrás do bar (bar espelhado / garrafas iluminadas ou logo WH ao fundo, sempre o mesmo lugar). Espaço livre acima da cabeça para o título; nada importante nos 20% de baixo. · **Takes:** 2 · **Duração:** 22 s
 - **Referência:** [@weddingduo · resposta a comentário na tela (4,0% salv.)](https://www.tiktok.com/@weddingduo/video/7715276586475457823)
-- **Cuidados:** Sem preço; 'flair', nunca 'show'; sem 'cortesia / sem compromisso / até 4 pessoas'. Primeira palavra já é o gancho (sem 'oi, gente'). Parar 2 s olhando a câmera no fim. PR e RS só no orgânico. Se virar anúncio pago: só Santa Catarina e CTA 'Agende sua degustação' + 'Chama no WhatsApp'. Não dizer 'sempre me perguntam' sem print real.
+- **Cuidados:** Sem preço; 'flair', nunca 'show'; sem 'cortesia / sem compromisso / até 4 pessoas'. Primeira palavra já é o gancho (sem 'oi, gente'). Gancho gravado 3 vezes; resto do vídeo em 2 takes; 3 s de silêncio parado olhando a câmera antes de começar e depois da CTA. PR e RS só no orgânico. Se virar anúncio pago: só Santa Catarina e CTA 'Agende sua degustação' + 'Chama no WhatsApp'. Não dizer 'sempre me perguntam' sem print real.
 
 ## G3-03 · P28 · Reels · sai 01/01 18:00 · objetivo: confianca
 
@@ -636,13 +640,13 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 - **Estrutura:** Número na tela (prova primeiro) + promessa do ano
 - **Tela (3 s):** +500 eventos. 2027 é dos grandes. · **1º segundo:** Número '+500' gigante na tela no segundo 1 (V5), corte para o Henrique atrás do bar aceso.
 - **Ganchos para testar:** "2027 vai ser o ano dos eventos grandes da WH. E a gente se preparou para isso." / "Se o seu evento de 2027 é grande, eu quero estar nele."
-- **Fala completa:** Formatura, convenção, evento de empresa e de associação. E estamos preparados para congressos. Bartenders com mais de 10 anos de balcão, barbacks, bar espelhado e módulos extras quando o evento pede. E antes de fechar, você prova tudo no nosso espaço.
-- **Prova:** Na tela: '+500 eventos', '5,0 no Google (41 avaliações)' e o print do comentário do Sebrae; 2 s do bar cheio do acervo.
+- **Fala completa:** Formatura, convenção e evento de empresa. E estamos preparados para congressos. Bartenders com mais de 10 anos de balcão, barbacks, bar espelhado e módulos extras quando o evento pede. E antes de fechar, você prova tudo no nosso espaço.
+- **Prova:** Na tela: '+500 eventos', '5,0 no Google (41 avaliações)' e o print do comentário do Sebrae com o avatar recortado (só texto + nome); bar: IMG_7833. Rajada 7892 a 7906 (bar cheio) só com ok da cliente.
 - **CTA na tela:** Solicite seu orçamento · (48) 99960-2898
 - **Conversa com:** Fecha a semana 3 e o ano. ST19 (01/01): 15h teaser (G3-S7) → 18h este Reels → 18h15 repost → cortes deste vídeo + agenda 2027 → 20h30 adesivo. Abre o caminho da semana 4 (decidir o bar de 2027).
 - **Câmera:** Vertical 9:16, câmera traseira 1x no tripé na altura dos olhos, a 1 m. Plano médio do peito para cima, Henrique atrás do bar (bar espelhado / garrafas iluminadas ou logo WH ao fundo, sempre o mesmo lugar). Espaço livre acima da cabeça para o título; nada importante nos 20% de baixo. · **Takes:** 2 · **Duração:** 30 s
 - **Referência:** [@drinkeros · números gigantes na tela (1,1 mi views)](https://www.tiktok.com/@drinkeros/video/7282874563069857030)
-- **Cuidados:** Sem preço; 'flair', nunca 'show'; sem 'cortesia / sem compromisso / até 4 pessoas'. Primeira palavra já é o gancho (sem 'oi, gente'). Parar 2 s olhando a câmera no fim. Congresso só 'preparados para'. Sem número de pessoas nem capacidade máxima.
+- **Cuidados:** Sem preço; 'flair', nunca 'show'; sem 'cortesia / sem compromisso / até 4 pessoas'. Primeira palavra já é o gancho (sem 'oi, gente'). Gancho gravado 3 vezes; resto do vídeo em 2 takes; 3 s de silêncio parado olhando a câmera antes de começar e depois da CTA. Congresso só 'preparados para'. Sem número de pessoas nem capacidade máxima.
 
 ## G3-S1 · ST08 · Story · sai 21/12 09:00 · objetivo: confianca
 
@@ -664,7 +668,7 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 - **Conversa com:** Fecha o ciclo da caixinha aberta no ST01 (14/12). 21/12: 9h primeira resposta, ao longo do dia as outras 4 → 20h30 'Não achou a sua? Manda no WhatsApp' + adesivo → guardar no destaque 'Dúvidas'. A melhor resposta pode virar o P38 (08/01).
 - **Câmera:** Vertical 9:16, mesmo cenário dos Reels, plano médio. Olhar direto na lente. Texto fora das faixas de cima e de baixo (adesivo entra no app). · **Takes:** 1 · **Duração:** 15 s
 - **Referência:** [@weddingduo · resposta a comentário na tela (4,0% salv.)](https://www.tiktok.com/@weddingduo/video/7715276586475457823)
-- **Cuidados:** Só pergunta real (caixinha ou WhatsApp, sem nome). Se não houver 5, gravar só as que existirem. Sem preço; 'flair', nunca 'show'; sem 'cortesia / sem compromisso / até 4 pessoas'. Primeira palavra já é o gancho (sem 'oi, gente'). Parar 2 s olhando a câmera no fim.
+- **Cuidados:** Só pergunta real (caixinha ou WhatsApp, sem nome). Se não houver 5, gravar só as que existirem. Sem preço; 'flair', nunca 'show'; sem 'cortesia / sem compromisso / até 4 pessoas'. Primeira palavra já é o gancho (sem 'oi, gente'). Gancho gravado 3 vezes; resto do vídeo em 2 takes; 3 s de silêncio parado olhando a câmera antes de começar e depois da CTA.
 
 ## G3-S2 · ST11 · Story · sai 24/12 10:00 · objetivo: confianca
 
@@ -714,7 +718,7 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 
 > **COLA DE BOLSO**
 >
-> ### Tua formatura é em 2027? Me pergunta tudo sobre o bar. E ao meio-dia eu mostro o erro que quase toda comissão comete.
+> ### Tua formatura é em 2027? Me pergunta tudo sobre o bar. E ao meio-dia eu mostro o erro que muita comissão comete.
 >
 > - Formatura 2027?
 > - Me pergunta tudo
@@ -736,16 +740,16 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 
 > **COLA DE BOLSO**
 >
-> ### Último drink de 2026 saindo daqui.
+> ### O último brinde de 2026 é pra vocês.
 >
-> - Último drink do ano
+> - O último brinde é pra vocês
 > - Obrigado
 > - 2027 nos grandes
 >
 > **CTA:** Feliz 2027!
 
-- **Estrutura:** Momento (último drink do ano), plano B do evento ao vivo
-- **Tela (3 s):** Último drink de 2026 · **1º segundo:** Mãos do Henrique finalizando a guarnição, close; depois ele com o drink no balcão.
+- **Estrutura:** Momento (brinde de fim de ano), plano B do evento ao vivo
+- **Tela (3 s):** O último brinde de 2026 · **1º segundo:** Mãos do Henrique finalizando a guarnição, close; depois ele com o drink no balcão.
 - **Fala completa:** Obrigado por esse ano. Em 2027, a gente se vê nos eventos grandes.
 - **Prova:** (momento)
 - **CTA na tela:** Feliz 2027 · link na bio
@@ -762,7 +766,7 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 >
 > - Puxa o P26
 > - Diz a hora
-> - Sorri e para 1 s
+> - Parar 3 s antes e depois
 >
 > **CTA:** (sem CTA falado; o adesivo/horário faz o papel)
 
@@ -784,7 +788,7 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 >
 > - Puxa o P28
 > - Diz a hora
-> - Sorri e para 1 s
+> - Parar 3 s antes e depois
 >
 > **CTA:** (sem CTA falado; o adesivo/horário faz o papel)
 
@@ -802,11 +806,12 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 
 # Sessão G4 · quarta 30/12 · 90 min
 **Onde:** Espaço de degustação da WH, atrás do bar · **Quem:** Henrique, 1 bartender (25+ aparente)
+**Tempo real estimado:** 90 min (6 Reels + 6 stories). Se houver evento em 31/12, gravar em 28 ou 29/12 e o G4-S1 usa perguntas reais do WhatsApp
 
 ## Fio da semana
 - **Semana 4 · 04 a 12/01: Formaturas e convenções 2027: como escolher o bar certo (e chamar no WhatsApp).** Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo dia do 'Prova antes de fechar' (P35 + P36); o logo da empresa no drink (P37); uma pergunta real da caixinha (P38); a virada copo plástico x drink de verdade (P40); a oferta direta 'me conta quantas pessoas' (P41) e o fechamento para a comissão: o que decidir em janeiro (P43). Todo vídeo termina em orçamento ou degustação.
 
-**Levar:** Tripé (ou apoio na altura dos olhos) · Luz de frente (luminária ou janela na frente do rosto) · Microfone de lapela, se tiver · Celular carregado e com espaço · Esta cola impressa ou no tablet ao lado da câmera · Mesma roupa escura em todos os vídeos da sessão · Pergunta real escolhida para o P38 e as 5 da caixinha #2 (Social media manda até 29/12) · 2 folhas de orçamento em branco ou borradas (G4-02) · Copo plástico + refrigerante sem marca (G4-04) · Garrafa para flair e drink com guarnição (G4-04) · Drink com o logo da turma (G4-06) · WhatsApp da WH aberto no celular, sem nomes (G4-05)
+**Levar:** Tripé (ou apoio na altura dos olhos) · Luz de frente (luminária ou janela na frente do rosto) · Microfone de lapela, se tiver · Celular carregado e com espaço · Esta cola impressa ou no tablet ao lado da câmera · Mesma roupa escura em todos os vídeos da sessão · Pergunta real escolhida para o P38 e as 5 da caixinha #2 (Social media manda até 29/12) · 2 folhas de orçamento em branco ou borradas (G4-02) · Copo plástico + refrigerante sem marca (G4-04) · Garrafa para flair e drink com guarnição (G4-04) · Drink com o logo da turma (G4-06) · Conversa de WhatsApp de TESTE no celular, nunca de cliente (G4-05)
 
 ## Ordem de gravação
 | # | Peça | Formato | Sai em | Gancho | Duração |
@@ -845,7 +850,7 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 - **Conversa com:** Abre a semana 4 (decidir). ST22 (04/01): 9h respostas da caixinha #2 (G4-S1) → 10h30 teaser (G4-S2) → 12h este Reels → 12h15 repost com enquete 'O que mais te preocupa no bar? Fila / Cardápio' → 19h P33 (bar cheio) → 20h30 adesivo. Retoma o P01 (14/12) com a solução.
 - **Câmera:** Vertical 9:16, câmera traseira 1x no tripé na altura dos olhos, a 1 m. Plano médio do peito para cima, Henrique atrás do bar (bar espelhado / garrafas iluminadas ou logo WH ao fundo, sempre o mesmo lugar). Espaço livre acima da cabeça para o título; nada importante nos 20% de baixo. · **Takes:** 2 · **Duração:** 28 s
 - **Referência:** [@leilahormozi · "o jeito mais rápido" (3,1% salv.)](https://www.tiktok.com/@leilahormozi/video/7710439094819589389)
-- **Cuidados:** Sem preço; 'flair', nunca 'show'; sem 'cortesia / sem compromisso / até 4 pessoas'. Primeira palavra já é o gancho (sem 'oi, gente'). Parar 2 s olhando a câmera no fim. Sem número de pessoas por bartender.
+- **Cuidados:** Sem preço; 'flair', nunca 'show'; sem 'cortesia / sem compromisso / até 4 pessoas'. Primeira palavra já é o gancho (sem 'oi, gente'). Gancho gravado 3 vezes; resto do vídeo em 2 takes; 3 s de silêncio parado olhando a câmera antes de começar e depois da CTA. Sem número de pessoas por bartender.
 
 ## G4-02 · P35 · Reels · sai 06/01 12:00 · objetivo: orcamento
 
@@ -868,7 +873,7 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 - **Conversa com:** Semana 4. ST24 (06/01, degustação + agenda): 10h teaser (G4-S3) → 12h este Reels → 12h15 repost com quiz 'O que mais muda o preço de um open bar? Equipe / Horas / Cardápio' (resposta: as três) → 19h P36 'Prova antes de fechar' → 20h30 adesivo do WhatsApp.
 - **Câmera:** Vertical 9:16, câmera traseira 1x no tripé na altura dos olhos, a 1 m. Plano médio do peito para cima, Henrique atrás do bar (bar espelhado / garrafas iluminadas ou logo WH ao fundo, sempre o mesmo lugar). Espaço livre acima da cabeça para o título; nada importante nos 20% de baixo. · **Takes:** 2 · **Duração:** 30 s
 - **Referência:** [@randbartender · "por que a caipirinha daqui custa mais" (2,7 mi views)](https://www.tiktok.com/@randbartender/video/7664743587627699476)
-- **Cuidados:** Sem preço; 'flair', nunca 'show'; sem 'cortesia / sem compromisso / até 4 pessoas'. Primeira palavra já é o gancho (sem 'oi, gente'). Parar 2 s olhando a câmera no fim. Não falar mal de concorrente. Garrafa da Docca só aparece se o Henrique liberar o rótulo.
+- **Cuidados:** Sem preço; 'flair', nunca 'show'; sem 'cortesia / sem compromisso / até 4 pessoas'. Primeira palavra já é o gancho (sem 'oi, gente'). Gancho gravado 3 vezes; resto do vídeo em 2 takes; 3 s de silêncio parado olhando a câmera antes de começar e depois da CTA. Não falar mal de concorrente. Garrafa da Docca só aparece se o Henrique liberar o rótulo.
 
 ## G4-03 · P38 · Reels · sai 08/01 11:00 · objetivo: confianca
 
@@ -891,7 +896,7 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 - **Conversa com:** Fecha o ciclo das caixinhas (ST01 e ST15). ST26 (08/01, prova social + apresentação de formaturas): 10h teaser (G4-S4) → 11h este Reels → 11h15 repost → 18h carrossel P39 → 20h30 adesivo.
 - **Câmera:** Vertical 9:16, câmera traseira 1x no tripé na altura dos olhos, a 1 m. Plano médio do peito para cima, Henrique atrás do bar (bar espelhado / garrafas iluminadas ou logo WH ao fundo, sempre o mesmo lugar). Espaço livre acima da cabeça para o título; nada importante nos 20% de baixo. · **Takes:** 2 · **Duração:** 30 s
 - **Referência:** [@weddingduo · resposta a comentário na tela (4,0% salv.)](https://www.tiktok.com/@weddingduo/video/7715276586475457823)
-- **Cuidados:** Sem preço; 'flair', nunca 'show'; sem 'cortesia / sem compromisso / até 4 pessoas'. Primeira palavra já é o gancho (sem 'oi, gente'). Parar 2 s olhando a câmera no fim. Só pergunta real. O Social media manda a pergunta até 29/12.
+- **Cuidados:** Sem preço; 'flair', nunca 'show'; sem 'cortesia / sem compromisso / até 4 pessoas'. Primeira palavra já é o gancho (sem 'oi, gente'). Gancho gravado 3 vezes; resto do vídeo em 2 takes; 3 s de silêncio parado olhando a câmera antes de começar e depois da CTA. Só pergunta real. O Social media manda a pergunta até 29/12.
 
 ## G4-04 · P40 · Reels · sai 09/01 14:00 · objetivo: alcance
 
@@ -929,7 +934,7 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 > **CTA:** É só clicar no link da bio ou chamar no (48) 99960-2898.
 
 - **Estrutura:** CTA como gancho (troca específica)
-- **Tela (3 s):** Me conta quantas pessoas · **1º segundo:** Henrique segurando o celular com a conversa do WhatsApp da WH aberta (sem nomes), contato na tela desde o segundo 1.
+- **Tela (3 s):** Me conta quantas pessoas · **1º segundo:** Henrique segurando o celular com uma conversa de WhatsApp de TESTE (ou a tela do contato da WH), contato na tela desde o segundo 1.
 - **Ganchos para testar:** "Vou te fazer uma proposta: me manda 3 informações." / "Quer saber como seria o bar do seu evento? Me manda isso."
 - **Fala completa:** Manda no WhatsApp a data, o local e quantas pessoas. Eu respondo com a estrutura: equipe, pontos de bar e um cardápio de 6 drinks mais 1 drink surpresa. E se quiser provar antes, a gente agenda a degustação.
 - **Prova:** Número do WhatsApp na tela no meio e no fim (2 s ou mais).
@@ -937,7 +942,7 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 - **Conversa com:** Oferta direta da semana 4. ST28 (10/01, quiz verdade ou mito): 10h teaser (G4-S5) → 11h este Reels → 11h15 repost com adesivo de link no meio da sequência → 18h carrossel P42 'Qual desses no seu evento?' → 20h30 adesivo. Melhor candidato a anúncio do mês.
 - **Câmera:** Vertical 9:16, câmera traseira 1x no tripé na altura dos olhos, a 1 m. Plano médio do peito para cima, Henrique atrás do bar (bar espelhado / garrafas iluminadas ou logo WH ao fundo, sempre o mesmo lugar). Espaço livre acima da cabeça para o título; nada importante nos 20% de baixo. · **Takes:** 2 · **Duração:** 25 s
 - **Referência:** [@buffetcolonial · contato na tela no terço final (123 mil views)](https://www.tiktok.com/@buffetcolonial/video/7703575504158231826)
-- **Cuidados:** Sem preço; 'flair', nunca 'show'; sem 'cortesia / sem compromisso / até 4 pessoas'. Primeira palavra já é o gancho (sem 'oi, gente'). Parar 2 s olhando a câmera no fim. Sem preço e sem pacote com valor. Se virar anúncio pago: só Santa Catarina e CTA 'Agende sua degustação' + 'Chama no WhatsApp'.
+- **Cuidados:** Sem preço; 'flair', nunca 'show'; sem 'cortesia / sem compromisso / até 4 pessoas'. Primeira palavra já é o gancho (sem 'oi, gente'). Gancho gravado 3 vezes; resto do vídeo em 2 takes; 3 s de silêncio parado olhando a câmera antes de começar e depois da CTA. Usar conversa de WhatsApp de TESTE, nunca de cliente, mesmo sem nome (LGPD). Sem preço e sem pacote com valor. Se virar anúncio pago: só Santa Catarina e CTA 'Agende sua degustação' + 'Chama no WhatsApp'.
 
 ## G4-06 · P43 · Reels · sai 11/01 12:00 · objetivo: orcamento
 
@@ -946,21 +951,21 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 > ### Se a tua formatura é em 2027, tem 3 coisas que a comissão precisa fechar em janeiro.
 >
 > - Data e local
-> - Bar, som e buffet
-> - Degustação com a comissão
+> - Som e buffet
+> - O bar: provar antes, com a comissão
 >
 > **CTA:** Agenda a degustação da comissão no WhatsApp. E manda esse vídeo pra quem tá contigo nela.
 
 - **Estrutura:** Número + ano ('3 coisas para janeiro')
 - **Tela (3 s):** Formatura 2027: 3 coisas pra janeiro · **1º segundo:** Henrique contando nos dedos, drink com o logo da turma no balcão ao lado.
 - **Ganchos para testar:** "Comissão 2027: janeiro é o mês de fechar isso aqui." / "Manda esse vídeo pra comissão antes da próxima reunião."
-- **Fala completa:** Um: a data e o local, que puxam todo o resto. Dois: os fornecedores que fazem a festa: bar, som e buffet. Três: o bar tu prova antes, na degustação, com a comissão junto.
+- **Fala completa:** Um: a data e o local, que puxam todo o resto. Dois: os fornecedores da festa, som e buffet. (Me chama no WhatsApp, o número está aqui.) Três: o bar, provando antes, na degustação, com a comissão junto.
 - **Prova:** 2 s da bancada de degustação + drink com o logo da turma.
 - **CTA na tela:** Agende sua degustação · (48) 99960-2898
 - **Conversa com:** Fecha o mês com a comissão. ST29 (11/01): 10h teaser (G4-S6) → 12h este Reels → 12h15 repost com 'Manda pra comissão' → 19h P44 → 20h30 adesivo. Fecha o arco P08 (18/12) → P22 (28/12) → P43.
 - **Câmera:** Vertical 9:16, câmera traseira 1x no tripé na altura dos olhos, a 1 m. Plano médio do peito para cima, Henrique atrás do bar (bar espelhado / garrafas iluminadas ou logo WH ao fundo, sempre o mesmo lugar). Espaço livre acima da cabeça para o título; nada importante nos 20% de baixo. · **Takes:** 2 · **Duração:** 25 s
 - **Referência:** [@garyvee · "#1 ... in 2027" (3,6% salv.)](https://www.tiktok.com/@garyvee/video/7714389079722298637)
-- **Cuidados:** Sem preço; 'flair', nunca 'show'; sem 'cortesia / sem compromisso / até 4 pessoas'. Primeira palavra já é o gancho (sem 'oi, gente'). Parar 2 s olhando a câmera no fim. Beba com moderação na tela; ninguém bebendo em cena (drink só na mão ou no balcão); rótulos de marca virados; só adultos que aparentam 25+ com bebida.
+- **Cuidados:** Sem preço; 'flair', nunca 'show'; sem 'cortesia / sem compromisso / até 4 pessoas'. Primeira palavra já é o gancho (sem 'oi, gente'). Gancho gravado 3 vezes; resto do vídeo em 2 takes; 3 s de silêncio parado olhando a câmera antes de começar e depois da CTA. Beba com moderação na tela; ninguém bebendo em cena (drink só na mão ou no balcão); rótulos de marca virados; só adultos que aparentam 25+ com bebida.
 
 ## G4-S1 · ST22 · Story · sai 04/01 09:00 · objetivo: confianca
 
@@ -982,7 +987,7 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 - **Conversa com:** Responde a caixinha #2 aberta em 28/12 (G3-S4) no dia em que começa a semana 4 e o P32. Guardar no destaque 'Dúvidas'.
 - **Câmera:** Vertical 9:16, mesmo cenário dos Reels, plano médio. Olhar direto na lente. Texto fora das faixas de cima e de baixo (adesivo entra no app). · **Takes:** 1 · **Duração:** 15 s
 - **Referência:** [@weddingduo · resposta a comentário na tela (4,0% salv.)](https://www.tiktok.com/@weddingduo/video/7715276586475457823)
-- **Cuidados:** Só pergunta real (plano B: WhatsApp, sem nome). Sem preço; 'flair', nunca 'show'; sem 'cortesia / sem compromisso / até 4 pessoas'. Primeira palavra já é o gancho (sem 'oi, gente'). Parar 2 s olhando a câmera no fim.
+- **Cuidados:** Só pergunta real (plano B: WhatsApp, sem nome). Sem preço; 'flair', nunca 'show'; sem 'cortesia / sem compromisso / até 4 pessoas'. Primeira palavra já é o gancho (sem 'oi, gente'). Gancho gravado 3 vezes; resto do vídeo em 2 takes; 3 s de silêncio parado olhando a câmera antes de começar e depois da CTA.
 
 ## G4-S2 · ST22 · Story · sai 04/01 10:30 · objetivo: alcance
 
@@ -992,7 +997,7 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 >
 > - Puxa o P32
 > - Diz a hora
-> - Sorri e para 1 s
+> - Parar 3 s antes e depois
 >
 > **CTA:** (sem CTA falado; o adesivo/horário faz o papel)
 
@@ -1014,7 +1019,7 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 >
 > - Puxa o P35
 > - Diz a hora
-> - Sorri e para 1 s
+> - Parar 3 s antes e depois
 >
 > **CTA:** (sem CTA falado; o adesivo/horário faz o papel)
 
@@ -1036,7 +1041,7 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 >
 > - Puxa o P38
 > - Diz a hora
-> - Sorri e para 1 s
+> - Parar 3 s antes e depois
 >
 > **CTA:** (sem CTA falado; o adesivo/horário faz o papel)
 
@@ -1058,7 +1063,7 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 >
 > - Puxa o P41
 > - Diz a hora
-> - Sorri e para 1 s
+> - Parar 3 s antes e depois
 >
 > **CTA:** (sem CTA falado; o adesivo/horário faz o papel)
 
@@ -1080,7 +1085,7 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 >
 > - Puxa o P43
 > - Diz a hora
-> - Sorri e para 1 s
+> - Parar 3 s antes e depois
 >
 > **CTA:** (sem CTA falado; o adesivo/horário faz o papel)
 
@@ -1098,6 +1103,8 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 
 ## Fora das sessões (dependem de evento e do ok do contratante)
 P29 (antes e depois no evento, 02/01) e os stories ao vivo ST06, ST13, ST18 e ST27: seguem a lista do `gravar.md` (seção "Em qualquer evento"). Sem evento, entra o plano B de cada dia; o ST18 usa o G3-S5.
+
+**Tempo total das 5 sessões:** cerca de 7h (75 + 90 + 90 + 75 + 90 min).
 
 ## Resumo para o CEO
 - 42 roteiros (22 Reels e 20 stories, incluindo 12 teasers novos de 6 s que ligam o story da manhã ao Reels do dia).
