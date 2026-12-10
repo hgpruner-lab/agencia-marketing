@@ -12,3 +12,4 @@
 - **Todo vídeo** (falado ou animação) parte de ganchos, desenvolvimento e CTAs que **comprovadamente funcionaram** em outros vídeos: cada roteiro cita a referência (link) do banco do Espião (`pesquisa/2026-12-10-banco-ganchos-ctas.md`, `pesquisa/2026-12-10-referencias-animacao.md`) e explica a estrutura que está modelando.
 - O gancho tem que chamar muita atenção; o desenvolvimento retém (curiosidade, virada, algo novo na tela a cada 2–3 s); a CTA converte e, em animação, acontece **dentro da história** (ex.: a personagem mandando mensagem no WhatsApp), nunca só um texto falado no fim.
 - Quando pedir roteiro, entregar **3 versões** diferentes para o Henrique escolher.
+- **Sempre mais de uma opção (Henrique, 10/12):** em vídeo e criativo, entregar as variações prontas (ex.: os 3 roteiros animados feitos, não só escritos) para ele comparar e escolher o que postar.
