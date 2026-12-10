@@ -50,24 +50,27 @@ def timeline(vid):
         t += dur
     t = round(t, 4)
 
-    def tl(f, st):
+    def tl(f, st=None):
+        if st is None and isinstance(f, (int, float)):
+            return round(float(f), 3)   # tempo ja no video final
         for (ff, a, b, t0) in src:
             if ff == f and a <= st <= b:
                 return round(t0 + st - a, 3)
         raise SystemExit(f'icone fora dos trechos: {f} {st}')
-    icons = [dict(t=tl(f, st), icon=ic) for (f, st, ic) in v.get('icons', [])]
+    icons = [dict(t=tl(*x[:-1]), icon=x[-1]) for x in v.get('icons', [])]
     end = 0.0 if v.get('story') else END
     notes = [dict(s=tl(f, a), e=tl(f, b), text=tx) for (f, a, b, tx) in v.get('notes', [])]
     if not v['segs']:
         raise SystemExit(vid + ': casca sem trechos. Preencher segs em specs.py com os tempos do bruto da G1.')
     def card_ph(ph):
-        q = dict(ph); q['s'] = tl(*ph['s']); q['e'] = tl(*ph['e'])
-        q['items'] = [dict(it, t=tl(*it['t'])) for it in ph.get('items', [])]
-        if 'strike' in ph: q['strike'] = tl(*ph['strike'])
+        q = dict(ph); q['win'] = [[tl(a), tl(b)] for a, b in ph['win']]
+        q['items'] = [dict(it, t=tl(*it['t']) if isinstance(it['t'], tuple) else tl(it['t'])) for it in ph.get('items', [])]
+        if 'strike' in ph: q['strike'] = tl(ph['strike']) if not isinstance(ph['strike'], tuple) else tl(*ph['strike'])
         return q
     card = [card_ph(ph) for ph in v.get('card', [])]
     plates = [dict(s=tl(f, a), e=tl(f2, b), lines=ln) for (f, a, f2, b, ln) in v.get('plates', [])]
-    d = dict(id=vid, notes=notes, card=card, plates=plates, layout=v.get('layout', {}), seal=v.get('seal', True), iconDur=v.get('icon_dur', 1.35), titleOut=v.get('title_out', 0), fps=FPS, tEnd=t, dur=round(t + end, 4), story=bool(v.get('story')), wa=v.get('wa', ''), pill=v.get('pill', ''), segs=segs, shots=shots, words=words, whips=whips,
+    scenes = v.get('scenes', [])
+    d = dict(id=vid, notes=notes, card=card, plates=plates, scenes=scenes, layout=v.get('layout', {}), seal=v.get('seal', True), iconDur=v.get('icon_dur', 1.35), titleOut=v.get('title_out', 0), fps=FPS, tEnd=t, dur=round(t + end, 4), story=bool(v.get('story')), wa=v.get('wa', ''), pill=v.get('pill', ''), segs=segs, shots=shots, words=words, whips=whips,
              icons=icons, titles=v['titles'], cta=v['cta'])
     return d, src
 

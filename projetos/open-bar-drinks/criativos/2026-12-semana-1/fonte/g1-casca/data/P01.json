@@ -14,46 +14,75 @@
  ],
  "card": [
   {
-   "s": 4.927,
-   "e": 28.97,
+   "win": [
+    [
+     6.0,
+     8.0
+    ],
+    [
+     9.9,
+     11.95
+    ],
+    [
+     22.2,
+     23.95
+    ],
+    [
+     26.5,
+     27.0
+    ]
+   ],
    "head": "A fila tem *3 causas*",
-   "strike": 27.67,
+   "strike": 26.62,
+   "blank": true,
    "items": [
     {
-     "t": 6.76,
+     "t": 6.79,
      "n": "1",
      "text": "Pouca gente no balcão"
     },
     {
-     "t": 10.44,
+     "t": 10.48,
      "n": "2",
      "text": "Cardápio longo no pico"
     },
     {
-     "t": 22.273,
+     "t": 22.31,
      "n": "3",
      "text": "Bartender buscando gelo"
     }
    ]
   },
   {
-   "s": 28.97,
-   "e": 41.787,
+   "win": [
+    [
+     28.45,
+     29.9
+    ],
+    [
+     32.6,
+     34.4
+    ],
+    [
+     38.45,
+     40.4
+    ]
+   ],
    "head": "Na *WH Drinks*",
    "check": true,
    "items": [
     {
-     "t": 29.32,
+     "t": 29.39,
      "n": "✓",
      "text": "Equipe do tamanho do evento"
     },
     {
-     "t": 33.62,
+     "t": 33.67,
      "n": "✓",
      "text": "Barback repondo gelo e copos"
     },
     {
-     "t": 38.52,
+     "t": 38.56,
      "n": "✓",
      "text": "Bartenders com +10 anos"
     }
@@ -78,6 +107,119 @@
    ]
   }
  ],
+ "scenes": [
+  {
+   "k": "fila",
+   "m": "top",
+   "s": 2.3,
+   "e": 5.45,
+   "mk": {
+    "stamp": 4.33
+   }
+  },
+  {
+   "k": "tres",
+   "m": "top",
+   "s": 5.45,
+   "e": 6.1,
+   "mk": {
+    "tres": 5.6,
+    "causas": 6.0
+   }
+  },
+  {
+   "k": "balanca",
+   "m": "pip",
+   "s": 8.0,
+   "e": 9.9
+  },
+  {
+   "k": "cardapio",
+   "m": "pip",
+   "s": 11.95,
+   "e": 14.05,
+   "mk": {
+    "pico": 13.5
+   }
+  },
+  {
+   "k": "contador",
+   "m": "pip",
+   "s": 14.05,
+   "e": 16.15,
+   "mk": {
+    "n10": 14.1,
+    "n12": 15.05
+   }
+  },
+  {
+   "k": "duvida",
+   "m": "top",
+   "s": 16.15,
+   "e": 19.35
+  },
+  {
+   "k": "trava",
+   "m": "pip",
+   "s": 19.35,
+   "e": 22.2,
+   "mk": {
+    "cong": 20.28
+   }
+  },
+  {
+   "k": "gelo",
+   "m": "pip",
+   "s": 23.95,
+   "e": 26.5
+  },
+  {
+   "k": "virada",
+   "m": "full",
+   "s": 27.0,
+   "e": 28.45,
+   "mk": {
+    "check": 27.6
+   }
+  },
+  {
+   "k": "escala",
+   "m": "top",
+   "s": 29.9,
+   "e": 31.5
+  },
+  {
+   "k": "photo",
+   "m": "photo",
+   "s": 31.5,
+   "e": 32.6,
+   "src": "equipe.jpg"
+  },
+  {
+   "k": "repor",
+   "m": "top",
+   "s": 34.4,
+   "e": 36.95,
+   "mk": {
+    "gelo": 35.0,
+    "copos": 35.9
+   }
+  },
+  {
+   "k": "photo",
+   "m": "photo",
+   "s": 36.95,
+   "e": 38.45,
+   "src": "bar-bartender.jpg"
+  },
+  {
+   "k": "photo",
+   "m": "photo",
+   "s": 40.4,
+   "e": 41.75,
+   "src": "drink-alecrim.jpg"
+  }
+ ],
  "layout": {
   "title": 200,
   "capaTitle": 318,
@@ -91,7 +233,7 @@
  },
  "seal": false,
  "iconDur": 1.9,
- "titleOut": 4.9,
+ "titleOut": 2.3,
  "fps": 30,
  "tEnd": 48.1667,
  "dur": 52.1667,
@@ -997,28 +1139,8 @@
  "whips": [],
  "icons": [
   {
-   "t": 4.36,
-   "icon": "fila"
-  },
-  {
-   "t": 8.44,
-   "icon": "balcao"
-  },
-  {
-   "t": 11.37,
-   "icon": "cardapio"
-  },
-  {
-   "t": 13.54,
-   "icon": "relogio"
-  },
-  {
-   "t": 20.303,
-   "icon": "fila"
-  },
-  {
-   "t": 25.953,
-   "icon": "gelo"
+   "t": 0.9,
+   "icon": "multidao"
   },
   {
    "t": 29.39,
@@ -1029,16 +1151,24 @@
    "icon": "balde"
   },
   {
-   "t": 35.93,
-   "icon": "copo"
-  },
-  {
    "t": 38.56,
    "icon": "dez"
   },
   {
-   "t": 45.917,
+   "t": 42.4,
+   "icon": "multidao"
+  },
+  {
+   "t": 44.76,
+   "icon": "dorcabeca"
+  },
+  {
+   "t": 45.95,
    "icon": "whats"
+  },
+  {
+   "t": 47.3,
+   "icon": "seta"
   }
  ],
  "titles": [
