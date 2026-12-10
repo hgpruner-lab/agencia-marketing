@@ -58,7 +58,7 @@ def timeline(vid):
                 return round(t0 + st - a, 3)
         raise SystemExit(f'icone fora dos trechos: {f} {st}')
     icons = [dict(t=tl(*x[:-1]), icon=x[-1]) for x in v.get('icons', [])]
-    end = 0.0 if v.get('story') else END
+    end = 0.0 if v.get('story') else v.get('end', END)
     notes = [dict(s=tl(f, a), e=tl(f, b), text=tx) for (f, a, b, tx) in v.get('notes', [])]
     if not v['segs']:
         raise SystemExit(vid + ': casca sem trechos. Preencher segs em specs.py com os tempos do bruto da G1.')
@@ -83,6 +83,12 @@ def brute(f):
 
 
 def frames(vid):
+    if V[vid].get('clips_from'):   # versao derivada (ex.: P01c): usa os mesmos quadros compostos do original
+        for new, old in V[vid]['clips_from'].items():
+            p = os.path.join(SCR, 'clips', new)
+            if os.path.islink(p) or os.path.exists(p): os.remove(p) if os.path.islink(p) else None
+            if not os.path.exists(p): os.symlink(old, p)
+        return
     if V[vid].get('comp'):   # G1 com fundo de bar: recorte + composicao (../g1-recorte/compose.py)
         subprocess.run([sys.executable, os.path.join(P, 'g1-recorte', 'compose.py'), vid], check=True)
         return

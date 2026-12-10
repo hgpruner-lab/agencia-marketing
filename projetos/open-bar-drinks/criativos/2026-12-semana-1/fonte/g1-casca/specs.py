@@ -8,14 +8,14 @@
 WIDE = (1.0, .5, .5)
 CLOSE = (1.35, .5, .42)
 END = 4.0
-CTA = ("Solicite seu", "*orçamento*", "Link na bio ou WhatsApp")
+CTA = ("Solicite seu", "*orçamento*", "Link na bio")   # o WhatsApp ja vem na linha de baixo
 WA = "(48) 99960-2898"
 V = {}
 
 V['P01'] = dict(  # G1-01 · posta seg 14/12 12h · brutos IMG_8032..8041 (sexta 11/12), todos takes do G1-01
     # fundo de bar atras dele (recorte + composicao em ../g1-recorte/), legenda no peito, lista no alto
     comp=True, seal=False, icon_dur=1.9, dy={},
-    layout=dict(title=200, capaTitle=318, cap=1300, note=1506, mod=1570, icon=[862, 640]),
+    layout=dict(title=200, capaTitle=318, cap=1262, note=1474, mod=1570, icon=[862, 640]),
     titles=[["Open bar de evento grande", "dá errado *na fila*"], ["Onde o open bar de", "evento grande *dá errado*"], ["*Fila* no bar do", "seu evento grande?"]],
     title_out=2.3,
     cta=CTA, wa=WA,
@@ -56,7 +56,7 @@ V['P01'] = dict(  # G1-01 · posta seg 14/12 12h · brutos IMG_8032..8041 (sexta
             dict(k='gelo', m='pip', s=24.3, e=27.0),
             dict(k='virada', m='full', s=27.0, e=28.45, mk=dict(check=27.6)),
             dict(k='escala', m='top', s=29.9, e=31.5),
-            dict(k='photo', m='photo', s=31.5, e=32.6, src='equipe.jpg'),
+            dict(k='photo', m='photo', s=31.5, e=32.6, src='assets/equipe-p01.jpg'),
             dict(k='repor', m='top', s=34.4, e=36.95, mk=dict(gelo=35.0, copos=35.9)),
             dict(k='photo', m='photo', s=36.95, e=38.45, src='bar-bartender.jpg'),
             dict(k='photo', m='photo', s=40.4, e=41.75, src='drink-alecrim.jpg')],
@@ -75,3 +75,27 @@ V['P08'] = dict(  # G1-03 · posta sex 18/12 18h · lista de 4 com numero na tel
 V['P10'] = dict(  # G1-04 · posta dom 20/12 11h · os 3 itens escritos na tela (notes)
     titles=[["*3 perguntas* antes", "de aceitar um", "evento grande"], ["Antes de dizer *sim*", "a um evento grande"], ["O que eu pergunto", "*antes de fechar*"]],
     cta=CTA, wa=WA, icons=[], segs=[])
+
+
+# P01 curto (~42 s, gancho C no principal): sem o trecho "10 drinks, 12 drinks ... congestiona o bar" (14,03 a 22,23 s)
+# e tela final de 3 s. Selo do WhatsApp passa para a 2a causa. Quadros: os mesmos do P01 (links), ver g1-recorte/compose.py.
+def _curto(v, a=14.0333, b=22.2333):
+    import copy
+    q = copy.deepcopy(v); d = b - a
+    sh = lambda t: t if t < a else (None if t < b else round(t - d, 3))
+    sc = lambda t: t if t < a else (round(a, 3) if t < b else round(t - d, 3))   # janelas: encosta no corte
+    q['segs'] = [sg for i, sg in enumerate(q['segs']) if i != 4]
+    q['titles'] = [v['titles'][2], v['titles'][1], v['titles'][0]]
+    q['end'] = 3.0; q['clips_from'] = {'P01c_s%d' % (i + 1): 'P01_s%d' % j for i, j in enumerate([1, 2, 3, 4, 6, 7, 8])}
+    q['icons'] = [(sh(t), ic) for (t, ic) in v['icons'] if sh(t) is not None]
+    q['notes'] = [('8038', 0.90, 3.65, 'Orçamento no WhatsApp *(48) 99960-2898*'), ('8040', 13.05, 15.5, '*+500 eventos* realizados em SC')]
+    q['scenes'] = []
+    for x in v['scenes']:
+        if sh(x['s']) is None: continue
+        y = dict(x); y['s'] = sh(x['s']); y['e'] = sc(x['e']); y['mk'] = {k: sh(t) for k, t in x.get('mk', {}).items()}; q['scenes'].append(y)
+    q['card'] = []
+    for c in v['card']:
+        y = dict(c); y['win'] = [(sc(w0), sc(w1)) for w0, w1 in c['win'] if sc(w1) > sc(w0)]
+        y['items'] = [dict(it, t=sh(it['t'])) for it in c['items']]; q['card'].append(y)
+    return q
+V['P01c'] = _curto(V['P01'])

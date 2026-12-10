@@ -153,8 +153,8 @@ const ANIM = {
       const frozen = !GB && t < 2.7;
       const tv = frozen ? 3.3 : t;
       const hour = t < 13 ? (t < 3 ? 19 : hourSmooth(tv, BAD.slice(0, 4))) : 27;
-      if (GB && t < 3) st += parkingLot(t, -2.6);
-      else if (t >= 13.0) st += parkingLot(t, 13.0);
+      if (GB && t < 3) { st += parkingLot(t, -.6); over += clock(150, 800, 80, 3, 0); }
+      else if (t >= 13.0) { st += parkingLot(t, 13.0); over += clock(150, 800, 80, 3, 0); }
       else {
         st += background(0, { cream: .3 });
         st += ZOOM(party(tv, false, hour, { pud: seg(tv, 5.6, 6.6), therm: tw(tv, 5.7, 7.5, .3, .95), tip: ez('outBack')(seg(tv, 10.6, 11.0)) }) + orgParty(tv, false, hour));
@@ -190,7 +190,7 @@ const ANIM = {
       if (t > 17.3) { const k = ez('outBack')(seg(t, 17.3, 17.8)); over += `<rect width="1080" height="1920" fill="${CREAM}" opacity="${f1(seg(t, 17.3, 17.6) * 100) / 100}"/>` + G(tr(540, 1060, k * 1.6, (1 - k) * 30), calendar(0, 0, 1, '30 DIAS', 'ANTES')); }
     } else if (t < 21.5) { // CTA 1: a mensagem 30 dias antes
       st += background(warm, { t, cream: 1 }) + sceneChat(t, 18.0, 21.5);
-    } else if (t < TEND) { // metade boa (mesma festa, dourada)
+    } else if (t < TEND + .45) { // metade boa (continua por baixo enquanto a tela final entra) (mesma festa, dourada)
       st += nightBg(t, 1);
       const play = t < 22.2;
       const hour = t < 23.5 ? 19 : hourSmooth(t, GOOD);

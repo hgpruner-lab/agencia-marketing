@@ -357,7 +357,7 @@ function phone(x, y, s, inner, opt = {}) {
   return G(tr(x, y, s, opt.rot || 0), g);
 }
 function chatScreen({ t = 0, msgs = [], typing = '', dots = 0, sendPress = 0, header = true, status = 'online' } = {}) {
-  const w = 600, h = 1160, top = -h / 2; let g = '';
+  const w = 600, h = 1160, top = -h / 2; let g = `<rect x="${-w / 2}" y="${top}" width="${w}" height="${h}" fill="#efe6d8"/>`;
   if (header) {
     g += `<rect x="${-w / 2}" y="${top}" width="${w}" height="170" fill="#24312b"/>`;
     g += txt(-w / 2 + 40, top + 112, '‹', 60, { w: 500, fill: '#fff', anchor: 'start' });
@@ -475,11 +475,11 @@ function endCard(t, t0, opt = {}) {
   const press = d > 1.05 && d < 1.45 ? Math.sin(seg(d, 1.05, 1.45) * Math.PI) : 0;
   const bk = ez('outBack')(seg(d, .3, .7));
   let btn = rr(-400, -14 + 18, 800, 150, 75, GOLD_D, 7) + G(`translate(0 ${f1(press * 16)})`, rr(-400, -14, 800, 150, 75, GOLD, 7) + txt(0, 78, 'SOLICITE SEU ORÇAMENTO', 50, { serif: 1, w: 700, ls: 1.5 }));
-  if (d > 1.15) { const rk = seg(d, 1.15, 1.8); btn += `<circle cx="${opt.tapX || 266}" cy="60" r="${f1(40 + rk * 260)}" fill="none" stroke="#fff" stroke-width="${f1(10 * (1 - rk))}" opacity="${f1(1 - rk)}"/>`; }
+  if (d > 1.15) { const rk = seg(d, 1.15, 1.8); btn += `<circle cx="${opt.tapX || 358}" cy="60" r="${f1(40 + rk * 260)}" fill="none" stroke="#fff" stroke-width="${f1(10 * (1 - rk))}" opacity="${f1(1 - rk)}"/>`; }
   svg += G(`translate(540 ${f1(900)}) scale(${bk.toFixed(3)})`, btn);
   // linha do WhatsApp
   const wk = ez('outBack')(seg(d, .55, .9));
-  svg += G(`translate(540 1170) scale(${wk.toFixed(3)})`, chatIcon(-300, -16, 1.1) + txt(40, 8, '(48) 99960-2898', 74, { w: 800 }) + txt(40, 58, 'WhatsApp', 32, { w: 600, fill: '#5b4a30' }));
+  svg += G(`translate(540 1170) scale(${wk.toFixed(3)})`, chatIcon(-370, -16, 1.1) + txt(50, 8, '(48) 99960-2898', 74, { w: 800 }) + txt(50, 58, 'WhatsApp', 32, { w: 600, fill: '#5b4a30' }));
   const pk = ez('outBack')(seg(d, .75, 1.1));
   svg += G(`translate(540 1300) scale(${pk.toFixed(3)})`, rr(-370, -42, 740, 84, 42, '#fff8e6', 5) + txt(0, 14, '+500 eventos em SC · 5,0 no Google ★', 36, { w: 800 }));
   const lk = seg(d, .95, 1.25);
@@ -490,10 +490,10 @@ function endCard(t, t0, opt = {}) {
   svg += `<g opacity="${seg(d, 1, 1.3)}">${txt(540, opt.ad ? 1540 : 1480, 'Beba com moderação.', 30, { w: 600, fill: '#4a3d2a' })}</g>`;
   // dedo da Org tocando o botão
   if (d < 2.4) {
-    const hx = key(d, [[.5, 1500], [1.0, 960, 'outC'], [1.6, 960], [2.2, 1600, 'inC']]);
+    const hx = key(d, [[.5, 1500], [1.0, 1052, 'outC'], [1.6, 1052], [2.2, 1600, 'inC']]);
     svg += handPoint(hx, 960, 1.1, -90, 0) ;
   }
-  return { svg, html: '' };
+  return { svg: `<svg x="0" y="0" width="${W}" height="${H}" overflow="hidden">${svg}</svg>`, html: '' };
 }
 
 // ---------- utilitário de cena com deslize ----------

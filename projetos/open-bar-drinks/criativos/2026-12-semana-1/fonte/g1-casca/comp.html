@@ -223,14 +223,14 @@ window.renderFrame=async function(f){const t=f/FPS;const te=t-D.tEnd;const tv=Ma
    $('pipw').style.transform=`translate(${tx.toFixed(2)}px,${ty.toFixed(2)}px) scale(${s.toFixed(4)})`;
    $('pipw').style.clipPath=pk>0.001?`inset(${(317*pk).toFixed(1)}px ${(51*pk).toFixed(1)}px ${(437*pk).toFixed(1)}px ${(52*pk).toFixed(1)}px round ${(95*pk).toFixed(1)}px)`:'none';
    $('pipw').style.opacity=(1-fullW)*(1-phW);
-   $('pipframe').style.opacity=pk;
+   $('pipframe').style.opacity=clamp((pk-0.82)/0.18);
    const fw=Math.max(pipW,fullW);$('scFull').style.opacity=fw;
    if(fw>0&&act){const lt=t-act.s,mk={};for(const q in (act.mk||{}))mk[q]=act.mk[q]-act.s;$('scsvg').innerHTML=window.SCENES[act.k](lt,mk);
      $('scsvg').style.transform=`translateY(${(30*(1-fw)).toFixed(2)}px)`}
    if(topW>0&&topAct){const lt=t-topAct.s,mk={};for(const q in (topAct.mk||{}))mk[q]=topAct.mk[q]-topAct.s;$('scTop').innerHTML=window.SCENES[topAct.k](lt,mk)}
    T($('scTop'),`translateY(${(-26*(1-topW)).toFixed(2)}px) scale(${(0.95+0.05*topW).toFixed(4)})`,topW);
    $('photo').style.opacity=phW;
-   if(phW>0&&phAct){const src='../../../2026-12-09-pdfs-apresentacao/fonte/img/'+phAct.src;const im=$('phim');
+   if(phW>0&&phAct){const src=phAct.src.startsWith('assets/')?phAct.src:'../../../2026-12-09-pdfs-apresentacao/fonte/img/'+phAct.src;const im=$('phim');
      if(im.dataset.s!==src){im.dataset.s=src;im.src=src;$('phbg').src=src;try{await im.decode();await $('phbg').decode()}catch(e){console.log('ERRPH '+src)}}
      const lt=(t-phAct.s)/(phAct.e-phAct.s),h=1080*im.naturalHeight/Math.max(1,im.naturalWidth);
      im.style.top=(800-h/2).toFixed(1)+'px';im.style.transform=`scale(${(1.02+0.07*lt).toFixed(4)})`}

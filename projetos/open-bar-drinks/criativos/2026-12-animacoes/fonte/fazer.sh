@@ -4,7 +4,7 @@
 #   fazer.sh 1 B          -> ../render/ANIM-1-ganchoB.mp4
 #   fazer.sh 1 A ad 1044  -> ../render/ANIM-1-anuncio.mp4 (só a tela final muda: "toque em Enviar mensagem")
 # Quadros temporários em $SCR (fora do git). Precisa de node + playwright + ffmpeg + python3/numpy.
-S="$(cd "$(dirname "$0")" && pwd)"; v=$1; g=$2; ad=$3; FROM=${4:-0}
+S="$(cd "$(dirname "$0")" && pwd)"; v=$1; g=$2; ad=$3; FROM=${4:-${FROM:-0}}
 SCR=${SCR:-/tmp/anim-wh}; Q=$SCR/q$v$g$ad; mkdir -p $Q; R=$S/../render; mkdir -p $R; N=${N:-4}
 node $S/render.js $v $g 0 1 $Q $ad   # quadro 0 + lista de efeitos (cues)
 TOT=$(python3 -c "import json;print(round(json.load(open('$SCR/cues-$v$g.json'))['dur']*30))")

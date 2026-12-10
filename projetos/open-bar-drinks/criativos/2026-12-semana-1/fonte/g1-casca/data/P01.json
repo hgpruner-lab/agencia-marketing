@@ -188,7 +188,7 @@
    "m": "photo",
    "s": 31.5,
    "e": 32.6,
-   "src": "equipe.jpg"
+   "src": "assets/equipe-p01.jpg"
   },
   {
    "k": "repor",
@@ -218,8 +218,8 @@
  "layout": {
   "title": 200,
   "capaTitle": 318,
-  "cap": 1300,
-  "note": 1506,
+  "cap": 1262,
+  "note": 1474,
   "mod": 1570,
   "icon": [
    862,
@@ -1183,6 +1183,6 @@
  "cta": [
   "Solicite seu",
   "*orçamento*",
-  "Link na bio ou WhatsApp"
+  "Link na bio"
  ]
 }

@@ -133,7 +133,7 @@ O texto de cada arte é o `texto_na_arte` do `legendas-semana-1.json` na versão
   node render-stories.js    # todas + prancha; ou: node render-stories.js ST07-2
   ```
 
-## G1 (vídeos do Henrique, gravados em 11/12): P01 com fundo de bar e motion (Editor de vídeo, 10/12)
+## G1 (vídeos do Henrique, gravados em 10/12): P01 com fundo de bar e motion (Editor de vídeo, 10/12)
 
 **O que cada bruto virou.** Os 7 brutos (`brutos-g1/`, fora do git) são todos takes do mesmo roteiro, o **G1-01 = P01** ("onde o open bar de evento grande dá errado"). Nenhum deles é teaser de story (G1-S1 a S6) nem G1-02 a G1-05: esses ainda não foram gravados.
 
@@ -155,9 +155,11 @@ O texto de cada arte é o `texto_na_arte` do `legendas-semana-1.json` na versão
 | `P01.mp4` | Reels 1080x1920, 30 fps, H.264 + AAC, 52,2 s (48,2 s de fala + 4 s de tela final). Gancho A no quadro 0: "Open bar de evento grande dá errado *na fila*" |
 | `P01-ganchoB.mp4` | Gancho B: "Onde o open bar de evento grande *dá errado*" |
 | `P01-ganchoC.mp4` | Gancho C: "*Fila* no bar do seu evento grande?" |
-| `P01-capa.png` | Capa (1,6 s, gancho A sem a legenda; o título fica dentro do recorte da grade) |
+| `P01-capa.png` | Capa com o gancho A (1,6 s, sem a legenda; o título fica dentro do recorte da grade) |
+| `P01-capa-C.png` | Capa com o gancho C, que a Revisora recomenda como principal |
+| `P01-42s.mp4` | Versão curta, 43,0 s, com o gancho C. Sai o trecho "10 drinks, 12 drinks… congestiona o bar" (14,0 a 22,2 s, ou seja, o contador, a dúvida e o semáforo). O selo do WhatsApp passa para a 2ª causa (10,7 a 13,4 s) e a tela final fica com 3 s. Spec `P01c` em `specs.py`, com os mesmos quadros compostos do P01 |
 
-O CTA é "Solicite seu orçamento". O WhatsApp (48) 99960-2898 aparece no selo do meio do vídeo (16,2 a 19,2 s) e na tela final, com @whdrinks. "Beba com moderação" fica na tela do quadro 0 até o fim. O vídeo não mostra preço, nem "cortesia", nem capacidade em número.
+O CTA é "Solicite seu orçamento", com o botão "Link na bio". O WhatsApp (48) 99960-2898 aparece no selo do meio do vídeo (16,2 a 19,2 s) e na tela final, com @whdrinks. "Beba com moderação" fica na tela do quadro 0 até o fim. O vídeo não mostra preço, nem "cortesia", nem capacidade em número.
 
 ### Como foi feito
 - **Recorte:** usei o Robust Video Matting (rede recorrente, ONNX, na CPU), o que deixa a borda estável de um quadro para o outro. No cabelo, a cor da borda vem da estimativa de frente do modelo, para não sobrar o branco da parede. Antes disso, o vídeo passa de HDR para SDR (tone mapping).
@@ -171,12 +173,21 @@ O CTA é "Solicite seu orçamento". O WhatsApp (48) 99960-2898 aparece no selo d
   As ilustrações são SVG próprias (fila se formando, "FILA", balança balcão × público, cardápio desenrolando, relógio "PICO", contador 10 → 12, dúvida + ampulheta, semáforo, bartender saindo com o balde de gelo, virada com logo WH, escala público × equipe, gelo e copos repostos, "+10 anos" com coqueteleira, "dor de cabeça" riscada, seta para a bio). A lista "A fila tem 3 causas" se preenche e depois vira "Na WH Drinks" com check. As legendas aparecem palavra a palavra, com destaque dourado, no peito (não cobrem o rosto).
 - **Áudio:** é a voz dele, limpa (passa-alta, redução de ruído, EQ e compressor) e nivelada em −14 LUFS (medido: −14,1 LUFS, pico −1,4 dBFS). Os efeitos (pop, whoosh e sino) são sintetizados em código. Não tem música de terceiros.
 
+### Ajustes da revisão (`revisoes/2026-12-10-P01.md`)
+- Os selos do meio ("Orçamento no WhatsApp" e "+500 eventos") subiram para 1.474 px e a legenda para 1.262 px. Assim o selo não encosta mais no "Beba com moderação".
+- O botão da tela final agora diz só "Link na bio" (constante `CTA`, que vale também para o P04, P08 e P10). O WhatsApp continua na linha de baixo.
+- Na entrada do PIP, o cartão dourado só aparece depois que o quadro grande termina de encolher. Não aparecem mais dois Henriques.
+- Na foto da equipe, o QR, o texto das caixas e o reflexo do tênis ficaram desfocados.
+- Novos: `P01-42s.mp4` e `P01-capa-C.png`.
+
 ### Como refazer
 ```
 cd fonte/g1-recorte && ./run-matte.sh                 # recorte dos 7 brutos (~25 min na CPU)
 for b in IMG_8032 IMG_8034 IMG_8036 IMG_8038 IMG_8039 IMG_8040 IMG_8041; do python3 logo.py $b; done
 python3 fundo.py                                      # fundo de bar
 cd ../g1-casca && ./fazer-tudo.sh P01                 # composição + motion + áudio + mp4 (A, B, C) + capa
+CAPA=1 node render.js P01 48 49 ../../trabalho/out/P01_capaC 2   # capa com o gancho C
+python3 build.py P01c && ./renderv.sh P01c 0 1289 && ./encode.sh P01c   # versão de 42 s -> renomear para P01-42s.mp4
 ```
 Os modelos do RVM ficam em `trabalho/modelos/` e os temporários em `trabalho/` (fora do git). Os tempos, as cenas e os textos estão em `fonte/g1-casca/specs.py` (chave `P01`). As ilustrações estão em `fonte/g1-casca/scenes.js`.
 
@@ -189,7 +200,7 @@ Os modelos do RVM ficam em `trabalho/modelos/` e os temporários em `trabalho/` 
 2. "**+500 eventos realizados em SC**" (selo aos 39 s) vem do orçamento oficial, como pedia o roteiro.
 3. **Fotos reais usadas:**
    - fundo: `img-029` do orçamento, só o canto sem pessoas;
-   - cortes: `equipe.jpg`, `bar-bartender.jpg` e `drink-alecrim.jpg`, já tratados nos PDFs de apresentação, com rótulos e QR desfocados. Os bartenders são autorizados.
+   - cortes: `bar-bartender.jpg` e `drink-alecrim.jpg`, já tratados nos PDFs de apresentação (rótulos desfocados), e a foto da equipe em `fonte/g1-casca/assets/equipe-p01.jpg`, uma cópia de `equipe.jpg` com o QR "Avalie no Google", o texto das caixas e o reflexo do tênis de marca desfocados. Os bartenders são autorizados.
 4. **Recorte:** nas mãos em movimento rápido (quando ele conta nos dedos) a borda fica com desfoque de movimento, que já vem do próprio vídeo, sem buraco nem tremido. O fundo atrás dele é desfocado de propósito, como se fosse lente aberta.
 5. O vídeo tem 52 s. Se quiser mais curto, dá para tirar o trecho "10 drinks, 12 drinks… escolher o drink" (cerca de 5 s), mas perde a cena do contador.
 6. **Teasers G1-S1 a S6 e G1-02 a G1-05 (P04, P08, P10, P15):** não estavam nesses brutos. Precisam ser gravados.
