@@ -163,7 +163,7 @@ F.append(pg(f'''<h2 class="t m">Na hora<br>da venda</h2>
 <div class="h2">O que a turma vê</div>
 <div class="g20"></div>
 <div class="row">
-<div>{ph("arroz-turma", 610, "50% 75%")}<div class="lbl">Logo no drink</div></div>
+<div>{ph("arroz-turma", 610, "64% 80%")}<div class="lbl">Logo no drink</div></div>
 <div>{ph("cardapio-evento", 610, "62% 30%")}<div class="lbl">Cardápio do evento</div></div>
 <div>{ph("flair-maos", 610, "45% 30%")}<div class="lbl">Flair no balcão</div></div>
 </div>

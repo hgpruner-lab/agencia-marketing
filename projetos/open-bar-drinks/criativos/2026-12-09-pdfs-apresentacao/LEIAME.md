@@ -1,6 +1,6 @@
 # PDFs de apresentação: formaturas e parceiros (WH Drinks)
 
-**Projeto:** open-bar-drinks · **Responsável:** Designer · **Versão 3, de 10/12/2026**
+**Projeto:** open-bar-drinks · **Responsável:** Designer · **Versão 3.1, de 10/12/2026** (com os ajustes do parecer `../../revisoes/2026-12-10-pdfs-v3.md`)
 Refeitos do zero no padrão do orçamento oficial e do site da WH, depois de o Henrique reprovar a versão escura ("a cor rosa achei bem ruim"). Nada foi enviado a ninguém.
 
 ## O que é cada arquivo
@@ -40,12 +40,12 @@ Refeitos do zero no padrão do orçamento oficial e do site da WH, depois de o H
 
 | # | Ponto | Onde |
 |---|---|---|
-| 1 | **Duas avaliações do Google entraram sem o nome de quem escreveu** ("Avaliação no Google"). O orçamento mostra os nomes; tirei por cautela. Se ele quiser os nomes, entram | Formaturas pág. 9, Parceiros pág. 10 |
+| 1 | Avaliações do Google com primeiro nome e inicial ("German R.", "Eduardo Y."), como a Revisora sugeriu | Formaturas pág. 9, Parceiros pág. 10 |
 | 2 | **Marcas de destilados em texto nos cartões de pacote** (Docca, Bacardi, Absolut, Tanqueray, Jack Daniel's, Grey Goose etc.), copiadas do orçamento. Sem logo. Se preferir só a Docca, troco por descrição | Formaturas pág. 6, Parceiros pág. 8 |
 | 3 | Eventos citados pelo nome: Sebrae, Just Play, Lez a Lez, Costão Golf (estão no briefing e no site) | Parceiros pág. 3 |
 | 4 | Depoimento da confraternização de empresa: falta a autorização das clientes | Parceiros pág. 10 |
 | 5 | Autorização de imagem dos bartenders que aparecem (equipe no bar espelhado, bartender de branco, flair) | Várias páginas |
-| 6 | Drink com o logo de um cliente no papel de arroz e cardápio do mesmo evento: o nome do cliente foi desfocado, mas o símbolo aparece | Formaturas pág. 3, Parceiros pág. 4, versão de 1 página |
+| 6 | Papel de arroz: em Formaturas é o da turma de Medicina com o logo desfocado; em Parceiros, o de um evento de empresa com o símbolo desfocado. Com o "pode" do Henrique (turma) ou da empresa, o desfoque sai | Formaturas pág. 3, Parceiros pág. 4, versão de 1 página |
 | 7 | Passo a passo da operação continua genérico, sem horários | Parceiros pág. 6 |
 | 8 | Lista de drinks do menu veio do orçamento (caipiras, mojito, moscow mule, gin tônica, penicillin, espresso martini) | Parceiros pág. 7 |
 | 9 | "A carta completa de drinks chega pelo WhatsApp": o orçamento usa link e QR code; não tenho o link, então escrevi assim | Página do 6 + 1 |
@@ -54,8 +54,8 @@ Refeitos do zero no padrão do orçamento oficial e do site da WH, depois de o H
 ## Imagens (só material real, sem convidado e sem nome de cliente)
 
 - Do orçamento oficial (`../../referencias/orcamento-modelo/imagens/`, pasta privada, só leitura): `equipe.jpg` (equipe uniformizada no bar espelhado), `bar-espelhado.jpg`, `garrafas.jpg` (garrafas iluminadas), `drink-alecrim.jpg`, `drink-duo.jpg`. Só os recortes tratados estão nesta pasta; nenhum dado da cliente do orçamento foi usado.
-- Do acervo (`../../captacao/acervo-2026-12-09/brutos/`, só leitura): `bar-bartender.jpg` (IMG_7830), `bar-modulos.jpg` (IMG_7829), `gelo.jpg` (IMG_7788), `trio.jpg` (IMG_7767), `papel-arroz.jpg` (IMG_7694), `cardapio.jpg` (IMG_7696).
-- Do vídeo da pré-formatura: `flair.jpg` (é quadro de vídeo, a foto mais fraca do conjunto).
+- Do acervo (`../../captacao/acervo-2026-12-09/brutos/`, só leitura): `bar-bartender.jpg` (IMG_7830), `bar-modulos.jpg` (IMG_7829), `gelo.jpg` (IMG_7788), `trio.jpg` (IMG_7767), `arroz-evento.jpg` (IMG_7694, símbolo do cliente desfocado; só em Parceiros), `cardapio-evento.jpg` (IMG_7696, símbolo desfocado e texto do cardápio ilegível).
+- Do vídeo da pré-formatura: `flair-maos.jpg` (mãos, garrafa e coqueteleira, sem rosto) e `arroz-turma.jpg` (papel de arroz da turma de Medicina, com o logo desfocado até o Henrique liberar para PDF; o rosa da espuma foi atenuado).
 - Tratamento: marca de carro cortada da foto da equipe; tapete de bar, rótulos de garrafa e QR code desfocados; convidada cortada da foto das garrafas iluminadas; nome do cliente desfocado no cardápio.
 - Não usei: fotos com convidados, fotos do menu do orçamento que parecem geradas (drinks em fundo de estúdio), dispensers de água (parecem banco de imagem), foto pessoal do Henrique, drink rosa, salão lilás.
 
