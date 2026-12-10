@@ -9,5 +9,7 @@ ffmpeg -v error -y -framerate 30 -i $SCR/out/$c/%04d.jpg -i $SCR/audio/$c.wav -v
 [ -d $SCR/out/${c}_B ] || { ls -la $R/$c.mp4 | awk '{print $5, $9}'; exit 0; }   # corte de stories: so o mp4
 T=$SCR/out/${c}_Bfull; rm -rf $T; mkdir -p $T; ln -s $SCR/out/$c/*.jpg $T/; for f in $SCR/out/${c}_B/*.jpg; do ln -sf $f $T/; done
 ffmpeg -v error -y -framerate 30 -i $T/%04d.jpg -i $SCR/audio/$c.wav -vf format=yuv420p $VOPT $AOPT -t $D $R/$c-ganchoB.mp4
+if [ -d $SCR/out/${c}_C ]; then T=$SCR/out/${c}_Cfull; rm -rf $T; mkdir -p $T; ln -s $SCR/out/$c/*.jpg $T/; for f in $SCR/out/${c}_C/*.jpg; do ln -sf $f $T/; done
+  ffmpeg -v error -y -framerate 30 -i $T/%04d.jpg -i $SCR/audio/$c.wav -vf format=yuv420p $VOPT $AOPT -t $D $R/$c-ganchoC.mp4; fi
 ffmpeg -v error -y -i $SCR/out/${c}_capa/0048.jpg $R/$c-capa.png   # capa sem a camada de legenda
-ls -la $R/$c.mp4 $R/$c-ganchoB.mp4 $R/$c-capa.png | awk '{print $5, $9}'
+ls -la $R/$c.mp4 $R/$c-gancho*.mp4 $R/$c-capa.png | awk '{print $5, $9}'

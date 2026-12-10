@@ -44,6 +44,24 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#12100d}
 #note{position:absolute;left:0;top:1376px;width:1080px;display:flex;justify-content:center;transform-origin:50% 50%}
 #note span{background:rgba(18,16,13,.9);border-radius:34px;padding:14px 32px;font-weight:600;font-size:36px;color:#f4eee3;box-shadow:0 8px 26px rgba(0,0,0,.35),inset 0 0 0 2px rgba(201,162,94,.85)}
 #note b{color:#c9a25e;font-weight:700}
+/* lista no alto (card) e placas */
+#card{position:absolute;left:80px;top:190px;width:920px;transform-origin:50% 0;opacity:0}
+#card .cbox{position:relative;background:rgba(18,16,13,.9);border:1.5px solid rgba(201,162,94,.6);padding:16px 30px 16px;box-shadow:0 20px 56px rgba(0,0,0,.45)}
+#card .chead{font-family:'Noto Serif Display',serif;font-weight:700;font-size:44px;line-height:1.14;color:#f4eee3;white-space:nowrap}
+#card .chead em{font-style:italic;color:#c9a25e}
+#card .hul{height:5px;width:200px;background:#c9a25e;margin:8px 0 4px;transform-origin:0 50%}
+#card .row{position:relative;display:flex;align-items:center;gap:20px;height:62px;overflow:visible}
+#icon svg{width:100%;height:100%;display:block}
+#card .num{flex:none;width:46px;height:46px;border-radius:50%;background:#c9a25e;color:#12100d;font-family:'Noto Serif Display',serif;font-weight:700;font-size:29px;line-height:46px;text-align:center}
+#card .num svg{display:block;margin:11px auto 0;width:24px;height:21px}
+#card .txt{position:relative;font-weight:600;font-size:35px;color:#f4eee3;white-space:nowrap}
+#card .stk{position:absolute;left:-6px;right:-6px;top:52%;height:5px;background:#c9a25e;transform-origin:0 50%;transform:scaleX(0)}
+#card .fl{position:absolute;inset:0 -14px;background:rgba(201,162,94,.22);opacity:0}
+#plate{position:absolute;left:60px;top:206px;width:960px;display:flex;justify-content:center;transform-origin:50% 50%;opacity:0}
+#plate .plate{position:relative;background:#12100d;border:1.5px solid rgba(201,162,94,.55);padding:34px 54px 46px;box-shadow:0 22px 60px rgba(0,0,0,.45)}
+#plate .ln{display:block;font-family:'Noto Serif Display',serif;font-weight:700;font-size:70px;line-height:1.16;white-space:nowrap;text-align:center;padding:0 6px}
+#plate em{font-style:italic;color:#c9a25e}
+#plate .ul{position:absolute;left:54px;right:54px;bottom:24px;height:7px;background:#c9a25e;transform-origin:0 50%}
 /* tela final */
 #end{position:absolute;inset:0;opacity:0}
 #endbg{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 34%,#262019 0%,#12100d 58%,#0c0a08 100%)}
@@ -79,6 +97,8 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#12100d}
     <div id="cap"></div>
     <div id="icon"></div>
     <div id="note"><span></span></div>
+    <div id="card"><div class="cbox"><div class="chead"></div><div class="hul"></div><div class="rows"></div></div></div>
+    <div id="plate"><div class="plate"><div class="pl"></div><div class="ul"></div></div></div>
     <div id="mod"><span>BEBA COM MODERAÇÃO</span></div>
   </div>
   <div id="end">
@@ -107,6 +127,16 @@ function rnd(i){const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x
 const ICONS={
  heart:'<svg viewBox="0 0 130 130"><path d="M65 108C30 84 16 66 16 46c0-15 11-26 25-26 10 0 19 6 24 15 5-9 14-15 24-15 14 0 25 11 25 26 0 20-14 38-49 62z" fill="#c9a25e" stroke="#12100d" stroke-width="7" stroke-linejoin="round"/></svg>',
  spark:'<svg viewBox="0 0 130 130"><path d="M65 8c5 30 22 47 52 52-30 5-47 22-52 52-5-30-22-47-52-52 30-5 47-22 52-52z" fill="#c9a25e" stroke="#12100d" stroke-width="7" stroke-linejoin="round"/><path d="M104 12c2 10 7 15 17 17-10 2-15 7-17 17-2-10-7-15-17-17 10-2 15-7 17-17z" fill="#fff" stroke="#12100d" stroke-width="5" stroke-linejoin="round"/></svg>',
+ fila:'<svg viewBox="0 0 130 130"><g stroke="#12100d" stroke-width="6" stroke-linejoin="round"><circle cx="98" cy="46" r="11" fill="#8a6730"/><path d="M82 92c0-14 7-24 16-24s16 10 16 24z" fill="#8a6730"/><circle cx="68" cy="42" r="13" fill="#c9a25e"/><path d="M49 94c0-17 8-28 19-28s19 11 19 28z" fill="#c9a25e"/><circle cx="34" cy="38" r="15" fill="#f4eee3"/><path d="M12 98c0-20 10-32 22-32s22 12 22 32z" fill="#f4eee3"/></g><path d="M10 112h110" stroke="#12100d" stroke-width="7" stroke-linecap="round"/><path d="M10 112h110" stroke="#c9a25e" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 9"/></svg>',
+ balcao:'<svg viewBox="0 0 130 130"><g stroke="#12100d" stroke-width="6" stroke-linejoin="round"><circle cx="65" cy="34" r="15" fill="#f4eee3"/><path d="M40 76c0-18 11-28 25-28s25 10 25 28z" fill="#f4eee3"/><rect x="12" y="74" width="106" height="40" fill="#c9a25e"/><path d="M12 88h106" fill="none"/></g><path d="M30 100l10-8 10 8 10-8 10 8 10-8 10 8 10-8" fill="none" stroke="#12100d" stroke-width="4" stroke-linejoin="round"/></svg>',
+ cardapio:'<svg viewBox="0 0 130 130"><rect x="28" y="10" width="74" height="110" rx="6" fill="#f4eee3" stroke="#12100d" stroke-width="7"/><path d="M44 30h42" stroke="#c9a25e" stroke-width="7" stroke-linecap="round"/><g stroke="#12100d" stroke-width="5" stroke-linecap="round"><path d="M42 48h46M42 60h40M42 72h46M42 84h36M42 96h44M42 108h30"/></g></svg>',
+ relogio:'<svg viewBox="0 0 130 130"><circle cx="65" cy="68" r="48" fill="#c9a25e" stroke="#12100d" stroke-width="7"/><circle cx="65" cy="68" r="36" fill="#f4eee3" stroke="#12100d" stroke-width="4"/><path d="M65 68V44M65 68l17 10" stroke="#12100d" stroke-width="7" stroke-linecap="round"/><path d="M50 14h30" stroke="#12100d" stroke-width="9" stroke-linecap="round"/><circle cx="65" cy="68" r="5" fill="#12100d"/></svg>',
+ gelo:'<svg viewBox="0 0 130 130"><g stroke="#12100d" stroke-width="6" stroke-linejoin="round"><path d="M65 14l46 22v52L65 112 19 88V36z" fill="#f4eee3"/><path d="M19 36l46 22 46-22M65 58v54" fill="none"/><path d="M65 58l46-22v52L65 112z" fill="#c9a25e" opacity=".55"/></g><path d="M32 50l12 6M32 62l8 4" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg>',
+ equipe:'<svg viewBox="0 0 130 130"><g stroke="#12100d" stroke-width="6" stroke-linejoin="round"><circle cx="28" cy="52" r="12" fill="#8a6730"/><path d="M8 104c0-18 9-30 20-30s20 12 20 30z" fill="#8a6730"/><circle cx="102" cy="52" r="12" fill="#8a6730"/><path d="M82 104c0-18 9-30 20-30s20 12 20 30z" fill="#8a6730"/><circle cx="65" cy="40" r="16" fill="#c9a25e"/><path d="M38 110c0-24 12-38 27-38s27 14 27 38z" fill="#c9a25e"/></g></svg>',
+ balde:'<svg viewBox="0 0 130 130"><g stroke="#12100d" stroke-width="6" stroke-linejoin="round"><path d="M40 40l12-14 14 10 14-12 12 16z" fill="#f4eee3"/><path d="M24 44h82l-10 72H34z" fill="#c9a25e"/><path d="M18 44h94" stroke-linecap="round"/></g><path d="M36 60h58M38 76h54" stroke="#12100d" stroke-width="4" opacity=".5"/></svg>',
+ copo:'<svg viewBox="0 0 130 130"><g stroke="#12100d" stroke-width="6" stroke-linejoin="round"><path d="M34 14h62l-8 104H42z" fill="#f4eee3"/><path d="M37 52h56l-5 66H42z" fill="#c9a25e"/><rect x="48" y="58" width="18" height="18" fill="#f4eee3" stroke-width="4"/><rect x="66" y="74" width="16" height="16" fill="#f4eee3" stroke-width="4"/></g></svg>',
+ dez:'<svg viewBox="0 0 130 130"><g stroke="#12100d" stroke-width="6" stroke-linejoin="round"><path d="M42 80l-14 42 18-8 10 14 10-34M88 80l14 42-18-8-10 14-10-34" fill="#8a6730"/><circle cx="65" cy="56" r="46" fill="#c9a25e"/><circle cx="65" cy="56" r="36" fill="none" stroke-width="3"/></g><text x="65" y="62" text-anchor="middle" font-family="Noto Serif Display" font-weight="700" font-size="34" fill="#12100d">+10</text><text x="65" y="80" text-anchor="middle" font-family="Inter" font-weight="700" font-size="13" letter-spacing="2" fill="#12100d">ANOS</text></svg>',
+ whats:'<svg viewBox="0 0 130 130"><path d="M65 14C37 14 16 34 16 60c0 10 3 19 8 26l-6 26 26-7c6 3 13 5 21 5 28 0 49-20 49-50S93 14 65 14z" fill="#c9a25e" stroke="#12100d" stroke-width="7" stroke-linejoin="round"/><circle cx="44" cy="60" r="7" fill="#12100d"/><circle cx="65" cy="60" r="7" fill="#12100d"/><circle cx="86" cy="60" r="7" fill="#12100d"/></svg>',
  check:'<svg viewBox="0 0 130 130"><circle cx="65" cy="65" r="52" fill="#c9a25e" stroke="#12100d" stroke-width="7"/><path d="M40 67l17 17 34-38" fill="none" stroke="#12100d" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg>'};
 // ---------- montagem estatica ----------
 const mk=s=>s.replace(/\*([^*]+)\*/g,'<em>$1</em>');
@@ -120,13 +150,22 @@ const G=[];(function(){let g=null;const W=D.words;
     if(brk){g={ws:[],chars:0};G.push(g)}g.ws.push(w);g.chars+=w.w.length+1}
   G.forEach((g,i)=>{g.s=g.ws[0].s-0.05;const last=g.ws[g.ws.length-1];const nx=G[i+1];g.e=Math.min(nx?nx.ws[0].s-0.05:1e9,last.e+0.55,D.tEnd)})})();
 const TITLE_OUT=D.story?0.1:D.titleOut||Math.max(3.3,Math.min(4.2,(D.shots[1]?D.shots[1].t:3.3)));
+const LY=D.layout||{};if(LY.title!=null){$('title').style.top=LY.title+'px'}
+if(LY.cap!=null){$('cap').style.top=LY.cap+'px';$('cap').style.height='210px';$('capbg').style.top=(LY.cap-150)+'px'}
+if(LY.note!=null){$('note').style.top=LY.note+'px'}if(LY.mod!=null){$('mod').style.top=LY.mod+'px'}
+if(LY.icon){$('icon').style.left=LY.icon[0]+'px';$('icon').style.top=LY.icon[1]+'px';$('icon').style.width=$('icon').style.height='150px'}
+if(D.seal===false||LY.seal===false){$('seal').style.display='none'}
+const CK='<svg width="28" height="24" viewBox="0 0 28 24"><path d="M3 12l8 8L25 4" fill="none" stroke="#12100d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+let curCard=-1;function buildCard(i){curCard=i;const c=$('card');if(i<0)return;const P=D.card[i];c.querySelector('.chead').innerHTML=mk(P.head);
+  c.querySelector('.rows').innerHTML=P.items.map(it=>'<div class="row"><div class="fl"></div><div class="num">'+(P.check?CK:it.n)+'</div><div class="txt">'+it.text+'<div class="stk"></div></div></div>').join('')}
+let curPlate=-1;function buildPlate(i){curPlate=i;if(i<0)return;document.querySelector('#plate .pl').innerHTML=D.plates[i].lines.map(l=>'<span class="ln">'+mk(l)+'</span>').join('')}
 if(D.story){$('title').style.display='none';$('seal').style.top='236px';$('pill').style.top='292px'}
 if(D.pill){$('pilltx').textContent=D.pill}else{$('pill').style.display='none'}
 if(D.wa){document.querySelector('#wa span').textContent='ou chama no WhatsApp: '+D.wa}
 if(Q.get('prop')){/* versao para proposta: sem o botao do link na bio; WhatsApp em destaque */
   $('btn').style.display='none';const w=$('wa');w.style.top='1082px';w.style.fontSize='58px';w.style.fontWeight='700';w.style.color='#c9a25e';w.querySelector('span').textContent='WhatsApp '+(D.wa||'');
   $('at').style.top='1196px';$('at').style.color='rgba(244,238,227,.95)';$('at').textContent='LINK NA BIO · @WHDRINKS'}
-if(Q.get('capa')){for(const id of ['cap','capbg','icon','note'])$(id).style.display='none'}
+if(Q.get('capa')){for(const id of ['cap','capbg','icon','note','card','plate'])$(id).style.display='none';if(LY.capaTitle)$('title').style.top=LY.capaTitle+'px'}
 let curG=-1;
 function buildCap(i){curG=i;const c=$('cap');if(i<0){c.innerHTML='';return}
   c.innerHTML=G[i].ws.map(w=>'<span class="w'+(w.hl?' hl':'')+'">'+w.w+(w.hl?'<span class="u"></span>':'')+'</span>').join('')}
@@ -176,12 +215,28 @@ window.renderFrame=async function(f){const t=f/FPS;const te=t-D.tEnd;const tv=Ma
       el.style.opacity=k>0?Math.min(1,k*3):0;el.style.transform=`translateY(${(22*(1-eo3(k))).toFixed(2)}px) rotate(${(w.hl?-4*(1-eo3(k)):0).toFixed(2)}deg) scale(${sc.toFixed(4)})`;
       if(w.hl){el.lastChild.style.transform=`scaleX(${eio(seg(t,w.s+0.1,0.28)).toFixed(4)})`}})}
   // ---- icone pontual ----
-  {let ic=null;for(const x of D.icons)if(t>=x.t-0.02&&t<x.t+1.35)ic=x;const el=$('icon');
+  {let ic=null;const ID=D.iconDur||1.35;for(const x of D.icons)if(t>=x.t-0.02&&t<x.t+ID)ic=x;const el=$('icon');
    if(!ic||te>=0){el.style.opacity=0}else{if(el.dataset.k!==ic.icon+ic.t){el.dataset.k=ic.icon+ic.t;el.innerHTML=ICONS[ic.icon]}
-    const k=seg(t,ic.t,0.3),o=seg(t,ic.t+1.1,0.25);T(el,`translateY(${(-14*Math.sin((t-ic.t)*5)*(k)).toFixed(2)}px) rotate(${(12-20*(1-eo3(k))+5*Math.sin((t-ic.t)*7)).toFixed(2)}deg) scale(${(back(k,3.2)*(1-ei3(o))).toFixed(4)})`,1-o)}}
+    const k=seg(t,ic.t,0.3),o=seg(t,ic.t+ID-0.25,0.25);T(el,`translateY(${(-14*Math.sin((t-ic.t)*5)*(k)).toFixed(2)}px) rotate(${(12-20*(1-eo3(k))+5*Math.sin((t-ic.t)*7)).toFixed(2)}deg) scale(${(back(k,3.2)*(1-ei3(o))).toFixed(4)})`,1-o)}}
   $('mod').style.opacity=te>0?1-seg(te,0,0.2):1;
   {let nt=null;for(const x of (D.notes||[]))if(t>=x.s&&t<x.e)nt=x;const el=$('note');if(!nt||te>=0){el.style.opacity=0}else{if(el.dataset.k!==nt.text){el.dataset.k=nt.text;el.firstChild.innerHTML=mk(nt.text).replace(/em>/g,'b>')}
     const k=seg(t,nt.s,0.3),o=seg(t,nt.e-0.25,0.25);T(el,`translateY(${(30*(1-eo3(k))).toFixed(2)}px) scale(${(0.7+0.3*back(k,2.2)).toFixed(4)})`,Math.min(1,k*3)*(1-o))}}
+  // ---- lista (card) ----
+  {let ci=-1;(D.card||[]).forEach((P,i)=>{if(t>=P.s&&t<P.e)ci=i});const c=$('card');
+   if(ci<0||te>=0){c.style.opacity=0}else{if(ci!==curCard)buildCard(ci);const P=D.card[ci];
+    const k=seg(t,P.s,0.4),o=seg(t,P.e-0.28,0.28);
+    T(c,`translateY(${(-34*(1-eo3(k))-20*ei3(o)).toFixed(2)}px) scale(${((0.92+0.08*back(k,2))*(1-0.04*ei3(o))).toFixed(4)})`,Math.min(1,k*2.5)*(1-ei3(o)));
+    c.querySelector('.hul').style.transform=`scaleX(${eio(seg(t,P.s+0.2,0.45)).toFixed(4)})`;
+    const rows=c.querySelectorAll('.row');P.items.forEach((it,j)=>{const r=rows[j];const kk=seg(t,it.t,0.38);
+      r.style.opacity=kk>0?Math.min(1,kk*2.5):0;r.style.height=(62*eo3(seg(t,it.t-0.05,0.3))).toFixed(2)+'px';r.style.transform=`translateX(${(-44*(1-eo3(kk))).toFixed(2)}px)`;
+      const n=r.querySelector('.num');n.style.transform=`scale(${(kk>0?back(kk,3):0).toFixed(4)}) rotate(${(-90*(1-eo3(kk))).toFixed(2)}deg)`;
+      const fl=seg(t,it.t,0.9);r.querySelector('.fl').style.opacity=(fl>0&&fl<1)?0.9*Math.sin(Math.PI*fl):0;
+      if(P.strike!=null){const sk=seg(t,P.strike+j*0.16,0.32);r.querySelector('.stk').style.transform=`scaleX(${eio(sk).toFixed(4)})`;r.querySelector('.txt').style.color=sk>0?`rgba(244,238,227,${(1-0.45*eio(sk)).toFixed(3)})`:'#f4eee3'}})}}
+  // ---- placas (chamadas no alto) ----
+  {let pi=-1;(D.plates||[]).forEach((P,i)=>{if(t>=P.s&&t<P.e)pi=i});const el=$('plate');
+   if(pi<0||te>=0){el.style.opacity=0}else{if(pi!==curPlate)buildPlate(pi);const P=D.plates[pi];const k=seg(t,P.s,0.32),o=seg(t,P.e-0.22,0.22);
+    T(el,`translateY(${(-26*(1-eo3(k))-40*ei3(o)).toFixed(2)}px) rotate(${(-1.6-2*(1-eo3(k))).toFixed(2)}deg) scale(${((0.9+0.1*back(k,2.4))*(1-0.06*ei3(o))).toFixed(4)})`,Math.min(1,k*3)*(1-ei3(o)));
+    document.querySelector('#plate .ul').style.transform=`scaleX(${eio(seg(t,P.s+0.12,0.45)).toFixed(4)})`}}
   // ---- tela final ----
   const E=$('end');if(te<0){E.style.opacity=0}else{E.style.opacity=1;
     $('endbg').style.opacity=0.94*eo3(te/0.4);

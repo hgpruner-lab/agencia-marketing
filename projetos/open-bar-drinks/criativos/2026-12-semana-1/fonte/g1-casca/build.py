@@ -60,18 +60,35 @@ def timeline(vid):
     notes = [dict(s=tl(f, a), e=tl(f, b), text=tx) for (f, a, b, tx) in v.get('notes', [])]
     if not v['segs']:
         raise SystemExit(vid + ': casca sem trechos. Preencher segs em specs.py com os tempos do bruto da G1.')
-    d = dict(id=vid, notes=notes, titleOut=v.get('title_out', 0), fps=FPS, tEnd=t, dur=round(t + end, 4), story=bool(v.get('story')), wa=v.get('wa', ''), pill=v.get('pill', ''), segs=segs, shots=shots, words=words, whips=whips,
+    def card_ph(ph):
+        q = dict(ph); q['s'] = tl(*ph['s']); q['e'] = tl(*ph['e'])
+        q['items'] = [dict(it, t=tl(*it['t'])) for it in ph.get('items', [])]
+        if 'strike' in ph: q['strike'] = tl(*ph['strike'])
+        return q
+    card = [card_ph(ph) for ph in v.get('card', [])]
+    plates = [dict(s=tl(f, a), e=tl(f2, b), lines=ln) for (f, a, f2, b, ln) in v.get('plates', [])]
+    d = dict(id=vid, notes=notes, card=card, plates=plates, layout=v.get('layout', {}), seal=v.get('seal', True), iconDur=v.get('icon_dur', 1.35), titleOut=v.get('title_out', 0), fps=FPS, tEnd=t, dur=round(t + end, 4), story=bool(v.get('story')), wa=v.get('wa', ''), pill=v.get('pill', ''), segs=segs, shots=shots, words=words, whips=whips,
              icons=icons, titles=v['titles'], cta=v['cta'])
     return d, src
 
 
+def brute(f):
+    for ext in ('.MOV', '.mov', '.MP4', '.mp4'):
+        p = os.path.join(BRUTOS, f'IMG_{f}{ext}')
+        if os.path.exists(p): return p
+    raise SystemExit('bruto nao encontrado: IMG_' + f)
+
+
 def frames(vid):
+    if V[vid].get('comp'):   # G1 com fundo de bar: recorte + composicao (../g1-recorte/compose.py)
+        subprocess.run([sys.executable, os.path.join(P, 'g1-recorte', 'compose.py'), vid], check=True)
+        return
     d, src = timeline(vid)
     procs = []
     for sg, (f, a, b, t0) in zip(d['segs'], src):
         o = os.path.join(SCR, 'clips', sg['dir'])
         os.makedirs(o, exist_ok=True)
-        cmd = ['ffmpeg', '-v', 'error', '-y', '-ss', f'{a:.3f}', '-i', os.path.join(BRUTOS, f'IMG_{f}.MOV'), '-vf', TM,
+        cmd = ['ffmpeg', '-v', 'error', '-y', '-ss', f'{a:.3f}', '-i', brute(f), '-vf', TM,
                '-frames:v', str(sg['n']), '-q:v', '3', os.path.join(o, '%04d.jpg')]
         procs.append(subprocess.Popen(cmd))
         if len(procs) >= 2:
@@ -137,7 +154,7 @@ def audio(vid):
     os.makedirs(os.path.join(SCR, 'audio'), exist_ok=True)
     inp, fc = [], []
     for i, (f, a, b, t0) in enumerate(src):
-        inp += ['-ss', f'{a:.3f}', '-t', f'{b-a:.4f}', '-i', os.path.join(BRUTOS, f'IMG_{f}.MOV')]
+        inp += ['-ss', f'{a:.3f}', '-t', f'{b-a:.4f}', '-i', brute(f)]
         dur = b - a
         fc.append(f"[{i}:a]aresample=48000,aformat=channel_layouts=mono,atrim=0:{dur:.4f},asetpts=N/SR/TB,"
                   f"afade=t=in:d=0.012,afade=t=out:st={dur-0.03:.4f}:d=0.03[a{i}]")
