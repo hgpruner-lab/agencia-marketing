@@ -14,6 +14,8 @@
 | **P06 em 9:16** (para o ST04 / S10) | qui 17/12 | 7 telas 1080x1920 | Repost do carrossel nos stories | `P06-st-01.png` a `P06-st-07.png` | idem (sem "arraste"; o adesivo de link entra no app) |
 | **P11** "E quem não bebe?" | dom 20/12 18h | Carrossel 1080x1350, 5 telas | Confiança: opção sem álcool de verdade (diferencial) | `P11-01.png` a `P11-05.png` | Solicite seu orçamento + WhatsApp |
 
+| **ST05-3** (story de prova social, sex 18/12) | 18/12 | Story 1080x1920, 9,8 s | Corte do D05 em 9:16, sem título e sem tela final; selo, etiqueta "Confraternização de empresa", legenda e "Beba com moderação" | `ST05-3.mp4` (feito no motor dos depoimentos: `2026-12-09-depoimentos/fonte-motion/specs.py`, chave `ST05-3`) | adesivo de link no app |
+
 Capas: a capa do P46 é `P46-capa.png` (quadro de 1,6 s com o gancho A, sem a legenda de apoio; o título fica dentro do recorte 4:5 da grade). Nos carrosséis a capa é a tela `-01`.
 
 Identidade em todas: a do orçamento e do site (creme #f4eee3, preto #12100d, dourado #c9a25e, dourado escuro #8a6730; títulos em Noto Serif Display, caixa alta, com a barra dourada à esquerda; texto em Inter; lista com losango dourado). Nada de rosa ou lilás no layout. O motion do P46 é o mesmo dos depoimentos (título em placa no quadro 0, selo girando, transições suaves, tela final animada), trocado para essa paleta e essas fontes.
@@ -26,7 +28,7 @@ Identidade em todas: a do orçamento e do site (creme #f4eee3, preto #12100d, do
 | 2,9 a 4,6 s | Detalhe da orquídea (IMG_7789), zoom | "O bloco de gelo vai no ponche do *welcome drink*." (2,95 a 5,15 s) |
 | 4,6 a 7,0 s | Vista de cima: gelo, taças com morango e pétalas, vela (IMG_7850), descida lenta | "Clericot com morango e pétalas em *cada taça*." (5,25 a 7,45 s) |
 | 7,0 a 9,7 s | Clipe de 2,7 s girando na mesa (IMG_7870) | "A mesa pronta para *receber quem chega*." (7,55 a 9,65 s) |
-| 9,7 a 14,7 s | Tela final: logo, "Welcome drink com a cara do *seu evento*", botão **Solicite seu orçamento**, WhatsApp (48) 99960-2898, link na bio · @whdrinks | 5 s |
+| 9,7 a 14,7 s | Tela final: logo, "Welcome drink com a cara do *seu evento*", botão **Solicite seu orçamento** (sem cursor), WhatsApp (48) 99960-2898, link na bio · @whdrinks | 5 s |
 
 - **3 variações de gancho** (mesmo vídeo, só muda o título dos 3 primeiros segundos): A "Esse gelo tem uma *orquídea* dentro." · B "Olha o que tem *dentro* desse gelo." · C "Seu welcome drink pode ser *assim*."
 - "Beba com moderação" fixo do quadro 0 ao fim (clericot tem álcool). Transições cruzadas de 0,42 s com leve zoom e desfoque (o Henrique pediu transições suaves). Selo "WH Drinks · Premium Cocktailing" girando no canto.
@@ -35,18 +37,18 @@ Identidade em todas: a do orçamento e do site (creme #f4eee3, preto #12100d, do
 
 ## P03 · carrossel "Do welcome drink ao último drink da noite"
 
-Ordem de quem chega, todas do aniversário de 05/12 (o tipo do evento está na capa: "Uma festa de aniversário"). Sem as fotos do gelo com orquídea (ficam só no P46).
+Ordem de quem chega, todas do aniversário de 05/12 (o tipo do evento está na capa: "Uma festa de aniversário"). O gelo com orquídea não aparece em nenhuma tela: é o gancho do P46, que sai às 21h do mesmo dia (telas 02 e 03 recortadas na revisão de 10/12).
 
 | Tela | Foto | Título / etiqueta | Texto |
 |---|---|---|---|
 | 01 capa | IMG_7830 (bartender com a coqueteleira, fim de tarde) | Do welcome drink ao último drink da noite | Uma festa de aniversário, do fim de tarde até a noite. |
-| 02 | IMG_7845 (mesa de welcome drink) | A chegada · Welcome drink | A mesa de boas-vindas já está pronta quando o primeiro convidado chega. |
-| 03 | IMG_7848 (taças de clericot) | O primeiro brinde · Clericot | Taças servidas com morango e pétalas. Ninguém espera para começar a festa. |
+| 02 | IMG_7845 recortada só na mesa com as taças (sem o gelo) | A chegada · Welcome drink | A mesa de boas-vindas já está pronta quando o primeiro convidado chega. |
+| 03 | IMG_7848 recortada nas taças e no ponche (sem o gelo) | O primeiro brinde · Clericot | Taças servidas com morango e pétalas. Ninguém espera para começar a festa. |
 | 04 | IMG_7828 (os 2 módulos) | O bar montado · 2 módulos | Bar móvel espelhado, montado e abastecido antes de a festa começar. |
 | 05 | IMG_7833 (plano aberto, sol) | Fim de tarde · Balcão aberto | Bartenders com mais de 10 anos de experiência atrás do balcão. |
-| 06 | IMG_7837 (coqueteleira no alto) | Feito na hora · Coqueteleira | Cada drink do cardápio da festa sai batido na hora. |
+| 06 | IMG_7837 (coqueteleira no alto) | Feito na hora · Coqueteleira | Cada drink do cardápio da festa sai preparado na hora. |
 | 07 | IMG_7822 (águas saborizadas) | Águas saborizadas · Sem álcool | Pepino, frutas e hortelã na suqueira, para hidratar a noite toda. |
-| 08 | IMG_7909 (taça na base de LED) | À noite · Taça iluminada | Base de LED e o nome da festa no papel de arroz: o último drink também é especial. ("Nome da cliente desfocado.") |
+| 08 | IMG_7909 (taça na base de LED) | À noite · Taça iluminada | Base de LED e o nome da festa no papel de arroz: o último drink também é especial. |
 | 09 | Tela final | Solicite seu orçamento | WhatsApp (48) 99960-2898 · link na bio · Beba com moderação |
 
 Tratamento: rótulos desfocados (Aperol, Bacardí, tapete Verve, garrafas de espumante), QR code desfocado, nome da aniversariante desfocado nas plaquinhas (7845, 7848, 7822) e na guarnição da 7909; luz lilás corrigida na 7845 e 7848; uma convidada sentada ao fundo da 7845 ficou desfocada (canto superior direito). Rosto só dos bartenders (autorizados pelo Henrique em 10/12).
@@ -59,7 +61,7 @@ Fotos já tratadas dos PDFs de apresentação (`criativos/2026-12-09-pdfs-aprese
 
 ## P11 · carrossel "E quem não bebe?"
 
-01 capa com a pergunta real sobre a foto das águas saborizadas (IMG_7821) · 02 "Os mesmos drinks, do jeito que o convidado pedir": Penicillin, Moscow Mule, Caipirinha (limão, maracujá e morango), Mojito, Bramble, com a etiqueta "Opção com/sem álcool" · 03 "Mesmo capricho": ilustração de IA (`ia/prontas/sem-alcool_4x5.png`) **com o selo "Imagem ilustrativa (IA)"** · 04 "Ninguém fica de fora do brinde": quem vai dirigir, gestantes, quem não bebe por escolha, quem quer uma pausa + águas saborizadas · 05 "Todo mundo no mesmo brinde: Solicite seu orçamento".
+01 capa com a pergunta real sobre a foto das águas saborizadas (IMG_7821) · 02 "Os mesmos drinks, do jeito que o convidado pedir": Penicillin, Moscow Mule, Caipirinha (limão, maracujá e morango), Mojito, Bramble, com a etiqueta "Opção com/sem álcool" · 03 "Mesmo capricho": ilustração de IA (`ia/prontas/sem-alcool_4x5.png`) **com o selo "Imagem ilustrativa (IA)"** · 04 "Ninguém fica de fora do brinde": quem vai dirigir, gestantes, quem não bebe por escolha, quem quer uma pausa + "dá para incluir águas saborizadas na suqueira" · 05 "Todo mundo no mesmo brinde: Solicite seu orçamento".
 
 ## O que ficou esperando gravação
 
@@ -87,3 +89,10 @@ Texto dos carrosséis: `fonte/carrosseis.js`. Linha do tempo e textos do P46: `f
 4. **P11-03 é imagem de IA** (selo na tela). O drink da ilustração é vermelho, com fruta vermelha: não é um drink específico do cardápio.
 5. O P46 e o P03 mostram o aniversário de 05/12 como "festa"; nenhuma peça diz que é evento grande.
 6. Henrique: o P46 tem trilha própria sem voz; se for pôr música no app, baixar o volume do vídeo.
+
+## Revisão de 10/12 (`revisoes/2026-12-10-lote-semana-1.md`): o que mudou
+- P03-08 sem a anotação interna; P03-02 e P03-03 sem o gelo com orquídea; P03-06 "preparado na hora".
+- P11-03 "sem álcool"; P11-04 "E dá para incluir águas saborizadas na suqueira."
+- P06-06 e P06-st-06 com o reflexo da convidada desfocado.
+- P46 (A, B e C) sem o cursor na tela final.
+- Novo: `render/ST05-3.mp4`.
