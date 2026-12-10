@@ -192,6 +192,7 @@ ST = {
     'S7': [('2429', 18.17, 24.45, WIDE, 'cold',
             "A@18.19 gente@18.27 sabia@18.55 que@19.11|19.57 na@19.81 *degustação@19.95 a@20.73 gente@20.81 teve@21.23 a@21.53 *segurança@21.61 de@22.17 que@22.31 "
             "iríamos@22.49 ter@23.03 muita@23.21 *qualidade.@23.47|24.39", [(19.78, OLIVE), (22.15, TWO)])],
+    'ST05-3': [_d5[0], _t(_d5[1], 'whip'), _d5[4]],   # semana 1, ST05 (18/12): corte do D05 (~10 s)
     'S8': [('2430', 62.70, 66.60, RED, 'cold', "Realmente@62.75|63.67 é@63.93 um@64.11 *diferencial@64.31|65.26 muito@65.47 *grande.@65.81|66.57", []),
            ('2430', 69.75, 72.40, TWO, 'punch', "Tu@69.77 percebe@69.89|70.38 quando@70.79 alguém@71.03 *ama@71.35 o@71.53 que@71.59 *faz.@71.75|72.36", [])],
 }
