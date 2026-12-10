@@ -1,0 +1,382 @@
+<title>Painel de gravação · WH Drinks</title>
+<meta name="claude:search" content="Painel de gravação para celular com os roteiros de Reels e stories do mês, separados por sessão de gravação. Cada vídeo tem um cartão com o gancho em letra grande, a cola em tópicos, a chamada final, o enquadramento e a referência, além de um teleprompter em tela cheia com rolagem automática. Marca o que já foi gravado e mostra o progresso. Parecido com uma cola de gravação ou um roteiro de set.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif+Display:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work, everyday: uma cola de set, para usar atrás do bar com o celular na mão
+   IDEA a ficha de roteiro de um set de filmagem, no papel creme da WH
+   PICTURE a grade dos 42 vídeos (um quadrado por vídeo, por sessão) que vai se enchendo de dourado
+   COLOUR creme #f4eee3, preto #12100d, dourado #c9a25e; à noite o preto vira o fundo
+   TYPE Noto Serif Display (ganchos e títulos) + Inter (tudo o mais)
+   LAYOUT faixa preta com a próxima sessão e a grade; filtros fixos; cartões em uma coluna (duas no computador) */
+:root{color-scheme:light dark;--bg:light-dark(#f4eee3,#12100d);--ink:light-dark(#12100d,#f4eee3);--card:light-dark(#fffaf1,#1c1915);--line:light-dark(#ddd3c2,#38322a);--mute:light-dark(#5f574b,#b9ae9c);--gold:#c9a25e;--goldink:light-dark(#7a5a1f,#dcbb7c);--ok:light-dark(#2f6b3a,#8fd19b);--redo:light-dark(#a3361f,#f0907a);--band:#12100d;--bandink:#f4eee3}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+.pad{padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+a{color:var(--goldink)}
+button{font:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+h1,h2,.serif{font-family:"Noto Serif Display",Georgia,serif;font-weight:600;letter-spacing:-.01em;line-height:1.08}
+.top{background:var(--band);color:var(--bandink);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 20px);padding-bottom:22px}
+.top h1{font-size:clamp(28px,6vw,42px);margin:0 0 4px}
+.top .sub{color:#cbbfa9;margin:0 0 18px;font-size:15px}
+.hero{display:grid;gap:18px}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}}
+.next{border:1px solid #3a3329;border-radius:14px;padding:16px;background:#1b1813}
+.next .k{color:var(--gold);font-weight:600;font-size:14px;margin:0}
+.next h2{font-size:clamp(24px,5vw,32px);margin:4px 0 8px;color:#fff}
+.next dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:0 0 10px;font-size:15px}
+.next dt{color:#a89c87}
+.next dd{margin:0}
+.next details summary{color:var(--gold);font-weight:600;font-size:15px;padding:6px 0}
+.next ul{margin:6px 0 0;padding-left:20px;font-size:15px;color:#e6dccb}
+.prog{display:flex;flex-direction:column;gap:10px}
+.big{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.big b{font-family:"Noto Serif Display",Georgia,serif;font-size:clamp(44px,10vw,64px);line-height:1;color:var(--gold)}
+.big span{color:#cbbfa9}
+.grid{display:grid;gap:8px}
+.grow{display:grid;grid-template-columns:3.2em 1fr;align-items:center;gap:8px}
+.grow small{color:#a89c87;font-weight:600;font-size:13px}
+.cells{display:flex;flex-wrap:wrap;gap:5px}
+.cell{width:30px;height:30px;border-radius:5px;border:1px solid #4a4134;background:transparent;padding:0;color:#8a7f6c;font-size:10px;font-weight:600}
+.cell.st{border-radius:50%}
+.cell.done{background:var(--gold);border-color:var(--gold);color:#12100d}
+.cell.redo{border-color:#e07a5f;color:#e07a5f}
+.legend{font-size:13px;color:#a89c87}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-block:10px}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
+.row{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.row+.row{margin-top:8px}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600;min-height:40px;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip .n{font-weight:500;opacity:.7;margin-left:4px}
+.chip.falta[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#12100d}
+main{padding-block:18px 60px}
+.sess{margin:22px 0 10px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+.sess h2{font-size:26px;margin:0}
+.sess p{margin:0;color:var(--mute);font-size:15px}
+.cards{display:grid;gap:14px}
+@media(min-width:900px){.cards{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;scroll-margin-top:130px}
+.card.done{border-color:var(--gold)}
+.card.flash{outline:3px solid var(--gold)}
+.head{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:14px;color:var(--mute)}
+.id{font-weight:700;color:var(--ink);font-size:15px}
+.tag{border:1px solid var(--line);border-radius:6px;padding:1px 7px;font-weight:600;font-size:13px}
+.tag.reels{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.state{margin-left:auto;font-weight:700;font-size:13px}
+.state.ok{color:var(--ok)}
+.state.redo{color:var(--redo)}
+.hook{font-family:"Noto Serif Display",Georgia,serif;font-size:clamp(24px,6.2vw,30px);line-height:1.15;margin:12px 0 10px;font-weight:600}
+.tela{display:inline-block;background:var(--band);color:#fff;border-radius:8px;padding:6px 10px;font-weight:700;font-size:15px;margin:0 0 8px}
+.tela::before{content:"Tela: ";color:var(--gold);font-weight:600}
+.vis{font-size:15px;color:var(--mute);margin:0 0 6px}
+.alt{font-size:15px;margin:6px 0 4px}
+.alt summary{color:var(--goldink);font-weight:600;padding:4px 0}
+.alt ol{margin:4px 0 0;padding-left:20px}
+.sec{border-top:1px solid var(--line);margin-top:12px;padding-top:10px}
+.lab{font-size:13px;font-weight:700;color:var(--goldink);margin:0 0 4px}
+.cola{margin:0;padding-left:0;list-style:none;counter-reset:c}
+.cola li{counter-increment:c;display:grid;grid-template-columns:28px 1fr;font-size:17px;font-weight:600;padding:3px 0}
+.cola li::before{content:counter(c);font-family:"Noto Serif Display",Georgia,serif;color:var(--gold);font-size:19px}
+.full summary{color:var(--goldink);font-weight:600;font-size:15px;padding:6px 0}
+.full ol{margin:4px 0 0;padding-left:20px;font-size:16px}
+.full li{margin-bottom:6px}
+.txt{margin:0;font-size:15px}
+.cta{font-weight:600;font-size:17px;margin:0 0 6px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
+.fact{background:var(--bg);border-radius:10px;padding:8px 10px}
+.fact b{display:block;font-size:20px;font-family:"Noto Serif Display",Georgia,serif}
+.fact span{font-size:13px;color:var(--mute)}
+.small{font-size:14px;color:var(--mute);margin:0}
+.link-id{font-weight:700;text-decoration:underline;text-underline-offset:2px;background:none;border:0;padding:0;color:var(--goldink);font-size:inherit}
+.ref{overflow-wrap:anywhere}
+.act{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.btn{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:12px;padding:10px 14px;font-weight:700;font-size:15px;min-height:46px}
+.btn.tp{background:var(--band);color:#fff;border-color:var(--band);flex:1 1 100%}
+.btn.rec{background:var(--gold);border-color:var(--gold);color:#12100d;flex:1}
+.btn.rec[aria-pressed=true]{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.redo{flex:1}
+.btn.redo[aria-pressed=true]{border-color:var(--redo);color:var(--redo)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.obs{width:100%;margin-top:8px;font:16px Inter,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.empty{padding:30px 0;color:var(--mute)}
+.info{display:grid;gap:14px;margin-top:30px}
+@media(min-width:900px){.info{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.box{border:1px solid var(--line);border-radius:16px;padding:16px;background:var(--card)}
+.box h2{font-size:24px;margin:0 0 8px}
+.box ol,.box ul{margin:0;padding-left:20px}
+.box li{margin-bottom:6px}
+.acc details{border-top:1px solid var(--line);padding:8px 0}
+.acc summary{font-weight:700;padding:4px 0}
+.acc ul{margin:6px 0 0}
+.note{font-size:14px;color:var(--mute);margin:10px 0 0}
+.sync{font-size:13px;color:#a89c87;margin-top:6px}
+/* teleprompter */
+#tp{position:fixed;inset:0;z-index:50;background:#000;color:#fff;display:flex;flex-direction:column}
+#tp .scr{flex:1;min-height:0;overflow-y:auto;padding:30vh max(6vw,18px) 70vh;font:700 clamp(34px,8.5vw,64px)/1.28 Inter,sans-serif;scrollbar-width:none}
+#tp .scr p{margin:0 0 .9em}
+#tp .scr .g{color:var(--gold)}
+#tp .scr .m{font-size:.42em;font-weight:600;color:#9c917f;margin:0 0 .4em}
+#tp .ctl{display:flex;gap:8px;align-items:center;padding:10px max(4vw,12px) calc(10px + env(safe-area-inset-bottom,0px));background:#111;flex-wrap:nowrap}
+#tp .ctl button{background:#2a2620;color:#fff;border:0;border-radius:10px;min-height:46px;min-width:46px;padding:0 14px;font-weight:700;font-size:16px}
+#tp .ctl .play{background:var(--gold);color:#000;flex:1}
+#tp .spd{color:#cbbfa9;font-size:14px;white-space:nowrap}
+#tp .hint{position:absolute;top:calc(env(safe-area-inset-top,0px) + 10px);left:0;right:0;text-align:center;color:#6f665a;font:600 13px Inter,sans-serif;pointer-events:none}
+#tp .guide{position:absolute;left:0;right:0;top:30vh;height:0;border-top:2px solid rgba(201,162,94,.35);pointer-events:none}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+
+<header class="top pad">
+  <div class="wrap">
+    <h1>Painel de gravação · WH Drinks</h1>
+    <p class="sub">Reels e stories de dezembro e começo de janeiro, por sessão. Abra o cartão, leia o gancho, grave, marque.</p>
+    <div class="hero">
+      <section class="next" id="next" aria-label="Próxima sessão"></section>
+      <section class="prog" aria-label="Progresso">
+        <div class="big"><b id="count">0</b><span id="countTxt">de 42 gravados</span></div>
+        <div class="grid" id="grid"></div>
+        <p class="legend">Quadrado = Reels · círculo = story · dourado = gravado · borda vermelha = refazer. Toque para ir ao vídeo.</p>
+        <p class="sync" id="sync">Conectando para salvar o progresso…</p>
+      </section>
+    </div>
+  </div>
+</header>
+
+<nav class="bar pad" aria-label="Filtros">
+  <div class="wrap">
+    <div class="row" id="fSess"></div>
+    <div class="row" id="fFmt"></div>
+  </div>
+</nav>
+
+<main class="pad">
+  <div class="wrap">
+    <div id="list"></div>
+    <div class="info">
+      <section class="box">
+        <h2>Como subir</h2>
+        <ol>
+          <li>Terminou a sessão: suba os <b>arquivos originais</b> (sem editar, sem compactar) na <a href="https://drive.google.com/drive/folders/1Vw0fJ_ABnUT57VWXzsYDgWsOA9E5040q">pasta de gravações no Drive</a>.</li>
+          <li>O nome do arquivo começa pelo id do vídeo: <b>G1-01 take2.mov</b>, <b>G1-S3 take1.mov</b>.</li>
+          <li>Marque aqui "Gravado" e, se quiser, escreva na obs qual take ficou melhor.</li>
+          <li>Avise o CEO no chat: "subi a G1". O Editor começa a montar a partir daí.</li>
+        </ol>
+      </section>
+      <section class="box acc">
+        <h2>Regras de gravação</h2>
+        <details><summary>Câmera e enquadramento</summary><ul><li>Celular na vertical, câmera traseira 1x, 1080p ou 4K a 30 qps. Limpe a lente.</li><li>Tripé na altura dos olhos, a 1 m. Peito para cima, espaço livre acima da cabeça, nada importante nos 20% de baixo.</li><li>Sempre o mesmo lugar: atrás do bar, logo WH ou bar montado ao fundo.</li></ul></details>
+        <details><summary>Luz</summary><ul><li>De frente para a janela ou luminária na frente do rosto. Nunca janela atrás.</li><li>Luz do bar acesa ao fundo ajuda.</li></ul></details>
+        <details><summary>Som</summary><ul><li>Microfone de lapela, se tiver. Sem lapela: celular a 1 m.</li><li>Ar-condicionado e música desligados.</li></ul></details>
+        <details><summary>Takes</summary><ul><li>Gancho 3 vezes, de jeitos diferentes (tom, gesto, frase curta e longa).</li><li>O resto 2 vezes. Errou? Pare, respire e repita só a frase.</li><li>1 take de 5 s em silêncio sorrindo para a câmera (vira final e capa).</li></ul></details>
+        <details><summary>Começo e fim</summary><ul><li>3 s de silêncio antes de falar e depois de terminar.</li><li>A primeira palavra já é o gancho: sem "oi, gente".</li><li>No fim, CTA olhando para a câmera e fique parado 2 s.</li></ul></details>
+        <details><summary>Sempre vale</summary><ul><li>Só adultos que aparentam 25+ com bebida, ninguém bebendo em close, rótulos virados.</li><li>"Flair", nunca "show". Sem preço.</li></ul></details>
+      </section>
+    </div>
+  </div>
+</main>
+
+<div id="tp" hidden role="dialog" aria-label="Teleprompter">
+  <div class="hint">Toque no texto para pausar ou continuar</div>
+  <div class="guide"></div>
+  <div class="scr" id="tpScr"></div>
+  <div class="ctl">
+    <button id="tpClose" aria-label="Fechar">✕</button>
+    <button id="tpBack" aria-label="Voltar ao início">⟲</button>
+    <button id="tpSlow" aria-label="Mais devagar">−</button>
+    <span class="spd" id="tpSpd"></span>
+    <button id="tpFast" aria-label="Mais rápido">+</button>
+    <button class="play" id="tpPlay">Começar</button>
+  </div>
+</div>
+
+<script id="dados" type="application/json">/*__DATA__*/</script>
+<script>
+{
+const SESS = JSON.parse(document.getElementById('dados').textContent);
+const ITEMS = [];
+SESS.forEach(s => s.itens.forEach(i => { i.sess = s.id; ITEMS.push(i); }));
+const BY = Object.fromEntries(ITEMS.map(i => [i.id, i]));
+const BYPOST = {}; ITEMS.forEach(i => { if (i.post) BYPOST[i.post] = i.id; if (i.story && !BYPOST[i.story]) BYPOST[i.story] = i.id; });
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const DIAS = ['dom','seg','ter','qua','qui','sex','sáb'];
+const pd = s => { const [y,m,d] = s.slice(0,10).split('-').map(Number); return new Date(y, m-1, d); };
+const fd = s => { const d = pd(s); return DIAS[d.getDay()] + ', ' + String(d.getDate()).padStart(2,'0') + '/' + String(d.getMonth()+1).padStart(2,'0'); };
+const hm = s => s.length > 10 ? ' às ' + s.slice(11,16).replace(':00','h').replace(':','h') : '';
+const store = {get(k,d){try{const v=localStorage.getItem('whp:'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('whp:'+k,JSON.stringify(v))}catch(e){}}};
+
+let state = store.get('estado', {});
+let canWrite = false, dbRef = null;
+const f = Object.assign({sess:'', fmt:'', falta:false}, store.get('filtro', {}));
+
+function today(){ const n = new Date(); return new Date(n.getFullYear(), n.getMonth(), n.getDate()); }
+function nextSession(){
+  const t = today();
+  const pend = s => s.itens.some(i => (state[i.id]||{}).status !== 'gravado');
+  return SESS.find(s => pd(s.data) >= t && pend(s)) || SESS.find(pend) || SESS[SESS.length-1];
+}
+if (!f.sess && !store.get('filtro', null)) f.sess = nextSession().id;
+
+function renderNext(){
+  const s = nextSession();
+  const done = s.itens.filter(i => (state[i.id]||{}).status === 'gravado').length;
+  const d = pd(s.data), t = today();
+  const diff = Math.round((d - t) / 864e5);
+  const quando = diff === 0 ? 'hoje' : diff === 1 ? 'amanhã' : diff > 1 ? 'em ' + diff + ' dias' : 'atrasada';
+  const r = s.itens.filter(i=>i.formato==='Reels').length, st = s.itens.length - r;
+  document.getElementById('next').innerHTML =
+    `<p class="k">Próxima sessão · ${esc(quando)}</p>
+     <h2>${esc(s.id)} · ${esc(fd(s.data))}</h2>
+     <dl><dt>Onde</dt><dd>${esc(s.local)}</dd>
+     <dt>Duração</dt><dd>${esc(s.duracao_min)} min · ${r} Reels e ${st} stories</dd>
+     <dt>Quem</dt><dd>${esc(s.quem.join(', '))}</dd>
+     <dt>Feito</dt><dd>${done} de ${s.itens.length}</dd></dl>
+     <details ${matchMedia('(min-width:900px)').matches?'open':''}><summary>O que levar (${s.levar.length})</summary><ul>${s.levar.map(l=>`<li>${esc(l)}</li>`).join('')}</ul></details>`;
+}
+
+function renderGrid(){
+  const n = ITEMS.filter(i => (state[i.id]||{}).status === 'gravado').length;
+  document.getElementById('count').textContent = n;
+  document.getElementById('countTxt').textContent = 'de ' + ITEMS.length + ' gravados';
+  document.getElementById('grid').innerHTML = SESS.map(s => `<div class="grow"><small>${esc(s.id)}</small><div class="cells">${
+    s.itens.map(i => { const st = (state[i.id]||{}).status;
+      return `<button class="cell ${i.formato==='Story'?'st':''} ${st==='gravado'?'done':st==='refazer'?'redo':''}" data-go="${esc(i.id)}" aria-label="${esc(i.id)} ${esc(i.formato)}${st?' '+esc(st):''}">${esc(i.id.split('-')[1])}</button>`; }).join('')
+  }</div></div>`).join('');
+}
+
+function chip(label, on, attrs, n, cls=''){ return `<button class="chip ${cls}" aria-pressed="${on}" ${attrs}>${esc(label)}${n!=null?`<span class="n">${n}</span>`:''}</button>`; }
+function renderFilters(){
+  const left = s => s.itens.filter(i => (state[i.id]||{}).status !== 'gravado').length;
+  document.getElementById('fSess').innerHTML = chip('Todas', f.sess==='', 'data-sess=""') + SESS.map(s => chip(s.id + ' · ' + fd(s.data).split(', ')[1], f.sess===s.id, `data-sess="${esc(s.id)}"`, left(s))).join('');
+  const nR = ITEMS.filter(i=>i.formato==='Reels').length;
+  document.getElementById('fFmt').innerHTML = chip('Só o que falta', f.falta, 'data-falta', null, 'falta') + chip('Reels e stories', f.fmt==='', 'data-fmt=""') + chip('Reels', f.fmt==='Reels', 'data-fmt="Reels"', nR) + chip('Stories', f.fmt==='Story', 'data-fmt="Story"', ITEMS.length-nR);
+}
+
+const ID_RE = /\b(G\d-S?\d{2}|G\d-S\d|P\d{2}|ST\d{2})\b/g;
+function linkify(t){
+  return esc(t).replace(ID_RE, m => { const id = BY[m] ? m : BYPOST[m]; return id ? `<button class="link-id" data-go="${esc(id)}">${m}${id!==m?' ('+esc(id)+')':''}</button>` : m; });
+}
+
+function card(i){
+  const st = state[i.id] || {}; const g = st.status === 'gravado', r = st.status === 'refazer';
+  const alts = (i.ganchos_alternativos||[]);
+  const ref = i.referencia || {};
+  const refLink = /^https:\/\//.test(ref.link||'') ? `<a class="ref" href="${esc(ref.link)}" target="_blank" rel="noopener">${esc(ref.titulo || ref.link)}</a>` : esc(ref.titulo||'');
+  return `<article class="card ${g?'done':''}" id="c-${esc(i.id)}">
+    <div class="head"><span class="id">${esc(i.id)}</span><span class="tag ${i.formato==='Reels'?'reels':''}">${i.formato==='Reels'?'Reels '+esc(i.post||''):'Story '+esc(i.story||'')}</span><span>publica ${esc(fd(i.publica_em))}${esc(hm(i.publica_em))}</span>
+    <span class="state ${g?'ok':r?'redo':''}">${g?'Gravado':r?'Refazer':''}</span></div>
+    <p class="hook">“${esc(i.gancho_fala)}”</p>
+    <p class="tela">${esc(i.gancho_tela)}</p>
+    <p class="vis">${esc(i.gancho_visual)}</p>
+    ${alts.length?`<details class="alt"><summary>Alternativas de gancho (${alts.length})</summary><ol>${alts.map(a=>`<li>${esc(a)}</li>`).join('')}</ol></details>`:''}
+    <div class="sec"><p class="lab">Desenvolvimento</p><ol class="cola">${(i.cola||[]).map(c=>`<li>${esc(c)}</li>`).join('')}</ol>
+      <details class="full"><summary>Ver roteiro completo</summary><ol>${(i.desenvolvimento||[]).map(d=>`<li>${esc(d)}</li>`).join('')}</ol></details></div>
+    <div class="sec"><p class="lab">Prova</p><p class="txt">${esc(i.prova)}</p></div>
+    <div class="sec"><p class="lab">CTA</p><p class="cta">“${esc(i.cta_fala)}”</p><p class="tela">${esc(i.cta_tela)}</p></div>
+    <div class="facts"><div class="fact"><b>${esc(i.duracao_s)} s</b><span>duração</span></div><div class="fact"><b>${esc(i.takes)}</b><span>takes (+ gancho 3x)</span></div></div>
+    <div class="sec"><p class="lab">Enquadramento</p><p class="txt">${esc(i.enquadramento)}</p></div>
+    <div class="sec"><p class="lab">Cuidados</p><p class="txt">${esc(i.cuidados)}</p></div>
+    <div class="sec"><p class="lab">Conversa com</p><p class="txt">${linkify(i.conecta_com)}</p></div>
+    <div class="sec"><p class="lab">Referência</p><p class="txt">${refLink}</p></div>
+    <div class="act">
+      <button class="btn tp" data-tp="${esc(i.id)}">Teleprompter</button>
+      <button class="btn rec" data-rec="${esc(i.id)}" aria-pressed="${g}" ${canWrite?'':'disabled'}>${g?'Gravado ✓':'Marcar gravado'}</button>
+      <button class="btn redo" data-redo="${esc(i.id)}" aria-pressed="${r}" ${canWrite?'':'disabled'}>Refazer</button>
+      <input class="obs" id="obs-${esc(i.id)}" data-obs="${esc(i.id)}" placeholder="Obs (ex.: take 2 ficou melhor)" value="${esc(st.obs||'')}" ${canWrite?'':'disabled'} aria-label="Observação ${esc(i.id)}">
+    </div>
+  </article>`;
+}
+
+function renderList(){
+  const keep = i => (!f.sess || i.sess===f.sess) && (!f.fmt || i.formato===f.fmt) && (!f.falta || (state[i.id]||{}).status !== 'gravado');
+  const html = SESS.filter(s => !f.sess || s.id===f.sess).map(s => {
+    const its = s.itens.filter(keep);
+    if (!its.length) return '';
+    return `<div class="sess"><h2>${esc(s.id)} · ${esc(fd(s.data))}</h2><p>${esc(s.local)} · ${esc(s.duracao_min)} min</p></div><div class="cards">${its.map(card).join('')}</div>`;
+  }).join('');
+  document.getElementById('list').innerHTML = html || `<p class="empty">Nada aqui com esses filtros. ${f.falta?'Tudo gravado nesta seleção.':''}</p>`;
+}
+
+function renderAll(){ renderNext(); renderGrid(); renderFilters(); renderList(); }
+renderAll();
+
+function go(id){
+  let el = document.getElementById('c-'+id);
+  if (!el) { f.sess=''; f.fmt=''; f.falta=false; store.set('filtro', f); renderFilters(); renderList(); el = document.getElementById('c-'+id); }
+  if (!el) return;
+  el.scrollIntoView({behavior:'smooth', block:'start'});
+  el.classList.add('flash'); setTimeout(()=>el.classList.remove('flash'), 1600);
+}
+
+async function save(id, patch){
+  const cur = Object.assign({}, state[id]||{}, patch, {quando: new Date().toISOString()});
+  state[id] = cur; store.set('estado', state); renderNext(); renderGrid(); renderFilters();
+  const c = document.getElementById('c-'+id); if (c) { const tmp = document.createElement('div'); tmp.innerHTML = card(BY[id]); c.replaceWith(tmp.firstElementChild); }
+  if (!dbRef) return;
+  try { await dbRef.doc(id).set(cur); setSync('Salvo.'); } catch(e) { setSync('Não consegui salvar agora (' + (e && e.code || 'erro') + '). Fica guardado neste aparelho.'); }
+}
+function setSync(t){ document.getElementById('sync').textContent = t; }
+
+document.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.go) return go(b.dataset.go);
+  if (b.dataset.sess !== undefined) { f.sess = b.dataset.sess; store.set('filtro', f); renderFilters(); renderList(); return; }
+  if (b.dataset.fmt !== undefined) { f.fmt = b.dataset.fmt; store.set('filtro', f); renderFilters(); renderList(); return; }
+  if (b.hasAttribute('data-falta')) { f.falta = !f.falta; store.set('filtro', f); renderFilters(); renderList(); return; }
+  if (b.dataset.tp) return openTp(BY[b.dataset.tp]);
+  if (b.dataset.rec && canWrite) { const g = (state[b.dataset.rec]||{}).status === 'gravado'; return save(b.dataset.rec, {status: g ? 'pendente' : 'gravado'}); }
+  if (b.dataset.redo && canWrite) { const r = (state[b.dataset.redo]||{}).status === 'refazer'; return save(b.dataset.redo, {status: r ? 'pendente' : 'refazer'}); }
+});
+document.addEventListener('change', e => { const o = e.target.dataset && e.target.dataset.obs; if (o && canWrite) save(o, {obs: e.target.value.slice(0,300)}); });
+
+/* teleprompter */
+const tp = document.getElementById('tp'), scr = document.getElementById('tpScr');
+let speed = store.get('vel', 3), playing = false, raf = 0, last = 0, acc = 0, lock = null;
+const spdTxt = () => document.getElementById('tpSpd').textContent = 'vel. ' + speed;
+function openTp(i){
+  scr.innerHTML = `<p class="m">${esc(i.id)} · gancho</p><p class="g">${esc(i.gancho_fala)}</p>`
+    + `<p class="m">desenvolvimento</p>` + (i.desenvolvimento||[]).map(d=>`<p>${esc(d)}</p>`).join('')
+    + `<p class="m">CTA · olhe para a câmera</p><p class="g">${esc(i.cta_fala)}</p><p class="m">fique parado 2 s</p>`;
+  tp.hidden = false; scr.scrollTop = 0; acc = 0; setPlay(false); spdTxt();
+  try { const p = tp.requestFullscreen && tp.requestFullscreen(); if (p && p.catch) p.catch(()=>{}); } catch(e){}
+  try { navigator.wakeLock && navigator.wakeLock.request('screen').then(l=>lock=l).catch(()=>{}); } catch(e){}
+}
+function closeTp(){ setPlay(false); tp.hidden = true; try { if (document.fullscreenElement) document.exitFullscreen().catch(()=>{}); } catch(e){} try { lock && lock.release(); } catch(e){} lock = null; }
+function setPlay(p){ playing = p; document.getElementById('tpPlay').textContent = p ? 'Pausar' : (scr.scrollTop > 0 ? 'Continuar' : 'Começar'); cancelAnimationFrame(raf); if (p) { last = performance.now(); raf = requestAnimationFrame(step); } }
+function step(t){ const dt = Math.min(t - last, 100); last = t; acc += dt * speed * 0.018; if (acc >= 1) { const px = Math.floor(acc); acc -= px; scr.scrollTop += px; } if (scr.scrollTop + scr.clientHeight >= scr.scrollHeight - 1) return setPlay(false); if (playing) raf = requestAnimationFrame(step); }
+scr.addEventListener('click', () => setPlay(!playing));
+document.getElementById('tpPlay').onclick = () => setPlay(!playing);
+document.getElementById('tpClose').onclick = closeTp;
+document.getElementById('tpBack').onclick = () => { scr.scrollTop = 0; acc = 0; setPlay(false); };
+document.getElementById('tpSlow').onclick = () => { speed = Math.max(1, speed - 1); store.set('vel', speed); spdTxt(); };
+document.getElementById('tpFast').onclick = () => { speed = Math.min(10, speed + 1); store.set('vel', speed); spdTxt(); };
+document.addEventListener('keydown', e => { if (tp.hidden) return; if (e.key === 'Escape') closeTp(); if (e.key === ' ') { e.preventDefault(); setPlay(!playing); } });
+
+/* banco: coleção "gravados", um doc por vídeo */
+(async () => {
+  const c = window.claude;
+  if (!c || !c.use) { setSync('Progresso só neste aparelho (sem conexão com o banco).'); return; }
+  const [db, user] = await Promise.all([c.use('db'), c.use('user')]);
+  if (!db) { setSync('Progresso só neste aparelho (entre na conta para salvar).'); return; }
+  dbRef = db.collection('gravados');
+  canWrite = (await (user && user.isOwner ? user.isOwner() : false)) ?? false;
+  if (!canWrite) setSync('Só o Henrique marca o que foi gravado. Você está vendo.');
+  const timer = setTimeout(() => setSync('Sem conexão agora: mostrando o que ficou salvo neste aparelho.'), 10000);
+  dbRef.onSnapshot(snap => {
+    if (!snap.metadata || !snap.metadata.fromCache) clearTimeout(timer);
+    const next = {}; snap.docs.forEach(d => { if (BY[d.id]) { const v = d.data(); next[d.id] = {status: String(v.status||''), obs: String(v.obs||''), quando: String(v.quando||'')}; } });
+    if (snap.metadata && snap.metadata.fromCache && !snap.docs.length) return;
+    state = next; store.set('estado', state);
+    if (canWrite) setSync(snap.metadata && snap.metadata.fromCache ? 'Mostrando a última cópia; atualizando…' : 'Progresso salvo e igual no celular e no computador.');
+    const a = document.activeElement; const keepObs = a && a.dataset && a.dataset.obs;
+    if (!keepObs) renderAll(); else { renderNext(); renderGrid(); renderFilters(); }
+  }, err => { clearTimeout(timer); setSync('Não deu para ler o progresso (' + (err && err.code || 'erro') + '). Mostrando o deste aparelho.'); });
+  renderAll();
+})();
+}
+</script>
