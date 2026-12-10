@@ -1,0 +1,149 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="fonts/local.css">
+<style>
+/* WH Drinks · carrosseis da semana 1 · padrao do orcamento/site: creme + preto + dourado, Noto Serif Display + Inter */
+:root{--k:#12100d;--k2:#1a1713;--panel:#221e18;--cr:#f4eee3;--cr2:#e9dfcd;--ink:#1a1712;--ink2:#62574a;--on:#f4eee3;--on2:#aca291;
+  --g:#c9a25e;--g2:#e4c78d;--gd:#8a6730;--bz:#7a5a2b;--serif:'Noto Serif Display',serif;--sans:'Inter',sans-serif;--H:1350px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#777;font-family:var(--sans)}
+.s{position:relative;width:1080px;height:var(--H);overflow:hidden;background:var(--cr);color:var(--ink);margin:0 0 40px;display:flex;flex-direction:column}
+.s.dark{background:var(--k);color:var(--on)}
+em{font-style:normal;color:var(--gd);font-weight:700}
+.dark em{color:var(--g)}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.05;mix-blend-mode:multiply;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.dark .grain{mix-blend-mode:screen;opacity:.04}
+/* topo */
+.top{flex:none;height:96px;display:flex;align-items:center;justify-content:space-between;padding:0 56px;font:700 19px/1 var(--sans);letter-spacing:.28em;text-transform:uppercase;color:var(--bz)}
+.dark .top{color:var(--g)}
+.top b{font-weight:700;color:var(--ink2)}
+.dark .top b{color:var(--on2)}
+/* rodape */
+.foot{position:relative;z-index:3;flex:none;height:84px;display:flex;align-items:center;justify-content:space-between;padding:0 56px;font:500 20px/1 var(--sans);color:var(--ink2)}
+.dark .foot{color:var(--on2)}
+.foot .sw{font:700 18px/1 var(--sans);letter-spacing:.28em;text-transform:uppercase;color:var(--bz);display:flex;align-items:center;gap:14px}
+.dark .foot .sw{color:var(--g)}
+.foot .sw i{display:block;width:56px;height:2px;background:currentColor;position:relative}
+.foot .sw i::after{content:"";position:absolute;right:-1px;top:-6px;width:12px;height:12px;border-top:2px solid currentColor;border-right:2px solid currentColor;transform:rotate(45deg)}
+/* titulo com barra dourada (igual ao orcamento) */
+.t{font:700 76px/1.02 var(--serif);text-transform:uppercase;letter-spacing:.004em;border-left:5px solid var(--gd);padding:4px 0 8px 30px}
+.dark .t{border-color:var(--g)}
+.kick{font:700 21px/1.3 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--gd)}
+.dark .kick{color:var(--g)}
+.sub{font:400 32px/1.4 var(--sans);color:#ddd5c6}
+/* capa */
+.capa .ph{position:relative;flex:1 1 0;min-height:0;overflow:hidden}
+.capa .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.capa .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(18,16,13,.55) 0%,rgba(18,16,13,0) 22%,rgba(18,16,13,0) 62%,rgba(18,16,13,1) 100%)}
+.capa .logo{position:absolute;left:52px;top:44px;width:170px;z-index:2}
+.capa .txt{flex:none;padding:0 56px 6px;margin-top:-120px;position:relative;z-index:2}
+.capa .txt .kick{margin-bottom:22px}
+.capa .txt .t{font-size:80px}
+.capa .txt .sub{margin-top:26px}
+.capa.full .ph{position:absolute;inset:0}
+.capa.full .ph::after{background:linear-gradient(to bottom,rgba(18,16,13,.78) 0%,rgba(18,16,13,0) 20%,rgba(18,16,13,.15) 45%,rgba(18,16,13,.92) 78%,rgba(18,16,13,1) 100%)}
+.capa.full .sp{flex:1 1 0}
+.capa.full .txt{margin-top:0}
+.q .t{text-transform:none;font:italic 600 116px/1.0 var(--serif);border:0;padding:0;color:var(--on)}
+/* foto */
+.foto .ph{position:relative;margin:0 48px;flex:1 1 0;min-height:0;overflow:hidden;background:#000}
+.foto .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cap{flex:none;margin:0 48px;background:var(--k);color:var(--on);display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 32px 26px}
+.cap b{font:700 42px/1.05 var(--serif);text-transform:uppercase}
+.cap span{font:700 18px/1.2 var(--sans);letter-spacing:.26em;text-transform:uppercase;color:var(--g);text-align:right;white-space:nowrap}
+.foto .p{flex:none;padding:34px 56px 0;font:400 35px/1.4 var(--sans);color:var(--ink);min-height:180px}
+.foto .nota{font:500 20px/1.3 var(--sans);color:var(--ink2);margin-top:10px}
+.selo{position:absolute;left:22px;bottom:22px;background:rgba(18,16,13,.82);color:var(--on);font:600 21px/1 var(--sans);padding:12px 18px;letter-spacing:.02em;border:1px solid rgba(201,162,94,.8)}
+/* passo */
+.passo .hd{flex:none;padding:6px 56px 0;display:flex;align-items:flex-start;gap:34px}
+.passo .n{flex:none;font:700 150px/.9 var(--serif);color:var(--gd);letter-spacing:-.02em}
+.dark.passo .n{color:var(--g)}
+.passo .hd .kick{margin:10px 0 14px}
+.passo .hd .t{font-size:62px}
+.passo .p{flex:none;padding:34px 56px 0;font:400 35px/1.42 var(--sans)}
+.passo .ph{position:relative;margin:38px 48px 0;flex:1 1 0;min-height:0;overflow:hidden;background:#000}
+.passo .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+ul.dia{list-style:none;padding:34px 56px 0}
+ul.dia li{position:relative;padding:0 0 0 46px;font:400 35px/1.35 var(--sans);margin-bottom:24px}
+ul.dia li::before{content:"";position:absolute;left:4px;top:15px;width:15px;height:15px;background:var(--gd);transform:rotate(45deg)}
+.dark ul.dia li::before{background:var(--g)}
+ul.dia li b{font-weight:700}
+ul.dia li small{display:block;font:400 26px/1.3 var(--sans);color:var(--ink2);margin-top:4px}
+.dark ul.dia li small{color:var(--on2)}
+.passo .sp,.lista .sp,.cta .sp{flex:1 1 0}
+/* grafico do WhatsApp */
+.wa{margin:44px 48px 0;flex:1 1 0;min-height:0;background:var(--k);color:var(--on);display:flex;flex-direction:column;justify-content:center;padding:0 56px;position:relative;overflow:hidden}
+.wa .bub{align-self:flex-start;background:var(--panel);border:1px solid rgba(201,162,94,.35);padding:24px 30px;font:400 31px/1.38 var(--sans);max-width:760px;border-radius:4px 28px 28px 28px}
+.wa .bub.me{align-self:flex-end;background:var(--g);color:var(--k);border:0;border-radius:28px 4px 28px 28px;margin-top:22px;font-weight:600}
+.wa .num{margin-top:44px;display:flex;align-items:center;gap:20px;font:700 50px/1 var(--serif);color:var(--g);letter-spacing:.01em}
+.wa .num svg{flex:none}
+.wa .lnk{margin-top:16px;font:700 18px/1.2 var(--sans);letter-spacing:.26em;text-transform:uppercase;color:var(--on2)}
+/* lista */
+.lista .hd{flex:none;padding:30px 56px 0}
+.lista .hd .kick{margin-bottom:24px}
+.lista .hd .t{font-size:66px}
+.lista ul.dia{padding-top:46px}
+.lista ul.dia li{font:700 54px/1.15 var(--serif);margin-bottom:34px;padding-left:56px}
+.lista ul.dia li::before{top:22px;width:17px;height:17px}
+.lista ul.dia li small{font:400 31px/1.3 var(--sans);margin-top:8px}
+.lista .note{flex:none;margin:0 56px;display:flex;align-items:center;gap:18px;font:400 29px/1.35 var(--sans);color:var(--on2)}
+.lista .note b{flex:none;font:700 17px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--k);background:var(--g);padding:12px 14px}
+.lista .tag{display:inline-block;margin-left:16px;vertical-align:middle;font:700 15px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--k);background:var(--g);padding:9px 12px;position:relative;top:-6px}
+.lista .ex{flex:none;margin:6px 56px 0;border:1.5px solid var(--g);padding:26px 30px;font:400 31px/1.4 var(--sans);text-align:center}
+/* cta */
+.cta{align-items:center;text-align:center}
+.cta .logo{width:330px;margin-top:118px}
+.cta .ln{width:70px;height:2px;background:var(--g);margin:46px auto 40px}
+.cta .kick{margin-bottom:22px}
+.cta h2{font:700 82px/1.04 var(--serif);text-transform:uppercase;color:var(--on);padding:0 60px}
+.cta .sub{margin-top:26px;padding:0 90px}
+.cta .btn{margin-top:52px;background:var(--g);color:var(--k);font:700 22px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;padding:30px 44px;display:inline-flex;align-items:center;gap:18px}
+.cta .wnum{margin-top:30px;font:700 48px/1 var(--serif);color:var(--on)}
+.cta .bio{margin-top:18px;font:700 18px/1.3 var(--sans);letter-spacing:.26em;text-transform:uppercase;color:var(--g)}
+.cta .adv{flex:none;font:400 20px/1.4 var(--sans);color:var(--on2);padding:0 0 40px}
+/* 9:16 (stories): mais respiro */
+.tall .top{height:200px}
+.tall .foot{height:200px;align-items:flex-start;padding-top:30px}
+</style></head><body>
+<div id="root"></div>
+<script src="carrosseis.js"></script>
+<script>
+const Q=new URLSearchParams(location.search),C=Q.get('c')||'P03',H=+(Q.get('h')||1350),D=CARROSSEIS[C];
+document.documentElement.style.setProperty('--H',H+'px');
+const IM=s=>s.startsWith("..")?s:"img/"+s;
+const mk=s=>(s||'').replace(/\*([^*]+)\*/g,'<em>$1</em>');
+const N=D.telas.length,pad=i=>String(i).padStart(2,'0');
+const WAI='<svg width="46" height="46" viewBox="0 0 44 44"><path d="M22 5C12 5 5 12 5 21c0 3.4 1 6.3 2.8 8.8L6 38l8.6-2.2c2.2 1.1 4.7 1.7 7.4 1.7 10 0 17-7.5 17-16.5S32 5 22 5z" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round"/><path d="M16 15c.6-1 1.6-1 2 0l1.4 3.2c.3.7 0 1.3-.5 1.8l-.8.8c1 2 2.6 3.6 4.6 4.6l.8-.8c.5-.5 1.1-.8 1.8-.5l3.2 1.4c1 .4 1 1.4 0 2-1.6 1.2-3.5 1.6-5.4.8-3.6-1.5-6.4-4.3-7.9-7.9-.8-1.9-.4-3.8.8-5.4z" fill="currentColor"/></svg>';
+const beba=D.beba?'Beba com moderação.':'';
+const tp=(i,dark)=>`<div class="top"><span>${pad(i+1)} / ${pad(N)}</span><b>@whdrinks</b></div>`;
+const foot=(i)=>`<div class="foot"><span>${beba}</span>${(i<N-1&&H<=1500)?'<span class="sw">arraste<i></i></span>':''}</div>`;
+let h='';
+D.telas.forEach((s,i)=>{
+  if(s.t==='capa'){
+    h+=`<section class="s dark capa ${s.full?'full':''} ${s.q?'q':''}"><div class="ph"><img src="${IM(s.img)}" style="object-position:${s.pos}"></div>
+      <img class="logo" src="img/logo-wh.png">${s.full?'<div class="sp"></div>':''}
+      <div class="txt"><div class="kick">${s.kick}</div><div class="t">${s.h}</div><div class="sub">${mk(s.sub)}</div></div>${foot(i)}<div class="grain"></div></section>`;
+  } else if(s.t==='foto'){
+    h+=`<section class="s foto">${tp(i)}<div class="ph"><img src="${IM(s.img)}" style="object-position:${s.pos}">${s.ia?'<div class="selo">Imagem ilustrativa (IA)</div>':''}</div>
+      <div class="cap"><b>${s.cap}</b><span>${s.lbl}</span></div><div class="p">${mk(s.p)}${s.nota?'<div class="nota">'+s.nota+'</div>':''}</div>${foot(i)}<div class="grain"></div></section>`;
+  } else if(s.t==='passo'){
+    let body='';
+    if(s.img) body=`<div class="ph"><img src="${IM(s.img)}" style="object-position:${s.pos}"></div>`;
+    else if(s.g==='whats') body=`<div class="wa"><div class="bub">Oi! Quero um orçamento de open bar para o meu evento.</div><div class="bub me">Oi! Qual a data e a cidade? Me conta do evento.</div>
+      <div class="num">${WAI}<span>(48) 99960-2898</span></div><div class="lnk">ou o link na bio · @whdrinks</div></div>`;
+    if(s.itens) body=`<ul class="dia">${s.itens.map(x=>'<li>'+x+'</li>').join('')}</ul>`+(s.img2?`<div class="ph" style="margin-top:14px"><img src="${IM(s.img2)}" style="object-position:${s.pos2}"></div>`:'<div class="sp"></div>');
+    h+=`<section class="s passo">${tp(i)}<div class="hd"><div class="n">${s.n}</div><div><div class="kick">Passo ${+s.n} de 5</div><div class="t">${s.h}</div></div></div>
+      <div class="p">${mk(s.p)}</div>${body}${foot(i)}<div class="grain"></div></section>`;
+  } else if(s.t==='lista'){
+    h+=`<section class="s dark lista">${tp(i,1)}<div class="hd"><div class="kick">${s.kick}</div><div class="t">${s.h}</div></div>
+      <ul class="dia">${s.itens.map(([a,b])=>'<li>'+a+(b?'<small>'+b+'</small>':'')+'</li>').join('')}</ul><div class="sp"></div>
+      ${s.tag?'<div class="note"><b>'+s.tag+'</b><span>'+mk(s.tagtx||'')+'</span></div>':''}${s.extra?'<div class="ex">'+mk(s.extra)+'</div>':''}${foot(i)}<div class="grain"></div></section>`;
+  } else if(s.t==='cta'){
+    h+=`<section class="s dark cta"><img class="logo" src="img/logo-wh.png"><div class="ln"></div><div class="kick">${s.kick}</div><h2>${s.h}</h2><div class="sub">${mk(s.sub)}</div>
+      <div class="btn">${WAI.replace('width="46" height="46"','width="34" height="34"')}<span>Chama no WhatsApp</span></div><div class="wnum">(48) 99960-2898</div><div class="bio">ou pelo link na bio · @whdrinks</div><div class="sp"></div>
+      <div class="adv">${D.beba?'Beba com moderação. Venda e consumo proibidos para menores de 18 anos.':''}</div><div class="grain"></div></section>`;
+  }
+});
+document.getElementById('root').innerHTML=h;
+if(H>1500)document.querySelectorAll('.s').forEach(e=>e.classList.add('tall'));
+</script></body></html>
