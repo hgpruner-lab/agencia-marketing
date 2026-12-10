@@ -25,7 +25,7 @@ Depois de prometer 'sem fila', a semana mostra o como: a parte que o convidado n
 
 ### Semana 3 · 28/12 a 03/01: Virada: 2027 começa agora
 O erro da comissão que deixa o bar para o fim (P22) abre a caixinha #2 de formatura no mesmo dia (ST15). A virada tem brinde para todo mundo: os 5 drinks com ou sem álcool (P49) e o Bramble sem álcool (P25). Depois, o alcance no Sul (P26) e o fechamento da semana com prova: mais de 500 eventos, nota 5,0 no Google e 2027 como o ano dos eventos grandes (P28).
-*Palavra da semana: agora.* Reels gravados desta semana: P28 (01/01), P22 (28/12), P49 (29/12), P25 (30/12), P26 (30/12).
+*Palavra da semana: agora.* Reels gravados desta semana: P22 (28/12), P49 (29/12), P25 (30/12), P26 (30/12), P28 (01/01).
 
 ### Semana 4 · 04 a 12/01: Formaturas e convenções 2027: como escolher o bar certo (e chamar no WhatsApp)
 Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo dia do 'Prova antes de fechar' (P35 + P36); o logo da empresa no drink (P37); uma pergunta real da caixinha (P38); a virada copo plástico x drink de verdade (P40); a oferta direta 'me conta quantas pessoas' (P41) e o fechamento para a comissão: o que decidir em janeiro (P43). Todo vídeo termina em orçamento ou degustação.
