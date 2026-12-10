@@ -184,6 +184,10 @@ def audio(vid):
     put(buf, pop(), 0.12, -27)
     for t in d['whips']:
         put(buf, wh, t - 0.17, -25)
+    for i, sc in enumerate(d.get('scenes', [])):   # troca de modo (pip/tela cheia/foto): whoosh suave
+        pv = d['scenes'][i - 1] if i else None
+        if sc['m'] in ('pip', 'full', 'photo') and not (pv and pv['m'] == sc['m'] and abs(pv['e'] - sc['s']) < 0.05):
+            put(buf, whoosh(0.42, 3 + i), sc['s'] - 0.2, -30)
     for ic in d['icons']:
         put(buf, pop(700, 1150, 0.06), ic['t'], -29)
     if not d['story']:
