@@ -139,13 +139,14 @@
   // fila travando + semaforo vermelho
   S.trava = (t, m) => {
     let o = '';
-    o += counter(30, 640, 260, 80) + bartender(160, 620, 1.2);
+    o += counter(30, 650, 300, 92) + bartender(180, 628, 1.6);
     const red = t >= m.cong;
     for (let i = 0; i < 9; i++) {
       const k = sg(t, i * 0.14, .5);
-      const x = 1050 - (1050 - (340 + i * 30)) * eo(k);
-      const y = 620 - (i % 3) * 120 - Math.floor(i / 3) * 8;
-      o += person(Math.min(x, 560), y - (k < 1 ? Math.abs(Math.sin(k * 8)) * 8 : 0), 1.05, [C, G, GD][i % 3], Math.min(1, k * 3));
+      const col = Math.floor(i / 3), row = i % 3;
+      const tx = 400 + col * 78 + row * 22, x = -80 + (tx + 80) * eo(k);
+      const y = 690 - row * 150;
+      o += person(x, y - (k < 1 ? Math.abs(Math.sin(k * 8)) * 10 : 0), 1.45, [C, G, GD][i % 3], Math.min(1, k * 3));
     }
     const rk = sg(t, m.cong, .3);
     o += `<g transform="translate(830,260)"><rect x="-70" y="-30" width="140" height="330" rx="26" fill="#2a241c" stroke="${K}" stroke-width="7"/><path d="M0 300v150" stroke="${K}" stroke-width="14"/>
@@ -158,14 +159,14 @@
   // bartender sai do balcao com balde de gelo; drink pela metade; pausa
   S.gelo = (t, m) => {
     let o = counter(80, 560, 920, 80);
-    const k = eio(sg(t, 0.35, 1.5)), x = 560 - 470 * k, y = 540 + 130 * k;
-    o += glass(640, 520, 1.1, 0.45);
+    const k = eio(sg(t, 0.35, 1.5)), x = 330 - 230 * k, y = 530 + 150 * k;
+    o += glass(500, 512, 1.3, 0.45);
     const bob = Math.abs(Math.sin(t * 9)) * 8 * (k > 0 && k < 1 ? 1 : 0);
-    o += bartender(x, y - bob, 1.3);
-    o += `<g transform="translate(${f(x + 70)},${f(y + 10 - bob)})"><path d="M-30 -20h60l-8 56h-44z" fill="${G}" stroke="${K}" stroke-width="6" stroke-linejoin="round"/>${cube(-10, -28, .5)}${cube(12, -30, .5, 20)}</g>`;
+    o += bartender(x, y - bob, 1.7);
+    o += `<g transform="translate(${f(x + 82)},${f(y + 18 - bob)}) scale(1.3)"><path d="M-30 -20h60l-8 56h-44z" fill="${G}" stroke="${K}" stroke-width="6" stroke-linejoin="round"/>${cube(-10, -28, .5)}${cube(12, -30, .5, 20)}</g>`;
     const p = sg(t, 0.9, .35), pul = 1 + 0.05 * Math.sin(t * 6);
-    o += `<g transform="translate(780,330) scale(${((p > 0 ? bk(p, 2.4) : 0) * pul).toFixed(3)})"><circle r="110" fill="${G}" stroke="${K}" stroke-width="8"/><rect x="-42" y="-50" width="28" height="100" rx="6" fill="${K}"/><rect x="14" y="-50" width="28" height="100" rx="6" fill="${K}"/></g>`;
-    o += txt(780, 500, 'DRINK PARADO', 40, { c: C, ls: 4, op: p });
+    o += `<g transform="translate(800,290) scale(${((p > 0 ? bk(p, 2.4) : 0) * pul).toFixed(3)})"><circle r="110" fill="${G}" stroke="${K}" stroke-width="8"/><rect x="-42" y="-50" width="28" height="100" rx="6" fill="${K}"/><rect x="14" y="-50" width="28" height="100" rx="6" fill="${K}"/></g>`;
+    o += txt(800, 465, 'DRINK PARADO', 40, { c: C, ls: 4, op: p });
     return o;
   };
   // virada: logo WH + check; a fila se desfaz em particulas
@@ -176,6 +177,8 @@
       o += person(x, 1180 - 30 * d, 1.0, [C, G, GD][i % 3], 1 - eo(d));
       for (let j = 0; j < 5; j++) { const r = (i * 7 + j * 13) % 17; o += `<circle cx="${f(x + (r - 8) * 6 * d)}" cy="${f(1170 - (120 + r * 30) * eo(d))}" r="${f(6 - 4 * d)}" fill="${G}" opacity="${(d > 0 ? 1 - d : 0).toFixed(2)}"/>`; }
     }
+    const lk = sg(t, 0.05, .5);
+    o += `<g transform="translate(540,520) scale(${(lk > 0 ? 0.6 + 0.4 * bk(lk, 2.2) : 0).toFixed(3)}) rotate(${f(-5 * (1 - eo(lk)))})" opacity="${Math.min(1, lk * 2.5).toFixed(2)}"><circle r="330" fill="rgba(201,162,94,.10)"/><image href="assets/logo-wh.png" x="-250" y="-210" width="500" height="420" preserveAspectRatio="xMidYMid meet"/></g>`;
     const ck = sg(t, m.check, .5);
     o += `<g transform="translate(540,930) scale(${(ck > 0 ? bk(ck, 2.2) : 0).toFixed(3)})"><circle r="96" fill="${G}" stroke="${K}" stroke-width="8"/><path d="M-44 2l30 30 58-62" fill="none" stroke="${K}" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="160" stroke-dashoffset="${f(160 * (1 - eio(sg(t, m.check + .1, .35))))}"/></g>`;
     o += txt(540, 1110, 'SEM ESSE PROBLEMA', 46, { c: C, ls: 6, op: sg(t, m.check + .2, .3) });
