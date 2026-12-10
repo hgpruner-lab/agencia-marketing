@@ -30,7 +30,7 @@ def logo_blur(fg, a, src, k):
         LOGO[src] = json.load(open(os.path.join(SCR, 'matte', src, 'logo.json')))['pos']
     pos = LOGO[src]; x, y = pos[min(k, len(pos)) - 1]
     m = np.zeros(fg.shape[:2], np.float32)
-    cv2.ellipse(m, (int(x), int(y)), (62, 42), 0, 0, 360, 1, -1)
+    cv2.ellipse(m, (int(x), int(y)), (70, 48), 0, 0, 360, 1, -1)
     m = cv2.GaussianBlur(m, (0, 0), 12)[..., None]
     x0, x1, y0, y1 = int(max(0, x - 140)), int(min(1080, x + 140)), int(max(0, y - 110)), int(min(1920, y + 110))
     roi = fg[y0:y1, x0:x1]

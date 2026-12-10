@@ -7,3 +7,8 @@
 - Plano de teste do Windsor: não deixa forçar atualização (dado vem do cache). O Metricool (IGPO02..29) serve para conferir os números dos posts do feed.
 
 - **03/12/2026 — Henrique:** no anúncio com motion, o gancho que mais chamou a atenção dele foi o **flair** (bartender fazendo malabarismo com as garrafas): "é bem diferente". Usar o termo "flair". Textos de vídeo precisam ficar ≥2 s parados na tela ("muito rápido, não dá pra ler"). Transições precisam ser suaves e harmônicas.
+
+## Regra de roteiro (Henrique, 10/12)
+- **Todo vídeo** (falado ou animação) parte de ganchos, desenvolvimento e CTAs que **comprovadamente funcionaram** em outros vídeos: cada roteiro cita a referência (link) do banco do Espião (`pesquisa/2026-12-10-banco-ganchos-ctas.md`, `pesquisa/2026-12-10-referencias-animacao.md`) e explica a estrutura que está modelando.
+- O gancho tem que chamar muita atenção; o desenvolvimento retém (curiosidade, virada, algo novo na tela a cada 2–3 s); a CTA converte e, em animação, acontece **dentro da história** (ex.: a personagem mandando mensagem no WhatsApp), nunca só um texto falado no fim.
+- Quando pedir roteiro, entregar **3 versões** diferentes para o Henrique escolher.
