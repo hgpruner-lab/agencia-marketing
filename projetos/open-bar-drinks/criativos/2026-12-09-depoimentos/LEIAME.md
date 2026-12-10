@@ -95,3 +95,45 @@ Parecer: `revisoes/2026-12-09-depoimentos.md`. Re-render dos 5 vídeos (A e B) e
 7. Tela final sem o cursor de mão (o botão só pulsa).
 
 Não feito, de propósito: versão sem parquinho (só se o Henrique quiser anúncio). Recomendações da Revisora que não são de edição: D03 usar o gancho A; D04 escolher gancho A ou B conforme o "fazer o próprio drink" ser ou não parte do serviço; D05 é o mais animado para postar primeiro.
+
+## Rodada 3 (10/12): D06 a D09 + 8 cortes de stories
+
+Mesmo pipeline e estilo, já com os ajustes da Revisora ("Beba com moderação" fixa desde o quadro 0, título com texto no quadro 0, tela final acima da interface, sem cursor, capas sem legenda, título sai antes de qualquer close para não cobrir rosto). Tela final dos novos traz "ou chama no WhatsApp: (48) 99960-2898" pequeno. D06 a D08 não repetem trechos dos D01 a D05.
+
+| Vídeo | Fala de abertura (corte frio) | Título A | Título B | Duração | Tela final |
+|---|---|---|---|---|---|
+| `render/D06.mp4` | "O que foi 6 horas esse ano vai ser 10 horas no ano que vem." | Ano que vem: 10 horas de bar | De 6 para 10 horas de festa | 9,9 s | Solicite seu orçamento |
+| `render/D07.mp4` | "E falou: 'cara, vai ser isso e vocês vão amar'." | Elas avisaram a empresa toda | Prometeram antes da festa | 24,7 s | Agende sua degustação |
+| `render/D08.mp4` | "E a gente sabe que na segunda a gente vai estar recebendo tipo: 'nossa, o drink e tal era gostoso'." | O feedback de segunda-feira | O que a empresa vai comentar | 21,7 s | Solicite seu orçamento |
+| `render/D09.mp4` | "A gente não teve essa preocupação de pensar: será que vai dar certo…" | O que as clientes disseram | Melhores momentos do depoimento | 55,4 s | Agende sua degustação |
+
+Variação B: `render/D0x-ganchoB.mp4`. Capas: `render/D06-capa.png` … `D09-capa.png`.
+
+**D06** (IMG_2429): C2 [145,7–147,9 + 149,0–150,2] "O que foi 6 horas esse ano vai ser 10 horas no ano que vem." · C1 [138,3–139,5] "Ano que vem, 10 anos." · entrevistador [150,2–151,5] "10 anos, 10 horas. Boa!"
+Ficou curto (9,9 s) de propósito: "Foi muito bom, gente. Ano que vem, com certeza" e "triste que tá acabando" já estão no D05, e a piada do desconto foi cortada. O que sobra desse trecho tem risada e fala sobreposta. Se puder repetir a frase do D05, dá para esticar para ~13 s.
+
+**D07** (IMG_2429): C1 [118,4–121,6] "E falou: 'cara, vai ser isso e vocês vão amar'." · C2 [96,0–98,5] "Inclusive na newsletter que a gente mandou para a empresa." · C1 [115,3–116,4] "A gente postou os drinks." · C1 [110,8–112,1] "E a gente não estava com medo." · C2 [81,4–84,7] "Eu acho que a degustação foi um passo muito importante para a gente." · C2 [86,6–96,0] "Porque a gente sentiu a segurança e a gente sabia que no momento que vocês chegassem aqui, que a festa começasse, ia ser algo assim… sucesso."
+O trecho "fotos da degustação" na newsletter ficou de fora: as três vozes falam juntas e não dá para legendar com segurança.
+
+**D08** (IMG_2430, toda de C1): [74,1–79,2] "E a gente sabe que na segunda a gente vai estar recebendo tipo: 'nossa, o drink e tal era gostoso'." · [85,0–86,3] "Vai ser uma experiência positiva." · [92,3–97,6] "A gente vai ter a certeza que a gente não vai passar um ano sendo cobrado porque foi uma coisa que foi ruim." · [99,4–100,8] "Foi uma coisa que foi boa." · [102,4–107,0] "Como eu falei no início, a segurança é o nosso alicerce aqui."
+Fora de propósito: "e não 'nossa, como a pessoa não queria fazer o drink que a gente pagava'" (crítica ao fornecedor anterior) e o trecho "responsabilidade com os insumos… bem-estar" do IMG_2431, que já está no D04.
+
+**D09 "Melhores momentos"** (repete trechos, na ordem): D01 abertura ("será que vai dar certo… primeira vez contratando") · "Tudo que a gente está servindo a gente provou ali na degustação" · "vocês iriam estar aqui na hora certa, os drinks iriam ser muito bons" · "É muito claro quando alguém ama o que faz" · "sou muito exigente e odeio ser cobrada" · "A gente recomenda, e recomenda muito…" · "A equipe também… eles amaram todos" · "na segunda… 'o drink era gostoso'" · "triste que tá acabando" · "a gente vai estar passando adiante, não tenho a menor dúvida" · "Foi muito bom, gente. Ano que vem, com certeza."
+Sem "o barato sai caro" e sem a frase do Aperol, para poder ir junto com proposta.
+
+### Cortes de stories (sem título e sem tela final; selo, etiqueta, legenda e "Beba com moderação" desde o quadro 0)
+
+| Arquivo | Fala | Duração |
+|---|---|---|
+| `render/S1.mp4` | "Ano que vem, 10 anos." / "O que foi 6 horas esse ano vai ser 10 horas no ano que vem." / "10 anos, 10 horas. Boa!" | 5,9 s |
+| `render/S2.mp4` | "A gente vai ter a certeza que a gente não vai passar um ano sendo cobrado porque foi uma coisa que foi ruim. Foi uma coisa que foi boa." | 6,7 s |
+| `render/S3.mp4` | "Vai ser uma experiência positiva." / "Como eu falei no início, a segurança é o nosso alicerce aqui." | 5,9 s |
+| `render/S4.mp4` | "E a gente sabe que na segunda a gente vai estar recebendo tipo: 'nossa, o drink e tal era gostoso'." | 5,1 s |
+| `render/S5.mp4` | "A gente postou os drinks." / "E falou: 'cara, vai ser isso e vocês vão amar'." / "E a gente não estava com medo." | 5,5 s |
+| `render/S6.mp4` | "Eu acho que a degustação foi um passo muito importante para a gente justamente por causa disso. Porque a gente sentiu a segurança." | 6,7 s |
+| `render/S7.mp4` | "A gente sabia que na degustação a gente teve a segurança de que iríamos ter muita qualidade." (trecho inédito) | 6,3 s |
+| `render/S8.mp4` | "Realmente é um diferencial muito grande." / "Tu percebe quando alguém ama o que faz." (trecho inédito) | 6,6 s |
+
+Os stories S1 a S6 reaproveitam falas dos D06 a D08; nenhum repete D01 a D05. Para marcar o link/WhatsApp, usar o adesivo de link do próprio Instagram.
+
+Atenção nesta rodada: continua sem conferência por escuta (o D06 e o S1 têm risadas por cima da fala); o parquinho ao fundo e a idade aparente seguem valendo para qualquer uso pago; os D01 a D05 não têm o número do WhatsApp na tela final (se quiser padronizar, é só re-render).

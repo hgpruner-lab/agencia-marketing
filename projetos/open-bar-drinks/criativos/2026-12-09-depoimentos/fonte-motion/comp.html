@@ -151,9 +151,9 @@ window.renderFrame=async function(f){const t=f/FPS;const te=t-D.tEnd;const tv=Ma
   $('flash').style.opacity=fl;
   // ---- selo ----
   const so=te>0?1-seg(te,0,0.25):1;
-  {const k=seg(t,0.2,0.5);T($('seal'),`scale(${(back(k)*(k>0?1:0)).toFixed(4)}) rotate(${(-160*(1-eo3(k))).toFixed(2)}deg)`,so*(k>0?1:0));
+  {const k=D.story?1:seg(t,0.2,0.5);T($('seal'),`scale(${(back(k)*(k>0?1:0)).toFixed(4)}) rotate(${(-160*(1-eo3(k))).toFixed(2)}deg)`,so*(k>0?1:0));
    $('sealsvg').style.transform=`rotate(${(t*14).toFixed(2)}deg)`;
-   const p=seg(t,TITLE_OUT+0.15,0.4);T($('pill'),`translateX(${(-40*(1-eo3(p))).toFixed(2)}px) scale(${(0.8+0.2*back(p)).toFixed(4)})`,so*eo3(p*1.5))}
+   const p=D.story?1:seg(t,TITLE_OUT+0.15,0.4);T($('pill'),`translateX(${(-40*(1-eo3(p))).toFixed(2)}px) scale(${(0.8+0.2*back(p)).toFixed(4)})`,so*eo3(p*1.5))}
   // ---- titulo ----
   {const tin=seg(t+0.14,0,0.3),tout=seg(t,TITLE_OUT-0.22,0.22);const el=$('title');
    if(t>TITLE_OUT){el.style.opacity=0}else{

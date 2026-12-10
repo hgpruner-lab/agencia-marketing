@@ -133,7 +133,7 @@ V['D06'] = dict(
 
 V['D07'] = dict(
     titles=[["Elas avisaram a", "*empresa toda*"], ["Prometeram", "*antes* da festa"]],
-    cta=("Agende sua", "*degustação*", "Link na bio para solicitar orçamento"), wa=WA,
+    cta=("Agende sua", "*degustação*", "Link na bio para solicitar orçamento"), wa=WA, title_out=2.3,
     icons=[('2429', 95.29, 'spark'), ('2429', 111.66, 'check')],
     segs=[
         ('2429', 118.38, 121.62, WIDE, 'cold',
@@ -153,7 +153,7 @@ V['D07'] = dict(
 
 V['D08'] = dict(
     titles=[["O feedback de", "*segunda-feira*"], ["O que a empresa", "vai *comentar*"]],
-    cta=("Solicite seu", "*orçamento*", "Pelo link na bio"), wa=WA,
+    cta=("Solicite seu", "*orçamento*", "Pelo link na bio"), wa=WA, title_out=2.85,
     icons=[('2430', 100.32, 'check'), ('2430', 105.76, 'spark')],
     segs=[
         ('2430', 74.12, 79.18, WIDE, 'cold',
