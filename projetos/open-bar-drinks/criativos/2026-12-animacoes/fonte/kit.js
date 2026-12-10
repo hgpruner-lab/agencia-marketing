@@ -107,7 +107,7 @@ function org(p) {
     const fx = side * (40 + spread), fy = -lift;
     const kx = side * (34 + spread * .6 + (L < 160 ? 26 : 0)), ky = (hip + fy) / 2;
     s += limb([[side * 30, hip], [kx, ky], [fx, fy - 8]], 38, PANTS);
-    s += ell(fx + side * 8, fy - 6, 36, 16, '#2a2420', 5);
+    s += p.barefoot ? ell(fx + side * 10, fy - 6, 30, 13, SKIN, 5) : ell(fx + side * 8, fy - 6, 36, 16, '#2a2420', 5);
   }
   // corpo
   s += P(`M-80 ${hip + 14} Q-82 ${hip - 60} -64 ${sh - 18} Q-60 ${sh - 26} -40 ${sh - 26} L40 ${sh - 26} Q60 ${sh - 26} 64 ${sh - 18} Q82 ${hip - 60} 80 ${hip + 14} Z`, BLAZER);
@@ -343,7 +343,7 @@ function chatIcon(x, y, s = 1) { // ícone genérico: balão verde com três pon
   return G(tr(x, y, s), P('M-46 -36 Q-46 -52 -30 -52 L30 -52 Q46 -52 46 -36 L46 14 Q46 30 30 30 L-6 30 L-26 50 L-24 30 L-30 30 Q-46 30 -46 14 Z', GREEN, 5) + circ(-18, -11, 6, '#fff', 0) + circ(0, -11, 6, '#fff', 0) + circ(18, -11, 6, '#fff', 0));
 }
 function calendar(x, y, s, top, big) {
-  return G(tr(x, y, s), rr(-170, -200, 340, 380, 24, PAPER, 6) + `<path d="M-167 -120 L167 -120 L167 -176 Q167 -197 146 -197 L-146 -197 Q-167 -197 -167 -176Z" fill="${RED}"/>` + line(-167, -120, 167, -120, 6) + txt(0, -146, top, 34, { w: 900, fill: '#fff', ls: 2 }) + txt(0, 70, big, 150, { serif: 1, w: 700 }) + circ(-90, -200, 14, '#555', 4) + circ(90, -200, 14, '#555', 4));
+  return G(tr(x, y, s), rr(-170, -200, 340, 380, 24, PAPER, 6) + `<path d="M-167 -120 L167 -120 L167 -176 Q167 -197 146 -197 L-146 -197 Q-167 -197 -167 -176Z" fill="${RED}"/>` + line(-167, -120, 167, -120, 6) + txt(0, -146, top, 34, { w: 900, fill: '#fff', ls: 2 }) + txt(0, 70, big, Math.min(150, 520 / Math.max(1, big.length) ), { serif: 1, w: 700 }) + circ(-90, -200, 14, '#555', 4) + circ(90, -200, 14, '#555', 4));
 }
 
 // ---------- celular com conversa estilizada (genérica, sem logo de app) ----------

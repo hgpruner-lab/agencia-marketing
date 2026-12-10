@@ -179,7 +179,7 @@ def music_tick(d):  # tic-tac
         s = bell(1800 if i % 2 else 1400, .06, ((1, 1),), dec=60) * .5; o = int(i * .5 * SR); out[o:o + len(s)] += s; i += 1
     return out
 
-MUS = {'tense': (music_tense, .30), 'drone': (music_drone, .35), 'jazz': (music_jazz, .34), 'party': (music_party, .30), 'tick': (music_tick, .35)}
+MUS = {'tense': (music_tense, .30), 'drone': (music_drone, .35), 'jazz': (music_jazz, .34), 'party': (music_party, .30), 'tick': (music_tick, .2)}
 
 def main(cf, outwav):
     info = json.load(open(cf)); D = info['dur']; n = int(D * SR) + SR

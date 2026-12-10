@@ -27,7 +27,7 @@ Open bar de evento grande dá errado sempre no mesmo lugar: na fila.
 A fila tem 3 causas:
 1. Pouca gente no balcão para o tamanho do público.
 2. Cardápio comprido demais na hora do pico.
-3. Bartender que para de servir para buscar gelo.
+3. Bartender que para de fazer drink para buscar gelo.
 
 Na WH, a equipe é dimensionada pelo evento, tem barback repondo gelo e copo, e os bartenders têm mais de 10 anos de balcão.
 Mais de 500 eventos realizados em SC.

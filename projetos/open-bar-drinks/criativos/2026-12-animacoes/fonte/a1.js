@@ -62,16 +62,14 @@ function sceneMesa(t, ox) { // 0 a 5.6 s
     s += G(tr(540, lerp(1050, 900, u), lerp(.4, 1.0, u)), sheet({ title: 'ORÇAMENTO 1', items: ['BALCÃO', 'TAÇAS DE VIDRO', 'GELO', 'BEBIDA'], hi: t > 5 ? 0 : -1 }));
     const k = stampK(t, 5.2); if (k.o) s += G(tr(480, 762, k.s * .9, 0), stamp('NÃO INCLUSO', RED, { op: .93 * k.o }));
   }
-  // gancho B: pilha de papéis com as pernas da Org
-  if (GB && t < 2.6) {
-    const col = t > 2.3 ? ez('inC')(seg(t, 2.3, 2.6)) : 0;
+  // gancho B: pilha gigante de papéis; só a cabeça e as pernas da Org aparecem
+  if (GB && t < 2.45) {
+    const col = ez('inC')(seg(t, 2.25, 2.45));
+    const paper = (i, yy) => { const wob = Math.sin(t * 3.2 + i * .7) * (3 + Math.abs(yy - 1100) * .02); return G(tr(540 + wob + (rnd(i) - .5) * 50 + col * (rnd(i + 9) - .5) * 900, yy + col * (200 + rnd(i) * 500), 1, (rnd(i + 3) - .5) * 10 + col * (rnd(i) - .5) * 120), rr(-230, -24, 460, 48, 8, i % 3 ? PAPER : '#ece7dd', 5) + line(-170, 0, 60 - rnd(i) * 90, 0, 4, '#cfc6b6')); };
     let p = '';
-    for (let i = 0; i < 16; i++) {
-      const yy = 1250 - i * 46, wob = Math.sin(t * 3 + i * .7) * (4 + i * .6);
-      p += G(tr(540 + wob + (rnd(i) - .5) * 60, yy + col * (300 + i * 60), 1, (rnd(i + 3) - .5) * 12 + col * (rnd(i) - .5) * 60), rr(-210, -26, 420, 52, 8, i % 3 ? PAPER : '#ece7dd', 5) + line(-150, 0, 80 - rnd(i) * 80, 0, 4, '#cfc6b6'));
-    }
-    s = mesa(t) + p + (col < .5 ? org({ x: 540, y: 1250 - 16 * 46 + 560 - 230, s: .62, t, look: [.5, 0], mouth: 'onda', brow: 1, sweat: 1, seed: 3 }).replace(/<g transform/, '<g transform') : '') + p.substring(0, 0);
-    // só a cabeça aparece no topo da pilha
+    for (let k = 0; k < 3; k++) p += paper(k, 1150 - k * 44);
+    for (let k = 0; k < 6; k++) p += paper(10 + k, 872 - k * 44);
+    s = mesa(t) + org({ x: 540, y: 1300, s: .7, t, look: [Math.sin(t * 2) * .8, -.2], mouth: 'onda', brow: 1, sweat: 1, seed: 3, liftL: Math.max(0, Math.sin(t * 9)) * 14, liftR: Math.max(0, -Math.sin(t * 9)) * 14 }) + p;
   }
   return G(`translate(${f1(ox)} 0) translate(540 1300) scale(1.2) translate(-540 -1300)`, s);
 }
@@ -96,7 +94,7 @@ function sceneChao(t, ox) { // 5.5 a 12.0 s: chão, balcão fantasma, telefone, 
     s += G(tr(470, 860, bk * bump), circ(0, 0, 70, RED, 6) + txt(0, 26, String(calls), 76, { w: 900, fill: '#fff' }) + G(tr(-70, -54, .7), circ(0, 0, 40, '#fff', 5) + `<path d="M-16 -18 q-8 6 -4 18 q6 14 22 20 q10 2 14 -6 l-10 -8 q-6 6 -10 2 q-6 -6 -8 -12 q-4 -6 4 -10z" fill="${INK}"/>`));
     if (t > 9.15) s += G(tr(470, 700, pop(t, 9.15, .25)), bubble(0, 0, 'caixa postal…', { size: 34 }));
   } else { // fase 3: 3 dias depois, chega o balcão + copos de plástico
-    const cx = lerp(1500, 720, ez('outBack')(seg(t, 10.1, 10.6)));
+    const cx = lerp(1500, 720, ez('outBack')(seg(t, 10.0, 10.5)));
     const rollRot = (cx - 720) * .6;
     let c = counter({ w: 420, h: 280 });
     c += circ(-150, 14, 18, '#555', 5, `transform="rotate(${rollRot} -150 14)"`) + circ(150, 14, 18, '#555', 5);
@@ -261,16 +259,16 @@ const ANIM = {
     let st = '';
     let o;
     if ((o = slide(t, 0, 5.55, .45)) !== null) st += sceneMesa(t, o);
-    if ((o = slide(t, 6.0, 12.0, .45)) !== null) st += sceneChao(t, o);
-    if ((o = slide(t, 12.0, 19.0, .45)) !== null && t >= 11.55) st += sceneGelo(t, o);
-    if ((o = slide(t, 19.0, 23.0, .45)) !== null && t >= 18.55) st += sceneDerrete(t, o);
-    if ((o = slide(t, 23.0, 28.5, .45)) !== null) st += sceneIncluso(t, o);
-    if ((o = slide(t, 28.95, 31.0, .45)) !== null && t >= 28.5) st += sceneFesta(t, o);
+    if ((o = slide(t, 6.0, 11.6, .45)) !== null) st += sceneChao(t, o);
+    if ((o = slide(t, 12.05, 18.75, .45)) !== null) st += sceneGelo(t, o);
+    if ((o = slide(t, 19.2, 22.65, .45)) !== null) st += sceneDerrete(t, o);
+    if ((o = slide(t, 23.1, 28.5, .45)) !== null) st += sceneIncluso(t, o);
+    if ((o = slide(t, 28.95, 30.55, .45)) !== null) st += sceneFesta(t, o);
     if (t >= 30.6 && t < TEND + .01) st += G(`translate(0 0)`, (t < 31 ? '' : '') + sceneCTA(t, t < 31.0 ? lerp(W, 0, ez('io')(seg(t, 30.6, 31.0))) : 0));
     // cartela preta "3 DIAS DEPOIS"
     svg += G(`translate(${f1(sx)} ${f1(sy)})`, st + cornerEnv(t));
     if (t > 9.35 && t < 10.35) {
-      const a = ez('io')(seg(t, 9.35, 9.6)), b = ez('io')(seg(t, 10.05, 10.35));
+      const a = ez('io')(seg(t, 9.35, 9.6)), b = ez('io')(seg(t, 9.85, 10.1));
       svg += `<rect x="${f1(lerp(-1100, 0, a) + b * 1100)}" y="0" width="1080" height="1920" fill="${INK}"/>`;
       svg += G(`translate(${f1(lerp(-1100, 0, a) + b * 1100)} 0)`, txt(540, 1000, '3 DIAS DEPOIS', 104, { serif: 1, w: 700, fill: '#fff' }));
     }
@@ -281,10 +279,10 @@ const ANIM = {
     html += title(t, 3.05, 5.15, 'O 3º é *diferente 👀', { size: 92 });
     html += title(t, 5.2, 7.1, 'Orçamento 1: *sem balcão', { size: 84 });
     html += title(t, 7.15, 9.35, '7 ligações *depois…', { size: 88 });
-    html += chip(t, 10.2, 11.95, '3 DIAS DEPOIS', 70, 520);
-    html += title(t, 10.0, 12.0, '…e o copo é *de plástico.', { size: 84 });
-    html += title(t, 12.05, 14.0, 'Orçamento 2: *sem gelo', { size: 84 });
-    html += title(t, 14.05, 16.45, 'Drink *quente? 😬', { size: 96 });
+    html += chip(t, 10.05, 11.55, '3 DIAS DEPOIS', 70, 540);
+    html += title(t, 10.05, 12.0, '…e o copo é *de plástico.', { size: 84 });
+    html += title(t, 12.1, 14.05, 'Orçamento 2: *sem gelo', { size: 84 });
+    html += title(t, 14.1, 16.45, 'Drink *quente? 😬', { size: 96 });
     html += title(t, 16.5, 18.95, '23h. A bebida *acabou.', { size: 88 });
     html += title(t, 19.0, 21.0, 'Agora sim: *o\u00a03º.', { size: 96, style: 'cold' });
     html += title(t, 21.1, 23.0, 'Orçamento 3: *WH Drinks', { size: 84, style: 'dark' });
@@ -302,12 +300,12 @@ const ANIM = {
     A(1.45, 'shimmer', .5); A(2.36, 'plic', .9); A(2.45, 'boing', .6); A(3.05, 'whoosh', .45); A(3.9, 'paper', .7); A(4.2, 'paper', .6);
     A(5.2, 'tum', 1.1, .9); A(5.55, 'whoosh', .4); A(6.25, 'tum', 1.2, .7);
     for (let i = 0; i < 7; i++) A(7.15 + i * .27, 'ring', .55, 1 + i * .02);
-    A(9.15, 'voicemail', .6); A(9.35, 'whoosh', .6); A(10.05, 'whoosh', .4); A(10.1, 'roll', .7); A(10.6, 'thud', .8); A(10.75, 'plof', .9);
+    A(9.15, 'voicemail', .35); A(9.35, 'whoosh', .6); A(10.05, 'whoosh', .4); A(10.0, 'roll', .7); A(10.6, 'thud', .8); A(10.75, 'plof', .9);
     for (let i = 0; i < 3; i++) A(10.95 + i * .1, 'pop', .6, 1 + i * .15);
     A(11.25, 'tum', 1.1, .9); A(11.6, 'sadtrombone', .5);
     A(12.0, 'paper', .6); A(12.5, 'tum', 1.1, .9); A(13.0, 'whoosh', .5); A(13.25, 'thud', .9);
     for (let i = 0; i < 4; i++) A(13.45 + i * .23, 'drip', .5, 1 + (i % 2) * .2);
-    A(14.0, 'click', .5); A(14.45, 'buzz', .55); A(14.3, 'hum', .5);
+    A(14.0, 'click', .5); A(14.45, 'buzz', .55); A(14.3, 'hum', .22);
     A(16.85, 'bell', .9); A(17.35, 'drip', .9, .7); A(17.6, 'pop', .4); A(17.75, 'hmm', .5);
     A(19.05, 'sigh', .9);
     A(21.0, 'whoosh', .8); A(21.55, 'magic', .8); A(21.6, 'shimmer', .7);
