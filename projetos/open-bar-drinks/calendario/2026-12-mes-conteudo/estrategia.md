@@ -33,7 +33,7 @@ O Espião recomenda 4 a 5 posts por semana; aqui são 11 a 13 porque o Henrique 
 Congresso entra como "estamos preparados para", nunca como experiência. Não afirmar capacidade máxima em número.
 
 ## CTA padrão
-- **Principal:** "Solicite seu orçamento" (topo e meio do funil) ou "Agende sua degustação" (fundo do funil), sempre com **"link na bio ou chama no WhatsApp"**.
+- **Regra do Henrique (10/12):** post sobre degustação → **"Agende sua degustação"**; todos os demais → **"Solicite seu orçamento"**. Sempre com **"link na bio ou chama no WhatsApp"**.
 - **Contato cedo:** no carrossel, o contato entra no passo 1 ou 2; no vídeo, a tela final fica 2 s ou mais.
 - **Stories:** adesivo de link no último story e em um do meio.
 - **Não usar:** "comenta X" como caminho principal (0 comentários no "7 perguntas"), preço, "cortesia / sem compromisso / até 4 pessoas", "show".
@@ -52,4 +52,4 @@ A conta ainda tem alcance de centenas por post, então não há base para promet
 Regras de leitura (aprendizados de 02/12): comparar por taxa sobre o alcance, decidir em 7 dias, contar só comentário de terceiros (há uma resposta automática duplicando comentários, a corrigir pelo Dev).
 
 ## Ritmo de aprovação
-Toda quinta o lote da semana seguinte vai ao Henrique pelo CEO. Com o "aprovado", o CEO agenda o feed no Metricool com `createScheduledPost` (publicação automática no horário, como em 01/12). É automático para o que está PRONTO ou já PRODUZIDO e aprovado; o que depende de gravação entra quando o material chega. Os stories sem adesivo são agendados junto; os com adesivo ficam numa pasta do dia para postar pelo app: 2 a 4 entradas por dia, cerca de 15 a 20 minutos no total. Responsável: [HENRIQUE DEFINE].
+Toda quinta o lote da semana seguinte vai ao Henrique pelo CEO. Com o "aprovado", o CEO agenda o feed no Metricool com `createScheduledPost` (publicação automática no horário, como em 01/12). É automático para o que está PRONTO ou já PRODUZIDO e aprovado; o que depende de gravação entra quando o material chega. Os stories sem adesivo são agendados junto; os com adesivo ficam numa pasta do dia para postar pelo app: 2 a 4 entradas por dia, cerca de 15 a 20 minutos no total. Responsável: Henrique.

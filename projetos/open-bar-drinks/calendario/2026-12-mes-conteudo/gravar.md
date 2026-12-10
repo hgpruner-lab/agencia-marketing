@@ -30,7 +30,7 @@ Roteiro: "Primeiro: quantas horas de bar. Segundo: quais drinks estão no cardá
 
 **G1-03 (P08, posta 18/12) · Comissão de formatura**
 Gancho: "Se você é da comissão de formatura e ficou responsável pelo bar, anota essas 4 coisas."
-Roteiro: "Um: pergunta quantos bartenders vão estar no balcão. Dois: prova os drinks antes de fechar. Três: confere se tem drink sem álcool de verdade. Quatro: pede o logo da turma no drink, é o que todo mundo fotografa. Quer ver isso na prática? Agenda a degustação no link da bio."
+Roteiro: "Um: pergunta quantos bartenders vão estar no balcão. Dois: prova os drinks antes de fechar. Três: confere se tem drink sem álcool de verdade. Quatro: pede o logo da turma no drink, é o que todo mundo fotografa. Quer isso na sua formatura? Solicita o orçamento no link da bio."
 
 **G1-04 (P10, posta 20/12) · O que eu pergunto antes de aceitar um evento grande**
 Gancho: "Antes de aceitar um evento grande, eu sempre pergunto 3 coisas." (contar nos dedos)
@@ -136,7 +136,7 @@ Roteiro: "Manda no WhatsApp a data, o local e o público. Eu respondo com a estr
 
 **G4-06 (P43, posta 11/01) · Formatura 2027: o que decidir em janeiro**
 Gancho: "Se a sua formatura é em 2027, tem 3 coisas que precisam sair em janeiro."
-Roteiro: "A data, o local e os fornecedores que fazem a festa: bar, som e buffet. O bar você testa antes, na degustação. Agenda a sua no link da bio."
+Roteiro: "A data, o local e os fornecedores que fazem a festa: bar, som e buffet. O bar você testa antes, na degustação. Solicita o orçamento da sua formatura no link da bio."
 
 **Stories da G4:** 5 respostas da caixinha #2 (15 s cada) para o S2b de 04/01.
 

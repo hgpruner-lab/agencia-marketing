@@ -5,13 +5,13 @@
 **Semana 1 = 13 posts:** 4 PRONTO (P02, P05, P07, P09), 4 PRODUZIR (P03, P06, P11, P46) e 5 GRAVAR (P01, P04, P08, P10 da G1; P47 da G2). **Não há vídeo pronto de reserva:** se a G1 não acontecer, P01, P04, P08 e P10 viram carrossel ou Reels de fotos do acervo.
 Detalhe de cada peça (gancho, roteiro, material): `calendario.md`. Roteiros de gravação: `gravar.md`. Sequências de stories: `stories.md`.
 
-Regras para todos: gancho nos 3 primeiros segundos, texto parado 2 s ou mais, CTA "Solicite seu orçamento" ou "Agende sua degustação" + link na bio / WhatsApp (nunca "comenta X" como caminho principal). Sem preço, sem "cortesia / sem compromisso / até 4 pessoas", "flair" e nunca "show", "Beba com moderação" em peça com álcool. Ninguém aparentando menos de 25 anos com bebida. Imagem de IA só com o selo "Imagem ilustrativa (IA)".
+Regras para todos: gancho nos 3 primeiros segundos, texto parado 2 s ou mais, CTA "Agende sua degustação" só em post sobre degustação e "Solicite seu orçamento" nos demais (Henrique, 10/12), + link na bio / WhatsApp (nunca "comenta X" como caminho principal). Sem preço, sem "cortesia / sem compromisso / até 4 pessoas", "flair" e nunca "show", "Beba com moderação" em peça com álcool. Ninguém aparentando menos de 25 anos com bebida. Imagem de IA só com o selo "Imagem ilustrativa (IA)".
 
 ## Prioridade 1: até sexta 11/12 (peças que já existem e as primeiras a sair)
 
 | # | Peça | Sai em | Quem | O que fazer |
 |---|---|---|---|---|
-| 1 | P02 D05 "O único defeito da festa" | seg 14/12 19h | **Copywriter** | Legenda: gancho, contexto (confraternização de empresa; os colegas delas amaram os drinks), CTA degustação. Arquivo: `criativos/2026-12-09-depoimentos/render/D05.mp4`. |
+| 1 | P02 D05 "O único defeito da festa" | seg 14/12 19h | **Copywriter** | Legenda: gancho, contexto (confraternização de empresa; os colegas delas amaram os drinks), CTA "Solicite seu orçamento". Arquivo: `criativos/2026-12-09-depoimentos/render/D05.mp4`. |
 | 2 | P05 C01 "Isso é flair" | qua 16/12 19h | **Copywriter** | Legenda orgânica (flair no balcão do seu evento + orçamento). `criativos/2026-12-03-10-criativos/render/C01.mp4`. |
 | 3 | P07 D03 "Cliente exigente recomenda?" | sex 18/12 11h | **Copywriter** | Legenda com gancho A. `.../depoimentos/render/D03.mp4`. |
 | 4 | P09 anúncio A "O logo da turma no drink" | sáb 19/12 14h | **Copywriter** | Legenda para formatura e empresa. `criativos/2026-12-03-anuncio-motion/render/anuncio-A.mp4`. |
@@ -48,4 +48,4 @@ Regras para todos: gancho nos 3 primeiros segundos, texto parado 2 s ou mais, CT
 - **Designer:** carrosséis P03, P06, P11; artes de stories S2a, S6, S10, S11 e o plano B S4.
 - **Editor de vídeo:** P01, P04, P08, P10 (material da G1); P46 (fotos do acervo); P47 e S5 (material da G2a); trechos de D03 e D05 para o S3.
 - **Comercial:** 1 print de pergunta real (P04), 2 prints de clientes (S3), lista das 10 perguntas mais comuns (para o P14 da semana 2).
-- **Henrique:** aprovar o plano até 10/12, G1 sexta 11/12, G2 segunda 14/12 com 2 a 3 bartenders (ou G2a 14/12 + G2b de preferência até 16/12), definir quem posta os stories no app, assistir os depoimentos com som, mandar o número do WhatsApp comercial, dizer se há evento em 19 ou 20/12, aprovar o lote no domingo 13/12.
+- **Henrique:** aprovar o plano até 10/12, G1 sexta 11/12, G2 segunda 14/12 com 2 a 3 bartenders (ou G2a 14/12 + G2b de preferência até 16/12), postar os stories no app (2 a 4 entradas por dia), assistir os depoimentos com som, mandar o número do WhatsApp comercial, dizer se há evento em 19 ou 20/12, aprovar o lote no domingo 13/12.
