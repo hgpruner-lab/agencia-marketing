@@ -288,3 +288,95 @@ Vai para aprovação do Henrique no domingo 13/12 e depois para o agendamento no
 ---
 
 **Veredito para o CEO:** 🔧 AJUSTAR. Dá para agendar agora o P46, o P06, o P09 e o ST04 (com as P06-st). P01, P04, P08, P10, P47, ST01-1, ST02 e os 3 teasers esperam a G1 e a G2a. O P03 só vai ao ar sem a anotação "Nome da cliente desfocado." impressa na tela 08 e sem o gelo com orquídea antes do P46. Ainda é preciso corrigir a CTA do P02 e do P07, o P05, as águas saborizadas do P11 e as 12 artes de stories que não existem.
+
+---
+
+## 2ª volta (10/12/2026)
+
+**Como conferi:**
+- Abri as telas refeitas (P03-02, 03, 06 e 08; P11-03 e 04; P06-06 e P06-st-06), as 12 artes novas de stories e a prancha. Dei zoom no ponche (P03-02 e 03), no cardápio de mesa, no reflexo do espelho e no QR code (P06-st-06).
+- Tirei com ffmpeg a tela final das 3 versões do P46 e 4 quadros do `ST05-3.mp4`. O P46 tem 1080x1920, 30 fps e 14,7 s. O ST05-3 tem 1080x1920, 30 fps, 9,8 s e −14,5 LUFS.
+- Comparei por script as 13 legendas do `.md` com as do `.json`: são iguais. Comparei P01, P04, P08 e P10 com o `roteiros-gravacao.json` (G1-01 a 04): gancho, itens e CTA batem.
+- Procurei as palavras proibidas nas legendas e nos `texto_na_arte`. Também procurei "2 módulos" e "destilado". Não achei nenhuma.
+- Rodei um script nos 41 itens do JSON. Ele confere que todo caminho em `midia`, `capa` e `arquivo` existe, que nenhum horário se repete e que cada data cai no dia da semana certo.
+
+### Item por item do parecer anterior
+
+| Item | Situação |
+|---|---|
+| 1. Anotação no P03-08 | ✅ Resolvido. A frase sumiu da tela. |
+| 2. Gelo com orquídea no P03-02 e 03 | ✅ Resolvido. O recorte deixa o bloco de gelo fora do quadro. O ponche aparece só pela base, sem flor. |
+| 3. Legenda do P03 | ✅ Resolvido. A legenda lista só o que as telas mostram. |
+| 4. P03-06 e as telas repetidas | ✅ O texto agora diz "preparado na hora". O corte recomendado não foi feito: o carrossel continua com 9 telas, com a 05 e a 06 parecidas e a 07 (suqueira). Era opcional e não bloqueia. |
+| 5. Águas saborizadas e "sem álcool" | ✅ Resolvido na legenda do P11, no P11-03 ("sem álcool"), no P11-04 ("dá para incluir") e no ST07-2. |
+| 6. CTA do P02 e do P07 | ✅ Resolvido. Os dois fecham com "Solicite seu orçamento" e o cabeçalho do `.md` foi corrigido. |
+| 7. Cena do P05 | ✅ Resolvido ("Garrafa no ar e coqueteleira girando."). |
+| 8. Flair | ⏳ A legenda ficou cautelosa ("Quando o evento pede..."). A pergunta ao Henrique continua valendo, porque a tela do C01 diz "E pode ser no teu evento". |
+| 9. "2 módulos" | ✅ Saiu da legenda do P01. A etiqueta "2 módulos" do P03-04 ficou. Era opcional e não bloqueia. |
+| 10. Legendas da G1 | ✅ Seguem o roteiro oficial. Depois do take, conferir com a transcrição. |
+| 11. "Depois da confraternização" (P07) | ✅ Resolvido ("Na própria confraternização"). |
+| 12. ST04 com as P06-st | ✅ Resolvido. São 7 telas, das 19:00 às 19:06. |
+| 13. Teasers e choques de horário | ✅ G1-S2, G1-S4 e G1-S5 entraram, e nenhum horário se repete. |
+| 14. Aprovação separada da G2a | ⏳ Fica com o CEO: aprovação curta na noite de 14/12. |
+| 15. Reflexo da convidada no P06-06 | ✅ Resolvido nas duas versões. O que sobra do reflexo é só um tronco, sem rosto. O QR code que aparece é o da própria WH (avaliação no Google). |
+| 16. Cursor no P46 | ✅ Resolvido nas 3 versões. |
+| 17. ST05-2 | ✅ Saiu do JSON. |
+| 18. Artes de stories | ✅ As 12 existem em 1080x1920, com texto entre cerca de 290 e 1640 px. O texto de cada arte bate com o `texto_na_arte` e o "Beba com moderação" aparece onde tem bebida alcoólica. O ST05-3 existe; o texto da tela e a fala batem com o JSON e com a transcrição (D05/C1). |
+| 19. `midia` e `capa` no feed | ✅ Resolvido. Todos os caminhos existem. |
+
+### Os 2 pontos do Designer: decisão
+- **ST03-6 (16/12, foto 7831):** **trocar** a foto, recomendado mas sem bloquear. Não é só o ST03-6: a mesma cena do bartender na varanda aparece no ST01-3 (14/12), na capa e nas telas 05 e 06 do P03 (15/12), no ST03-6 (16/12) e no ST05-4 (18/12). Ainda há dois detalhes:
+  - o "Assim fica o bar montado" pede o bar, não o bartender;
+  - nessa foto, o "@WHDRINKS" do topo fica com pouco contraste sobre o céu.
+  - **Como trocar:** usar `2026-12-09-pdfs-apresentacao/fonte/img/bar-espelhado.jpg`, o bar espelhado vazio, de dia e em outro lugar. Ele aparece de novo na tela 03 do P06 no dia seguinte, mas como foto de apoio. Se não der tempo até domingo, o ST03-6 sai como está. O ST01-3 e o ST05-4 ficam.
+  - **Quem:** Designer.
+- **ST07-2 (20/12 10:02, foto 7821):** **manter.** Repetir a foto da capa do P11, que sai às 18h do mesmo dia, é de propósito: a sequência da manhã prepara o carrossel, como pede o calendário.
+
+### Ajustes finos (nenhum bloqueia)
+1. **ST07-2 e ST07-3: inverter a ordem.** "Também dá para incluir águas saborizadas" vem antes da lista principal e fica sem referência. A saída é trocar os horários no JSON: ST07-3 (lista) às 10:02 e ST07-2 (águas) às 10:03. A arte não muda. Quem: Social media.
+2. **Campos antigos no JSON:**
+   - a `pendencia_midia` de P02, P03, P05, P07 e P11 ainda cita ajustes que já foram feitos;
+   - o `pode_agendar` do P03 e do P11 deve passar para `true`;
+   - a `midia` do ST01-3 diz IMG_7825, mas a arte usa a 7829;
+   - a `midia` do ST05-3 ainda diz "Editor fazendo".
+
+   Quem: Social media.
+3. **ST05-1 ("O que disseram depois da festa."):** o texto está no `stories.md` aprovado. Mas as falas foram gravadas durante a festa, e o P07 foi corrigido pelo mesmo motivo. Se o Henrique quiser, a arte passa a dizer "O que disseram na própria festa." Quem: Copywriter e Designer.
+4. **ST03-7 ("Manda o resultado..."):** só faz sentido se o Henrique postar as enquetes ST03-2 a 5 pelo app entre 10h e 16h de 16/12. Se ele não for postar, o ST03-7 não é agendado.
+
+---
+
+## Lista final da 2ª volta
+
+### PODE AGENDAR (depois do "aprovado" do Henrique em 13/12)
+- **Feed:**
+  - P46 (ter 15/12 21h): `P46.mp4` + `P46-capa.png`;
+  - P06 (qui 17/12 18h): `P06-01` a `07`;
+  - P09 (sáb 19/12 14h): `anuncio-A.mp4` + `capa-A.png`;
+  - P03 (ter 15/12 18h): `P03-01` a `09`;
+  - P11 (dom 20/12 18h): `P11-01` a `05`. Marcar também o rótulo de IA do Instagram, se o Metricool permitir.
+- **Stories:**
+  - ST01-3 (11:01), ST01-4 (15h) e ST01-6 (20h), em 14/12;
+  - ST03-1 (10h), ST03-6 (16h, de preferência com a foto trocada) e ST03-7 (20h, se o Henrique postar as enquetes), em 16/12;
+  - ST04-1 a 7 (19:00 a 19:06), em 17/12;
+  - ST05-1 (10h) e ST05-4 (16h), em 18/12;
+  - ST07-1, ST07-2 e ST07-3 (10:01 a 10:03, com a ordem do ajuste fino 1) e ST07-5 (15h), em 20/12.
+- Em todos esses itens, o arquivo existe e a legenda ou o texto bate com a arte.
+
+### ESPERA GRAVAÇÃO
+- **G1 (sex 11/12):**
+  - P01, P04, P08 e P10, com a legenda conferida contra o take;
+  - ST01-1 (G1-S1) e os teasers G1-S2, G1-S4 e G1-S5.
+
+  Tudo precisa ser editado e passar pela Revisora até 13/12, porque o P01 sai em 14/12 às 12h.
+- **G2a (seg 14/12):** P47 e ST02-1, 2, 3 e 5, com uma aprovação separada na noite de 14/12.
+- **ST06 (19/12):** ao vivo, nada para agendar.
+
+### ESPERA HENRIQUE
+- **P02 (D05) e P07 (D03):** a legenda está ok. Falta o Henrique assistir os vídeos com som.
+- **ST05-3 (18/12 13h):** o arquivo está pronto. Depende do Henrique aprovar o D05 com som.
+- **P05 (C01):** a legenda está ok. Falta a resposta sobre o flair: "Flair dá para ter em qualquer evento, se o cliente pedir?". Se a resposta for sim, agenda como está.
+
+---
+
+**Veredito da 2ª volta para o CEO:** ✅ APROVADO, com ressalvas. Os 19 itens foram resolvidos ou eram opcionais; só ficaram pendentes o 8 (flair) e o 14 (aprovação da G2a), que dependem do Henrique e do CEO. Dá para agendar P03, P46, P06, P09 e P11 e 19 stories depois do "aprovado" de domingo. P02, P07, ST05-3 e P05 esperam o Henrique (som e flair), e a G1 e a G2a esperam a gravação. A troca de foto do ST03-6 e a inversão do ST07-2 com o ST07-3 são recomendadas, mas não bloqueiam.
