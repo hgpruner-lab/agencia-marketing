@@ -44,6 +44,18 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#12100d}
 #note{position:absolute;left:0;top:1376px;width:1080px;display:flex;justify-content:center;transform-origin:50% 50%}
 #note span{background:rgba(18,16,13,.9);border-radius:34px;padding:14px 32px;font-weight:600;font-size:36px;color:#f4eee3;box-shadow:0 8px 26px rgba(0,0,0,.35),inset 0 0 0 2px rgba(201,162,94,.85)}
 #note b{color:#c9a25e;font-weight:700}
+/* UGC (P01U1/U2): legenda estilo TikTok, B-roll real */
+#brw{position:absolute;inset:0;opacity:0;overflow:hidden}
+#br{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.ugc #title .plate{background:none;border:none;box-shadow:none;padding:0}
+.ugc #title .ln{display:table;margin:0 auto 12px;background:#fff;color:#12100d;font-family:'Inter',sans-serif;font-weight:800;font-size:64px;padding:10px 26px 14px;border-radius:16px;line-height:1.1;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.ugc #title em{color:#a8792c;font-style:normal}
+.ugc #title .ul,.ugc #title .q,.ugc #capbg,.ugc .w .u,.ugc #bokeh,.ugc #ring{display:none}
+.ugc .w{font-family:'Inter',sans-serif;font-weight:800;font-size:82px;color:#fff;-webkit-text-stroke:12px #000;text-shadow:0 6px 18px rgba(0,0,0,.6)}
+.ugc .w.hl{font-family:'Inter',sans-serif;font-style:normal;font-weight:800;font-size:90px;color:#f2c66d;margin:0;padding:0}
+.ugc #cap{gap:4px 36px}.ugc #gbot{opacity:.55}.ugc #gtop{opacity:.4}.ugc #vig{opacity:.5}
+.ugc #mod span{background:none;font-size:24px;letter-spacing:3px;color:rgba(255,255,255,.92);text-shadow:0 1px 5px rgba(0,0,0,.9);padding:0}
+.ugc #note span{background:rgba(0,0,0,.6);box-shadow:none;border-radius:14px;font-size:34px;font-weight:700}
 /* cenas */
 #scFull{position:absolute;inset:0;opacity:0}
 #scbg{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 30%,#2a2219 0%,#15120e 60%,#0d0b09 100%)}
@@ -97,6 +109,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#12100d}
   <div id="scFull"><div id="scbg"></div><svg id="scsvg" viewBox="0 0 1080 1920" width="1080" height="1920"></svg></div>
   <div id="photo"><img id="phbg"><img id="phim"></div>
   <div id="pipw"><div id="vwrap"><img id="v"></div></div>
+  <div id="brw"><img id="br"></div>
   <div id="gtop" class="fill"></div><div id="gbot" class="fill"></div><div id="vig" class="fill"></div>
   <div id="flash" class="fill"></div>
   <div id="ui" class="fill">
@@ -164,7 +177,7 @@ $('h1').innerHTML=spanW(D.cta[0]);$('h2').innerHTML=spanW(D.cta[1].replace(/\*/g
 // grupos de legenda
 const G=[];(function(){let g=null;const W=D.words;
   for(let i=0;i<W.length;i++){const w=W[i],p=W[i-1];
-    const brk=!g||g.ws.length>=3||(g.chars+w.w.length>17)||/[,.?!:”]$/.test(p.w)||(w.s-p.e>0.4)||(p&&D.shots.some(s=>s.trans!=='punch'&&s.t>p.s&&s.t<=w.s+0.01));
+    const MW=D.ugc?4:3,MC=D.ugc?20:17;const brk=!g||g.ws.length>=MW||(g.chars+w.w.length>MC)||/[,.?!:”]$/.test(p.w)||(w.s-p.e>0.4)||(p&&D.shots.some(s=>s.trans!=='punch'&&s.t>p.s&&s.t<=w.s+0.01));
     if(brk){g={ws:[],chars:0};G.push(g)}g.ws.push(w);g.chars+=w.w.length+1}
   G.forEach((g,i)=>{g.s=g.ws[0].s-0.05;const last=g.ws[g.ws.length-1];const nx=G[i+1];g.e=Math.min(nx?nx.ws[0].s-0.05:1e9,last.e+0.55,D.tEnd)})})();
 const TITLE_OUT=D.story?0.1:D.titleOut||Math.max(3.3,Math.min(4.2,(D.shots[1]?D.shots[1].t:3.3)));
@@ -177,6 +190,7 @@ const CK='<svg width="28" height="24" viewBox="0 0 28 24"><path d="M3 12l8 8L25 
 let curCard=-1;function buildCard(i){curCard=i;const c=$('card');if(i<0)return;const P=D.card[i];c.querySelector('.chead').innerHTML=mk(P.head);
   c.querySelector('.rows').innerHTML=P.items.map(it=>'<div class="row"><div class="fl"></div><div class="num">'+(P.check?CK:it.n)+'</div><div class="txt"><span class="tt">'+it.text+'</span><span class="q">?</span><div class="stk"></div></div></div>').join('')}
 let curPlate=-1;function buildPlate(i){curPlate=i;if(i<0)return;document.querySelector('#plate .pl').innerHTML=D.plates[i].lines.map(l=>'<span class="ln">'+mk(l)+'</span>').join('')}
+if(D.ugc){$('stage').classList.add('ugc')}
 if(D.story){$('title').style.display='none';$('seal').style.top='236px';$('pill').style.top='292px'}
 if(D.pill){$('pilltx').textContent=D.pill}else{$('pill').style.display='none'}
 if(D.wa){document.querySelector('#wa span').textContent='ou chama no WhatsApp: '+D.wa}
@@ -195,7 +209,7 @@ let lastSrc='';
 async function setFrame(t){let sg=D.segs[D.segs.length-1];for(const s of D.segs){if(t<s.t0+s.dur-1e-6){sg=s;break}}
   const i=clamp(Math.floor((t-sg.t0)*FPS+1e-4)+1,1,sg.n);const src=`${CLIPS}/${sg.dir}/${String(i).padStart(4,'0')}.jpg`;
   if(src!==lastSrc){lastSrc=src;const v=$('v');v.src=src;try{await v.decode()}catch(e){console.log('ERRCLIP '+src)}}}
-window.renderFrame=async function(f){const t=f/FPS;const te=t-D.tEnd;const tv=Math.min(t,D.tEnd-1/FPS);
+window.renderFrame=async function(f){const t=f/FPS;const te=t-D.tEnd-(D.endDelay||0);const tv=Math.min(t,D.tEnd-1/FPS);
   await setFrame(tv);
   // ---- camera ----
   let ci=0;for(let i=0;i<D.shots.length;i++)if(D.shots[i].t<=tv+1e-6)ci=i;const sh=D.shots[ci],nx=D.shots[ci+1];const ts=tv-sh.t;
@@ -211,6 +225,15 @@ window.renderFrame=async function(f){const t=f/FPS;const te=t-D.tEnd;const tv=Ma
   $('vwrap').style.transform=`translateX(${dx.toFixed(2)}px) scale(${(wz*ez).toFixed(4)})`;
   $('vwrap').style.filter=(blur+eb)>0.05?`blur(${(blur+eb).toFixed(2)}px)`:'none';
   $('flash').style.opacity=fl;
+  // ---- B-roll real (UGC): whip de entrada/saida com desfoque de movimento ----
+  {let b=null;for(const x of (D.brolls||[]))if(t>=x.s&&t<x.e)b=x;const bw=$('brw');let vx=0,vb=0;
+   if(!b){bw.style.opacity=0}else{const lt=t-b.s,WD=0.22,kin=seg(t,b.s,WD),last=b.e>=D.tEnd+(D.endDelay||0)-0.02,kout=last?0:seg(t,b.e-WD,WD);
+     const n=Math.max(1,Math.floor(lt*FPS+1e-4)+1);const src=CLIPS+'/../broll/'+b.id+'/'+String(n).padStart(4,'0')+'.jpg';const im=$('br');
+     if(im.dataset.s!==src){im.dataset.s=src;im.src=src;try{await im.decode()}catch(e){console.log('ERRBR '+src)}}
+     const x=1080*(1-eio(kin))-1080*eio(kout);const bl=26*Math.sin(Math.PI*kin)+26*Math.sin(Math.PI*kout);
+     bw.style.opacity=1;bw.style.transform=`translateX(${x.toFixed(1)}px)`;bw.style.filter=bl>0.3?`blur(${bl.toFixed(1)}px)`:'none';
+     vx=(kin<1?-1080*eio(kin):0)+(kout>0?1080*(1-eio(kout)):0);vb=bl;if(kin>=1&&kout<=0)vx=-1080}
+   if(D.ugc){$('pipw').style.transform=`translateX(${vx.toFixed(1)}px)`;$('pipw').style.filter=vb>0.3?`blur(${vb.toFixed(1)}px)`:'none'}}
   // ---- cenas (mapa-animacao) ----
   {const SC=D.scenes||[];let pipW=0,fullW=0,phW=0,topW=0,act=null,topAct=null,phAct=null;
    SC.forEach((x,i)=>{if(t<x.s-0.01||t>=x.e)return;const pv=SC[i-1],nx=SC[i+1];
@@ -220,7 +243,7 @@ window.renderFrame=async function(f){const t=f/FPS;const te=t-D.tEnd;const tv=Ma
    if(te>=0){pipW=fullW=phW=topW=0}
    // pip: Henrique num cartao a direita
    const pk=pipW,s=1-0.58*pk,tx=598*pk,ty=627*pk;
-   $('pipw').style.transform=`translate(${tx.toFixed(2)}px,${ty.toFixed(2)}px) scale(${s.toFixed(4)})`;
+   if(!D.ugc)$('pipw').style.transform=`translate(${tx.toFixed(2)}px,${ty.toFixed(2)}px) scale(${s.toFixed(4)})`;
    $('pipw').style.clipPath=pk>0.001?`inset(${(317*pk).toFixed(1)}px ${(51*pk).toFixed(1)}px ${(437*pk).toFixed(1)}px ${(52*pk).toFixed(1)}px round ${(95*pk).toFixed(1)}px)`:'none';
    $('pipw').style.opacity=(1-fullW)*(1-phW);
    $('pipframe').style.opacity=clamp((pk-0.82)/0.18);
@@ -252,8 +275,8 @@ window.renderFrame=async function(f){const t=f/FPS;const te=t-D.tEnd;const tv=Ma
   if(gi!==curG)buildCap(gi);
   $('capbg').style.opacity=gi>=0?1:0;
   if(gi>=0){const g=G[gi];const out=seg(t,g.e-0.07,0.07);T($('cap'),`scale(${(1-0.05*out).toFixed(4)})`,1-out*0.9);
-    const els=$('cap').children;g.ws.forEach((w,i)=>{const k=seg(t,w.s-0.03,w.hl?0.26:0.18);const act=(t>=w.s-0.03&&t<w.e)?1:0;const el=els[i];
-      const sc=(k>0?(0.55+0.45*back(k,w.hl?3.0:2.0)):0)*(1+0.05*act);
+    const els=$('cap').children;g.ws.forEach((w,i)=>{const k=D.ugc?seg(t,g.s,0.16):seg(t,w.s-0.03,w.hl?0.26:0.18);const act=(t>=w.s-0.03&&t<w.e)?1:0;const el=els[i];
+      const sc=(k>0?(0.55+0.45*back(k,w.hl?3.0:2.0)):0)*(1+(D.ugc?0.06:0.05)*act);
       el.style.opacity=k>0?Math.min(1,k*3):0;el.style.transform=`translateY(${(22*(1-eo3(k))).toFixed(2)}px) rotate(${(w.hl?-4*(1-eo3(k)):0).toFixed(2)}deg) scale(${sc.toFixed(4)})`;
       if(w.hl){el.lastChild.style.transform=`scaleX(${eio(seg(t,w.s+0.1,0.28)).toFixed(4)})`}})}
   // ---- icone pontual ----

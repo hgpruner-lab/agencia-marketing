@@ -204,3 +204,48 @@ Os modelos do RVM ficam em `trabalho/modelos/` e os temporários em `trabalho/` 
 4. **Recorte:** nas mãos em movimento rápido (quando ele conta nos dedos) a borda fica com desfoque de movimento, que já vem do próprio vídeo, sem buraco nem tremido. O fundo atrás dele é desfocado de propósito, como se fosse lente aberta.
 5. O vídeo tem 52 s. Se quiser mais curto, dá para tirar o trecho "10 drinks, 12 drinks… escolher o drink" (cerca de 5 s), mas perde a cena do contador.
 6. **Teasers G1-S1 a S6 e G1-02 a G1-05 (P04, P08, P10, P15):** não estavam nesses brutos. Precisam ser gravados.
+
+## P01 refeito em UGC (pedido do Henrique, 10/12): 2 versões para ele comparar
+
+O Henrique não gostou das ilustrações SVG. Ele quer UGC e, quando entra "animação", que ela seja **B-roll real e cinematográfico**. Também decidiu que não é preciso desfocar rótulo de bebida. As regras estão em `aprendizados.md`.
+A versão com ilustração (`P01.mp4`, `P01-ganchoB.mp4`, `P01-capa.png`) fica só como histórico. Interrompi os ajustes pedidos pela Revisora (`P01-42s`, `P01-capa-C`) quando chegou o pedido novo.
+
+| Arquivo | O que é |
+|---|---|
+| `render/P01-UGC-V1.mp4` + `P01-UGC-V1-capa.png` | **UGC puro**: o Henrique no ambiente real dele (sala branca), sem fundo falso |
+| `render/P01-UGC-V2.mp4` + `P01-UGC-V2-capa.png` | **UGC + bar**: o mesmo corte, com o recorte e o fundo do bar da WH à noite. O fundo tem pouco desfoque, rótulos nítidos e grão de celular por cima de tudo |
+
+**O que as duas versões têm em comum:**
+- Duração de 52,8 s: 48,2 s de fala, mais 1,6 s de drink sendo finalizado, mais 3 s de tela final.
+- Gancho C ("**Fila** no bar do seu evento grande?") no quadro 0, em etiqueta branca estilo TikTok, por 2,6 s.
+- Cortes secos entre os 7 takes, com punch-in (1.0 → 1.15) em "a fila", "três causas", "balcão", "pico", "congestiona", "gelo", "problema", "10 anos", "dor de cabeça" e "orçamento".
+- Legenda estilo TikTok: Inter 800 branca com contorno preto, 2 a 4 palavras por vez, a palavra que ele está falando cresce e as palavras-chave ficam em dourado.
+- Tela final simples: logo, "Solicite seu orçamento", botão "Link na bio", WhatsApp (48) 99960-2898 e @whdrinks.
+- "Beba com moderação" discreto do quadro 0 ao fim.
+- O crocodilo da camisa continua desfocado, porque é marca de roupa.
+
+**B-roll real casando com a fala** (`fonte/g1-ugc/broll.py`): cada corte tem 1,3 a 2,4 s, com câmera lenta por mistura de quadros nos vídeos, Ken Burns com parallax sutil nas fotos, grade quente de filme, grão leve e vinheta. A entrada e a saída são em whip, com desfoque de movimento.
+
+| Tempo | Fala | B-roll |
+|---|---|---|
+| 7,7–9,6 | "pouca gente no balcão…" | bartender sozinho no bar espelhado (acervo IMG_7830) |
+| 11,5–13,5 | "cardápio comprido demais…" | cardápio no balcão + drink (foto do PDF) |
+| 20,2–22,2 | "congestiona o bar" | bar cheio na pré-formatura (convidadas em plano médio, nenhuma em close) |
+| 25,2–26,6 | "…buscar gelo" | bloco de gelo com orquídea (orçamento) |
+| 27,0–28,6 | "Na WH Drinks…" | bar aceso com garrafa iluminada (orçamento img-029) |
+| 29,9–31,7 | "…dimensionada pelo tamanho do evento" | equipe uniformizada no bar espelhado |
+| 33,6–35,9 | "barback para repor o gelo, repor copos" | 3 bartenders preparando, taças e gelo (pré-formatura) |
+| 38,2–40,3 | "…10 anos de experiência" | flair com a coqueteleira (pré-formatura) |
+| 40,4–41,8 | "para fazer os drinks" | coqueteleira servindo em close |
+| 48,2–50,5 | (depois do CTA) | drink rosa sendo finalizado, e a tela final entra por cima |
+
+**Áudio:**
+- voz limpa, em −14,1 LUFS;
+- trilha leve **gerada em código** (pad Am7–Fmaj7–Cmaj7–G6, baixo, kick e shaker suaves, 92 bpm, de uso livre) cerca de 13 dB abaixo da voz;
+- whoosh nas entradas de B-roll e sino na tela final.
+
+**Como refazer:**
+```
+cd fonte/g1-ugc && python3 broll.py && python3 base.py P01U1 && python3 base.py P01U2   # V2 precisa: cd ../g1-recorte && FUNDO=natural python3 fundo.py
+cd ../g1-casca && python3 build.py P01U1 dados && python3 build.py P01U1 audio && ./renderv.sh P01U1 0 1583 && ./encode.sh P01U1   # idem P01U2
+```

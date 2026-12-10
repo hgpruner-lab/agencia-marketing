@@ -50,6 +50,16 @@ Trilha: pizzicato tenso (cordas Karplus-Strong em lá menor) na dor → drone cu
 3. Os nomes no grupo do ANIM-3 (Tia Rose, Marcos, Ju, Pedro, Carla…) são fictícios e genéricos.
 4. Os vídeos ficaram com 37 a 39 s (o roteiro previa 36 a 39). A CTA ganhou ~0,8 s para a mensagem pronta ser lida antes de enviar.
 
+## Conferência por quadros e autocrítica (ritmo e leitura no celular)
+Conferi cada vídeo em mosaico: a cada 0,5 s no gancho e a cada 1 s no resto, mais os pontos de transição. O que corrigi nessa rodada: cenas que ficavam pequenas no meio da tela (aproximei 15 a 20%), duas cenas aparecendo ao mesmo tempo nas trocas, placar e relógio batendo no título de 3 linhas, polegar fora do botão de enviar, ícone do WhatsApp encostando no número, fotos da conversa da WH escondidas atrás do fundo do chat (ANIM-3), fundo preto aparecendo quando a tela final entra (ANIM-2), gancho B do ANIM-2 com a Org saindo da tela.
+
+O que ainda vale saber (minha opinião):
+- **Leitura:** títulos de 66 a 100 px em caixa alta; textos dentro do celular (notificações, conversa) de 27 a 40 px. No celular dá para ler, mas as notificações pequenas do ANIM-3 são "textura": o que precisa ser lido está sempre no título.
+- **Tempo de texto:** quase todos os títulos ficam de 2 a 3,4 s; quatro do ANIM-1 ficam 1,9 a 2,0 s (Orçamento 1, Orçamento 2, Agora sim, Orçamento 3), por causa da batida do roteiro. Se o Henrique achar rápido, dá para esticar cada um em 0,3 s.
+- **Ritmo:** o ANIM-1 é o mais "redondo" (o envelope dourado brilhando no canto segura até a virada). O ANIM-2 tem a ideia mais forte de retenção (placar + rebobinar), mas a segunda metade repete a mesma festa 5 vezes; se a retenção cair no meio, cortar a parte das 3h (−2 s). O ANIM-3 é o mais "nativo" de Reels, com o choque da tela apagando.
+- **Gancho:** o 1A e o 3A já se movem desde o quadro 0; o 2A começa parado de propósito (festa em pausa) e anda quando o dedo aperta play (2,4 s).
+- **Áudio:** sem fala, então o vídeo funciona no mudo; o som ajuda, mas nenhuma informação depende dele.
+
 ## Como refazer (`fonte/`)
 ```
 cd fonte

@@ -99,3 +99,27 @@ def _curto(v, a=14.0333, b=22.2333):
         y['items'] = [dict(it, t=sh(it['t'])) for it in c['items']]; q['card'].append(y)
     return q
 V['P01c'] = _curto(V['P01'])
+
+
+# ---------------- P01 em UGC (pedido do Henrique 10/12: sem ilustracoes; B-roll REAL cinematografico) ----------------
+# V1 = ambiente real dele; V2 = recorte com o fundo do bar da WH mais natural. Gancho C no principal (texto no quadro 0).
+# brolls: (inicio, fim, id) no tempo do video final; quadros em $SCR/broll/<id> (../g1-ugc/broll.py)
+def _ugc(v, base):
+    import copy
+    q = copy.deepcopy(v)
+    q.update(ugc=True, comp=False, base=base, seal=False, card=[], scenes=[], plates=[], icons=[], icon_dur=1.35,
+             titles=[v['titles'][2], v['titles'][1], v['titles'][0]], title_out=2.6, end=4.6, end_delay=1.6,
+             layout=dict(title=250, capaTitle=330, cap=1250, note=1470, mod=1590),
+             notes=[('8038', 6.70, 9.75, 'Orçamento no WhatsApp (48) 99960-2898'), ('8040', 13.05, 15.5, '+500 eventos realizados em SC')])
+    # cortes secos entre takes + punch-in (1.0 -> 1.15) nas palavras fortes
+    fr = [WIDE, (1.08, .5, .47), WIDE, (1.08, .5, .47), WIDE, (1.08, .5, .47), WIDE, WIDE]
+    pun = {0: [(4.62, (1.15, .5, .47))], 1: [(1.35, (1.15, .5, .46))], 2: [(2.40, (1.12, .5, .47))], 3: [(1.55, (1.14, .5, .46))],
+           4: [(10.80, (1.15, .5, .47))], 5: [(4.40, (1.15, .5, .47))],
+           6: [(1.70, (1.14, .5, .47)), (6.30, (1.0, .5, .5)), (12.25, (1.15, .5, .47))], 7: [(3.35, (1.15, .5, .46)), (5.15, (1.1, .5, .47))]}
+    q['segs'] = [(f, a, b, fr[i], 'cut', txt, pun[i]) for i, (f, a, b, _fr, _tr, txt, _p) in enumerate(v['segs'])]
+    q['brolls'] = [(7.65, 9.6, 'balcao'), (11.45, 13.5, 'cardapio'), (20.2, 22.15, 'cheio'), (25.15, 26.6, 'gelo'),
+                   (27.0, 28.55, 'whbar'), (29.85, 31.7, 'equipe'), (33.55, 35.9, 'barback'), (38.2, 40.25, 'flair'),
+                   (40.4, 41.75, 'preparo'), (48.17, 50.5, 'final')]
+    return q
+V['P01U1'] = _ugc(V['P01'], 'real')
+V['P01U2'] = _ugc(V['P01'], 'bar')

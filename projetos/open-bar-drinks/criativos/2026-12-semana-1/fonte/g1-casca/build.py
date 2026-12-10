@@ -70,7 +70,7 @@ def timeline(vid):
     card = [card_ph(ph) for ph in v.get('card', [])]
     plates = [dict(s=tl(f, a), e=tl(f2, b), lines=ln) for (f, a, f2, b, ln) in v.get('plates', [])]
     scenes = v.get('scenes', [])
-    d = dict(id=vid, notes=notes, card=card, plates=plates, scenes=scenes, layout=v.get('layout', {}), seal=v.get('seal', True), iconDur=v.get('icon_dur', 1.35), titleOut=v.get('title_out', 0), fps=FPS, tEnd=t, dur=round(t + end, 4), story=bool(v.get('story')), wa=v.get('wa', ''), pill=v.get('pill', ''), segs=segs, shots=shots, words=words, whips=whips,
+    d = dict(id=vid, notes=notes, card=card, plates=plates, scenes=scenes, ugc=bool(v.get('ugc')), endDelay=v.get('end_delay', 0), brolls=[dict(s=a, e=b, id=i) for (a, b, i) in v.get('brolls', [])], layout=v.get('layout', {}), seal=v.get('seal', True), iconDur=v.get('icon_dur', 1.35), titleOut=v.get('title_out', 0), fps=FPS, tEnd=t, dur=round(t + end, 4), story=bool(v.get('story')), wa=v.get('wa', ''), pill=v.get('pill', ''), segs=segs, shots=shots, words=words, whips=whips,
              icons=icons, titles=v['titles'], cta=v['cta'])
     return d, src
 
@@ -149,6 +149,31 @@ def bell(dur=1.8):
     return y / np.abs(y).max()
 
 
+def trilha(dur, bpm=92, seed=5):
+    """trilha leve gerada em codigo (uso livre): pad quente Am7-Fmaj7-Cmaj7-G6, baixo macio, kick suave e shaker"""
+    n = int(dur * SR); t = np.arange(n) / SR; y = np.zeros(n); beat = 60 / bpm; bar = 4 * beat
+    ch = [[57, 60, 64, 67], [53, 57, 60, 64], [48, 55, 59, 64], [55, 59, 62, 64]]
+    hz = lambda m: 440 * 2 ** ((m - 69) / 12)
+    for i in range(int(dur / bar) + 1):
+        a = i * bar; c = ch[i % 4]; i0, i1 = int(a * SR), min(n, int((a + bar + 0.6) * SR))
+        if i0 >= n: break
+        tt = t[i0:i1] - a; env = np.minimum(1, tt / 0.5) * np.exp(-np.maximum(0, tt - bar) * 4)
+        pad = sum(np.sin(2 * np.pi * hz(m) * tt + 0.3 * np.sin(2 * np.pi * 0.2 * tt)) + 0.25 * np.sin(4 * np.pi * hz(m) * tt) for m in c)
+        y[i0:i1] += 0.05 * pad * env
+        bs = hz(c[0] - 12); y[i0:i1] += 0.10 * np.sin(2 * np.pi * bs * tt) * np.exp(-tt * 1.2) * np.minimum(1, tt / 0.02)
+    r = np.random.RandomState(seed); nz = r.randn(n)
+    for k in range(int(dur / beat * 2) + 1):
+        a = k * beat / 2; i0 = int(a * SR)
+        if i0 >= n: break
+        L = min(n - i0, int(0.25 * SR)); tt = np.arange(L) / SR
+        if k % 4 == 0:  # kick suave
+            y[i0:i0 + L] += 0.22 * np.sin(2 * np.pi * (48 + 60 * np.exp(-tt * 30)) * tt) * np.exp(-tt * 14)
+        sh = nz[i0:i0 + L] * np.exp(-tt * (55 if k % 2 else 38)) * (0.025 if k % 2 else 0.04)
+        y[i0:i0 + L] += np.diff(np.concatenate([[0], sh]))
+    y = np.convolve(y, np.ones(6) / 6, 'same')
+    return y / (np.abs(y).max() + 1e-9)
+
+
 def put(buf, y, t, gain_db):
     i = int(t * SR)
     if i < 0:
@@ -196,7 +221,16 @@ def audio(vid):
             put(buf, whoosh(0.42, 3 + i), sc['s'] - 0.2, -30)
     for ic in d['icons']:
         put(buf, pop(700, 1150, 0.06), ic['t'], -29)
-    if not d['story']:
+    te0 = d['tEnd'] + d.get('endDelay', 0)
+    if d.get('ugc'):   # UGC: trilha leve por baixo da voz e whoosh nas entradas/saidas do B-roll
+        tr = trilha(len(buf) / SR + 0.1)[:len(buf)]
+        fade = np.ones(len(buf)); k = int(1.2 * SR); fade[-k:] = np.linspace(1, 0.3, k)
+        buf += tr * fade * 10 ** (-27 / 20)
+        for j, br in enumerate(d.get('brolls', [])):
+            put(buf, whoosh(0.34, 20 + j), br['s'] - 0.12, -28)
+            if br['e'] < te0 - 0.05: put(buf, whoosh(0.3, 40 + j), br['e'] - 0.16, -31)
+        put(buf, bell(), te0 + 0.2, -26)
+    elif not d['story']:
         put(buf, whoosh(0.5, 7), d['tEnd'] - 0.2, -22)
         put(buf, bell(), d['tEnd'] + 0.22, -24)
         put(buf, pop(600, 1000), d['tEnd'] + 1.2, -28)
