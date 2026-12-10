@@ -1,7 +1,7 @@
 # Roteiros de gravação: feed e stories (14/12/2026 a 12/01/2027)
 
 **Projeto:** open-bar-drinks (WH Drinks) · **Responsável:** Copywriter · **Feito em:** 10/12/2026
-**Base:** banco de ganchos e CTAs do Espião (`pesquisa/2026-12-10-banco-ganchos-ctas.md`) + calendário aprovado. **42 roteiros** (22 Reels e 20 stories) em 5 sessões.
+**Base:** banco de ganchos e CTAs do Espião (`pesquisa/2026-12-10-banco-ganchos-ctas.md`) + calendário aprovado. **47 roteiros** (27 Reels e 20 stories) em 6 sessões (a 6ª, G-OBJ, é a série "Pergunta que todo mundo faz", acrescentada em 10/12).
 **Dados do painel:** `roteiros-gravacao.json` (mesmo conteúdo deste arquivo). O `calendario.csv` não foi alterado.
 
 ## Como usar (Henrique)
@@ -1098,6 +1098,153 @@ Semana de decisão. Fila tem solução (P32); como comparar orçamento, no mesmo
 - **Câmera:** Vertical 9:16, mesmo cenário dos Reels, plano médio. Olhar direto na lente. Texto fora das faixas de cima e de baixo (adesivo entra no app). · **Takes:** 2 · **Duração:** 6 s
 - **Referência:** [@weddingduo · "3 coisas que pergunto ao celebrante" (lista, 3,1% salv.)](https://www.tiktok.com/@weddingduo/video/7694869895154044190)
 - **Cuidados:** 1 take bom basta. Sem preço. Agendável no Metricool.
+
+---
+
+# Sessão G-OBJ · a combinar · 50 min · Série "Pergunta que todo mundo faz"
+**Onde:** Espaço de degustação da WH, atrás do bar (logo WH / bar aceso ao fundo); OBJ-05 na bancada de degustação · **Quem:** Henrique, 2 a 3 bartenders de uniforme (25+ aparentes) só no OBJ-03
+**Tempo real estimado:** 50 min (5 Reels). **Sugestão:** gravar junto da G2b (quarta 16/12), que já tem os drinks com e sem álcool e os bartenders no espaço; sem isso, estender a G3 (18/12).
+
+## Por que esta série (ângulo e consciência)
+- **Público:** quem já sabe que quer open bar e está comparando (consciente da solução, na dúvida de compra). As 3 primeiras perguntas são as objeções que o Henrique contou que mais aparecem; a 4ª vem das condições da tabela (ponto de água, cerveja/refri à parte) e a 5ª do diferencial da degustação no espaço próprio.
+- **Estrutura:** E3 do banco do Espião (a pergunta do cliente, lida pelo próprio Henrique como no @weddingduo), 3 pontos com prova na tela e CTA. Cada vídeo responde em público o que o Comercial responde no privado (respostas em `comercial/2026-12-10-objecoes.md`).
+- **Sem print e sem 'me perguntaram ontem':** é a voz do Henrique dizendo a pergunta como o cliente diz.
+- **Ficou de fora (de propósito):** 'Criança paga?' (regra: a partir de 5 anos). É real e comum, mas vídeo que associa criança a bar de drinks é risco de CONAR/Meta: fica só no WhatsApp (OBJ-W6). 'E se a festa passar do horário / vier mais gente?' também só no WhatsApp (OBJ-W7), porque envolve cobrança.
+
+**Levar:** Tripé (ou apoio na altura dos olhos) · Luz de frente (luminária ou janela na frente do rosto) · Microfone de lapela, se tiver · Celular carregado e com espaço · Esta cola impressa ou no tablet ao lado da câmera · Mesma roupa escura dos outros vídeos · Virar ou tirar os rótulos das garrafas ao fundo antes do 1º take · 2 Moscow Mule iguais, um com e um sem álcool (OBJ-01) · Gelo Hoshizaki + pinça, copos e taças de vidro, frutas cortadas na bancada (OBJ-02) · Pia/torneira atrás do bar visível (OBJ-04) · 3 taças prontas e folha de papel de arroz com o logo WH (OBJ-05) · Sugestão: gravar junto da G2b (16/12), que já tem drinks com e sem álcool e os bartenders no espaço
+
+## Ordem de gravação
+| # | Peça | Formato | Sugestão de data | Gancho | Duração |
+|---|---|---|---|---|---|
+| OBJ-01 | extra | Reels | 22/12 12:00 | Metade não bebe. Por que eu pago por todos? | 35 s |
+| OBJ-02 | extra | Reels | 26/12 11:00 | Vocês levam tudo? Até o gelo? | 30 s |
+| OBJ-03 | extra | Reels | 02/01 14:00 | Vocês têm equipe para isso? | 32 s |
+| OBJ-04 | extra | Reels | 08/01 11:00 | O que eu preciso providenciar para o bar? | 30 s |
+| OBJ-05 | extra | Reels | 09/01 11:00 | Dá para provar antes de fechar? | 28 s |
+
+## Onde entram no calendário (sugestão; o `calendario.csv` não foi alterado)
+| Roteiro | Data sugerida | Como entra | Por quê |
+|---|---|---|---|
+| OBJ-01 (metade não bebe) | Ter 22/12 12:00 | Extra | Mesmo dia do carrossel P14 (perguntas do WhatsApp, 18h): o carrossel aponta para o vídeo. É a objeção mais forte, merece sair cedo. |
+| OBJ-02 (levam tudo?) | Sáb 26/12 11:00 | Extra (dia só tem o P19 às 17h) | Semana de bastidor; complementa o P13. |
+| OBJ-03 (têm equipe?) | Sáb 02/01 14:00 | No lugar do P29 se não houver evento até 31/12 (hoje o plano B do P29 é só a versão em vídeo do P24) | Mostra quem faz, um dia depois do P28 (+500 eventos). Se o P29 sair com fotos reais, OBJ-03 vai para 13/01. |
+| OBJ-04 (o que eu providencio?) | Sex 08/01 11:00 | No lugar do P38 se a caixinha não trouxer pergunta forte (o plano B do P38 já é 'pergunta real do WhatsApp') | Semana de decisão, depois do P35 (comparar orçamento). |
+| OBJ-05 (provar antes?) | Sáb 09/01 11:00 | Extra (dia só tem o P40 às 14h) | Véspera do P41; CTA de degustação. |
+
+## OBJ-01 · extra (sugestão: 22/12 12:00) · Reels · sai 22/12 12:00 (sugestão) · objetivo: orcamento
+
+> **COLA DE BOLSO**
+>
+> ### Se metade dos meus convidados não bebe, por que eu pago o open bar por todo mundo?
+>
+> - O bar é atração para todos
+> - Sem álcool de verdade (os 2 copos) + WhatsApp
+> - Serviço para todos, até o fim → por convidado
+>
+> **CTA:** Quer saber como fica o bar do seu evento? Solicite seu orçamento no WhatsApp. O link está na bio.
+
+- **Estrutura:** Pergunta do cliente (E3) + objeção de preço sem falar preço (E4), com contraste visual: 2 copos iguais, um sem álcool
+- **Tela (3 s):** "Metade não bebe. Por que eu pago por todos?" · **1º segundo:** Henrique atrás do bar segurando dois Moscow Mule iguais, um em cada mão, estendidos para a câmera no 1º segundo (um com e um sem álcool). Ninguém bebe.
+- **Ganchos para testar:** "Toda semana alguém me pergunta: se só metade bebe, por que o open bar é por convidado?" / "Um desses dois drinks não tem álcool. E essa é a primeira resposta para quem pergunta por que o open bar é por convidado."
+- **Fala completa:** Pergunta justa. Primeiro: o bar não é só de quem bebe álcool. Ele é espelhado, tem garrafa iluminada, tem flair, e todo mundo vai até ele: quem bebe e quem não bebe. Segundo: quem não bebe não fica no refrigerante. Moscow Mule, caipirinhas, mojito, bramble, penicillin: saem com ou sem álcool, com a mesma técnica e a mesma apresentação. Um desses dois é sem álcool, e você não sabe qual. (Me chama no WhatsApp, o número está aqui.) Terceiro: ninguém consegue contar na porta quem vai pedir o quê. O serviço atende todos os convidados: equipe, gelo, copos e insumos são planejados para o público inteiro, do início ao fim, sem faltar nada. Por isso a conta é por convidado.
+- **Prova:** Os 2 copos na mão no gancho e de novo no ponto 2 (texto na tela: 'Um deles é sem álcool'). Ponto 1: plano aberto do bar espelhado aceso, sem fila (IMG_7833) + corte de flair (P05/C01). Ponto 2: nomes na tela 'Moscow Mule · Caipirinhas · Mojito · Bramble · Penicillin · com ou sem álcool' sobre as fotos limpas da G2b. Ponto 3: corte rápido de gelo, copos alinhados e barback repondo (material da G2a/P13). (48) 99960-2898 na tela 2 s no meio. 'Beba com moderação' do início ao fim.
+- **CTA na tela:** Solicite seu orçamento · (48) 99960-2898
+- **Conversa com:** Abre a série 'Pergunta que todo mundo faz' no mesmo dia do carrossel P14 (22/12 18:00, perguntas que chegam no WhatsApp): o carrossel pode citar 'a resposta em vídeo está no feed'. Stories: 12h15 repost com enquete 'No seu evento, quem não bebe ganha drink? Ganha / Fica no refri' → 20h30 corte da CTA + adesivo do WhatsApp. Resposta de WhatsApp correspondente: OBJ-W1 (comercial/2026-12-10-objecoes.md).
+- **Câmera:** Vertical 9:16, câmera traseira 1x no tripé na altura dos olhos, a 1 m. Plano médio do peito para cima, Henrique atrás do bar (bar espelhado / garrafas iluminadas ou logo WH ao fundo, sempre o mesmo lugar). Espaço livre acima da cabeça para o título; nada importante nos 20% de baixo. · **Takes:** 2 · **Duração:** 35 s
+- **Referência:** [@randbartender · "Ele pediu um drink sem álcool porque não bebe" (2,3 mi V)](https://www.tiktok.com/@randbartender/video/7675483313267576085)
+- **Cuidados:** Sem preço; 'flair', nunca 'show'; sem 'cortesia / sem compromisso / até 4 pessoas'; sem capacidade em número. A pergunta é dita pelo Henrique, na voz do cliente: não mostrar print nem dizer 'me perguntaram ontem'. Primeira palavra já é o gancho (sem 'oi, gente'). Gancho gravado 3 vezes (as 3 versões); resto em 2 takes; 3 s parado olhando a câmera antes e depois da CTA. 'Beba com moderação' na tela sempre que aparecer drink ou garrafa; rótulos virados; ninguém bebendo em cena. Se virar anúncio pago: só Santa Catarina e CTA 'Agende sua degustação' + 'Chama no WhatsApp'. CONAR/Meta: não dizer nem sugerir que mais gente vai beber, nem incentivar consumo; o argumento é serviço para todos + opção sem álcool. Não usar o exemplo '40 convidados, 20 bebem' (foco em evento grande: 'metade' basta). A regra de idade (a partir de 5 anos) não entra no vídeo, só no WhatsApp.
+
+## OBJ-02 · extra (sugestão: 26/12 11:00) · Reels · sai 26/12 11:00 (sugestão) · objetivo: orcamento
+
+> **COLA DE BOLSO**
+>
+> ### Vocês levam tudo? Gelo, copo, bebida, fruta?
+>
+> - Bebida, fruta, insumo
+> - Vidro + gelo Hoshizaki + WhatsApp
+> - Bar espelhado, papel de arroz, montagem · você: ponto de água
+>
+> **CTA:** Você me passa a data e o local, eu levo o bar inteiro. Solicite seu orçamento no WhatsApp. O link está na bio.
+
+- **Estrutura:** Pergunta do cliente (E3) + lista de 3 nos dedos (E2), mostrando cada item enquanto fala (D2)
+- **Tela (3 s):** "Vocês levam tudo? Até o gelo?" · **1º segundo:** Henrique levanta com a pinça um cubo de gelo Hoshizaki transparente bem na frente da lente no 1º segundo; ao fundo, bancada com copos de vidro e frutas.
+- **Ganchos para testar:** "Toda semana alguém me pergunta: vocês levam até o gelo?" / "Tudo isso aqui chega no seu evento com a gente. Você não compra nada para o bar de drinks."
+- **Fala completa:** Levo. Um: a bebida, as frutas e os insumos de cada drink. Você não compra limão, não compra xarope, não compra nada para o bar de drinks. Dois: copos e taças de vidro, e gelo premium Hoshizaki, esse cubo transparente aqui. (Me chama no WhatsApp, o número está aqui.) Três: o bar espelhado com as garrafas iluminadas, o papel de arroz personalizado, a montagem e a desmontagem. Do seu lado fica um ponto de água perto do bar, e cerveja e refrigerante, se você quiser ter.
+- **Prova:** Mostrar enquanto fala: frutas cortadas e insumos na bancada (1), copos de vidro alinhados + close do cubo Hoshizaki na pinça (2), plano aberto do bar espelhado aceso + corte do papel de arroz (anuncio-A.mp4 / P09) (3). Título de cada item escrito (1, 2, 3). (48) 99960-2898 na tela 2 s no meio. 'Beba com moderação' quando aparecer garrafa.
+- **CTA na tela:** Solicite seu orçamento · (48) 99960-2898
+- **Conversa com:** Sábado de bastidor da semana 2, depois do P13 (a parte que o convidado não vê, 21/12). O ponto 3 puxa o OBJ-04 (o que fica com você no dia). Resposta de WhatsApp: OBJ-W2.
+- **Câmera:** Vertical 9:16, câmera traseira 1x no tripé na altura dos olhos, a 1 m. Plano médio do peito para cima, Henrique atrás do bar (bar espelhado / garrafas iluminadas ou logo WH ao fundo, sempre o mesmo lugar). Espaço livre acima da cabeça para o título; nada importante nos 20% de baixo. · **Takes:** 2 · **Duração:** 30 s
+- **Referência:** [@weddingduo · "Hey, DJ Dominic..." (ele lê a pergunta como se fosse o cliente)](https://www.tiktok.com/@weddingduo/video/7688771425259326751)
+- **Cuidados:** Sem preço; 'flair', nunca 'show'; sem 'cortesia / sem compromisso / até 4 pessoas'; sem capacidade em número. A pergunta é dita pelo Henrique, na voz do cliente: não mostrar print nem dizer 'me perguntaram ontem'. Primeira palavra já é o gancho (sem 'oi, gente'). Gancho gravado 3 vezes (as 3 versões); resto em 2 takes; 3 s parado olhando a câmera antes e depois da CTA. 'Beba com moderação' na tela sempre que aparecer drink ou garrafa; rótulos virados; ninguém bebendo em cena. Se virar anúncio pago: só Santa Catarina e CTA 'Agende sua degustação' + 'Chama no WhatsApp'. Dizer 'tudo do bar de drinks', nunca 'tudo do evento': cerveja, refrigerante e água para beber não estão no pacote, e o ponto de água perto do bar é do local. Não prometer nada sobre o gelo além de 'premium Hoshizaki'.
+
+## OBJ-03 · extra (sugestão: 02/01 14:00, no lugar do plano B do P29 se não houver evento) · Reels · sai 02/01 14:00 (sugestão) · objetivo: confianca
+
+> **COLA DE BOLSO**
+>
+> ### Vocês têm equipe para um evento desse tamanho?
+>
+> - Bartenders +10 anos, clássico ao flair
+> - Barback repõe gelo e copo + WhatsApp
+> - Equipe pelo tamanho do evento · +500 eventos
+>
+> **CTA:** Me conta o tamanho do seu evento e eu te digo como monto a equipe. Solicite seu orçamento no WhatsApp. O link está na bio.
+
+- **Estrutura:** Pergunta do cliente (E3) + revelação visual (a equipe entra em quadro) + lista de 3
+- **Tela (3 s):** "Vocês têm equipe para isso?" · **1º segundo:** Henrique sozinho no quadro faz a pergunta; no 2º segundo dá um passo para o lado e aparecem 2 ou 3 bartenders de uniforme atrás do bar aceso, braços cruzados, olhando para a câmera.
+- **Ganchos para testar:** "Toda semana alguém me pergunta: quem vai estar atrás do balcão no meu evento?" / "Essa é a resposta para quem pergunta se a WH tem equipe."
+- **Fala completa:** Tenho. Um: bartenders com mais de 10 anos de balcão. Fazem do clássico ao flair. Dois: atrás deles tem barback, repondo gelo, copo e fruta o tempo todo. O bartender não sai do balcão para buscar nada. (Me chama no WhatsApp, o número está aqui.) Três: a equipe é montada pelo tamanho do seu evento, e é ela que monta e desmonta tudo. Já são mais de 500 eventos, de casamento a convenção e o evento corporativo do Sebrae.
+- **Prova:** A equipe em quadro no gancho (bartenders já autorizaram imagem; 25+ aparentes). Ponto 1: corte de flair em câmera lenta (G2b/P48). Ponto 2: barback repondo gelo (G2a/P13). Ponto 3: texto '+500 eventos · 5,0 no Google' + print do comentário do Sebrae ('Sem vocês nosso evento não seria o mesmo!'), só texto, sem logo do Sebrae. (48) 99960-2898 na tela 2 s no meio. 'Beba com moderação' quando aparecer drink.
+- **CTA na tela:** Solicite seu orçamento · (48) 99960-2898
+- **Conversa com:** Fecha a semana da virada junto do P28 (01/01, +500 eventos e 2027 dos eventos grandes): o P28 promete, este mostra quem faz. Se houver evento até 31/12 e o P29 sair com fotos reais, este vai para 13/01 (abertura do próximo calendário). Resposta de WhatsApp: OBJ-W3.
+- **Câmera:** Vertical 9:16, câmera traseira 1x no tripé na altura dos olhos, a 1 m. Plano médio do peito para cima, Henrique atrás do bar (bar espelhado / garrafas iluminadas ou logo WH ao fundo, sempre o mesmo lugar). Espaço livre acima da cabeça para o título; nada importante nos 20% de baixo. Para o gancho, abrir o plano um pouco (Henrique + equipe cabendo no quadro depois do passo). · **Takes:** 2 · **Duração:** 32 s
+- **Referência:** [@weddingduo · pergunta na tela e ele já respondendo (4,0% salv.)](https://www.tiktok.com/@weddingduo/video/7715276586475457823)
+- **Cuidados:** Sem preço; 'flair', nunca 'show'; sem 'cortesia / sem compromisso / até 4 pessoas'; sem capacidade em número. A pergunta é dita pelo Henrique, na voz do cliente: não mostrar print nem dizer 'me perguntaram ontem'. Primeira palavra já é o gancho (sem 'oi, gente'). Gancho gravado 3 vezes (as 3 versões); resto em 2 takes; 3 s parado olhando a câmera antes e depois da CTA. 'Beba com moderação' na tela sempre que aparecer drink ou garrafa; rótulos virados; ninguém bebendo em cena. Se virar anúncio pago: só Santa Catarina e CTA 'Agende sua degustação' + 'Chama no WhatsApp'. Não dizer número de bartenders, de módulos nem capacidade máxima. Sebrae: só 'evento corporativo do Sebrae', sem número de pessoas e sem logo. Congresso não entra (nunca foi feito). '+500 eventos' vem do orçamento oficial (eventos em SC): não trocar por 'no Sul'.
+
+## OBJ-04 · extra (sugestão: 08/01 11:00, no lugar do P38 se a caixinha não trouxer pergunta forte) · Reels · sai 08/01 11:00 (sugestão) · objetivo: orcamento
+
+> **COLA DE BOLSO**
+>
+> ### Eu preciso providenciar alguma coisa para o bar no dia do evento?
+>
+> - Ponto de água perto do bar
+> - Cerveja/refri/água à parte + WhatsApp
+> - Convidados e horário fechados · o resto é nosso
+>
+> **CTA:** Me manda a data, o local e quantas pessoas. Solicite seu orçamento no WhatsApp. O link está na bio.
+
+- **Estrutura:** Pergunta do cliente (E3) + lista curta (E2): o pouco que fica com o cliente
+- **Tela (3 s):** "O que eu preciso providenciar para o bar?" · **1º segundo:** Henrique abre a torneira da pia atrás do bar no 1º segundo e aponta para ela, olhando para a câmera.
+- **Ganchos para testar:** "Toda semana alguém me pergunta: precisa de ponto de água perto do bar?" / "Só três coisas ficam com você no dia do evento. O resto do bar é com a gente."
+- **Fala completa:** Quase nada. Um: um ponto de água perto do bar. É o que eu peço sempre, porque é com ele que a equipe trabalha a noite toda. Dois: cerveja, refrigerante e água para beber não estão no bar de drinks. Se quiser ter, fica com você ou com o buffet. (Me chama no WhatsApp, o número está aqui.) Três: o número de convidados e o horário bem fechados. É com isso que eu planejo equipe, gelo, copos e insumos para não faltar nada. Bebida, fruta, gelo, copo de vidro, bar, montagem e desmontagem: tudo isso é nosso.
+- **Prova:** Ponto 1: a torneira e a bancada de trabalho. Ponto 2: texto na tela 'Cerveja, refrigerante e água: à parte'. Ponto 3: corte rápido do OBJ-02 (gelo, copos, bar aceso) com o texto 'O resto é com a WH'. Título de cada item escrito. (48) 99960-2898 na tela 2 s no meio. 'Beba com moderação' quando aparecer garrafa.
+- **CTA na tela:** Solicite seu orçamento · (48) 99960-2898
+- **Conversa com:** Depois do P35 (06/01, comparar orçamento) e do P37 (07/01): responde a dúvida prática de quem já está comparando. O P38 tem como plano B 'pergunta real do WhatsApp, sem nome', e esta é uma das que o Henrique contou que mais aparecem. Resposta de WhatsApp: OBJ-W4.
+- **Câmera:** Vertical 9:16, câmera traseira 1x no tripé na altura dos olhos, a 1 m. Plano médio do peito para cima, Henrique atrás do bar (bar espelhado / garrafas iluminadas ou logo WH ao fundo, sempre o mesmo lugar). Espaço livre acima da cabeça para o título; nada importante nos 20% de baixo. · **Takes:** 2 · **Duração:** 30 s
+- **Referência:** [@weddingduo · "Hey, DJ Dominic..." (ele lê a pergunta como se fosse o cliente)](https://www.tiktok.com/@weddingduo/video/7688771425259326751)
+- **Cuidados:** Sem preço; 'flair', nunca 'show'; sem 'cortesia / sem compromisso / até 4 pessoas'; sem capacidade em número. A pergunta é dita pelo Henrique, na voz do cliente: não mostrar print nem dizer 'me perguntaram ontem'. Primeira palavra já é o gancho (sem 'oi, gente'). Gancho gravado 3 vezes (as 3 versões); resto em 2 takes; 3 s parado olhando a câmera antes e depois da CTA. 'Beba com moderação' na tela sempre que aparecer drink ou garrafa; rótulos virados; ninguém bebendo em cena. Se virar anúncio pago: só Santa Catarina e CTA 'Agende sua degustação' + 'Chama no WhatsApp'. Não falar em energia, tomada ou metragem (não está na tabela). Não falar em cobrança de convidado a mais nem de hora extra no vídeo: isso fica para o WhatsApp e a proposta.
+
+## OBJ-05 · extra (sugestão: 09/01 11:00) · Reels · sai 09/01 11:00 (sugestão) · objetivo: orcamento
+
+> **COLA DE BOLSO**
+>
+> ### Dá para provar os drinks antes de fechar o bar do evento?
+>
+> - Sim: vem nos pacotes, no espaço próprio
+> - Prova com e sem álcool, ajusta + WhatsApp
+> - Traz quem decide · cardápio sai daqui
+>
+> **CTA:** Agende sua degustação. Me chama no WhatsApp: o link está na bio.
+
+- **Estrutura:** Pergunta do cliente (E3) + mostrar o lugar (V8) + lista de 3
+- **Tela (3 s):** "Dá para provar antes de fechar?" · **1º segundo:** Henrique na bancada do espaço de degustação coloca 3 taças prontas lado a lado na frente da câmera no 1º segundo. Ninguém bebe.
+- **Ganchos para testar:** "Toda semana alguém me pergunta: como eu sei que o drink é bom antes do evento?" / "Antes de fechar o bar do seu evento, você senta aqui."
+- **Fala completa:** Dá. A degustação já vem nos pacotes, e é aqui, no nosso espaço próprio. Você prova os drinks do seu cardápio, com e sem álcool, e a gente ajusta junto: o drink de cada um, o mais pedido, o logo no papel de arroz. (Me chama no WhatsApp, o número está aqui.) E traz quem decide com você: a comissão, o RH, os noivos. O cardápio do seu evento sai desta bancada.
+- **Prova:** Plano aberto do espaço de degustação (fotos da G2-04 / P24). Ponto 2: close do papel de arroz sendo aplicado e as taças com e sem álcool (texto 'com ou sem álcool'). Ponto 3: cadeiras da bancada vazias, prontas para receber. (48) 99960-2898 na tela 2 s no meio. 'Beba com moderação' do início ao fim.
+- **CTA na tela:** Agende sua degustação · (48) 99960-2898
+- **Conversa com:** Fecha a semana de decisão um dia antes do P41 (10/01, 'me conta quantas pessoas'). Conversa com o carrossel P24 (29/12, a degustação por dentro) e o P36 (06/01, 'prova antes de fechar'). Resposta de WhatsApp: OBJ-W5.
+- **Câmera:** Vertical 9:16, câmera traseira 1x no tripé na altura dos olhos, a 1 m. Plano médio do peito para cima, Henrique atrás da bancada de degustação (bar espelhado / garrafas iluminadas ou logo WH ao fundo, sempre o mesmo lugar). Espaço livre acima da cabeça para o título; nada importante nos 20% de baixo. · **Takes:** 2 · **Duração:** 28 s
+- **Referência:** [@weddingduo · pergunta na tela e ele já respondendo (4,0% salv.)](https://www.tiktok.com/@weddingduo/video/7715276586475457823)
+- **Cuidados:** Sem preço; 'flair', nunca 'show'; sem 'cortesia / sem compromisso / até 4 pessoas'; sem capacidade em número. A pergunta é dita pelo Henrique, na voz do cliente: não mostrar print nem dizer 'me perguntaram ontem'. Primeira palavra já é o gancho (sem 'oi, gente'). Gancho gravado 3 vezes (as 3 versões); resto em 2 takes; 3 s parado olhando a câmera antes e depois da CTA. 'Beba com moderação' na tela sempre que aparecer drink ou garrafa; rótulos virados; ninguém bebendo em cena. Se virar anúncio pago: só Santa Catarina e CTA 'Agende sua degustação' + 'Chama no WhatsApp'. Assunto é degustação: CTA 'Agende sua degustação' (regra de 10/12). Não dizer número de pessoas que podem ir, nem 'cortesia' ou 'sem compromisso'.
 
 ---
 
