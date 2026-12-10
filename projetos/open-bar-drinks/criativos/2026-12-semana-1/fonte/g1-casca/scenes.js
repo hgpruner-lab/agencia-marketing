@@ -76,13 +76,13 @@
     o += `<g transform="translate(540,380) rotate(${f(ang)})">`;
     o += `<rect x="-380" y="-12" width="760" height="24" rx="12" fill="${G}" stroke="${K}" stroke-width="7"/>`;
     // prato esquerdo
-    const pan = (x, inner) => `<g transform="translate(${x},0) rotate(${f(-ang)})"><path d="M0 0v110" stroke="${K}" stroke-width="5"/><path d="M-120 110h240c-12 40-60 56-120 56s-108-16-120-56z" fill="${C}" stroke="${K}" stroke-width="7" stroke-linejoin="round"/>${inner}</g>`;
-    o += pan(-330, bartender(0, 66, 1.1));
+    const pan = (x, inner) => `<g transform="translate(${x},0) rotate(${f(-ang)})"><path d="M0 0v110" stroke="${K}" stroke-width="5"/><path d="M-140 110h280c-12 40-70 56-140 56s-128-16-140-56z" fill="${C}" stroke="${K}" stroke-width="7" stroke-linejoin="round"/>${inner}</g>`;
+    o += pan(-330, bartender(0, 52, 1.75));
     let crowd = '';
     for (let i = 0; i < n; i++) {
       const ti = (i) / 6.5, k = sg(t, ti, .25);
       const col = i % 4, row = Math.floor(i / 4);
-      crowd += person(-75 + col * 50, 76 - row * 40 - 120 * (1 - eo(k)), 0.62, [C, G, GD][i % 3], Math.min(1, k * 3));
+      crowd += person(-84 + col * 56, 80 - row * 50 - 120 * (1 - eo(k)), 0.85, [C, G, GD][i % 3], Math.min(1, k * 3));
     }
     o += pan(330, crowd) + `</g><circle cx="540" cy="380" r="16" fill="${K}"/>`;
     return o;
@@ -122,7 +122,7 @@
   // pessoa em duvida + ampulheta  (painel do alto)
   S.duvida = (t, m) => {
     let o = panel(920, 360);
-    o += person(250, 250, 2.0, C);
+    o += person(230, 262, 2.7, C);
     const bp = sg(t, 0.2, .4);
     o += `<g transform="translate(420,95) scale(${bk(bp, 2.2).toFixed(3)})"><path d="M-110 -60h220a30 30 0 0 1 30 30v60a30 30 0 0 1-30 30h-150l-40 34 8-34h-38a30 30 0 0 1-30-30v-60a30 30 0 0 1 30-30z" fill="${C}" stroke="${K}" stroke-width="7" stroke-linejoin="round"/>`;
     const dots = Math.floor(t * 3) % 4;
