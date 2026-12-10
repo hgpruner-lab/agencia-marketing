@@ -57,7 +57,7 @@ def nosso_bar(texto_final):
 <div class="g28"></div>
 {FOOT}''')
 
-def cardapio61(quem, evento):
+def cardapio61(quem, evento, foto="gelo", pos="50% 55%"):
     return pg(f'''<div class="kick" style="text-align:center">Menu</div>
 <div class="g8"></div>
 <h2 style="font:700 66px/1 var(--serif);text-transform:uppercase;text-align:center">Cardápio<br>personalizado</h2>
@@ -83,7 +83,7 @@ def cardapio61(quem, evento):
   <div class="pk p3"><h4>Legendary</h4><p>Vodka Grey Goose<br>Gin Bombay ou Beefeater<br>Rum Havana Club<br>Whisky Woodford Reserve</p></div>
 </div>
 <div class="g28"></div>
-{ph("bar-espelhado", 0, "50% 55%", "flex:1 1 0;min-height:0")}
+{ph(foto, 0, pos, "flex:1 1 0;min-height:0")}
 <div class="g28"></div>
 <div class="out">A linha de destilados escolhida vale para todos os drinks, inclusive o drink surpresa.<br><b>Linha completa e valores: no orçamento.</b></div>''', dark=True)
 
@@ -94,11 +94,11 @@ def docca():
 <div class="g14"></div>
 <div style="font:italic 500 33px/1.2 var(--serif);color:var(--g)">nossa parceira premium</div>
 <div class="g48"></div>
-<p class="tx">No pacote Premium, a vodka e o gin servidos pela WH Drinks são da <b>Docca Destilaria</b>, uma micro destilaria de Camboriú (SC) dedicada a destilados premium, feitos de forma artesanal e em pequenos lotes.</p>
+<p class="tx">No pacote Premium, a vodka e o gin servidos pela WH Drinks são da <b>Docca Destilaria</b>, uma microdestilaria de Camboriú (SC) dedicada a destilados premium, feitos de forma artesanal e em pequenos lotes.</p>
 <div class="g14"></div>
 <p class="tx">Em 2025, foi eleita a <b>destilaria mais premiada do Brasil Spirits Cup</b>.</p>
 <div class="g36"></div>
-<div class="out" style="padding:28px 26px"><div style="font:700 31px/1.15 var(--serif);color:var(--g)">Destilaria mais premiada do Brasil Spirits Cup 2025</div><div style="margin-top:10px;font:500 14px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--on)">Catarinense, como a WH Drinks</div></div>
+<div class="out" style="padding:28px 26px"><div style="font:700 31px/1.15 var(--serif);color:var(--g)">Destilaria mais premiada do<br>Brasil Spirits Cup 2025</div><div style="margin-top:10px;font:500 14px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--on)">Catarinense, como a WH Drinks</div></div>
 <div class="g48"></div>
 <div class="kick">Também no nosso bar</div>
 <div class="g20"></div>
@@ -144,8 +144,8 @@ def doc(title, pages):
 '''
 
 SEBRAE = '''<div class="sebrae"><div class="kick">Sebrae · Comentário oficial no Instagram</div><p>“Foi especial demais ter vocês com a gente, pessoal! Sem vocês nosso evento não seria o mesmo!”</p></div>'''
-G1 = '''<div class="card"><div class="st">★★★★★</div><p>“Contratamos o WH Drinks para um evento corporativo e eles superaram todas as expectativas! Profissionais pontuais, atendimento simpático e extremamente personalizado (…) Todos os convidados elogiaram a qualidade das bebidas e a apresentação do serviço.”</p><div class="who">Avaliação no Google · evento corporativo</div></div>'''
-G2 = '''<div class="card"><div class="st">★★★★★</div><p>“Excelente serviço, organização, cordialidade, apresentação dos drinks, equipe muito bem preparada, os melhores.”</p><div class="who">Avaliação no Google</div></div>'''
+G1 = '''<div class="card"><div class="st">★★★★★</div><p>“Contratamos o WH Drinks para um evento corporativo e eles superaram todas as expectativas! Profissionais pontuais, atendimento simpático e extremamente personalizado (…) Todos os convidados elogiaram a qualidade das bebidas e a apresentação do serviço.”</p><div class="who">German R. · Avaliação no Google</div></div>'''
+G2 = '''<div class="card"><div class="st">★★★★★</div><p>“Excelente serviço, organização, cordialidade, apresentação dos drinks, equipe muito bem preparada, os melhores.”</p><div class="who">Eduardo Y. · Avaliação no Google</div></div>'''
 NOTA = '''<div style="background:var(--k);color:var(--on);text-align:center;padding:16px 18px 18px;flex:none"><div style="font:700 44px/1 var(--serif);color:var(--g)">5,0</div><div style="color:var(--g);letter-spacing:.18em;font-size:15px;margin:6px 0 8px">★★★★★</div><div style="font:700 11.5px/1.4 var(--sans);letter-spacing:.2em;text-transform:uppercase">Nota máxima<br>no Google</div></div>'''
 
 # ============================ FORMATURAS ============================
@@ -163,9 +163,9 @@ F.append(pg(f'''<h2 class="t m">Na hora<br>da venda</h2>
 <div class="h2">O que a turma vê</div>
 <div class="g20"></div>
 <div class="row">
-<div>{ph("flair", 610, "40% 30%")}<div class="lbl">Flair no balcão</div></div>
-<div>{ph("papel-arroz", 610, "45% 40%")}<div class="lbl">Logo no drink</div></div>
-<div>{ph("cardapio", 610, "62% 30%")}<div class="lbl">Cardápio do evento</div></div>
+<div>{ph("arroz-turma", 610, "50% 75%")}<div class="lbl">Logo no drink</div></div>
+<div>{ph("cardapio-evento", 610, "62% 30%")}<div class="lbl">Cardápio do evento</div></div>
+<div>{ph("flair-maos", 610, "45% 30%")}<div class="lbl">Flair no balcão</div></div>
 </div>
 <div class="g36"></div>
 <ul class="dia">
@@ -218,7 +218,8 @@ F.append(pg(f'''<div style="display:flex;gap:20px;align-items:flex-start"><h2 cl
 <div class="g20"></div>
 <ul class="dia">
 <li><b>Pré-formatura de Medicina</b></li>
-<li><b>Convenção</b> e <b>evento corporativo do Sebrae</b></li>
+<li><b>Convenção</b></li>
+<li><b>Evento corporativo do Sebrae</b></li>
 <li><b>Casamento</b></li>
 </ul>
 <div class="g28"></div>
@@ -252,7 +253,7 @@ open(os.path.join(D, "formaturas.html"), "w").write(doc("WH Drinks · Para empre
 P = []
 P.append(capa("Parceiros", "O bar que você indica sem medo, do coquetel ao baile"))
 P.append(quem_somos("O bar que é a atração principal do evento.",
-  "A WH Drinks é um serviço de open bar e coquetelaria premium para eventos grandes: formaturas, convenções, festas de empresa e casamentos. Preparados para congresso. Somos de Florianópolis e atendemos PR, SC e RS.",
+  "A WH Drinks é um serviço de open bar e coquetelaria premium para eventos grandes: formaturas, convenções, festas de empresa e casamentos, e estamos preparados para congressos. Somos de Florianópolis e atendemos PR, SC e RS.",
   "Cuidamos de tudo: montagem do bar, cardápio, destilados, frutas, gelo, insumos e equipe. Você indica, a gente entrega o bar pronto e funcionando do primeiro ao último drink."))
 def bloco(n, t, p): return f'<div style="background:#fff;border:1px solid #dccfb9;padding:22px 22px 24px"><div style="font:700 40px/1 var(--serif);color:var(--bz)">{n}</div><div style="font:700 27px/1.1 var(--serif);margin:12px 0 9px">{t}</div><p class="tx" style="font-size:17px;line-height:1.42">{p}</p></div>'
 P.append(pg(f'''<h2 class="t">Onde a<br>WH entra</h2>
@@ -281,10 +282,12 @@ P.append(pg(f'''<h2 class="t">Onde a<br>WH entra</h2>
 P.append(pg(f'''<h2 class="t m">O que o<br>convidado vê<i>bartender ou atração?</i></h2>
 <div class="g28"></div>
 <div class="row">
-<div>{ph("flair", 380, "40% 30%")}<div class="lbl">Flair no balcão</div></div>
-<div>{ph("papel-arroz", 380, "45% 40%")}<div class="lbl">Logo no drink</div></div>
-<div>{ph("cardapio", 380, "62% 30%")}<div class="lbl">Cardápio do evento</div></div>
+<div>{ph("arroz-evento", 560, "45% 40%")}<div class="lbl">Logo no drink</div></div>
+<div>{ph("cardapio-evento", 560, "62% 30%")}<div class="lbl">Cardápio do evento</div></div>
+<div>{ph("flair-maos", 560, "45% 30%")}<div class="lbl">Flair no balcão</div></div>
 </div>
+<div class="g20"></div>
+<div class="strip">Papel de arroz personalizado · incluso em todos os pacotes</div>
 <div class="g36"></div>
 <p class="lead">O evento estampado em cada drink.</p>
 <div class="g14"></div>
@@ -295,9 +298,8 @@ P.append(pg(f'''<h2 class="t m">O que o<br>convidado vê<i>bartender ou atraçã
 <li><b>Cardápio impresso</b> com a marca do evento.</li>
 <li><b>Opções sem álcool</b> na carta.</li>
 </ul>
-<div class="g28"></div>
-{ph("drink-duo", 0, "50% 55%", "flex:1 1 0;min-height:0")}
-<div class="strip">Papel de arroz personalizado · incluso em todos os pacotes</div>'''))
+<div class="sp"></div>
+{FOOT}'''))
 P.append(nosso_bar("O revestimento espelhado reflete as luzes da festa, e as garrafas iluminadas sobre o balcão criam um jogo de luz que deixa o bar ainda mais elegante. Vira cenário para as fotos dos convidados."))
 P.append(pg(f'''<div class="kick">A operação no seu evento</div>
 <div class="g14"></div>
@@ -326,7 +328,7 @@ P.append(pg(f'''<div style="display:flex;gap:22px">
 {dk("Mojito *","Rum, hortelã, limão e soda.")}
 {dk("Moscow Mule *","Vodka, limão e espuma de gengibre.")}
 {dk("Gin Tônica","Gin, água tônica, limão e especiarias.")}
-{dk("Penicillin","Whisky, limão siciliano, mel e gengibre.")}
+{dk("Penicillin *","Whisky, limão siciliano, mel e gengibre.")}
 {dk("Espresso Martini","Vodka, café espresso e licor de café.")}
 </div>
 </div>
@@ -346,7 +348,7 @@ P.append(pg(f'''<div style="display:flex;gap:22px">
 </div>
 <div class="g28"></div>
 {FOOT}'''))
-P.append(cardapio61("O cliente escolhe", "o evento"))
+P.append(cardapio61("O cliente escolhe", "o evento", "trio", "30% 20%"))
 P.append(docca())
 P.append(pg(f'''<div style="display:flex;gap:20px;align-items:flex-start"><h2 class="t s" style="flex:1">O que dizem nossos clientes</h2>{NOTA}</div>
 <div class="g28"></div>
@@ -366,7 +368,7 @@ P.append(pg(f'''<div style="display:flex;gap:20px;align-items:flex-start"><h2 cl
 <div class="g14"></div>
 {G2}
 <div class="g20"></div>
-{ph("drink-duo", 0, "50% 50%", "flex:1 1 0;min-height:0")}
+{ph("gelo", 0, "50% 55%", "flex:1 1 0;min-height:0")}
 <div class="g28"></div>
 {FOOT}'''))
 P.append(pg(f'''<h2 class="t m">A parceria<i>você indica, a gente cuida do resto</i></h2>
@@ -432,7 +434,7 @@ open(os.path.join(D, "uma-pagina.html"), "w").write(f'''<!doctype html>
   <li><b>Cardápio personalizado 6 + 1:</b> <span>seis drinks e um drink surpresa da turma.</span></li>
   <li><b>A comissão prova antes:</b> <span>degustação no nosso espaço, em Florianópolis.</span></li>
   </ul>
-  <div class="row" style="flex:1 1 0;min-height:0;margin:14px 0 18px">{ph("papel-arroz", 0, "45% 40%", "flex:1;height:auto")}{ph("garrafas", 0, "50% 40%", "flex:1.5;height:auto")}{ph("cardapio", 0, "62% 30%", "flex:1;height:auto")}</div>
+  <div class="row" style="flex:1 1 0;min-height:0;margin:14px 0 18px">{ph("arroz-turma", 0, "50% 75%", "flex:1;height:auto")}{ph("garrafas", 0, "50% 40%", "flex:1.5;height:auto")}{ph("cardapio-evento", 0, "62% 30%", "flex:1;height:auto")}</div>
   <div class="adv" style="margin-bottom:16px;font-size:17px">Beba com moderação. Venda e consumo proibidos para menores de 18 anos.</div>
 </div>
 <div class="base"><div><b>Atendemos PR, SC e RS.</b><br>WhatsApp {WA_TXT} · @{IG}</div><a class="btn" href="{wa(msg)}">Chamem no WhatsApp →</a></div>
