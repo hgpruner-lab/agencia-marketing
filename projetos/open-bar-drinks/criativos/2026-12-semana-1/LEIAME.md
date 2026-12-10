@@ -96,3 +96,39 @@ Texto dos carrosséis: `fonte/carrosseis.js`. Linha do tempo e textos do P46: `f
 - P06-06 e P06-st-06 com o reflexo da convidada desfocado.
 - P46 (A, B e C) sem o cursor na tela final.
 - Novo: `render/ST05-3.mp4`.
+
+## Stories agendáveis da semana 1: artes (Designer, 10/12)
+
+Parecer da Revisora, item 18. São 12 artes 1080x1920 PNG em `render/stories/`. A prancha com todas está em `render/stories/prancha-stories.png`.
+O texto de cada arte é o `texto_na_arte` do `legendas-semana-1.json` na versão de 10/12 (04:11), já com a correção do ST07-2.
+
+**Identidade:** creme #f4eee3, preto #12100d e dourado #c9a25e, com Noto Serif Display e Inter. Não tem rosa nem lilás.
+**Área segura:** o texto fica entre 286 e 1640 px. O "Beba com moderação" fica perto de 1600 px.
+
+| Story | Sai em | Arquivo | Imagem |
+|---|---|---|---|
+| ST01-3 | seg 14/12 11:01 | `ST01-3.png` | IMG_7829: bar com os 2 módulos e o bartender. Não usei a 7825, porque nela o bartender aparece bebendo de um copo. |
+| ST01-4 | seg 14/12 15h | `ST01-4.png` | Papel de arroz com o logo da turma de Medicina (logo liberado, mesma foto do P06-05) |
+| ST01-6 | seg 14/12 20h | `ST01-6.png` | Só tipografia, em fundo creme |
+| ST03-1 | qua 16/12 10h | `ST03-1.png` | Só tipografia, com ícone de capelo |
+| ST03-6 | qua 16/12 16h | `ST03-6.png` | IMG_7831: bar montado e bartender com a coqueteleira |
+| ST03-7 | qua 16/12 20h | `ST03-7.png` | Só tipografia, com o WhatsApp (48) 99960-2898 |
+| ST05-1 | sex 18/12 10h | `ST05-1.png` | Só tipografia, com aspas |
+| ST05-4 | sex 18/12 16h | `ST05-4.png` | IMG_7835: bar montado ao entardecer, sem convidados |
+| ST07-1 | dom 20/12 10:01 | `ST07-1.png` | Só tipografia, com ícone de taça |
+| ST07-2 | dom 20/12 10:02 | `ST07-2.png` | IMG_7821: águas saborizadas, a mesma foto tratada da capa do P11 |
+| ST07-3 | dom 20/12 10:03 | `ST07-3.png` | Lista dos 5 drinks que saem com ou sem álcool |
+| ST07-5 | dom 20/12 15h | `ST07-5.png` | Versão 9:16 da tela final do P11: logo, "Solicite seu orçamento", WhatsApp, link na bio e a advertência sobre menores de 18 anos |
+
+- **Adesivo:** nenhuma das 12 leva adesivo. Todas são [AG] no `stories.md`, então nenhum arquivo tem "-sticker". O ST03-7 e o ST07-5 mostram o número de WhatsApp escrito, sem botão, para ninguém achar que dá para tocar. O adesivo de link continua nas entradas do app pelo Henrique: ST03-8, ST07-6 e 20h30.
+- **Tratamento das fotos (`fonte/stories/prep-stories.py`, que só lê os JPG de trabalho):**
+  - desfoquei os rótulos (Aperol, Bacardí, tapete Verve, garrafas de água e a caixa ao fundo), o QR code, as plaquinhas de cardápio e a marca do ar-condicionado;
+  - o único rosto que aparece é o do bartender, que tem autorização (10/12).
+- **"Beba com moderação":** está em todas as artes com bebida alcoólica. Não coloquei no ST07-2, que mostra só água saborizada, nem nas artes só de texto sem drink: ST01-6, ST03-1, ST03-7, ST05-1 e ST07-1.
+- **Repetição:** o ST03-6 (7831) é quase o mesmo quadro da capa do P03 (7830), que sai um dia antes. O ST07-2 usa a mesma foto da capa do P11, que sai às 18h do mesmo dia, como manda o calendário. Se a Revisora preferir variar, é só trocar a foto em `prep-stories.py`/`stories.js`.
+- **Se o texto mudar:** o render lê o JSON e confere cada linha da arte com ele (`ok`/`!!`). Edite `fonte/stories/stories.js` e rode:
+  ```
+  cd fonte/stories
+  python3 prep-stories.py   # só se trocar foto
+  node render-stories.js    # todas + prancha; ou: node render-stories.js ST07-2
+  ```

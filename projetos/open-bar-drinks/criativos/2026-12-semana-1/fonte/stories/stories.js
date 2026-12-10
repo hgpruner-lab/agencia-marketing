@@ -12,7 +12,7 @@ window.STORIES = [
     big: 'Na segunda que vem eu respondo as *melhores perguntas*, em vídeo.' },
   { id: 'ST03-1', l: 'tipo', tema: 'k', icon: 'capelo', caps: true,
     big: 'Monta o bar da tua formatura *com a gente.*', after: 'Vota nos próximos stories.', arrow: true },
-  { id: 'ST03-6', l: 'fotoTopo', img: 'img/st03-6.jpg', pos: '50% 88%', beba: true,
+  { id: 'ST03-6', l: 'fotoTopo', img: 'img/st03-6.jpg', pos: '50% 30%', beba: true,
     h: 'Assim fica o bar *montado.*' },
   { id: 'ST03-7', l: 'cta', tema: 'k',
     big: 'Manda o resultado no WhatsApp', sub: 'que a gente monta a proposta.', num: '(48) 99960-2898' },

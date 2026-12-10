@@ -166,8 +166,8 @@
     "midia": "Foto do bar montado (IMG_7825)",
     "legenda": "",
     "texto_na_arte": "Formatura, convenção, empresa, associação.\nA gente monta o bar.\n\nBeba com moderação.",
-    "arquivo": "FALTA ARTE",
-    "pode_agendar": false
+    "arquivo": "projetos/open-bar-drinks/criativos/2026-12-semana-1/render/stories/ST01-3.png",
+    "pode_agendar": true
   },
   {
     "id": "ST01-4",
@@ -176,8 +176,8 @@
     "midia": "Drink com papel de arroz da turma de Medicina (liberado) ou IMG_7909 com o nome desfocado",
     "legenda": "",
     "texto_na_arte": "Tudo pode ter a cara do seu evento:\nlogo, cores e nome no drink.\n\nBeba com moderação.",
-    "arquivo": "FALTA ARTE",
-    "pode_agendar": false
+    "arquivo": "projetos/open-bar-drinks/criativos/2026-12-semana-1/render/stories/ST01-4.png",
+    "pode_agendar": true
   },
   {
     "id": "ST01-6",
@@ -186,8 +186,8 @@
     "midia": "Arte",
     "legenda": "",
     "texto_na_arte": "Na segunda que vem eu respondo as melhores perguntas, em vídeo.",
-    "arquivo": "FALTA ARTE",
-    "pode_agendar": false
+    "arquivo": "projetos/open-bar-drinks/criativos/2026-12-semana-1/render/stories/ST01-6.png",
+    "pode_agendar": true
   },
   {
     "id": "ST02-1",
@@ -236,8 +236,8 @@
     "midia": "Arte",
     "legenda": "",
     "texto_na_arte": "Monta o bar da tua formatura com a gente.\nVota nos próximos stories.",
-    "arquivo": "FALTA ARTE",
-    "pode_agendar": false
+    "arquivo": "projetos/open-bar-drinks/criativos/2026-12-semana-1/render/stories/ST03-1.png",
+    "pode_agendar": true
   },
   {
     "id": "ST03-6",
@@ -246,8 +246,8 @@
     "midia": "Foto do bar montado (acervo)",
     "legenda": "",
     "texto_na_arte": "Assim fica o bar montado.\n\nBeba com moderação.",
-    "arquivo": "FALTA ARTE",
-    "pode_agendar": false
+    "arquivo": "projetos/open-bar-drinks/criativos/2026-12-semana-1/render/stories/ST03-6.png",
+    "pode_agendar": true
   },
   {
     "id": "ST03-7",
@@ -256,8 +256,8 @@
     "midia": "Arte",
     "legenda": "",
     "texto_na_arte": "Manda o resultado no WhatsApp que a gente monta a proposta.\n(48) 99960-2898",
-    "arquivo": "FALTA ARTE",
-    "pode_agendar": false
+    "arquivo": "projetos/open-bar-drinks/criativos/2026-12-semana-1/render/stories/ST03-7.png",
+    "pode_agendar": true
   },
   {
     "id": "ST04-1",
@@ -337,8 +337,8 @@
     "midia": "Arte",
     "legenda": "",
     "texto_na_arte": "O que disseram depois da festa.",
-    "arquivo": "FALTA ARTE",
-    "pode_agendar": false
+    "arquivo": "projetos/open-bar-drinks/criativos/2026-12-semana-1/render/stories/ST05-1.png",
+    "pode_agendar": true
   },
   {
     "id": "ST05-3",
@@ -347,7 +347,7 @@
     "midia": "Corte de 10 s do D05 em 9:16 (Editor fazendo; só depois do Henrique aprovar o D05 com som)",
     "legenda": "",
     "texto_na_arte": "Depoimento real · confraternização de empresa\n\"Teve uma aceitação maravilhosa, eles amaram todos.\"\n\nBeba com moderação.",
-    "arquivo": "FALTA (trecho de 10 s do D05 em 9:16, Editor)",
+    "arquivo": "projetos/open-bar-drinks/criativos/2026-12-semana-1/render/ST05-3.mp4",
     "pode_agendar": false
   },
   {
@@ -367,8 +367,8 @@
     "midia": "Foto de bar montado, sem convidados (acervo)",
     "legenda": "",
     "texto_na_arte": "A próxima pode ser a do seu evento.\n\nBeba com moderação.",
-    "arquivo": "FALTA ARTE",
-    "pode_agendar": false
+    "arquivo": "projetos/open-bar-drinks/criativos/2026-12-semana-1/render/stories/ST05-4.png",
+    "pode_agendar": true
   },
   {
     "id": "G1-S5",
@@ -387,8 +387,8 @@
     "midia": "Arte a partir do P11",
     "legenda": "",
     "texto_na_arte": "\"E quem não bebe?\"",
-    "arquivo": "FALTA ARTE",
-    "pode_agendar": false
+    "arquivo": "projetos/open-bar-drinks/criativos/2026-12-semana-1/render/stories/ST07-1.png",
+    "pode_agendar": true
   },
   {
     "id": "ST07-2",
@@ -397,8 +397,8 @@
     "midia": "Foto das águas saborizadas (IMG_7821)",
     "legenda": "",
     "texto_na_arte": "Também dá para incluir águas saborizadas.",
-    "arquivo": "FALTA ARTE",
-    "pode_agendar": false
+    "arquivo": "projetos/open-bar-drinks/criativos/2026-12-semana-1/render/stories/ST07-2.png",
+    "pode_agendar": true
   },
   {
     "id": "ST07-3",
@@ -407,8 +407,8 @@
     "midia": "Arte a partir do P11",
     "legenda": "",
     "texto_na_arte": "Saem com ou sem álcool:\nPenicillin · Moscow Mule · Caipirinha (limão, maracujá e morango) · Mojito · Bramble\n\nBeba com moderação.",
-    "arquivo": "FALTA ARTE",
-    "pode_agendar": false
+    "arquivo": "projetos/open-bar-drinks/criativos/2026-12-semana-1/render/stories/ST07-3.png",
+    "pode_agendar": true
   },
   {
     "id": "ST07-5",
@@ -417,7 +417,7 @@
     "midia": "Plano B: slide final do P11 em versão 9:16 (o corte da receita do P17 só sai em 24/12)",
     "legenda": "",
     "texto_na_arte": "No fim, todo mundo no mesmo brinde.",
-    "arquivo": "FALTA ARTE",
-    "pode_agendar": false
+    "arquivo": "projetos/open-bar-drinks/criativos/2026-12-semana-1/render/stories/ST07-5.png",
+    "pode_agendar": true
   }
 ]
