@@ -28,12 +28,20 @@ pos = {}; sc = {}
 def track(rng, start):
     x, y = start
     for k in rng:
-        g = cv2.cvtColor(cv2.imread(f'{d}/fg/{k:04d}.jpg'), cv2.COLOR_BGR2GRAY)
-        R = 90; x0, y0 = int(max(0, x - 48 - R)), int(max(0, y - 30 - R))
-        win = g[y0:int(min(1920, y + 30 + R)), x0:int(min(1080, x + 48 + R))]
-        if win.shape[0] > T.shape[0] and win.shape[1] > T.shape[1]:
-            r = cv2.matchTemplate(win, T, cv2.TM_CCOEFF_NORMED); _, mv, _, ml = cv2.minMaxLoc(r)
-            if mv > 0.45: x, y = x0 + ml[0] + 48, y0 + ml[1] + 30
+        g, c = blob(k)
+        a = cv2.imread(f'{d}/a/{k:04d}.png', 0)
+        if c is not None and np.hypot(c[0] - x, c[1] - y) < 320:
+            x, y = c; sc[k] = 1.0                      # mancha escura do logo achada de novo
+        else:
+            gm = g.copy(); gm[a < 230] = 255           # so procura em cima da pessoa (nunca no fundo)
+            R = 110; x0, y0 = int(max(0, x - 48 - R)), int(max(0, y - 30 - R))
+            win = gm[y0:int(min(1920, y + 30 + R)), x0:int(min(1080, x + 48 + R))]
+            mv = 0
+            if win.shape[0] > T.shape[0] and win.shape[1] > T.shape[1]:
+                r = cv2.matchTemplate(win, T, cv2.TM_CCOEFF_NORMED); _, mv, _, ml = cv2.minMaxLoc(r)
+                nx, ny = x0 + ml[0] + 48, y0 + ml[1] + 30
+                if mv > 0.6 and a[int(ny), int(nx)] > 240: x, y = nx, ny
+                else: mv = 0
             sc[k] = float(mv)
         pos[k] = (float(x), float(y))
 track(range(seed[0], N + 1), seed[1])

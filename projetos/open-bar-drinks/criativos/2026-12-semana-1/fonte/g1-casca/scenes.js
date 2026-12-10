@@ -41,20 +41,20 @@
   S.fila = (t, m) => {
     let o = panel(920, 360);
     const ca = t * 360 * (0.35 + 0.9 * t);
-    o += clock(800, 92, 54, ca * Math.PI / 180);
-    o += bartender(800, 236, 1.05);
-    o += counter(680, 250, 220, 74);
+    o += clock(800, 74, 50, ca * Math.PI / 180);
+    o += bartender(800, 222, 1.65);
+    o += counter(680, 236, 230, 96);
     const shake = t > m.stamp ? 5 * Math.sin(t * 60) * (1 - sg(t, m.stamp, .5)) : 0;
-    for (let i = 0; i < 8; i++) {
-      const ti = 0.1 + 0.22 * i, k = sg(t, ti, 0.55);
+    for (let i = 0; i < 6; i++) {
+      const ti = 0.1 + 0.3 * i, k = sg(t, ti, 0.6);
       if (k <= 0) continue;
-      const tx = 620 - i * 76, x = -60 + (tx + 60) * eo(k);
-      const bob = k < 1 ? -Math.abs(Math.sin(k * 9)) * 10 : 0;
-      o += person(x + shake * (i % 2 ? 1 : -1), 300 + bob, 1.0 - i * 0.02, i % 3 === 1 ? G : (i % 3 === 2 ? GD : C));
+      const tx = 590 - i * 100, x = -70 + (tx + 70) * eo(k);
+      const bob = k < 1 ? -Math.abs(Math.sin(k * 9)) * 14 : 0;
+      o += person(x + shake * (i % 2 ? 1 : -1), 278 + bob, 1.7, i % 3 === 1 ? G : (i % 3 === 2 ? GD : C));
     }
     o += `<path d="M30 340h860" stroke="${G}" stroke-width="3" stroke-dasharray="10 10" opacity=".6"/>`;
     const sk = sg(t, m.stamp, .35);
-    if (sk > 0) o += `<g transform="translate(400,200) scale(${(2.2 - 1.2 * bk(sk, 2.4)).toFixed(3)}) rotate(${f(-6 + 3 * (1 - eo(sk)))})" opacity="${Math.min(1, sk * 3).toFixed(2)}">${txt(0, 52, 'FILA', 170, { serif: 1, it: 1, c: G, stroke: 14 })}</g>`;
+    if (sk > 0) o += `<g transform="translate(330,190) scale(${(2.2 - 1.2 * bk(sk, 2.4)).toFixed(3)}) rotate(${f(-6 + 3 * (1 - eo(sk)))})" opacity="${Math.min(1, sk * 3).toFixed(2)}">${txt(0, 52, 'FILA', 170, { serif: 1, it: 1, c: G, stroke: 14 })}</g>`;
     return o;
   };
   // "tres causas": 3 grande girando + CAUSAS
