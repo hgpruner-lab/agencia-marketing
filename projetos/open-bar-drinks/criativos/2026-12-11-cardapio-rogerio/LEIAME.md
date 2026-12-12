@@ -52,3 +52,10 @@
 - Links atuais:
   - Ver: https://www.canva.com/d/hqoxv73IhFHfG3t
   - Editar: https://www.canva.com/d/2nQZiud-F11XDnr
+
+## Ajuste 2 (Henrique, 12/12)
+- **Rosé Breeze:** ganhou o selo "Drink autoral WH" acima do título, em itálico dourado, igual ao do Hibisco Love.
+- **Caipirinha:** agora é só de limão e morango.
+  - A descrição ficou "Limão ou morango, com cachaça ou vodka".
+  - A aquarela é a de limão e morango (`MAHdbSMCpFs`), a mesma da ACORS.
+  - O asterisco foi mantido. A pendência dos sabores está resolvida.

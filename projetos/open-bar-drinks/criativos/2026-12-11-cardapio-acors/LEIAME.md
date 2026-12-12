@@ -46,3 +46,7 @@
 - Links atuais:
   - Ver: https://www.canva.com/d/QTCG7LVlNMhQEYf
   - Editar: https://www.canva.com/d/jlYu0VH8Dc2tfRj
+
+## Ajuste 2 (Henrique, 12/12)
+- O Rosé Breeze também é drink autoral da WH. Ganhou o selo "Drink autoral WH" acima do título, em itálico dourado (#A8834A), alinhado à direita como a coluna.
+- O resto não mudou.
