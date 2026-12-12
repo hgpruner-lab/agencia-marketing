@@ -50,3 +50,8 @@
 ## Ajuste 2 (Henrique, 12/12)
 - O Rosé Breeze também é drink autoral da WH. Ganhou o selo "Drink autoral WH" acima do título, em itálico dourado (#A8834A), alinhado à direita como a coluna.
 - O resto não mudou.
+
+## Ajuste 3 (Henrique, 12/12): o 7º item volta a ser Drink Surpresa
+- O título é "Drink Surpresa" e a descrição "Criação autoral da WH, revelada na festa". Não tem asterisco nem o selo autoral.
+- O drink de verdade é o Hibisco Love, mas o nome não aparece no cardápio. A ilustração é a aquarela do Hibisco Love (`MAHdbeO-twQ`): copo baixo, vermelho em degradê para laranja.
+- O Rosé Breeze saiu deste cardápio.

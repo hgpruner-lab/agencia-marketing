@@ -59,3 +59,8 @@
   - A descrição ficou "Limão ou morango, com cachaça ou vodka".
   - A aquarela é a de limão e morango (`MAHdbSMCpFs`), a mesma da ACORS.
   - O asterisco foi mantido. A pendência dos sabores está resolvida.
+
+## Ajuste 3 (Henrique, 12/12): o 7º item volta a ser Drink Surpresa
+- O título é "Drink Surpresa" e a descrição "Criação autoral da WH, revelada na festa". Não tem asterisco nem o selo autoral.
+- O drink de verdade continua sendo o Rosé Breeze, com a mesma ilustração (`MAHcs4EW3tc`), mas o nome não aparece.
+- O Hibisco Love da coluna da esquerda ficou como estava, com o nome e o selo.
