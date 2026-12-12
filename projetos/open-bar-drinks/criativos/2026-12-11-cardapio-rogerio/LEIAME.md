@@ -1,4 +1,4 @@
-# Cardápio – Rogério (título provisório)
+# Cardápio – Aimar Pescados (empresa do Rogério)
 
 **O que é:** cardápio do bar de drinks do evento do Rogério. Usa o mesmo modelo dos cardápios "40 anos da Vanessa" e Arthur Inc.
 
@@ -34,3 +34,21 @@
 - **Drink Surpresa:** clique na taça, use "Substituir" e edite o título e a descrição.
 - **Download:** o proxy bloqueia o download. Baixe pelo Canva em Compartilhar > Baixar, em PDF para impressão.
 - Nada foi publicado nem compartilhado.
+
+## Ajuste 1 (Henrique, 12/12): nome, logo, papel de arroz e Rosé Breeze
+- **Nome confirmado: Aimar Pescados.**
+  - O título do topo trocou de "Nome do evento" para "Aimar Pescados".
+  - O design foi renomeado para "Cardápio – Aimar Pescados". A pendência do nome está resolvida.
+- **Logo da Aimar Pescados no topo:**
+  - Fica à direita, em 120x120, equilibrando o logo da WH. O título continua.
+  - É o logo original enviado (`logo-aimar-pescados.png`), com o fundo removido no Canva (`MAHdeAaErR8`). Não foi redesenhado.
+- **Moscow Mule com papel de arroz:**
+  - Usa a mesma aquarela nova do cardápio da ACORS, a caneca de cobre com a espuma em elipse (`MAHdeICvNvE`).
+  - Por cima vai um disco com o logo original, achatado em elipse (70x23) para dar perspectiva e com 85% de opacidade, para parecer impresso.
+- **Drink Surpresa virou Rosé Breeze:**
+  - Descrição: "Gin, licor de laranja e tônica rosé". Sem asterisco.
+  - A ilustração é a versão final da Arthur Inc. (`MAHcs4EW3tc`).
+- O resto não mudou.
+- Links atuais:
+  - Ver: https://www.canva.com/d/hqoxv73IhFHfG3t
+  - Editar: https://www.canva.com/d/2nQZiud-F11XDnr

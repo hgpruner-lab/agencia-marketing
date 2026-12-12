@@ -31,3 +31,18 @@
 - **Fonte das notas:** as notas usam a fonte padrão, igual ao cardápio da Vanessa.
 - **Download:** o proxy deste ambiente bloqueia o download. Baixe pelo Canva em Compartilhar > Baixar, em PDF para impressão.
 - Nada foi publicado nem compartilhado.
+
+## Ajuste 1 (Henrique, 12/12): logo, papel de arroz e Rosé Breeze
+- **Logo da ACORS no topo:**
+  - Fica à direita, em 120x120, equilibrando o logo da WH à esquerda. O título "Acors" continua.
+  - É o logo original enviado (`logo-acors.png`), importado no Canva e com o fundo branco removido (`MAHdeNZWNWA`). Não foi redesenhado.
+- **Moscow Mule com papel de arroz:**
+  - A caneca de cobre antiga tinha a espuma pouco visível, então gerei uma aquarela nova da caneca vista de cima, com a espuma em elipse (`MAHdeICvNvE`, sem rosmaninho).
+  - Por cima vai um disco com o logo original da ACORS, achatado em elipse (70x23) para dar perspectiva e com 85% de opacidade, para parecer impresso no papel de arroz.
+- **Drink Surpresa virou Rosé Breeze:**
+  - Descrição: "Gin, licor de laranja e tônica rosé". Sem asterisco.
+  - A ilustração é a versão final do cardápio da Arthur Inc. (`MAHcs4EW3tc`): taça de gin, cor rosé e só o amor-perfeito lilás.
+- O resto não mudou.
+- Links atuais:
+  - Ver: https://www.canva.com/d/QTCG7LVlNMhQEYf
+  - Editar: https://www.canva.com/d/jlYu0VH8Dc2tfRj
