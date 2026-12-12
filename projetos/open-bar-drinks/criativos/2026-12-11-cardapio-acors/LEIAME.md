@@ -55,3 +55,6 @@
 - O título é "Drink Surpresa" e a descrição "Criação autoral da WH, revelada na festa". Não tem asterisco nem o selo autoral.
 - O drink de verdade é o Hibisco Love, mas o nome não aparece no cardápio. A ilustração é a aquarela do Hibisco Love (`MAHdbeO-twQ`): copo baixo, vermelho em degradê para laranja.
 - O Rosé Breeze saiu deste cardápio.
+
+## Ajuste 4 (Henrique, 12/12)
+- A descrição do Drink Surpresa agora lista os ingredientes: "Gin, chá de hibisco e suco de laranja". O título não mudou e não tem nome, selo nem asterisco.
