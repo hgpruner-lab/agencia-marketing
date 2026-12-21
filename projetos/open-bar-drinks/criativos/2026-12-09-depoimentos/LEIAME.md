@@ -165,5 +165,5 @@ Mesmo corte, legenda, áudio, duração e **gancho A já aprovado** (frase mais 
 | D08-anuncio | 21,7 s |
 
 Como refazer: `fonte-motion/anuncio.sh D01 [D02 ...]` (parâmetro `ad=1` do `comp.html`; `AD=1` no `render.js`).
-Gancho B para anúncio: só no **D04** ("Eu nunca tinha feito um drink", que é fala da cliente, em vez de "Ela fez o próprio drink na festa", que pode soar como promessa de serviço). Nos outros, o A segue mais forte.
+**D04-anuncio usa o gancho B** ("Eu nunca tinha feito um drink"), aprovado pelo Henrique em 21/12. Nos outros, o gancho A.
 Continuam valendo para uso pago: o parquinho infantil ao fundo, o D02 comparativo e a marca "Aperol" na fala do D04.

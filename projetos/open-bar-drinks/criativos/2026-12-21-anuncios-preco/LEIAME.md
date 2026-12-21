@@ -20,7 +20,7 @@ Todos: 1080x1920 (9:16), 30 fps, H.264 + AAC, −14 LUFS.
 - Vídeo: `../2026-12-03-anuncio-motion/brutos/preformatura-medicina.mp4`: flair (10,5–12,95 s, 0,85x), coado (3,65–4,6 s, 0,5x), equipe (4,65–5,95 s, 0,75x), coqueteleira (8,25–9,25 s, 0,6x) e o balcão com a cuba de gelo (6,7–8,1 s, 0,5x, recortado à direita para tirar as convidadas).
 - Fotos (Ken Burns): `captacao/acervo-2026-12-09` IMG_7833 (bar no fim de tarde, bartender pequeno), IMG_7788 (gelo com orquídea), IMG_7850 (taças com morango, vista de cima).
 - Ficou de fora de propósito: o brinde dos formandos e as convidadas (aparentam menos de 25), a placa "Bem-vindos turma" e o papel de arroz com o brasão da turma (logo de cliente) e as fotos com rosto de convidado ou nome de cliente.
-- Som: trilha e efeitos sintetizados em código (`fonte/audio.py`), sem música de terceiros e sem o áudio ambiente do evento.
+- Som: trilha de festa a 124 bpm (bumbo marcado, palma, chimbal, baixo e acordes; trocada em 21/12 a pedido do Henrique) e efeitos, tudo sintetizado em código (`fonte/audio.py`, trilha `festa`), sem música de terceiros e sem o áudio ambiente do evento.
 
 ## Atenção
 - Aparecem rótulos de destilados (Absolut, Aperol, Bacardi, Tanqueray) e a geladeira "craft beer" do espaço. A decisão do Henrique em 10/12 foi não desfocar rótulos.

@@ -179,7 +179,39 @@ def music_tick(d):  # tic-tac
         s = bell(1800 if i % 2 else 1400, .06, ((1, 1),), dec=60) * .5; o = int(i * .5 * SR); out[o:o + len(s)] += s; i += 1
     return out
 
-MUS = {'tense': (music_tense, .30), 'drone': (music_drone, .35), 'jazz': (music_jazz, .34), 'party': (music_party, .30), 'tick': (music_tick, .2)}
+def music_festa(d):  # 124 bpm, four-on-the-floor: bumbo, palma, chimbal no contratempo, baixo e acordes de casa/festa
+    bpm = 124; b = 60 / bpm; out = np.zeros(int(d * SR) + 2 * SR)
+    prog = [[57, 60, 64, 67], [53, 57, 60, 64], [48, 52, 55, 60], [55, 59, 62, 67]]  # Am7 Fmaj7 C G
+    bass = [45, 41, 48, 43]
+    def kick():
+        dd = .32; t = T(dd); f = 50 + 110 * np.exp(-t * 32)
+        return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 11) + specfilt(noise(dd), 1500, 6000) * np.exp(-t * 200) * .25
+    def clap():
+        dd = .22; t = T(dd); n = specfilt(noise(dd), 900, 5000)
+        e = np.exp(-t * 26) + .6 * np.exp(-np.maximum(t - .012, 0) * 60) * (t > .012) + .5 * np.exp(-np.maximum(t - .024, 0) * 60) * (t > .024)
+        return n * e * .8
+    def hat(op=False):
+        dd = .14 if op else .05; t = T(dd); return specfilt(noise(dd), 7000, 16000) * np.exp(-t * (22 if op else 90))
+    def stab(ns, dd):
+        t = T(dd); x = sum(np.sign(np.sin(2 * np.pi * NOTE(n) * t)) * .3 + np.sin(2 * np.pi * NOTE(n) * t) for n in ns)
+        return specfilt(x, 0, 2600) * np.exp(-t * 7) * env(dd, .004, 0)
+    def add(x, tt, g):
+        o = int(tt * SR)
+        if o < len(out) - len(x): out[o:o + len(x)] += x * g
+    K, C = kick(), clap()
+    nbeats = int(d / b) + 1
+    for i in range(nbeats):
+        tt = i * b; bar = (i // 4) % 4
+        add(K, tt, 1.0)
+        if i % 2 == 1: add(C, tt, .55)
+        add(hat(True), tt + b / 2, .32); add(hat(), tt + b / 4, .16); add(hat(), tt + 3 * b / 4, .16)
+        f = NOTE(bass[bar]); dd = b * .45; t = T(dd)
+        add((np.sin(2 * np.pi * f * t) + .4 * np.sin(2 * np.pi * 2 * f * t)) * np.exp(-t * 6) * env(dd, .004, 0), tt + b / 2, .75)
+        if i % 4 in (0, 2): add(stab(prog[bar], b * .9), tt + (b * .75 if i % 4 == 2 else 0), .16)
+        if i % 4 == 3: add(stab(prog[bar], b * .4), tt + b / 2, .12)
+    return out[:int(d * SR)]
+
+MUS = {'tense': (music_tense, .30), 'drone': (music_drone, .35), 'jazz': (music_jazz, .34), 'party': (music_party, .30), 'tick': (music_tick, .2), 'festa': (music_festa, .42)}
 
 def main(cf, outwav):
     info = json.load(open(cf)); D = info['dur']; n = int(D * SR) + SR

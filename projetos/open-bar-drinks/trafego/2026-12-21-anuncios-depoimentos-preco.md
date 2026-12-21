@@ -1,84 +1,95 @@
-# Anúncios de depoimento (D01–D08) e de preço (P01–P03): conjunto "P. Envolvimento"
+# Anúncios de depoimento (D01–D08) e de preço (P01–P03)
 
 Projeto: open-bar-drinks (WH Drinks) · Data: 21/12/2026 · Autor: Gestor de tráfego
 Conta: Wh Drinks (2131256394126132)
 
-## Status: BLOQUEADO no envio dos vídeos. Nenhum anúncio foi criado.
+## Status em 21/12/2026
 
-Nada foi criado, alterado, ativado ou pausado na conta. A campanha, o conjunto e os 9 anúncios atuais estão como estavam.
+- **Os 11 anúncios foram criados como RASCUNHO** (não publicados, não veiculando):
+  - 8 de depoimento no conjunto "P. Envolvimento": DEP-D01 a D08.
+  - 3 de preço no conjunto **"P. Frio" (120249294086410590)**: PRECO-P01, P02, P03 (decisão do Henrique em 21/12).
+- Nada que estava no ar foi alterado: o orçamento da campanha (R$ 26/dia), a segmentação dos dois conjuntos e os anúncios antigos continuam iguais.
+- **Os 11 vídeos estão na biblioteca da Meta**, todos "ready", com os títulos "[21.12] DEP-D0x" e "[21.12] PRECO-P0x". O link público do Drive pode ser removido.
 
-## Destino (lido na conta em 21/12/2026)
+## Anúncios de D04 e de preço (criados depois)
+
+| Anúncio | Conjunto | ID do anúncio | Status | ID do vídeo | Thumbnail (image_hash) | Prévia (Instagram Reels) |
+|---|---|---|---|---|---|---|
+| DEP-D04 | P. Envolvimento | 120250898657600590 | RASCUNHO (validado, sem erros) | 1581563563996637 | 34a168efadad75f6cb012310f6e4eea0 | https://fb.me/1UXBdGGx0NqeIZv |
+| PRECO-P01 | P. Frio | 120250898659690590 | RASCUNHO (validado, sem erros) | 1158855646788355 | b43ade8ff4f8387cbeda015bbcb9d2e8 | https://fb.me/1Y8DmEoDiDRTZUJ |
+| PRECO-P02 | P. Frio | 120250898664480590 | RASCUNHO (validado, sem erros) | 1977253696569721 | 1995dfe003cefb7a271d5716635565aa | https://fb.me/1XJWK3ENp1YMNhR |
+| PRECO-P03 | P. Frio | 120250898668840590 | RASCUNHO (validado, sem erros) | 2590524964708387 | b2a85a2a3b7917b07b5d7da0991a84a7 | https://fb.me/24AsBO5Znx7TNiN |
+
+- O DEP-D04 usa o texto A do D04, com título e descrição.
+- Os de preço usam o texto A, o título e a descrição de `copy/2026-12-21-anuncios-preco.md`.
+- **Correção da Revisora (21/12):** no PRECO-P02 e no PRECO-P03, a descrição mudou de "A partir de R$ 2.410" para "R$ 2.410 · até 35 pessoas · 5h". A troca foi feita no rascunho (continua sem erros, sem publicar) e nada mais mudou.
+- Os 4 usam o mesmo formato dos outros 7: botão "Enviar mensagem" para o WhatsApp, mensagem pré-preenchida, página e Instagram da WH.
+- **P. Frio:** o conjunto é da mesma campanha ("Funil de atendimento"), com destino WHATSAPP e otimização CONVERSATIONS. Usa a mesma página, o mesmo Instagram e o mesmo link do WhatsApp. Diferença: o anúncio "[10.12] Três orçamentos" usa o botão "Pedir orçamento" (GET_QUOTE). Nos 3 de preço mantive "Enviar mensagem", como foi pedido.
+- Criativos-base sem uso, só para tirar o thumbnail: 2276319766600591 (D04), 29420521197590259 (P01), 2198342591557909 (P02), 30107563522168892 (P03).
+
+## Destino
 
 | Item | Valor |
 |---|---|
-| Campanha | Funil de atendimento · 120249229277180590 · ATIVA · orçamento na campanha R$ 26/dia (não mexido) |
-| Conjunto | P. Envolvimento · 120249229277190590 · ATIVO · destino WHATSAPP · otimização CONVERSATIONS |
+| Campanha | Funil de atendimento · 120249229277180590 · ATIVA |
+| Conjunto (depoimentos) | P. Envolvimento · 120249229277190590 · ATIVO · destino WHATSAPP · otimização CONVERSATIONS |
+| Conjunto (preço, pendente) | P. Frio · 120249294086410590 |
 | Página do Facebook | 1248134078377354 (a mesma dos anúncios atuais) |
 | Instagram | 17841469765096002 (o mesmo dos anúncios atuais) |
-| Botão dos anúncios atuais | WHATSAPP_MESSAGE ("Enviar mensagem"), link `https://api.whatsapp.com/send`. O número sai do WhatsApp ligado à página, não do criativo |
+| Botão | WHATSAPP_MESSAGE ("Enviar mensagem"), link `https://api.whatsapp.com/send` (o número é o WhatsApp ligado à página, igual aos anúncios atuais) |
+| Mensagem pré-preenchida | "Eu gostaria de solicitar um orçamento com a WH Drinks." (`page_welcome_message` do tipo autofill, aceito pela Meta sem erro de validação) |
 
-Referência lida: criativo 1675650873940217 do anúncio "[01.12] Depoimento degustação Aperol" (120250628754450590).
+## Os 7 primeiros anúncios de depoimento
 
-## O que travou
+| Anúncio | ID do anúncio | Status | ID do vídeo | Thumbnail (image_hash) | Prévia (Instagram Reels) |
+|---|---|---|---|---|---|
+| DEP-D01 | 120250898558550590 | RASCUNHO (validado, sem erros) | 4676760839263319 | f297c47a0b5b6b1549ef3b922530c7a7 | https://fb.me/1XNr2u08RrRsmhz |
+| DEP-D02 | 120250898571910590 | RASCUNHO (validado, sem erros) | 2242112443317551 | 82935916a31e496b10d24775e0a11740 | https://fb.me/26cOTGsKpgi0sUK |
+| DEP-D03 | 120250898572210590 | RASCUNHO (validado, sem erros) | 1155732087348098 | f84c49b3a72514ae0ac1f3c9c1e4fea2 | https://fb.me/27Pcme8dWvOf9BD |
+| DEP-D05 | 120250898572470590 | RASCUNHO (validado, sem erros) | 2934588073574662 | a38064be0c652d459829b0505af6e1c2 | https://fb.me/2bnnYdUvLfAx8KI |
+| DEP-D06 | 120250898572860590 | RASCUNHO (validado, sem erros) | 1947243646247001 | 69d8630b649a893ddbed249ad4ba5b63 | https://fb.me/1Y9NeCY7MZuIk3D |
+| DEP-D07 | 120250898573370590 | RASCUNHO (validado, sem erros) | 1715961633465464 | b6108097cc0045dbc4378247c83b2e31 | https://fb.me/2Sj0JScV6nleQ3s |
+| DEP-D08 | 120250898573550590 | RASCUNHO (validado, sem erros) | 1143981735263879 | c08ccc473b343e09dfd9251151c44be9 | https://fb.me/zpjpT3zLmqOCiqX |
 
-1. `ads_create_upload_url` (envio de arquivo local) respondeu: **"This tool is new and is being gradually rolled out"**. Não está liberado para esta conta (mesmo erro de 09/12).
-2. `ads_creative_upload_media` com `LOCAL_FILE` respondeu: **"This client cannot open the file picker needed for local uploads"**. O seletor de arquivo só abre numa conversa com app interativo, não aqui.
-3. A única outra forma é `ads_creative_upload_media` por **URL pública direta** do `.mp4`. Os vídeos não estão em lugar público: `**/render/*.mp4` está no `.gitignore` do repositório (que é público), e eles não estão no Drive nem na biblioteca de vídeos da conta (conferi a lista: não há D0x nem PRECO).
-4. Não publiquei os vídeos em nenhum lugar por conta própria: os depoimentos mostram clientes reais, e colocar isso num link público antes da revisão é decisão do Henrique.
+Gerenciador de Anúncios (rascunhos): https://www.facebook.com/adsmanager/manage/ads/edit?act=2131256394126132&selected_ad_ids=120250898558550590
 
-## Para destravar (escolher uma opção)
+Cada anúncio tem: texto principal **A** da copy (`copy/2026-12-21-anuncios-depoimentos-engajamento.md`), título e descrição do arquivo, botão "Enviar mensagem" para o WhatsApp e a mensagem pré-preenchida.
 
-- **A) Henrique sobe os 11 vídeos na biblioteca da conta** (Gerenciador de Anúncios → Mídia → Vídeos, ou pelo app do Claude com seletor de arquivo). Com os 11 lá, eu crio os anúncios em minutos usando os IDs.
-- **B) Henrique autoriza um link público temporário**: por exemplo, os 11 `.mp4` no Google Drive como "qualquer pessoa com o link" (removo o compartilhamento depois do envio) ou um commit temporário no GitHub. Eu envio por URL, crio os anúncios e o CEO apaga o link/commit depois.
+**ID do criativo:** como o criativo foi montado dentro do próprio anúncio (era o único jeito de pôr a mensagem pré-preenchida), a Meta só gera o ID do criativo quando o rascunho é publicado. Depois de publicar, o ID aparece em `ads_get_ad_entities` (campo `creative_id`).
 
-## Arquivos prontos para o envio
+## Como foi feito
 
-| Anúncio | Vídeo | Tamanho | Thumbnail (quadro do gancho, 1,5 s) |
-|---|---|---|---|
-| DEP-D01 | criativos/2026-12-09-depoimentos/render/D01-anuncio.mp4 | 19,7 MB · 23 s · 1080x1920 | gerado |
-| DEP-D02 | .../D02-anuncio.mp4 | 21,1 MB · 25 s | gerado |
-| DEP-D03 | .../D03-anuncio.mp4 | 20,3 MB · 24 s | gerado |
-| DEP-D04 | .../D04-anuncio.mp4 | 19,5 MB · 23 s | gerado |
-| DEP-D05 | .../D05-anuncio.mp4 | 16,6 MB · 20 s | gerado |
-| DEP-D06 | .../D06-anuncio.mp4 | 7,8 MB · 10 s | gerado |
-| DEP-D07 | .../D07-anuncio.mp4 | 20,9 MB · 25 s | gerado |
-| DEP-D08 | .../D08-anuncio.mp4 | 18,5 MB · 22 s | gerado |
-| PRECO-P01 | criativos/2026-12-21-anuncios-preco/render/PRECO-P01.mp4 | 13,3 MB · 17 s | gerado |
-| PRECO-P02 | .../PRECO-P02.mp4 | 16,7 MB · 20 s | gerado |
-| PRECO-P03 | .../PRECO-P03.mp4 | 13,3 MB · 17 s | gerado |
+1. Vídeos (versões comprimidas de ~6 MB, 1080x1920, com tela final "Solicite seu orçamento" + WhatsApp) enviados à Meta pelo link temporário do Drive autorizado pelo Henrique. Os 7 ficaram "ready". Na biblioteca de vídeos aparecem como "[21.12] DEP-D0x".
+2. Thumbnail: o envio de imagem local não está liberado nesta conta, então usei o **quadro padrão que a Meta gera do próprio vídeo** (o início do vídeo, com o gancho na tela). Para pegar esse quadro, criei 7 criativos-base que não estão em uso. Estão na biblioteca de criativos e não veiculam: 2341612106460241 (D01), 1628221355969249 (D02), 1385525520250781 (D03), 3461610824041656 (D05), 1146544368258147 (D06), 1672543554613529 (D07), 1481951350803161 (D08). Podem ser apagados depois.
+3. Anúncios criados com criativo inline (`video_data` + `page_welcome_message`).
 
-Os thumbnails foram extraídos com ffmpeg no 1,5 s (gancho na tela, ex.: "QUANTO CUSTA UM OPEN BAR?", "Cliente exigente recomenda?"). Estão na pasta temporária da sessão; se a sessão reiniciar, refaço em segundos.
+## ATENÇÃO para a ativação
 
-## Como cada anúncio vai ser montado (quando os vídeos subirem)
+- Nesta conta, a ferramenta da Meta **cria em modo rascunho**, não como "pausado". O rascunho fica dentro da campanha "Funil de atendimento" e **não veicula**.
+- **Ao publicar (`ads_activate_entity` ou "Publicar" no Gerenciador), os anúncios entram ATIVOS na hora**, já que o status salvo no rascunho é ACTIVE e a campanha e o conjunto estão ativos. Ou seja: publicar = ativar. Só publicar depois da Revisora e do "aprovado" do Henrique.
+- O rascunho da campanha contém só os 11 anúncios novos: 8 no P. Envolvimento e 3 no P. Frio, os dois conjuntos na mesma campanha. Publicar a campanha inteira publica os 11 juntos.
+- Se o Henrique quiser ativar só alguns, publique por `ad_object_id` só os escolhidos.
 
-- Nome: DEP-D01 … DEP-D08, PRECO-P01 … PRECO-P03. Todos criados **PAUSADOS** dentro do conjunto 120249229277190590.
-- Página 1248134078377354 + Instagram 17841469765096002.
-- Botão WHATSAPP_MESSAGE ("Enviar mensagem"), link `https://api.whatsapp.com/send`.
-- Textos: depoimentos com texto principal A e B como opções (o conjunto é de Engajamento, que aceita variações) + título e descrição do arquivo `copy/2026-12-21-anuncios-depoimentos-engajamento.md`; preço com o texto A + título e descrição de `copy/2026-12-21-anuncios-preco.md`.
-- Thumbnail: quadro do gancho.
+## Erros e limites
 
-### Atenção: mensagem pré-preenchida do WhatsApp
+- `ads_create_upload_url`: "This tool is new and is being gradually rolled out" (não liberado nesta conta).
+- `ads_creative_upload_media` LOCAL_FILE: sem seletor de arquivo nesta conversa. Resolvido com o link temporário do Drive.
+- Texto B: não foi usado. A mensagem pré-preenchida só funciona com criativo inline, que aceita um texto principal. Se quiser testar o B, crio um segundo anúncio por depoimento depois.
+- Thumbnail: é o quadro padrão da Meta (começo do vídeo), não o quadro de 1,5 s que eu tinha extraído, porque não há como subir imagem local nesta conta.
 
-A ferramenta `ads_create_creative` (a que aceita textos A e B) **não define mensagem de boas-vindas/pré-preenchida no criativo**: usa a saudação padrão da página. Para ter "Eu gostaria de solicitar um orçamento com a WH Drinks." há dois caminhos:
-1. Criar o anúncio com criativo inline (`page_welcome_message` dentro do `video_data`). Isso funciona só com **um** texto principal (o A). Ainda não testado nesta conta.
-2. Configurar essa frase como mensagem padrão do WhatsApp/da página (no WhatsApp Business ou no Gerenciador, em "Modelo de mensagem"), e aí os anúncios com A e B herdam.
+## Pendências
 
-Recomendação: caminho 1 (texto A + mensagem pré-preenchida) e testar o texto B depois, num segundo anúncio, se o Henrique quiser. Se o caminho 1 falhar, aviso e uso o 2.
+- **Link do Drive:** o compartilhamento público dos 11 vídeos pode ser removido (a Meta já tem cópia).
+- Criativos-base sem uso: podem ser apagados depois.
 
-## Lista de ações propostas
+## Lista de ações propostas (para aprovação do Henrique)
 
 | Entidade | ID | Ação | De → Para | Motivo |
 |---|---|---|---|---|
-| Vídeos D01–D08, P01–P03 | (a criar) | Subir na biblioteca da conta | fora da conta → na conta | Sem isso não há criativo. Depende da opção A ou B acima |
-| Anúncios DEP-D01…D08, PRECO-P01…P03 | (a criar) | Criar no conjunto 120249229277190590 | inexistente → PAUSADO | Pedido do Henrique; ativação só depois da Revisora + "aprovado" |
-| Conjunto P. Envolvimento | 120249229277190590 | Nenhuma | sem mudança | Orçamento, público e anúncios atuais não são tocados |
-
-## Pendências que vêm da copy (para o CEO resolver antes de ativar)
-
-- D01, D03, D05, D07: tela final com "Agende sua degustação" x CTA "Solicite seu orçamento" (conferir se os `-anuncio.mp4` de 21/12 já corrigiram).
-- D02: confirmar se a liberação vale para anúncio pago. D06: ok para Stories/Reels. D04: marca de terceiro na fala.
-- Parquinho ao fundo em vários depoimentos: risco de reprovação em anúncio de bebida alcoólica.
+| Anúncios DEP-D01 a D08 (P. Envolvimento) e PRECO-P01 a P03 (P. Frio) | ver tabelas acima | Publicar (ativar) | RASCUNHO → ATIVO | Textos aprovados pelo Henrique; ativar só após a Revisora e o "aprovado" |
+| Campanha Funil de atendimento | 120249229277180590 | Nenhuma | R$ 26/dia → sem mudança | Com 7 anúncios novos o orçamento se divide mais. Rever em 3 dias com os números |
+| Conjunto P. Envolvimento | 120249229277190590 | Nenhuma | sem mudança | Público e idade mantidos |
 
 ## Resumo para o CEO
 
-Nenhum dos 11 anúncios foi criado: a Meta não deixa subir arquivo local nesta conta e nesta conversa (as duas ferramentas de envio recusaram), e os vídeos não têm link público. Está tudo pronto (destino, página, Instagram, botão, textos, thumbnails). Assim que o Henrique subir os 11 vídeos na conta ou liberar um link temporário, eu crio os 11 pausados na mesma hora.
+Os 11 anúncios estão em rascunho e não veiculam: 8 de depoimento no P. Envolvimento e 3 de preço no P. Frio. Todos têm texto A, título, descrição, botão "Enviar mensagem" e a mensagem pré-preenchida "Eu gostaria de solicitar um orçamento com a WH Drinks.". A Meta validou os 11 sem erros. Os vídeos já estão na biblioteca da Meta, então o link público do Drive pode ser removido. Atenção: publicar o rascunho já põe os anúncios no ar.

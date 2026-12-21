@@ -103,7 +103,7 @@ Imagem sugerida no gancho: flair ou drink sendo finalizado em close (o gancho qu
 > 📲 Solicite seu orçamento: clique em Enviar mensagem.
 
 - Título: **Open bar com tudo incluso** (25)
-- Descrição: **A partir de R$ 2.410** (20)
+- Descrição: **R$ 2.410 · até 35 pessoas · 5h** (31) (ajustada em 21/12 pela Revisora: preço sempre com as condições)
 - Botão: Enviar mensagem (WhatsApp)
 
 **Texto da tela do vídeo (P02)**
@@ -146,7 +146,7 @@ Imagem sugerida: sequência rápida de B-roll real casando com cada item (barten
 > 📲 Solicite seu orçamento: clique em Enviar mensagem.
 
 - Título: **Open bar para eventos grandes** (29)
-- Descrição: **A partir de R$ 2.410** (20)
+- Descrição: **R$ 2.410 · até 35 pessoas · 5h** (31) (ajustada em 21/12 pela Revisora: preço sempre com as condições)
 - Botão: Enviar mensagem (WhatsApp)
 
 **Texto da tela do vídeo (P03)**
