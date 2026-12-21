@@ -50,3 +50,5 @@
 - **Bebida e hora extra (Henrique, 10/12):** a WH faz o cálculo de bebida por evento e sempre leva mais do que precisa ("melhor sobrar do que faltar"), então não falta bebida. Hora extra é cobrada como porcentagem relativa ao número de horas da festa (no orçamento padrão de 5 h: +20% por hora adicional); não citar valor em conteúdo.
 - **Clientes de dezembro (Henrique, 12/12):** ACORS = Associação de Oficiais Militares de Santa Catarina; o cardápio "do Rogério" é da empresa dele, **Aimar Pescados**. Drink surpresa dos dois eventos: Rosé Breeze. Logos dos clientes em criativos/2026-12-11-cardapio-*/ (autorizados para o cardápio do evento).
 - **Drinks autorais da WH:** Hibisco Love e **Rosé Breeze** (Henrique, 12/12). Marcar como "Drink autoral WH" nos cardápios.
+
+- **Preço de entrada (21/12/2026, Henrique):** pacote mínimo R$ 2.410, para até 35 pessoas, 5 horas de open bar liberado, TUDO INCLUSO (gelo, bartenders, bar, insumos e destilados; o cliente não se preocupa com nada). Pode aparecer em anúncio como "a partir de R$ 2.410" para filtrar quem não tem orçamento.

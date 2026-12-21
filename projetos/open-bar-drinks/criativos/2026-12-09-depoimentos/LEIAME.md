@@ -144,3 +144,26 @@ Atenção nesta rodada: continua sem conferência por escuta (o D06 e o S1 têm 
 Para refazer: `PROP=1 node fonte-motion/render.js D09 <de> <ate> <pasta>` nos quadros da tela final (parâmetro `prop=1` do `comp.html`).
 
 O D06 fica só como story (S1), por decisão da revisão; o `render/D06.mp4` não é para postar como Reel.
+
+## Versões de ANÚNCIO D01 a D08 (21/12): Meta Ads, público de engajamento, clique para o WhatsApp
+
+`render/D01-anuncio.mp4` … `render/D08-anuncio.mp4` (os originais não foram alterados). A copy está em `copy/2026-12-21-anuncios-depoimentos-engajamento.md`.
+Mesmo corte, legenda, áudio, duração e **gancho A já aprovado** (frase mais forte no corte frio + título grande desde o quadro 0). Mudou só isto:
+1. **Tela final de todos:** "Solicite seu *orçamento*" + botão âmbar com o ícone do WhatsApp e **(48) 99960-2898**, "Chame no WhatsApp", "@WHDRINKS · SANTA CATARINA" e "Beba com moderação". Saiu o "Agende sua degustação" (D01, D03, D05, D07) e o "link na bio" de todos.
+2. **Zona segura de Reels:** selo e etiqueta desceram de y 150 para y 214 (nada acima de 200 px); o título desceu 32 px (y 424); o logo da tela final desceu para y 236. Nada importante abaixo de 1.670 px ("Beba com moderação" fica em y 1.470 durante o vídeo e em ~1.400 na tela final).
+3. "Beba com moderação" continua fixo desde o quadro 0.
+
+| Arquivo | Duração |
+|---|---|
+| D01-anuncio | 23,2 s |
+| D02-anuncio | 24,7 s |
+| D03-anuncio | 23,9 s |
+| D04-anuncio | 22,9 s |
+| D05-anuncio | 19,7 s |
+| D06-anuncio | 9,9 s |
+| D07-anuncio | 24,7 s |
+| D08-anuncio | 21,7 s |
+
+Como refazer: `fonte-motion/anuncio.sh D01 [D02 ...]` (parâmetro `ad=1` do `comp.html`; `AD=1` no `render.js`).
+Gancho B para anúncio: só no **D04** ("Eu nunca tinha feito um drink", que é fala da cliente, em vez de "Ela fez o próprio drink na festa", que pode soar como promessa de serviço). Nos outros, o A segue mais forte.
+Continuam valendo para uso pago: o parquinho infantil ao fundo, o D02 comparativo e a marca "Aperol" na fala do D04.
