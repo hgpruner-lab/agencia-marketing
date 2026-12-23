@@ -1,0 +1,55 @@
+{
+ "nota": "Dados inventados, gravados pela versão 3 do app",
+ "banco": [
+  [
+   "eventos/my0883vz6h8mqu",
+   {
+    "nome": "Evento antigo 3",
+    "data": "",
+    "local": "",
+    "convidados": null,
+    "profissionais": 1,
+    "bancada": "",
+    "decoracao": "",
+    "drinks": [
+     {
+      "nome": "Caipirinha",
+      "copo": "copos-copos-baixos",
+      "c": "caipirinha",
+      "cs": true,
+      "sab": []
+     },
+     {
+      "nome": "Gin Tônica",
+      "copo": "",
+      "c": "gin-tonica"
+     },
+     {
+      "nome": "Mojito",
+      "copo": "copos-copos-longos",
+      "c": "mojito",
+      "cs": true
+     }
+    ],
+    "criado": 1798036024751
+   }
+  ],
+  [
+   "eventos/my0883vz6h8mqu/itens/destiladas-gin",
+   {
+    "q": 10.5,
+    "lev": true,
+    "ok": true,
+    "okq": 10.5
+   }
+  ],
+  [
+   "eventos/my0883vz6h8mqu/itens/destiladas-rum",
+   {
+    "ok": true,
+    "okq": 0,
+    "lev": true
+   }
+  ]
+ ]
+}

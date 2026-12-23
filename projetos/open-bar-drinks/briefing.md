@@ -52,3 +52,5 @@
 - **Drinks autorais da WH:** Hibisco Love e **Rosé Breeze** (Henrique, 12/12). Marcar como "Drink autoral WH" nos cardápios.
 
 - **Preço de entrada (21/12/2026, Henrique):** pacote mínimo R$ 2.410, para até 35 pessoas, 5 horas de open bar liberado, TUDO INCLUSO (gelo, bartenders, bar, insumos e destilados; o cliente não se preocupa com nada). Pode aparecer em anúncio como "a partir de R$ 2.410" para filtrar quem não tem orçamento.
+
+- **Gelo (23/12/2026, Henrique):** leva 6 kg por bartender por hora de bar. No pacote padrão de 5 horas, são 30 kg por bartender.

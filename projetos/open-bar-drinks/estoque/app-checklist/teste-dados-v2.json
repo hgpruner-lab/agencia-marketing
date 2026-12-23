@@ -1,0 +1,43 @@
+{
+ "nota": "Dados inventados, gravados pela versão 2 do app",
+ "progresso": "1 de 19",
+ "lista": "*Evento antigo 2*\nBartenders: 2\n\n*Utensílios*\n- Coqueteleiras: 12\n- Balde de gelo G: 2\n- Balde de gelo P: 2\n- Macerador: 2\n- Pegador de gelo: 2\n- Pá de gelo: 2\n- Facas: 2\n- Afiador de faca: 2\n- Colheres: 2\n- Tábua: 2\n- Espremedores: 2\n- Dosadores: 8\n- Descascador: 2\n- Barmats: 2\n- Strainer: 2\n- Coador peneira: 2\n\n*Copos*\n- Copos baixos: 24\n- Taça Martini: 24\n\n*Bebidas destiladas*\n- Rum: 4 L\n\n*Carta de drinks*\n1. Mojito (copos baixos)\n2. Caipirinha\n3. Drink da casa (taça martini)",
+ "banco": [
+  [
+   "eventos/my07wt51mq7q13",
+   {
+    "nome": "Evento antigo 2",
+    "data": "",
+    "local": "",
+    "convidados": null,
+    "profissionais": 2,
+    "bancada": "",
+    "decoracao": "",
+    "drinks": [
+     {
+      "nome": "Mojito",
+      "copo": "copos-copos-baixos"
+     },
+     {
+      "nome": "Caipirinha",
+      "copo": ""
+     },
+     {
+      "nome": "Drink da casa",
+      "copo": "copos-taca-martini"
+     }
+    ],
+    "criado": 1798035497606,
+    "sem_frutas": true
+   }
+  ],
+  [
+   "eventos/my07wt51mq7q13/itens/destiladas-rum",
+   {
+    "q": 4,
+    "ok": true,
+    "okq": 4
+   }
+  ]
+ ]
+}

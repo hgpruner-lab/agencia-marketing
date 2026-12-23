@@ -1,35 +1,5 @@
-// Teste do app em tela de iPhone, com um banco falso compartilhado entre dois "celulares".
-// Uso: NODE_PATH=/opt/node-tools/node_modules node teste.js [pasta das capturas]
-const {chromium}=require('playwright'),{execFileSync}=require('child_process'),path=require('path'),fs=require('fs');
-const CAP=process.argv[2]||require('os').tmpdir(),html=fs.readFileSync(path.join(__dirname,'index.html'),'utf8'),XLS=path.join(__dirname,'..','modelo-checklist-original.xlsx');
-let falhas=0;const ok=(n,c,x='')=>{console.log((c?'PASSOU ':'FALHOU ')+n+(x!==''?' | '+x:''));if(!c)falhas++};
-const espera=ms=>new Promise(r=>setTimeout(r,ms));
-const loja=new Map(),paginas=new Set();let escritas=0;
-const avisa=()=>Promise.all([...paginas].map(p=>p.evaluate(s=>window.__chega&&window.__chega(s),[...loja]).catch(()=>{})));
-const banco=async(op,p,d)=>{await espera(15);if(op==='get')return loja.get(p)||null;escritas++;
-  if(op==='set')loja.set(p,d);if(op==='update'){if(!loja.has(p))return 'falta';loja.set(p,{...loja.get(p),...d})}avisa();return 'ok'};
-const injeta=()=>{ // window.claude.use('db') falso, com o mesmo contrato usado pela página
-  let todos=null;const ouv=new Set(),off=()=>{if(!navigator.onLine)return new Promise((_,r)=>setTimeout(()=>r({code:'unavailable'}),200))};
-  const snap=(id,b)=>({id,exists:!!b,data:()=>b&&Object.freeze({...b}),metadata:{fromCache:false}});
-  const manda=o=>{if(!todos||!navigator.onLine)return;const ds=todos.filter(([p])=>p.startsWith(o.c+'/')&&!p.slice(o.c.length+1).includes('/')).map(([p,b])=>snap(p.slice(o.c.length+1),b));o.f({docs:ds,metadata:{fromCache:false}})};
-  window.__chega=s=>{todos=s;ouv.forEach(manda)};
-  const db={doc:p=>({get:async()=>{await off();const b=await __banco('get',p);return snap(p.split('/').pop(),b)},
-      set:async d=>{await off();await __banco('set',p,d)},update:async d=>{await off();if(await __banco('update',p,d)==='falta')throw{code:'invalid_argument'}}}),
-    collection:c=>({onSnapshot:f=>{const o={c,f};ouv.add(o);__tudo().then(s=>{todos=s;manda(o)});return()=>ouv.delete(o)}})};
-  addEventListener('online',()=>__tudo().then(s=>{todos=s;ouv.forEach(manda)}));
-  window.claude={use:async n=>n==='db'&&!window.__semdb?db:null};
-};
-async function celular(br,o={},guardado){
-  const c=await br.newContext({viewport:{width:390,height:844},deviceScaleFactor:2,isMobile:true,hasTouch:true,locale:'pt-BR',...o});
-  await c.exposeFunction('__banco',banco);await c.exposeFunction('__tudo',()=>[...loja]);await c.addInitScript(injeta);if(guardado)await c.addInitScript(d=>{if(!localStorage.length)for(const k in d)localStorage[k]=d[k]},guardado);
-  await c.route('**/*',r=>r.request().url()==='https://app.teste/'?r.fulfill({contentType:'text/html',body:html}):/googleapis|gstatic/.test(r.request().url())?r.abort():r.abort());
-  const p=await c.newPage();p.setDefaultTimeout(5000);p.erros=[];p.on('pageerror',e=>p.erros.push(e.message));paginas.add(p);await p.goto('https://app.teste/');await espera(250);return p}
-const T=(p,s)=>p.locator(s).first().tap();
-const a=(n,id)=>`[data-a="${n}"]`+(id?`[data-id="${id}"]`:'');
-const val=(p,id)=>p.inputValue('#n-'+id).catch(()=>null);
-const lado=p=>p.evaluate(()=>document.documentElement.scrollWidth-innerWidth);
-const pequenos=p=>p.evaluate(()=>[...document.querySelectorAll('button,input,select,textarea,summary')].filter(e=>e.offsetParent).filter(e=>{const r=e.getBoundingClientRect();return r.height<44||r.width<44||(/INPUT|SELECT|TEXTAREA/.test(e.tagName)&&parseFloat(getComputedStyle(e).fontSize)<16)}).map(e=>e.outerHTML.slice(0,90)));
-
+// Teste geral do app. Uso: NODE_PATH=/opt/node-tools/node_modules node teste.js [pasta das capturas]
+const {chromium,execFileSync,path,fs,CAP,html,XLS,placar,ok,espera,loja,conta,celular,T,a,val,lado,pequenos}=require('./teste-base.js');
 (async()=>{
   const br=await chromium.launch({executablePath:process.env.CHROMIUM||undefined});let p=await celular(br);
   // (a) planilha x app
@@ -45,7 +15,7 @@ for c in range(1,12,2):
 print(json.dumps(o))`,XLS]).toString());
   const DE={'UTENSÍLIOS':'utensilios',VIDROS:'vidros',COPOS:'copos','DESCARTÁVEIS':'descartaveis',UNIFORMES:'uniformes',LIMPEZA:'limpeza','BEBIDAS DESTILADAS':'destiladas','BEBIDAS OUTROS':'outros',LICORES:'licores',XAROPES:'xaropes','ADOÇANTES':'adocantes',CREMES:'cremes','SUCOS/ REFRIS/ÁGUA':'sucos',COMPLEMENTOS:'complementos',FRUTAS:'frutas'};
   const GR={'Copos baixo':'Copos baixos','Canudos biodeg.':'Canudos biodegradáveis','Detergente + espoja':'Detergente + esponja',"Amareto Del' Orso":'Amaretto Dell’Orso','Curaçau':'Curaçao',Cramberry:'Cranberry','Açucar Magro':'Açúcar magro','Limão Sic.':'Limão siciliano','Noz moscada':'Noz-moscada'};
-  const it=await p.evaluate(()=>__catalogo.ITENS),n=s=>s.trim().toLowerCase(),app=new Set(it.map(i=>i.cat+'|'+n(i.nome)));
+  const it=await p.evaluate(()=>__catalogo.ITENS.filter(i=>i.r!=='gelo')),n=s=>s.trim().toLowerCase(),app=new Set(it.map(i=>i.cat+'|'+n(i.nome)));
   const falta=plan.filter(([c,i])=>!app.has(DE[c]+'|'+n(GR[i.trim()]||i)));
   const pl=new Set(plan.map(([c,i])=>DE[c]+'|'+n(GR[i.trim()]||i))),sobra=[...app].filter(x=>!pl.has(x));
   ok('a. todos os itens da planilha estão no app, na categoria certa',!falta.length&&!sobra.length&&plan.length===it.length&&new Set(it.map(i=>i.id)).size===it.length,`planilha ${plan.length}, app ${it.length}, faltando ${JSON.stringify(falta)}, sobrando ${JSON.stringify(sobra)}`);
@@ -60,13 +30,12 @@ s=openpyxl.load_workbook(sys.argv[1])['Kit por bartender'];print(json.dumps([[s.
   // (b)
   await T(p,a('novo'));await T(p,a('salva'));ok('sem nome não salva e avisa',await p.isVisible('#fe'));
   await p.fill('#f-nome','Evento de teste');await T(p,a('b+'));await T(p,a('b+'));
-  await T(p,a('mais'));await p.fill('#d-0','Drink A');await p.selectOption('#c-0',{label:'Copos longos'});
-  await T(p,a('mais'));await p.fill('#d-1','Drink B');await p.selectOption('#c-1',{label:'Copos longos'});
-  await T(p,a('mais'));await p.fill('#d-2','Drink C');
+  await T(p,a('carta'));for(const [k,x] of ['A','B','C'].entries()){await T(p,a('mais'));await p.fill('#d-'+k,'Drink '+x)}
+  await T(p,a('prontoCarta'));for(const k of[0,1])await p.selectOption('#c-'+k,{label:'Copos longos'});await T(p,a('okCarta'));
   ok('formulário: toque e letra',!(await pequenos(p)).length,JSON.stringify(await pequenos(p)));await p.screenshot({path:CAP+'/02-form.png',fullPage:true});
-  await p.reload();await espera(250);ok('formulário pela metade sobrevive a recarregar',await p.inputValue('#d-1')==='Drink B');
+  await p.reload();await espera(250);ok('formulário pela metade sobrevive a recarregar',/Drink A, Drink B, Drink C/.test(await p.innerText('#fdr'))&&await p.inputValue('#f-nome')==='Evento de teste');
   await T(p,a('salva'));await espera(300);
-  ok('contagem geral: 16 obrigatórios + 1 modelo de copo, opcionais fora',(await p.innerText('.prog')).includes('0 de 17'),(await p.innerText('.prog')).replace(/\n/g,' '));
+  ok('contagem geral: gelo + 16 obrigatórios + 1 modelo de copo, opcionais fora',(await p.innerText('.prog')).includes('0 de 18'),(await p.innerText('.prog')).replace(/\n/g,' '));
   await p.screenshot({path:CAP+'/03-evento.png'});
   await T(p,a('cat','utensilios'));
   ok('b1. 2 bartenders = 12 coqueteleiras',await val(p,'utensilios-coqueteleiras')==='12');ok('b2. 8 dosadores',await val(p,'utensilios-dosadores')==='8');
@@ -128,23 +97,23 @@ s=openpyxl.load_workbook(sys.argv[1])['Kit por bartender'];print(json.dumps([[s.
   // melhorias 1, 3, 6 e 7 em um evento de uma categoria só
   loja.clear();const m=await celular(br);await T(m,a('novo'));await m.fill('#f-nome','Pequeno');await T(m,a('salva'));await espera(200);
   const eid=[...loja.keys()][0];ok('6. convidados vazio grava vazio',loja.get(eid).convidados===null);
-  await T(m,a('opcoes'));await T(m,'#dg '+a('edita'));ok('6b. e continua vazio ao editar',await m.inputValue('#f-convidados')==='');const g=escritas;await T(m,a('salva'));await espera(150);ok('6c. salvar sem mudar nada não grava nada',escritas===g);
+  await T(m,a('opcoes'));await T(m,'#dg '+a('edita'));ok('6b. e continua vazio ao editar',await m.inputValue('#f-convidados')==='');const g=conta.n;await T(m,a('salva'));await espera(150);ok('6c. salvar sem mudar nada não grava nada',conta.n===g);
   await T(m,a('cat','frutas'));await T(m,a('leva','frutas-limao'));await T(m,a('ok','frutas-limao'));await T(m,a('ev'));
-  const av=await m.innerText('#pend');ok('1a. tudo marcado, mas avisa as 14 categorias não olhadas',/Você ainda não olhou/.test(av)&&/Licores/.test(av)&&!/Frutas/.test(av)&&/Falta olhar \(14\)/.test(await m.innerText('footer')));await m.screenshot({path:CAP+'/13-nao-olhou.png'});
+  const av=await m.innerText('#pend');ok('1a. tudo marcado, mas avisa as 15 categorias não olhadas',/Você ainda não olhou/.test(av)&&/Licores/.test(av)&&!/Frutas/.test(av)&&/Falta olhar \(15\)/.test(await m.innerText('footer')));await m.screenshot({path:CAP+'/13-nao-olhou.png'});
   await T(m,'#pend '+a('cat','licores'));ok('1b. toque leva à categoria',/Licores/.test(await m.innerText('h1')));await m.screenshot({path:CAP+'/14-licores.png'});
-  await T(m,a('sem'));await espera(200);ok('1c. "não vou levar nada" tira do aviso e grava',!/Licores/.test(await m.innerText('#pend'))&&/Falta olhar \(13\)/.test(await m.innerText('footer'))&&loja.get(eid).sem_licores===true);
+  await T(m,a('sem'));await espera(200);ok('1c. "não vou levar nada" tira do aviso e grava',!/Licores/.test(await m.innerText('#pend'))&&/Falta olhar \(14\)/.test(await m.innerText('footer'))&&loja.get(eid).sem_licores===true);
   await T(m,a('desfaz'));await espera(100);ok('1d. dá para desfazer',/Licores/.test(await m.innerText('#pend')));
   await T(m,a('cat','vidros'));ok('3. botão "O que vai neste kit?" nos 3 kits',await m.locator('.kit').count()===3);await m.screenshot({path:CAP+'/15-kits.png'});await T(m,'.kit');await m.fill('#g-kit','2 vasos');await T(m,a('fecha'));await espera(150);ok('3b. conteúdo do kit aparece e grava',/2 vasos/.test(await m.innerText('main'))&&loja.get('config/kits')['vidros-kit-1']==='2 vasos');await T(m,a('ev'));
-  for(let k=0;k<14;k++){await T(m,'footer .big');await T(m,a('sem'));await espera(30)}
+  for(let k=0;k<15;k++){await T(m,'footer .big');await T(m,a('sem'));await espera(30)}
   ok('1e. sem nada pendente, aí sim "Tudo separado"',/Tudo separado/.test(await m.innerText('footer'))&&!await m.isVisible('#pend'));await T(m,a('cat','copos'));ok('1f. pode desmarcar',await m.isVisible(a('semNao')));
   ok('7. cores sem light-dark()',!html.includes('light-dark('));
   // dados gravados pela versão 1 (banco e celular), abertos nesta versão
   const v1=JSON.parse(fs.readFileSync(path.join(__dirname,'teste-dados-v1.json'),'utf8'));loja.clear();v1.banco.forEach(([k,d])=>loja.set(k,d));const foto=JSON.stringify([...loja]);
   const w=await celular(br);const confere=async()=>{await T(w,'.card');await espera(150);const x=[(await w.innerText('.prog')).match(/\d+ de \d+/)[0]];await T(w,a('cat','utensilios'));await espera(100);x.push(await val(w,'utensilios-dosadores'),await press(w,'coqueteleiras'),/Item meu/.test(await w.innerText('main')),/Obs antiga/.test(await w.innerText('main')));await T(w,a('ev'));await T(w,a('cat','destiladas'));x.push(await val(w,'destiladas-vodka'));await T(w,a('ev'));return x.join()};
-  const quer=v1.progresso+',7,true,true,true,10.5'.replace('.',',');const r1=await confere();ok('v1. evento da versão anterior abre igual',r1===quer,r1);ok('v1b. só abrir não altera nada no banco',JSON.stringify([...loja])===foto);
+  const quer=v1.progresso.replace('19','20')+',7,true,true,true,10.5'.replace('.',',');const r1=await confere();ok('v1. evento da versão anterior abre igual, com o gelo a mais',r1===quer,r1);ok('v1b. só abrir não altera nada no banco',JSON.stringify([...loja])===foto);
   await T(w,a('opcoes'));await T(w,a('edita'));ok('v1c. convidados 0 antigo aparece vazio',await w.inputValue('#f-convidados')==='');await T(w,a('cancela'));
   const w2=await celular(br,{},v1.celular);await espera(900);
   ok('v1e. e a tela em que ele estava reabre',/Utensílios/.test(await w2.innerText('h1'))&&await press(w2,'tabua')==='true');ok('v1d. marcação que estava na fila da versão anterior é enviada',v1.fila.every(([k,d])=>Object.keys(d).every(c=>loja.get(k)[c]===d[c])),JSON.stringify(v1.fila));
-  const er=[p,p2,s,m,w,w2].flatMap(x=>x.erros);ok('nenhum erro de script',!er.length,er.join(' ; '));console.log('gravações no banco falso:',escritas);
-  await br.close();console.log(falhas?`\n${falhas} FALHA(S)`:'\nTUDO PASSOU');process.exit(falhas?1:0);
+  const er=[p,p2,s,m,w,w2].flatMap(x=>x.erros);ok('nenhum erro de script',!er.length,er.join(' ; '));console.log('gravações no banco falso:',conta.n);
+  await br.close();console.log(placar.falhas?`\n${placar.falhas} FALHA(S)`:'\nTUDO PASSOU');process.exit(placar.falhas?1:0);
 })().catch(e=>{console.error(e);process.exit(1)});
