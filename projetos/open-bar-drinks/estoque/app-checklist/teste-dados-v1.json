@@ -1,0 +1,72 @@
+{
+ "nota": "Dados inventados, gravados pela versão 1 do app",
+ "progresso": "1 de 19",
+ "banco": [
+  [
+   "eventos/my07i3kzfr8r7c",
+   {
+    "nome": "Evento antigo",
+    "data": "",
+    "local": "",
+    "convidados": 0,
+    "profissionais": 2,
+    "bancada": "",
+    "decoracao": "",
+    "drinks": [
+     {
+      "nome": "Drink A",
+      "copo": "copos-copos-longos"
+     }
+    ],
+    "criado": 1798034811299
+   }
+  ],
+  [
+   "eventos/my07i3kzfr8r7c/itens/utensilios-coqueteleiras",
+   {
+    "ok": true,
+    "okq": 12
+   }
+  ],
+  [
+   "eventos/my07i3kzfr8r7c/itens/utensilios-dosadores",
+   {
+    "q": 7
+   }
+  ],
+  [
+   "eventos/my07i3kzfr8r7c/itens/utensilios-facas",
+   {
+    "obs": "Obs antiga"
+   }
+  ],
+  [
+   "eventos/my07i3kzfr8r7c/itens/x-my07i3xzw8372j",
+   {
+    "nome": "Item meu",
+    "cat": "utensilios",
+    "q": 1,
+    "u": "un"
+   }
+  ],
+  [
+   "eventos/my07i3kzfr8r7c/itens/destiladas-vodka",
+   {
+    "q": 10.5
+   }
+  ]
+ ],
+ "celular": {
+  "wh-checklist-1": "{\"base\":{\"eventos/my07i3kzfr8r7c\":{\"nome\":\"Evento antigo\",\"data\":\"\",\"local\":\"\",\"convidados\":0,\"profissionais\":2,\"bancada\":\"\",\"decoracao\":\"\",\"drinks\":[{\"nome\":\"Drink A\",\"copo\":\"copos-copos-longos\"}],\"criado\":1798034811299},\"eventos/my07i3kzfr8r7c/itens/utensilios-coqueteleiras\":{\"ok\":true,\"okq\":12},\"eventos/my07i3kzfr8r7c/itens/utensilios-dosadores\":{\"q\":7},\"eventos/my07i3kzfr8r7c/itens/utensilios-facas\":{\"obs\":\"Obs antiga\"},\"eventos/my07i3kzfr8r7c/itens/x-my07i3xzw8372j\":{\"nome\":\"Item meu\",\"cat\":\"utensilios\",\"q\":1,\"u\":\"un\"},\"eventos/my07i3kzfr8r7c/itens/destiladas-vodka\":{\"q\":10.5}},\"fila\":{\"eventos/my07i3kzfr8r7c/itens/utensilios-tabua\":{\"ok\":true,\"okq\":2}},\"novo\":{}}",
+  "wh-checklist-1-tela": "{\"t\":\"cat\",\"e\":\"my07i3kzfr8r7c\",\"c\":\"utensilios\"}"
+ },
+ "fila": [
+  [
+   "eventos/my07i3kzfr8r7c/itens/utensilios-tabua",
+   {
+    "ok": true,
+    "okq": 2
+   }
+  ]
+ ]
+}
