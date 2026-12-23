@@ -2,7 +2,7 @@
 
 Painel do caixa da empresa: saldo, faturamento, despesas, lucro e margem, contas a receber e a pagar, e o saldo projetado.
 
-- **Painel (privado, só o Henrique abre):** https://claude.ai/artifact/MVAjW3mr2rPYvemQefVh53
+- **Painel (privado, só o Henrique abre):** (link privado: pedir ao Henrique ou ao CEO)
 - Quem cuida: o agente **Caixa** (`.claude/agents/caixa.md`).
 
 > Este arquivo fica no GitHub, que é **público**. Aqui só entra a explicação de como funciona.
